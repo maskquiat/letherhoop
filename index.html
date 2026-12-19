@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Let Her Hoop</title>
+<meta name="claude:search" content="A directory website for finding girls' basketball programs in New York: AAU and travel clubs, rec leagues, CYO leagues, training and camps. Families search and filter by region, program type, age level and girls-only, and see when each listing was last confirmed. Includes tryout alert sign-up, a suggest-a-program form and a page for programs. Dark illustrated arena hero with pink and basketball-orange accents, like a youth sports finder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf7f1,#16120e);--ink:light-dark(#1d1915,#f3ece3);--soft:light-dark(#5d544b,#bdb2a5);--wood:light-dark(#ecc58e,#3a2a19);--orange:light-dark(#d94e16,#ff7a3d);--teal:light-dark(#b8165a,#ff6fae);--card:light-dark(#ffffff,#221b15);--line:light-dark(#e4d9cb,#3a3028)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:900;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(28px,4vw,40px)}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button,input,select{font:inherit;font-size:16px}
+.btn{min-height:44px;padding:10px 18px;border-radius:999px;border:0;background:var(--orange);color:#fff;font-weight:800;cursor:pointer}
+.btn:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+input,select{min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+label{font-weight:600;font-size:14px;display:grid;gap:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font-weight:900;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{width:24px;height:24px;border-radius:50%;background:var(--orange);display:inline-block;box-shadow:inset -5px -4px 0 rgba(0,0,0,.18)}
+nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap;font-weight:600;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--orange)}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#find"><i></i>Let Her Hoop</a>
+  <nav><a href="#find">Find programs</a><a href="#alerts">Tryout alerts</a><a href="#suggest">Suggest a program</a><a href="#programs">For programs</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:#0d0b10;color:#fff;overflow:hidden;min-height:clamp(440px,62vh,620px);display:flex;align-items:center}
+.hero>img{position:absolute;top:0;right:0;z-index:0;width:66%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0d0b10 0%,#0d0b10 34%,rgba(13,11,16,.6) 44%,rgba(13,11,16,0) 58%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero .copy{max-width:560px}
+.hero h1{font-size:clamp(38px,6vw,64px)}
+.hero p{font-size:18px;max-width:34em;margin:0 0 20px;color:#eee}
+.hero form{display:flex;gap:8px;flex-wrap:wrap;max-width:520px}
+.hero form input{flex:1 1 220px;background:#fff;color:#1d1915;border:0}
+.stats{display:flex;gap:28px;margin-top:24px;flex-wrap:wrap}
+.stats b{display:block;font-size:32px;font-weight:900;color:#ff6fae}
+.stats span{font-size:14px;color:#ddd}
+@media(max-width:700px){.hero{display:block}.hero>img{width:100%;height:280px;object-position:50% 40%}.hero::before{height:280px;background:linear-gradient(180deg,rgba(13,11,16,0) 55%,#0d0b10 100%)}.hero .wrap{padding-top:250px}}
+</style>
+<section class="hero band">
+  <img src="hero-illustration.svg" alt="Illustrated basketball on a lit court beneath a hoop, with glowing pink arrows pointing up">
+  <div class="wrap"><div class="copy">
+    <h1>Find girls' basketball near you.</h1>
+    <p>AAU and travel teams, rec leagues, CYO, training and camps across New York, each with the date we last confirmed it was running. Free for families.</p>
+    <form id="heroSearch"><input id="heroQ" type="search" placeholder="Town, county or program name" aria-label="Search programs"><button class="btn">Search</button></form>
+    <div class="stats"><div><b id="sTotal">0</b><span>programs listed</span></div><div><b id="sActive">0</b><span>confirmed active</span></div><div><b id="sRegions">0</b><span>NY regions</span></div></div>
+  </div></div>
+</section>
+
+<style>
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.toggles{display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:15px}
+.toggles label{display:flex;flex-direction:row;align-items:center;gap:8px;font-weight:600;min-height:44px}
+.toggles input{width:20px;height:20px;min-height:0;accent-color:var(--orange)}
+.count{color:var(--soft);font-size:15px;margin:8px 0 14px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:8px;align-content:start}
+.p h3{font-size:19px;font-weight:800;line-height:1.2;margin:0}
+.p .where{color:var(--soft);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.tag.g{background:var(--orange);border-color:var(--orange);color:#fff;font-weight:700}
+.st{font-size:14px;display:flex;align-items:center;gap:8px}
+.st i{width:10px;height:10px;border-radius:50%;flex:none;background:#9a9086}
+.st.Active i{background:#1f9d55}.st.Likely i{background:#e0a106}.st.Inactive i{background:#b53a2a}
+.p .ev{font-size:14px;color:var(--soft)}
+.p .row{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.p .row button{background:none;border:0;padding:0;color:var(--teal);font-weight:600;cursor:pointer;text-decoration:underline;min-height:24px}
+.empty{padding:28px;text-align:center;border:2px dashed var(--line);border-radius:16px;color:var(--soft)}
+</style>
+<section class="band" id="find"><div class="wrap">
+  <h2>Programs</h2>
+  <div class="filters">
+    <label>Search<input id="q" type="search" placeholder="Name, town or county"></label>
+    <label>Region<select id="region"><option value="">All of New York</option></select></label>
+    <label>Type<select id="cat"><option value="">All types</option></select></label>
+    <label>Level<select id="level"><option value="">Any age</option><option>Elementary</option><option>Middle school</option><option>High school</option></select></label>
+    <label>Status<select id="status"><option value="">Active, likely active and unverified</option><option value="Active">Confirmed active only</option><option value="all">Include inactive</option></select></label>
+  </div>
+  <div class="toggles"><label><input type="checkbox" id="girlsOnly"> Girls-only programs</label></div>
+  <p class="count" id="count"></p>
+  <div class="list" id="list"><div class="empty">Loading programs…</div></div>
+</div></section>
+
+<style>
+.trust{background:var(--teal);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:18px}
+.steps div{border-top:3px solid rgba(255,255,255,.5);padding-top:12px}
+.steps b{display:block;font-size:20px;font-weight:800;margin-bottom:4px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:15px}
+.legend span{display:flex;gap:8px;align-items:center}
+.legend i{width:12px;height:12px;border-radius:50%;display:inline-block}
+</style>
+<section class="trust band"><div class="wrap">
+  <h2>Every listing shows when it was last confirmed.</h2>
+  <p style="max-width:46em">Programs start, merge and stop all the time. We check each one against its own website, schedules, tryout notices and local news, and we show you the date of the latest proof.</p>
+  <div class="steps">
+    <div><b>Found</b>Programs come from club lists, league sites, tournaments, local news and families' suggestions.</div>
+    <div><b>Checked</b>Each listing is rechecked regularly. A person reviews new programs and any change in status.</div>
+    <div><b>Claimed</b>Directors can claim their listing to keep tryout dates and details current.</div>
+    <div><b>Flagged</b>Programs with no sign of activity in over a year are marked inactive, not deleted.</div>
+  </div>
+  <div class="legend"><span><i style="background:#1f9d55"></i>Active: proof from this or last season</span><span><i style="background:#e0a106"></i>Likely active: older or undated proof</span><span><i style="background:#9a9086"></i>Unverified: listed somewhere, not yet confirmed</span><span><i style="background:#b53a2a"></i>Inactive: no recent activity found</span></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px)}
+.panel form{display:grid;gap:12px;margin-top:12px}
+.note{font-size:14px;color:var(--soft);margin:4px 0 0}
+.done{font-weight:700;color:var(--teal)}
+</style>
+<section class="band"><div class="wrap two">
+  <div class="panel" id="alerts">
+    <h2>Get tryout alerts.</h2>
+    <p>One email when programs near you post tryouts, registration or camps. No spam, unsubscribe anytime.</p>
+    <form id="alertForm">
+      <label>Parent or guardian email<input id="aEmail" type="email" required autocomplete="email"></label>
+      <label>Region<select id="aRegion" required><option value="">Choose a region</option></select></label>
+      <label>Player's level<select id="aLevel"><option>Elementary</option><option>Middle school</option><option>High school</option></select></label>
+      <button class="btn">Sign me up</button>
+      <p class="note">We only ask for a parent's email and region. Nothing about your player.</p>
+      <p class="done" id="aDone" hidden></p>
+    </form>
+  </div>
+  <div class="panel" id="suggest">
+    <h2>Know a program we're missing?</h2>
+    <p>Lots of great programs only live on Instagram or Facebook. Tell us and we'll verify it.</p>
+    <form id="suggestForm">
+      <label>Program name<input id="sName" required></label>
+      <label>Town<input id="sTown" required></label>
+      <label>Website or social link<input id="sLink" type="url" placeholder="https://"></label>
+      <label>Are you the program's director?<select id="sRole"><option>No, I'm a parent or fan</option><option>Yes, I run this program</option></select></label>
+      <button class="btn">Send suggestion</button>
+      <p class="done" id="sDone" hidden></p>
+    </form>
+  </div>
+</div></section>
+
+<style>
+.pricing{background:var(--wood)}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.tier{background:var(--card);border-radius:18px;padding:22px;border:1px solid var(--line);display:grid;gap:8px;align-content:start}
+.tier .price{font-size:34px;font-weight:900}
+.tier .price small{font-size:15px;font-weight:600;color:var(--soft)}
+.tier ul{margin:0;padding-left:18px;font-size:15px}
+.tier.hi{border:3px solid var(--orange)}
+</style>
+<section class="pricing band" id="programs"><div class="wrap">
+  <h2>For programs: get found by the families looking for you.</h2>
+  <p style="max-width:46em">Basic listings are free, forever. Verification is never for sale. Paid plans add visibility, and are always labeled as featured.</p>
+  <div class="tiers">
+    <div class="tier"><h3>Free listing</h3><div class="price">$0</div><ul><li>Name, location, ages and contact</li><li>Claim it and update it yourself</li><li>Verified status and last-confirmed date</li></ul></div>
+    <div class="tier"><h3>Tryout boost</h3><div class="price">$99 <small>per season</small></div><ul><li>Top of your county during tryouts</li><li>Included in tryout alert emails</li><li>Register-now button</li></ul></div>
+    <div class="tier hi"><h3>Featured</h3><div class="price">$300 <small>per year</small></div><ul><li>Top placement all year</li><li>Photos, coach bios and a video</li><li>Every tryout and camp in alerts</li><li>Views and inquiry stats</li></ul></div>
+    <div class="tier"><h3>County sponsor</h3><div class="price">$600+ <small>per year</small></div><ul><li>One sponsor per county and category</li><li>Newsletter feature</li><li>Everything in Featured</li></ul></div>
+  </div>
+  <p class="note">Paid plans open once family sign-ups launch. Claim your free listing now to be first in line.</p>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;font-size:14px;color:var(--soft)}
+</style>
+<footer class="band"><div class="wrap">
+  <span><b style="color:var(--ink)">Let Her Hoop</b> · letherhoop.com · Powered by Hoopers Academy</span>
+  <span>Listings are checked regularly, but always confirm details with the program directly.</span>
+</div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const regionOrder = ['Mid-Hudson','Westchester','Rockland','NYC','Long Island','Capital Region','Central NY','Southern Tier','Rochester / Finger Lakes','Western NY','North Country','Statewide','Location not confirmed'];
+let all = [];
+
+function fillSelect(sel, values){ sel.insertAdjacentHTML('beforeend', values.map(v => `<option>${esc(v)}</option>`).join('')); }
+
+function render(){
+  const q = $('q').value.trim().toLowerCase(), r = $('region').value, c = $('cat').value, l = $('level').value, s = $('status').value, g = $('girlsOnly').checked;
+  const rows = all.filter(p =>
+    (!q || [p.name,p.area,p.region,p.type].join(' ').toLowerCase().includes(q)) &&
+    (!r || p.region === r) && (!c || p.cat === c) && (!l || p.levels.includes(l)) && (!g || p.girlsOnly) &&
+    (s === 'all' || (s === 'Active' ? p.status === 'Active' : p.status !== 'Inactive')));
+  const rank = {Active:0,'Likely active':1,Unverified:2,Inactive:3};
+  rows.sort((a,b) => rank[a.status]-rank[b.status] || regionOrder.indexOf(a.region)-regionOrder.indexOf(b.region) || a.name.localeCompare(b.name));
+  $('count').textContent = `${rows.length} program${rows.length===1?'':'s'}`;
+  $('list').innerHTML = rows.length ? rows.map(card).join('') : '<div class="empty">No programs match yet. Try another filter, or suggest one below.</div>';
+}
+
+function card(p){
+  const dot = p.status === 'Likely active' ? 'Likely' : p.status;
+  const host = p.source ? (()=>{ try { return new URL(p.source).hostname.replace(/^www\./,''); } catch { return 'source'; } })() : '';
+  return `<article class="p">
+    <h3>${esc(p.name)}</h3>
+    <div class="where">${esc(p.area)} · ${esc(p.region)}</div>
+    <div class="tags">${p.girlsOnly ? '<span class="tag g">Girls-only</span>' : `<span class="tag">${esc(p.girls)}</span>`}<span class="tag">${esc(p.cat)}</span>${p.ages && p.ages !== 'Not listed' ? `<span class="tag">${esc(p.ages)}</span>` : ''}</div>
+    <div class="st ${dot}"><i></i><span><b>${esc(p.statusText)}</b>${p.last ? ` · last confirmed ${esc(p.last)}` : ''}</span></div>
+    <div class="ev">${esc(p.evidence)}</div>
+    <div class="row">${p.source ? `<a href="${esc(p.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a>` : ''}<button type="button" data-fix="${esc(p.name)}">Update this listing</button></div>
+  </article>`;
+}
+
+fetch('programs.json').then(r => r.json()).then(data => {
+  all = data;
+  $('sTotal').textContent = all.length;
+  $('sActive').textContent = all.filter(p => p.status === 'Active').length;
+  const regions = regionOrder.filter(x => all.some(p => p.region === x));
+  $('sRegions').textContent = regions.filter(x => !['Statewide','Location not confirmed'].includes(x)).length;
+  fillSelect($('region'), regions);
+  fillSelect($('aRegion'), regions.filter(x => x !== 'Location not confirmed'));
+  fillSelect($('cat'), [...new Set(all.map(p => p.cat))].sort());
+  try { const saved = JSON.parse(localStorage.getItem('lhh-filters') || '{}'); for (const k in saved) if ($(k)) $(k)[k === 'girlsOnly' ? 'checked' : 'value'] = saved[k]; } catch {}
+  render();
+}).catch(() => { $('list').innerHTML = '<div class="empty">Programs could not load. Please refresh.</div>'; });
+
+for (const id of ['q','region','cat','level','status','girlsOnly']) $(id).addEventListener('input', () => {
+  render();
+  try { localStorage.setItem('lhh-filters', JSON.stringify({region:$('region').value,cat:$('cat').value,level:$('level').value,status:$('status').value,girlsOnly:$('girlsOnly').checked})); } catch {}
+});
+
+$('heroSearch').addEventListener('submit', e => { e.preventDefault(); $('q').value = $('heroQ').value; render(); $('find').scrollIntoView({behavior:'smooth'}); });
+
+$('list').addEventListener('click', e => {
+  const name = e.target.closest('[data-fix]')?.dataset.fix;
+  if (!name) return;
+  $('sName').value = name; $('sRole').value = 'Yes, I run this program';
+  $('suggest').scrollIntoView({behavior:'smooth'}); $('sTown').focus();
+});
+
+function previewSubmit(form, doneId, msg){
+  form.addEventListener('submit', e => { e.preventDefault(); const d = $(doneId); d.hidden = false; d.textContent = msg; form.reset(); });
+}
+previewSubmit($('alertForm'), 'aDone', 'Preview only: sign-ups will save once the database is connected.');
+previewSubmit($('suggestForm'), 'sDone', 'Preview only: suggestions will go to our review queue once the database is connected.');
+
+addEventListener('claude:export', e => e.detail.setRows('#list', all.map(p => ({Program:p.name, Region:p.region, Area:p.area, Type:p.type, Girls:p.girls, Ages:p.ages, Status:p.statusText, 'Last confirmed':p.last, Source:p.source}))));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

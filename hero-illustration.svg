@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <title>Basketball on a lit court with glowing pink arrows</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1520"/>
+      <stop offset="0.62" stop-color="#0c0a10"/>
+    </linearGradient>
+    <radialGradient id="haze" cx="0.5" cy="0.62" r="0.55">
+      <stop offset="0" stop-color="#ff4fa3" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ff4fa3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a3d1f"/>
+      <stop offset="1" stop-color="#2a130a"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff5aa8" stop-opacity="0.15"/>
+      <stop offset="0.55" stop-color="#ff7cbc" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffd0e6" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#f08a4b"/>
+      <stop offset="0.55" stop-color="#c8541f"/>
+      <stop offset="1" stop-color="#6e2a0d"/>
+    </radialGradient>
+    <radialGradient id="shine" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.4" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="refl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8541f" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c8541f" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+    <clipPath id="ballClip"><circle cx="800" cy="720" r="150"/></clipPath>
+  </defs>
+
+  <!-- arena -->
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <!-- crowd rows (dark silhouettes) -->
+  <g fill="#211b26" opacity="0.8">
+    <rect x="0" y="470" width="1600" height="16"/>
+    <rect x="0" y="500" width="1600" height="12"/>
+    <rect x="0" y="526" width="1600" height="10"/>
+  </g>
+
+  <!-- spotlights and beams -->
+  <g>
+    <polygon points="190,70 250,70 520,760 -120,760" fill="url(#beam)" opacity="0.55"/>
+    <polygon points="1350,70 1410,70 1720,760 1080,760" fill="url(#beam)" opacity="0.55"/>
+    <polygon points="380,60 420,60 640,700 160,700" fill="url(#beam)" opacity="0.35"/>
+    <polygon points="1180,60 1220,60 1440,700 960,700" fill="url(#beam)" opacity="0.35"/>
+  </g>
+  <g filter="url(#glow)" fill="#ffffff">
+    <circle cx="160" cy="70" r="20"/><circle cx="220" cy="58" r="22"/><circle cx="280" cy="70" r="20"/>
+    <circle cx="400" cy="60" r="14"/>
+    <circle cx="1320" cy="70" r="20"/><circle cx="1380" cy="58" r="22"/><circle cx="1440" cy="70" r="20"/>
+    <circle cx="1200" cy="60" r="14"/>
+  </g>
+
+  <!-- backboard and hoop -->
+  <g>
+    <rect x="776" y="0" width="48" height="40" fill="#2a2530"/>
+    <rect x="640" y="36" width="320" height="200" rx="8" fill="#f4f1f4" fill-opacity="0.18" stroke="#e9e4ea" stroke-width="10"/>
+    <rect x="740" y="110" width="120" height="90" fill="none" stroke="#e9e4ea" stroke-width="7"/>
+    <rect x="788" y="228" width="24" height="18" fill="#9a2f1a"/>
+    <ellipse cx="800" cy="250" rx="70" ry="13" fill="none" stroke="#e0471e" stroke-width="9"/>
+    <g stroke="#f3eef2" stroke-width="2.5" fill="none" opacity="0.9" stroke-linecap="round">
+      <path d="M732 256 L772 372 M749 256 L781 372 M749 256 L762 372 M766 256 L790 372 M766 256 L772 372 M783 256 L800 372 M783 256 L781 372 M800 256 L810 372 M800 256 L790 372 M817 256 L819 372 M817 256 L800 372 M834 256 L828 372 M834 256 L810 372 M851 256 L838 372 M851 256 L819 372 M868 256 L828 372"/>
+      <path d="M742 294 Q800 300 858 294 M752 333 Q800 339 848 333 M762 372 Q800 378 838 372" stroke-width="2" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- pink haze -->
+  <ellipse cx="800" cy="640" rx="760" ry="300" fill="url(#haze)"/>
+
+  <!-- glowing arrows -->
+  <g filter="url(#glow)">
+    <!-- center -->
+    <path d="M800 380 L980 560 L875 560 L920 840 L680 840 L725 560 L620 560 Z" fill="url(#arrow)"/>
+    <path d="M680 840 L725 560 L620 560 L800 380 L980 560 L875 560 L920 840" fill="none" stroke="#ffe3f0" stroke-width="6" stroke-linejoin="round" opacity="0.9"/>
+    <!-- left and right, angled outward -->
+    <g transform="translate(430 680) rotate(-28)" opacity="0.75">
+      <path d="M0 -250 L130 -110 L55 -110 L75 240 L-75 240 L-55 -110 L-130 -110 Z" fill="url(#arrow)"/>
+      <path d="M0 -250 L130 -110 L55 -110 L75 240 L-75 240 L-55 -110 L-130 -110 Z" fill="none" stroke="#ffd6ea" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(1170 680) rotate(28)" opacity="0.75">
+      <path d="M0 -250 L130 -110 L55 -110 L75 240 L-75 240 L-55 -110 L-130 -110 Z" fill="url(#arrow)"/>
+      <path d="M0 -250 L130 -110 L55 -110 L75 240 L-75 240 L-55 -110 L-130 -110 Z" fill="none" stroke="#ffd6ea" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- hardwood floor -->
+  <path d="M0 780 L1600 780 L1600 1000 L0 1000 Z" fill="url(#floor)"/>
+  <g stroke="#9b5530" stroke-opacity="0.35" stroke-width="2">
+    <path d="M0 815 L1600 815 M0 855 L1600 855 M0 900 L1600 900 M0 950 L1600 950"/>
+  </g>
+  <rect x="0" y="780" width="1600" height="40" fill="#ff7cbc" opacity="0.08"/>
+  <!-- court lines -->
+  <g fill="none" stroke="#f7eee8" stroke-opacity="0.75" stroke-width="5">
+    <ellipse cx="800" cy="890" rx="520" ry="70"/>
+    <path d="M0 802 L1600 802" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- ball reflection -->
+  <ellipse cx="800" cy="905" rx="135" ry="45" fill="url(#refl)" opacity="0.8"/>
+  <!-- ball shadow -->
+  <ellipse cx="800" cy="872" rx="160" ry="20" fill="#000" opacity="0.55" filter="url(#soft)"/>
+
+  <!-- basketball -->
+  <circle cx="800" cy="720" r="150" fill="url(#ball)"/>
+  <g clip-path="url(#ballClip)" fill="none" stroke="#2a1006" stroke-width="7" stroke-linecap="round">
+    <path d="M650 720 L950 720"/>
+    <path d="M800 570 L800 870"/>
+    <path d="M698 610 A193 193 0 0 1 698 830"/>
+    <path d="M902 610 A193 193 0 0 0 902 830"/>
+  </g>
+  <!-- pink rim light on the ball -->
+  <path d="M664 657 A150 150 0 0 1 749 579" stroke="#ff9cc9" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.75"/>
+  <path d="M948 694 A150 150 0 0 1 906 826" stroke="#ff6fae" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="745" cy="640" rx="48" ry="28" fill="url(#shine)" opacity="0.45" transform="rotate(-30 745 640)"/>
+</svg>
