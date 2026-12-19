@@ -105,11 +105,11 @@
 "levels": [
 "Elementary"
 ],
-"status": "Likely active",
-"statusText": "Likely active",
-"last": "Undated (recent FB posts)",
-"evidence": "Facebook page: girls travel org founded 1989; 2nd-grade team in Mid Jersey Basketball League",
-"source": "https://www.facebook.com/sidiamondsNYC/"
+"status": "Active",
+"statusText": "Active",
+"last": "Apr 2026",
+"evidence": "Girls 5th-grade team played The Main Event, Apr 25-26, 2026; girls travel org founded 1989",
+"source": "https://basketball.exposureevents.com/257894/the-main-event/divisions/schedulestandingsbrackets/1411651"
 },
 {
 "name": "Staten Island Stingrays",
@@ -1182,10 +1182,10 @@
 "Middle school",
 "High school"
 ],
-"status": "Likely active",
-"statusText": "Likely active",
-"last": "Summer 2025",
-"evidence": "2025 summer league with girls division",
+"status": "Active",
+"statusText": "Active (seasonal)",
+"last": "Summer 2026",
+"evidence": "Jun 23 - Aug 18, 2026 at House of Sports, Ardsley; boys & girls grades 3-12",
 "source": "https://basketball.exposureevents.com/215080/westchester-summer-league"
 },
 {
@@ -1355,7 +1355,7 @@
 {
 "name": "GymRatz Performance",
 "region": "Mid-Hudson",
-"area": "Middletown (Orange)",
+"area": "Middletown / Goshen (Orange)",
 "type": "AAU + training + youth leagues",
 "cat": "AAU / travel club",
 "girls": "Co-ed (girls AAU)",
@@ -1365,11 +1365,11 @@
 "Elementary",
 "Middle school"
 ],
-"status": "Likely active",
-"statusText": "Likely active",
-"last": "Undated",
-"evidence": "FB page lists boys & girls AAU, youth leagues, training",
-"source": "https://www.facebook.com/GymRatzPerformance/"
+"status": "Active",
+"statusText": "Active",
+"last": "Jul 2026",
+"evidence": "2026 summer camp series (boys & girls 10-15); private and group training, clinics, AAU",
+"source": "https://www.gymratzperformance.com/camps/summer"
 },
 {
 "name": "CYO - Orange & Ulster parishes",
@@ -2534,5 +2534,442 @@
 "last": "",
 "evidence": "Free county-funded leagues at Kaiser Middle School; year not shown",
 "source": "https://thompsonny.gov/?p=16082"
+},
+{
+"name": "Newburgh Zion Lions (girls AAU + All-Girls League)",
+"region": "Mid-Hudson",
+"area": "Newburgh (Orange)",
+"type": "AAU club + girls league",
+"cat": "AAU / travel club",
+"girls": "Girls teams (15U-17U Elite; all-girls league)",
+"girlsOnly": false,
+"ages": "Youth & HS",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"statusText": "Likely active",
+"last": "Jun 2025",
+"evidence": "16U & 17U Elite girls won titles in Maryland (Apr 2025); entered 2025 Girls GymRat Challenge; all-girls league started ~2023",
+"source": "https://www.timeshudsonvalley.com/stories/zion-lions-bring-home-titles-from-maryland,169108"
+},
+{
+"name": "East Coast Storm",
+"region": "Westchester",
+"area": "Greater Westchester",
+"type": "AAU club + clinics",
+"cat": "AAU / travel club",
+"girls": "Girls-only (all-female coaching staff)",
+"girlsOnly": true,
+"ages": "K-2 options through HS",
+"levels": [
+"Elementary",
+"High school"
+],
+"status": "Likely active",
+"statusText": "Likely active",
+"last": "2026 (listing)",
+"evidence": "Listed as girls-only AAU and clinics program on Edgemont Hoops resources page (2026); Instagram describes it as the largest girls AAU program in greater Westchester",
+"source": "https://www.instagram.com/eastcoaststormbasketball/"
+},
+{
+"name": "Team Finest (New York's Finest Athletes)",
+"region": "Mid-Hudson",
+"area": "Middletown (Orange)",
+"type": "AAU club",
+"cat": "AAU / travel club",
+"girls": "Girls team listed",
+"girlsOnly": false,
+"ages": "High school",
+"levels": [
+"High school"
+],
+"status": "Unverified",
+"statusText": "Unverified",
+"last": "",
+"evidence": "Club/travel women's basketball team listed on FieldLevel; formerly Middletown's Finest",
+"source": "https://fieldlevel.com/app/teams?athleticAssociation=1024&sportEnum=basketballwomen&state=ny"
+},
+{
+"name": "Northeast Elite",
+"region": "Westchester",
+"area": "Ardsley",
+"type": "AAU club + training + camps",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Youth (incl. K-2)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Apr 2026",
+"evidence": "Girls 5th-grade team played The Main Event, Apr 25-26, 2026; boys and girls AAU, camps, clinics",
+"source": "https://basketball.exposureevents.com/257894/the-main-event/divisions/schedulestandingsbrackets/1411651"
+},
+{
+"name": "Newburgh Armory Unity Center - All-City Wide Basketball League",
+"region": "Mid-Hudson",
+"area": "Newburgh (321 S William St)",
+"type": "Rec league (free)",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 5-18",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Fall 2026",
+"evidence": "2026 All-City Wide Fall Basketball League registration; free programming",
+"source": "https://app.amilia.com/store/en/newburgharmoryunitycenter/shop/programs"
+},
+{
+"name": "i9 Sports - Orange / S. Ulster (Newburgh Armory)",
+"region": "Mid-Hudson",
+"area": "Newburgh",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Young kids",
+"levels": [],
+"status": "Active",
+"statusText": "Active",
+"last": "Nov 2026",
+"evidence": "Basketball programs at the Newburgh Armory; parent reviews dated Nov-Dec 2026",
+"source": "https://www.i9sports.com/venues/orange-newburgh-army-unity-center-youth-sports-programs/basketball/11879"
+},
+{
+"name": "i9 Sports Rockland - Girls Winter Basketball League",
+"region": "Rockland",
+"area": "Clarkstown (Laurel Plains Elementary)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls-only league",
+"girlsOnly": true,
+"ages": "Grades 2-5",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Winter 2026-27",
+"evidence": "Girls Winter 2027 league, Dec 6, 2026 - Jan 31, 2027",
+"source": "https://www.i9sports.com/programs/ramapo-torne-valley-sports-bubble-multi-sport-discovery-program-april-2026/156000"
+},
+{
+"name": "Rockland County YMCA - Girls Youth Basketball",
+"region": "Rockland",
+"area": "Rockland County YMCA",
+"type": "Rec program",
+"cat": "Rec league",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Age 5+",
+"levels": [],
+"status": "Active",
+"statusText": "Active",
+"last": "Fall 2026",
+"evidence": "Girls basketball sessions Thursday nights, Sep-Dec 2026",
+"source": "https://www.rocklandymca.org/main/girls-youth-basketball/"
+},
+{
+"name": "South Orange Family YMCA - Girls Basketball",
+"region": "Mid-Hudson",
+"area": "Middletown (Orange)",
+"type": "Rec program / clinic",
+"cat": "Rec league",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Ages 6-13",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Fall 2026",
+"evidence": "Girls basketball in Fall 2 session, Nov 16, 2026 - Jan 31, 2027; also co-ed middle school league",
+"source": "https://middletownymca.org/programs/"
+},
+{
+"name": "New Paltz Youth Basketball Association",
+"region": "Mid-Hudson",
+"area": "New Paltz (Ulster)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed (check divisions)",
+"girlsOnly": false,
+"ages": "Youth",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Winter 2026-27",
+"evidence": "Winter season registration (closed Nov 20, 2026)",
+"source": "https://newpaltzyouthbasketballassociation.teamsnapsites.com/"
+},
+{
+"name": "Fishkill Recreation - Summer Hoops League",
+"region": "Mid-Hudson",
+"area": "Fishkill (Dutchess)",
+"type": "Summer rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-13",
+"levels": [],
+"status": "Active",
+"statusText": "Active (seasonal)",
+"last": "Summer 2026",
+"evidence": "2026 summer league; divisions split by grade and gender",
+"source": "https://www.fishkillrecreation.com/summer-hoops-league.html"
+},
+{
+"name": "Town of East Fishkill Recreation - Youth Basketball",
+"region": "Mid-Hudson",
+"area": "Hopewell Junction (Dutchess)",
+"type": "Town rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Youth",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"statusText": "Likely active",
+"last": "2026 (guide)",
+"evidence": "Winter youth basketball listed in 2026 recreation guide",
+"source": "https://eastfishkillny.myrec.com/info/activities/"
+},
+{
+"name": "Village of Warwick Summer Recreation - Basketball",
+"region": "Mid-Hudson",
+"area": "Warwick (Orange)",
+"type": "Summer rec clinic",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 5-12",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"statusText": "Active (seasonal)",
+"last": "Summer 2026",
+"evidence": "Fundamentals program Jun 29 - Jul 31, 2026",
+"source": "https://villageofwarwickny.gov/summer-recreation/"
+},
+{
+"name": "Orange County Heat - basketball training",
+"region": "Mid-Hudson",
+"area": "Goshen (The Jump, Goshen Sports Complex)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7-18",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Winter 2026-27",
+"evidence": "Individual and group training; winter group training Nov 21, 2026 - Feb 14, 2027",
+"source": "https://www.orangecountyheat.org/training"
+},
+{
+"name": "The Jump (Goshen Sports Complex)",
+"region": "Mid-Hudson",
+"area": "Goshen (Orange)",
+"type": "Facility: training + leagues",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Youth & HS",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "2026",
+"evidence": "Hosts basketball skills training partners and a summer high school league (2026)",
+"source": "https://thejump845.com/programs-and-lessons"
+},
+{
+"name": "Edge Athletics Summer Basketball",
+"region": "Mid-Hudson",
+"area": "Poughkeepsie (Our Lady of Lourdes HS)",
+"type": "Summer camp",
+"cat": "Camp or clinic",
+"girls": "Girls division (ages 11-15); girls 6-15 welcome",
+"girlsOnly": false,
+"ages": "Ages 6-15",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"statusText": "Active (seasonal)",
+"last": "Summer 2026",
+"evidence": "2026 summer programs with a separate girls division",
+"source": "https://www.edgeathletics.com/summer-programs/traditional-camp/"
+},
+{
+"name": "SUNY Sullivan Boys & Girls Basketball Camp",
+"region": "Mid-Hudson",
+"area": "Loch Sheldrake (Sullivan)",
+"type": "Summer camp",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7-17",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"statusText": "Likely active (seasonal)",
+"last": "Aug 2025",
+"evidence": "Annual camp, Aug 11-15, 2025; run 20+ years",
+"source": "https://sunysullivan.edu/2025/07/suny-sullivan-2025-boys-girls-basketball-camp-offered-aug-11-aug-15/"
+},
+{
+"name": "Town of Fallsburg Youth Basketball",
+"region": "Mid-Hudson",
+"area": "Fallsburg (Sullivan)",
+"type": "Town rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Youth",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"statusText": "Likely active",
+"last": "2024",
+"evidence": "Listed among Sullivan County 2024 funded youth programs",
+"source": "https://www.sullivanny.gov/Departments/Youthbureau/Fundedyouthprograms"
+},
+{
+"name": "Carmel Sports Club",
+"region": "Westchester",
+"area": "Carmel (Putnam)",
+"type": "Facility: clinics + leagues",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades K-12",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "2026 (site current)",
+"evidence": "Ten-week basketball skill clinics for grades K-12, leagues, camps",
+"source": "https://carmelsportsclub.com/"
+},
+{
+"name": "Faith and Grind",
+"region": "Westchester",
+"area": "Irvington area",
+"type": "AAU + clinics",
+"cat": "AAU / travel club",
+"girls": "Co-ed (girls not confirmed)",
+"girlsOnly": false,
+"ages": "Youth incl. K-2",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"statusText": "Likely active",
+"last": "2026 (listing)",
+"evidence": "Local AAU and clinics, listed on Edgemont Hoops resources page",
+"source": "https://faithandgrind.org/clinics"
+},
+{
+"name": "MVP Basketball (camps & clinics)",
+"region": "Westchester",
+"area": "Westchester",
+"type": "Camps & clinics",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Youth incl. K-2",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"statusText": "Likely active",
+"last": "2026 (listing)",
+"evidence": "Fall clinics and camps listed on Edgemont Hoops resources page",
+"source": "https://mvpbasketballcamp.org/clinics/"
+},
+{
+"name": "House of Sports (Ardsley)",
+"region": "Westchester",
+"area": "Ardsley",
+"type": "Facility: leagues, AAU, events",
+"cat": "AAU / travel club",
+"girls": "Co-ed (hosts girls divisions)",
+"girlsOnly": false,
+"ages": "Youth & HS",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"statusText": "Active (seasonal)",
+"last": "Summer 2026",
+"evidence": "Hosts the Westchester Summer League (boys & girls, Jun-Aug 2026) and NY LOB AAU",
+"source": "https://basketball.exposureevents.com/215080/westchester-summer-league"
+},
+{
+"name": "Frenji Sports",
+"region": "Westchester",
+"area": "Greenburgh (TDY Community Center)",
+"type": "Training / AAU",
+"cat": "AAU / travel club",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Youth",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"statusText": "Likely active",
+"last": "2026 (listing)",
+"evidence": "Listed on Edgemont Hoops resources page",
+"source": "https://edgemont-hoops.com/resources-training/"
+},
+{
+"name": "The Facility (Yonkers)",
+"region": "Westchester",
+"area": "Yonkers",
+"type": "Training facility",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "All ages",
+"levels": [],
+"status": "Likely active",
+"statusText": "Likely active",
+"last": "2026 (listing)",
+"evidence": "Training for all ages; listed on Edgemont Hoops resources page",
+"source": "https://edgemont-hoops.com/resources-training/"
 }
 ]
