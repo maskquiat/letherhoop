@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://letherhoop.com/">
 <meta property="og:image" content="https://letherhoop.com/hero-court.jpg">
 <meta name="claude:search" content="A directory website for finding girls' basketball programs in New York: AAU and travel clubs, rec leagues, CYO leagues, training and camps. Families search and filter by region, program type, age level and girls-only, and see when each listing was last confirmed. Includes tryout alert sign-up, a suggest-a-program form and a page for programs. Dark illustrated arena hero with pink and basketball-orange accents, like a youth sports finder.">
+<link rel="stylesheet" href="assets/leaflet/leaflet.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
@@ -69,7 +70,7 @@ nav a:hover{color:var(--orange)}
   <div class="wrap"><div class="copy">
     <h1>Find girls' basketball near you.</h1>
     <p>AAU and travel teams, rec leagues, CYO, training and camps across New York, each with the date we last confirmed it was running. Free for families.</p>
-    <form id="heroSearch"><input id="heroQ" type="search" placeholder="Town or program" aria-label="Search programs"><button class="btn">Search</button></form>
+    <form id="heroSearch"><input id="heroQ" type="search" placeholder="ZIP, town or program" aria-label="Search programs by ZIP code, town or name"><button class="btn">Search</button></form>
     <div class="stats"><div><b id="sTotal">0</b><span>programs listed</span></div><div><b id="sActive">0</b><span>confirmed active</span></div><div><b id="sRegions">0</b><span>NY regions</span></div></div>
   </div></div>
 </section>
@@ -100,6 +101,13 @@ nav a:hover{color:var(--orange)}
 .toggles label{display:flex;flex-direction:row;align-items:center;gap:8px;font-weight:600;min-height:44px}
 .toggles input{width:20px;height:20px;min-height:0;accent-color:var(--orange)}
 .count{color:var(--soft);font-size:15px;margin:8px 0 14px}
+.viewbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.views{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.views button{min-height:40px;padding:6px 18px;border:0;background:var(--card);color:var(--ink);font-weight:700;cursor:pointer}
+.views button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#map{height:min(70vh,560px);border-radius:16px;border:1px solid var(--line);margin-bottom:14px;z-index:0}
+.dist{font-weight:700;color:var(--orange)}
+.leaflet-popup-content{font:14px/1.4 Archivo,system-ui,sans-serif}.leaflet-popup-content a{font-weight:700}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
 .p{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:8px;align-content:start}
 .p h3{font-size:19px;font-weight:800;line-height:1.2;margin:0}
@@ -119,6 +127,8 @@ nav a:hover{color:var(--orange)}
 <section class="band" id="find"><div class="wrap">
   <h2>Programs</h2>
   <div class="filters">
+    <label>Near ZIP code<input id="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="e.g. 12550" autocomplete="postal-code"></label>
+    <label>Within<select id="radius"><option value="10">10 miles</option><option value="20">20 miles</option><option value="30" selected>30 miles</option><option value="50">50 miles</option><option value="">Any distance</option></select></label>
     <label>Search<input id="q" type="search" placeholder="Name, town or county"></label>
     <label>Region<select id="region"><option value="">All of New York</option></select></label>
     <label>Type<select id="cat"><option value="">All types</option></select></label>
@@ -126,7 +136,8 @@ nav a:hover{color:var(--orange)}
     <label>Status<select id="status"><option value="">Active, likely active and unverified</option><option value="Active">Confirmed active only</option><option value="all">Include inactive</option></select></label>
   </div>
   <div class="toggles"><label><input type="checkbox" id="girlsOnly"> Girls-only programs</label></div>
-  <p class="count" id="count"></p>
+  <div class="viewbar"><p class="count" id="count"></p><div class="views" role="group" aria-label="Show results as"><button type="button" id="vList" aria-pressed="true">List</button><button type="button" id="vMap" aria-pressed="false">Map</button></div></div>
+  <div id="map" hidden></div>
   <div class="list" id="list"><div class="empty">Loading programs…</div></div>
 </div></section>
 
@@ -237,24 +248,57 @@ let all = [];
 
 function fillSelect(sel, values){ sel.insertAdjacentHTML('beforeend', values.map(v => `<option>${esc(v)}</option>`).join('')); }
 
+let zips = null, here = null, view = 'list', map = null, layer = null;
+const miles = (a, b) => { const R = 3958.8, t = Math.PI / 180, dLa = (b[0]-a[0])*t, dLo = (b[1]-a[1])*t;
+  const h = Math.sin(dLa/2)**2 + Math.cos(a[0]*t)*Math.cos(b[0]*t)*Math.sin(dLo/2)**2; return 2*R*Math.asin(Math.sqrt(h)); };
+async function setZip(){
+  const z = $('zip').value.trim(); here = null;
+  if (/^\d{5}$/.test(z)) { try { zips = zips || await fetch('data/ny-zips.json').then(r => r.json()); } catch {} here = zips?.[z] || 'unknown'; }
+  render();
+}
 function render(){
   const q = $('q').value.trim().toLowerCase(), r = $('region').value, c = $('cat').value, l = $('level').value, s = $('status').value, g = $('girlsOnly').checked;
-  const rows = all.filter(p =>
+  const near = Array.isArray(here), rad = Number($('radius').value) || Infinity;
+  for (const p of all) p.dist = near && p.lat ? miles(here, [p.lat, p.lng]) : null;
+  const rows = all.filter(p => (!near || (p.dist !== null && p.dist <= rad)) &&
     (!q || [p.name,p.area,p.region,p.type].join(' ').toLowerCase().includes(q)) &&
     (!r || p.region === r) && (!c || p.cat === c) && (!l || p.levels.includes(l)) && (!g || p.girlsOnly) &&
     (s === 'all' || (s === 'Active' ? p.status === 'Active' : p.status !== 'Inactive')));
   const rank = {Active:0,'Likely active':1,Unverified:2,Inactive:3};
-  rows.sort((a,b) => rank[a.status]-rank[b.status] || regionOrder.indexOf(a.region)-regionOrder.indexOf(b.region) || a.name.localeCompare(b.name));
-  $('count').textContent = `${rows.length} program${rows.length===1?'':'s'}`;
+  rows.sort((a,b) => (near ? a.dist - b.dist : 0) || rank[a.status]-rank[b.status] || regionOrder.indexOf(a.region)-regionOrder.indexOf(b.region) || a.name.localeCompare(b.name));
+  const unpinned = near ? all.filter(p => p.lat == null && p.status !== 'Inactive').length : 0;
+  $('count').textContent = here === 'unknown' ? "We don't recognize that New York ZIP code. Try a nearby one." :
+    `${rows.length} program${rows.length===1?'':'s'}${near ? ` within ${rad === Infinity ? 'any distance' : rad + ' miles'} of ${$('zip').value}, nearest first. ${unpinned} programs with no town listed aren't included.` : ''}`;
+  lastRows = rows; if (view === 'map') drawMap();
   $('list').innerHTML = rows.length ? rows.map(card).join('') : '<div class="empty">No programs match yet. Try another filter, or suggest one below.</div>';
 }
 
+let lastRows = [];
+const COLORS = {Active:'#1f9d55','Likely active':'#e0a106',Unverified:'#9a9086',Inactive:'#b53a2a'};
+function loadLeaflet(){ return window.L ? Promise.resolve() : new Promise((ok, no) => { const sc = document.createElement('script'); sc.src = 'assets/leaflet/leaflet.js'; sc.onload = ok; sc.onerror = no; document.head.append(sc); }); }
+async function drawMap(){
+  try { await loadLeaflet(); } catch { $('map').innerHTML = '<div class="empty">The map could not load. Please use the list.</div>'; return; }
+  if (!map) { map = L.map('map', {scrollWheelZoom:false}).setView([42.2, -75], 7);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:17, attribution:'&copy; OpenStreetMap contributors'}).addTo(map); }
+  if (layer) layer.remove(); layer = L.layerGroup().addTo(map);
+  const pts = [], seen = {};
+  for (const p of lastRows) { if (p.lat == null) continue;
+    const k = p.lat + ',' + p.lng, n = seen[k] = (seen[k] || 0) + 1, off = (n - 1) * 0.004;
+    const ll = [p.lat + off, p.lng + off]; pts.push(ll);
+    L.circleMarker(ll, {radius:8, color:'#fff', weight:2, fillColor:COLORS[p.status], fillOpacity:.95})
+      .bindPopup(`<a href="programs/${esc(p.slug)}.html">${esc(p.name)}</a><br>${esc(p.area)}<br>${esc(p.statusText)}${p.girlsOnly ? ' · Girls-only' : ''}${p.geo === 'county' ? '<br><small>Pinned to the county center</small>' : ''}`).addTo(layer); }
+  if (Array.isArray(here)) { L.circle(here, {radius:(Number($('radius').value) || 30) * 1609, color:'#d94e16', weight:1, fillOpacity:.05}).addTo(layer); pts.push(here); }
+  map.invalidateSize(); if (pts.length) map.fitBounds(pts, {padding:[30,30], maxZoom:11});
+}
+function setView(v){ view = v; $('vList').setAttribute('aria-pressed', v === 'list'); $('vMap').setAttribute('aria-pressed', v === 'map');
+  $('map').hidden = v !== 'map'; $('list').hidden = v === 'map'; if (v === 'map') drawMap(); }
+$('vList').addEventListener('click', () => setView('list')); $('vMap').addEventListener('click', () => setView('map'));
 function card(p){
   const dot = p.status === 'Likely active' ? 'Likely' : p.status;
   const host = p.source ? (()=>{ try { return new URL(p.source).hostname.replace(/^www\./,''); } catch { return 'source'; } })() : '';
   return `<article class="p">
     <h3><a href="programs/${esc(p.slug)}.html">${esc(p.name)}</a></h3>
-    <div class="where">${esc(p.area)} · ${esc(p.region)}</div>
+    <div class="where">${p.dist != null ? `<span class="dist">${p.dist < 1 ? 'Under 1' : Math.round(p.dist)} mi${p.geo === 'county' ? ' (county center)' : ''}</span> · ` : ''}${esc(p.area)} · ${esc(p.region)}</div>
     <div class="tags">${p.girlsOnly ? '<span class="tag g">Girls-only</span>' : `<span class="tag">${esc(p.girls)}</span>`}<span class="tag">${esc(p.cat)}</span>${p.ages && p.ages !== 'Not listed' ? `<span class="tag">${esc(p.ages)}</span>` : ''}</div>
     <div class="st ${dot}"><i></i><span><b>${esc(p.statusText)}</b>${p.last ? ` · last confirmed ${esc(p.last)}` : ''}</span></div>
     <div class="ev">${esc(p.evidence)}</div>
@@ -272,16 +316,18 @@ fetch('programs.json').then(r => r.json()).then(data => {
   fillSelect($('aRegion'), regions.filter(x => x !== 'Location not confirmed'));
   fillSelect($('cat'), [...new Set(all.map(p => p.cat))].sort());
   try { const saved = JSON.parse(localStorage.getItem('lhh-filters') || '{}'); for (const k in saved) if ($(k)) $(k)[k === 'girlsOnly' ? 'checked' : 'value'] = saved[k]; } catch {}
-  render();
+  if ($('zip').value) setZip(); else render();
   dispatchEvent(new Event('lhh:data'));
 }).catch(() => { $('list').innerHTML = '<div class="empty">Programs could not load. Please refresh.</div>'; });
 
-for (const id of ['q','region','cat','level','status','girlsOnly']) $(id).addEventListener('input', () => {
-  render();
-  try { localStorage.setItem('lhh-filters', JSON.stringify({region:$('region').value,cat:$('cat').value,level:$('level').value,status:$('status').value,girlsOnly:$('girlsOnly').checked})); } catch {}
+for (const id of ['zip','radius','q','region','cat','level','status','girlsOnly']) $(id).addEventListener('input', () => {
+  if (id === 'zip' || id === 'radius') setZip(); else render();
+  try { localStorage.setItem('lhh-filters', JSON.stringify({zip:$('zip').value,radius:$('radius').value,region:$('region').value,cat:$('cat').value,level:$('level').value,status:$('status').value,girlsOnly:$('girlsOnly').checked})); } catch {}
 });
 
-$('heroSearch').addEventListener('submit', e => { e.preventDefault(); $('q').value = $('heroQ').value; render(); $('find').scrollIntoView({behavior:'smooth'}); });
+$('heroSearch').addEventListener('submit', e => { e.preventDefault(); const v = $('heroQ').value.trim();
+  if (/^\d{5}$/.test(v)) { $('zip').value = v; $('q').value = ''; setZip(); LHH.track('search', null, 'zip'); } else { $('q').value = v; render(); }
+  $('find').scrollIntoView({behavior:'smooth'}); });
 
 $('list').addEventListener('click', e => {
   const slug = e.target.closest('[data-fix]')?.dataset.fix;
