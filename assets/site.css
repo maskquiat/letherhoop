@@ -1,5 +1,6 @@
 :root{color-scheme:light dark;--bg:light-dark(#fbf7f1,#16120e);--ink:light-dark(#1d1915,#f3ece3);--soft:light-dark(#5d544b,#bdb2a5);--orange:light-dark(#d94e16,#ff7a3d);--teal:light-dark(#b8165a,#ff6fae);--card:light-dark(#ffffff,#221b15);--line:light-dark(#e4d9cb,#3a3028);--alt:light-dark(#f3ece2,#1d1712)}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-weight:900;line-height:1.08;margin:0 0 .4em}

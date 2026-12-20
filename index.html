@@ -14,6 +14,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fbf7f1,#16120e);--ink:light-dark(#1d1915,#f3ece3);--soft:light-dark(#5d544b,#bdb2a5);--wood:light-dark(#ecc58e,#3a2a19);--orange:light-dark(#d94e16,#ff7a3d);--teal:light-dark(#b8165a,#ff6fae);--card:light-dark(#ffffff,#221b15);--line:light-dark(#e4d9cb,#3a3028)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-weight:900;line-height:1.05;margin:0 0 .4em}
@@ -157,6 +158,10 @@ nav a:hover{color:var(--orange)}
 .panel form{display:grid;gap:12px;margin-top:12px}
 .note{font-size:14px;color:var(--soft);margin:4px 0 0}
 .done{font-weight:700;color:var(--teal)}
+.err{font-weight:700;color:#b53a2a}
+textarea{font:inherit;font-size:16px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+label.inline{display:flex;flex-direction:row;align-items:center;gap:8px;font-weight:600}
+label.inline input{width:20px;min-height:20px}
 </style>
 <section class="band"><div class="wrap two">
   <div class="panel" id="alerts">
@@ -166,20 +171,27 @@ nav a:hover{color:var(--orange)}
       <label>Parent or guardian email<input id="aEmail" type="email" required autocomplete="email"></label>
       <label>Region<select id="aRegion" required><option value="">Choose a region</option></select></label>
       <label>Player's level<select id="aLevel"><option>Elementary</option><option>Middle school</option><option>High school</option></select></label>
+      <label class="inline"><input type="checkbox" id="aNews" checked> Also send me the weekly Let Her Hoop newsletter</label>
       <button class="btn">Sign me up</button>
       <p class="note">We only ask for a parent's email and region. Nothing about your player.</p>
       <p class="done" id="aDone" hidden></p>
     </form>
   </div>
   <div class="panel" id="suggest">
-    <h2>Know a program we're missing?</h2>
-    <p>Lots of great programs only live on Instagram or Facebook. Tell us and we'll verify it.</p>
+    <h2 id="sTitle">Know a program we're missing?</h2>
+    <p id="sLead">Lots of great programs only live on Instagram or Facebook. Tell us and we'll verify it.</p>
     <form id="suggestForm">
-      <label>Program name<input id="sName" required></label>
-      <label>Town<input id="sTown" required></label>
-      <label>Website or social link<input id="sLink" type="url" placeholder="https://"></label>
-      <label>Are you the program's director?<select id="sRole"><option>No, I'm a parent or fan</option><option>Yes, I run this program</option></select></label>
-      <button class="btn">Send suggestion</button>
+      <input type="hidden" id="sSlug"><input type="hidden" id="sKind" value="new_program">
+      <label>Program name<input id="sName" required maxlength="300"></label>
+      <label id="sTownWrap">Town<input id="sTown" maxlength="120"></label>
+      <label>What should we know?<textarea id="sDetails" rows="3" maxlength="3000" placeholder="Tryout dates, ages, girls-only, a new contact, or that it has closed"></textarea></label>
+      <label>Website or social link that shows it<input id="sLink" type="url" placeholder="https://" maxlength="1000"></label>
+      <label>Your name<input id="sYou" required maxlength="200" autocomplete="name"></label>
+      <label>Your email<input id="sEmail" type="email" required maxlength="254" autocomplete="email"></label>
+      <label>Your role<select id="sRole"><option>Parent or fan</option><option>I run this program</option><option>Coach or staff</option></select></label>
+      <label class="inline"><input type="checkbox" id="sNews"> Send me the weekly Let Her Hoop newsletter</label>
+      <button class="btn" id="sBtn">Send suggestion</button>
+      <p class="note">We use your email only to follow up on this. A person checks every submission.</p>
       <p class="done" id="sDone" hidden></p>
     </form>
   </div>
@@ -215,6 +227,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
   <span>Listings are checked regularly, but always confirm details with the program directly.</span>
 </div></footer>
 
+<script src="assets/lhh.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -245,7 +258,7 @@ function card(p){
     <div class="tags">${p.girlsOnly ? '<span class="tag g">Girls-only</span>' : `<span class="tag">${esc(p.girls)}</span>`}<span class="tag">${esc(p.cat)}</span>${p.ages && p.ages !== 'Not listed' ? `<span class="tag">${esc(p.ages)}</span>` : ''}</div>
     <div class="st ${dot}"><i></i><span><b>${esc(p.statusText)}</b>${p.last ? ` · last confirmed ${esc(p.last)}` : ''}</span></div>
     <div class="ev">${esc(p.evidence)}</div>
-    <div class="row">${p.source ? `<a href="${esc(p.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a>` : ''}<a href="programs/${esc(p.slug)}.html">Details</a><button type="button" data-fix="${esc(p.name)}">Update this listing</button></div>
+    <div class="row">${p.source ? `<a href="${esc(p.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a>` : ''}<a href="programs/${esc(p.slug)}.html">Details</a><button type="button" data-fix="${esc(p.slug)}">Update this listing</button></div>
   </article>`;
 }
 
@@ -260,6 +273,7 @@ fetch('programs.json').then(r => r.json()).then(data => {
   fillSelect($('cat'), [...new Set(all.map(p => p.cat))].sort());
   try { const saved = JSON.parse(localStorage.getItem('lhh-filters') || '{}'); for (const k in saved) if ($(k)) $(k)[k === 'girlsOnly' ? 'checked' : 'value'] = saved[k]; } catch {}
   render();
+  dispatchEvent(new Event('lhh:data'));
 }).catch(() => { $('list').innerHTML = '<div class="empty">Programs could not load. Please refresh.</div>'; });
 
 for (const id of ['q','region','cat','level','status','girlsOnly']) $(id).addEventListener('input', () => {
@@ -270,10 +284,8 @@ for (const id of ['q','region','cat','level','status','girlsOnly']) $(id).addEve
 $('heroSearch').addEventListener('submit', e => { e.preventDefault(); $('q').value = $('heroQ').value; render(); $('find').scrollIntoView({behavior:'smooth'}); });
 
 $('list').addEventListener('click', e => {
-  const name = e.target.closest('[data-fix]')?.dataset.fix;
-  if (!name) return;
-  $('sName').value = name; $('sRole').value = 'Yes, I run this program';
-  $('suggest').scrollIntoView({behavior:'smooth'}); $('sTown').focus();
+  const slug = e.target.closest('[data-fix]')?.dataset.fix;
+  if (slug) { setMode('update', all.find(p => p.slug === slug)); $('suggest').scrollIntoView({behavior:'smooth'}); $('sDetails').focus(); }
 });
 
 fetch('events.json').then(r => r.json()).then(evs => {
@@ -285,16 +297,36 @@ fetch('events.json').then(r => r.json()).then(evs => {
   $('upnext').hidden = false;
 }).catch(() => {});
 
+function setMode(kind, p){
+  $('sKind').value = kind; $('sSlug').value = p?.slug || ''; if (p) $('sName').value = p.name;
+  $('sTownWrap').hidden = kind !== 'new_program';
+  $('sTitle').textContent = kind === 'claim' ? `Claim ${p ? p.name : 'your listing'}` : kind === 'update' ? `Update ${p ? p.name : 'a listing'}` : "Know a program we're missing?";
+  $('sLead').textContent = kind === 'claim' ? 'Tell us who you are. We confirm every claim before handing over the listing, and it stays free.' : kind === 'update' ? 'Tell us what changed and where you saw it. A person checks every update.' : "Lots of great programs only live on Instagram or Facebook. Tell us and we'll verify it.";
+  $('sBtn').textContent = kind === 'new_program' ? 'Send suggestion' : kind === 'claim' ? 'Send claim' : 'Send update';
+  if (kind === 'claim') $('sRole').value = 'I run this program';
+}
 { const qs = new URLSearchParams(location.search), name = qs.get('update') || qs.get('claim');
-  if (name) { $('sName').value = name; $('sRole').value = qs.get('claim') ? 'Yes, I run this program' : $('sRole').value; addEventListener('load', () => { $('suggest').scrollIntoView(); $('sTown').focus(); }); } }
+  if (name) addEventListener('lhh:data', () => { const p = all.find(x => x.name === name || x.slug === name); setMode(qs.get('claim') ? 'claim' : 'update', p); if (!p) $('sName').value = name; $('suggest').scrollIntoView(); $('sDetails').focus(); }, {once:true}); }
 
 { const b = document.querySelector('.menu'), n = $('nav'); b.addEventListener('click', () => b.setAttribute('aria-expanded', n.classList.toggle('open'))); n.addEventListener('click', e => { if (e.target.closest('a')) { n.classList.remove('open'); b.setAttribute('aria-expanded', false); } }); }
 
-function previewSubmit(form, doneId, msg){
-  form.addEventListener('submit', e => { e.preventDefault(); const d = $(doneId); d.hidden = false; d.textContent = msg; form.reset(); });
+function wire(form, doneId, send, okMsg){
+  form.addEventListener('submit', async e => {
+    e.preventDefault(); const d = $(doneId), b = form.querySelector('button'); b.disabled = true; d.hidden = false; d.className = 'done'; d.textContent = 'Sending…';
+    try { await send(); d.textContent = okMsg(); form.reset(); if (form.id === 'suggestForm') setMode('new_program'); }
+    catch (err) { d.className = 'err'; d.textContent = err.message || 'Something went wrong. Please try again.'; }
+    finally { b.disabled = false; }
+  });
 }
-previewSubmit($('alertForm'), 'aDone', 'Preview only: sign-ups will save once the database is connected.');
-previewSubmit($('suggestForm'), 'sDone', 'Preview only: suggestions will go to our review queue once the database is connected.');
+wire($('alertForm'), 'aDone', () => LHH.rpc('subscribe', {p_email:$('aEmail').value, p_region:$('aRegion').value, p_level:$('aLevel').value, p_newsletter:$('aNews').checked}),
+  () => "You're on the list. We'll email you when programs in your region post tryouts or camps.");
+wire($('suggestForm'), 'sDone', () => {
+  const kind = $('sKind').value, town = $('sTown').value.trim();
+  return LHH.rpc('submit_listing_update', {p_kind:kind, p_program_slug:$('sSlug').value || null, p_program_name:$('sName').value,
+    p_details:[town && `Town: ${town}`, $('sDetails').value.trim()].filter(Boolean).join('\n'), p_source_url:$('sLink').value || null,
+    p_name:$('sYou').value, p_email:$('sEmail').value, p_role:$('sRole').value, p_newsletter:$('sNews').checked});
+}, () => 'Thank you. We got it, and a person will check it within a few days. We may email you with a question.');
+$('list').addEventListener('click', e => { const a = e.target.closest('a[target=_blank]'); if (a) LHH.track('site_click', a.closest('.p')?.querySelector('[data-fix]')?.dataset.fix, a.hostname); });
 
 addEventListener('claude:export', e => e.detail.setRows('#list', all.map(p => ({Program:p.name, Region:p.region, Area:p.area, Type:p.type, Girls:p.girls, Ages:p.ages, Status:p.statusText, 'Last confirmed':p.last, Source:p.source}))));
 }

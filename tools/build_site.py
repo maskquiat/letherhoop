@@ -113,6 +113,7 @@ def head(title, desc, canonical, pre, extra=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{pre}assets/site.css">
+<script src="{pre}assets/lhh.js" defer></script>
 {extra}</head>
 <body>
 <header class="top"><div class="wrap">
@@ -227,7 +228,10 @@ def program_page(p, programs, events, programs_by_name):
             f'<span class="st {"Likely" if x["status"] == "Likely active" else x["status"]}"><i></i>{e(x["status"])}'
             f'{" · Girls-only" if x.get("girlsOnly") else ""}</span></a>' for x in near)
         out.append(f'<section class="band alt"><div class="wrap"><h2>More programs in {e(p["region"])}</h2><div class="minis">{cards}</div></div></section>\n')
-    out.append("</main>\n" + (WHEN_JS if mine else "") + FOOT)
+    track = ("<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view'," + json.dumps(p['slug']) +
+             ");document.querySelectorAll('a[target=_blank]').forEach(a=>a.addEventListener('click',()=>LHH.track('site_click',"
+             + json.dumps(p['slug']) + ",a.hostname)))})</script>\n")
+    out.append("</main>\n" + (WHEN_JS if mine else "") + track + FOOT)
     return "".join(out)
 
 
