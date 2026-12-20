@@ -22,10 +22,17 @@ window.LHH = (() => {
     try { (window.dataLayer = window.dataLayer || []).push({ event: name, ...params }); } catch {}
     try { if (window.gtag) gtag('event', name, params); } catch {}
   };
-  const GA = { listing_view: 'view_listing', site_click: 'outbound_click', search: 'zip_search' };
+  const GA = { listing_view: 'view_listing', site_click: 'outbound_click', email_click: 'contact_email', phone_click: 'contact_phone', social_click: 'outbound_social', search: 'zip_search' };
   const track = (kind, slug = null, detail = null) => {
     rpc('log_page_event', { p_kind: kind, p_program_slug: slug, p_detail: detail }, true).catch(() => {});
     event(GA[kind] || kind, { program: slug || undefined, detail: detail || undefined });
   };
-  return { rpc, track, event };
+  // Every link to a program's own site carries Let Her Hoop's name, so the program's analytics credit us.
+  const utm = (url, slug, content = 'website') => {
+    try { const u = new URL(url); if (!/^https?:$/.test(u.protocol)) return url;
+      u.searchParams.set('utm_source', 'letherhoop'); u.searchParams.set('utm_medium', 'referral');
+      u.searchParams.set('utm_campaign', 'directory'); u.searchParams.set('utm_content', slug || content); return u.toString();
+    } catch { return url; } };
+  const mail = (email, programName) => `mailto:${email}?subject=${encodeURIComponent('Found you on Let Her Hoop: question about ' + programName)}&body=${encodeURIComponent('Hi,\n\nI found your program on Let Her Hoop (letherhoop.com) and have a question:\n\n')}`;
+  return { rpc, track, event, utm, mail };
 })();

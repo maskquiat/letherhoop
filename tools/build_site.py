@@ -58,6 +58,59 @@ def host(url):
         return "source"
 
 
+def utm(url, slug):
+    try:
+        u = urllib.parse.urlparse(url)
+        if u.scheme not in ("http", "https"):
+            return url
+        q = [(k, v) for k, v in urllib.parse.parse_qsl(u.query, keep_blank_values=True) if not k.startswith("utm_")]
+        q += [("utm_source", "letherhoop"), ("utm_medium", "referral"), ("utm_campaign", "directory"), ("utm_content", slug)]
+        return urllib.parse.urlunparse(u._replace(path=u.path or "/", query=urllib.parse.urlencode(q)))
+    except Exception:
+        return url
+
+
+def mailto(email, name):
+    subj = urllib.parse.quote(f"Found you on Let Her Hoop: question about {name}")
+    body = urllib.parse.quote("Hi,\n\nI found your program on Let Her Hoop (letherhoop.com) and have a question:\n\n")
+    return f"mailto:{email}?subject={subj}&body={body}"
+
+
+def place(l):
+    return ", ".join(x for x in (l.get("venue"), l.get("town")) if x)
+
+
+def where_section(p, pre):
+    locs = p.get("locations") or []
+    if not locs:
+        return '<h2>Where</h2><p class="soft">No location on file yet. If you know where this program meets, please update the listing.</p>'
+    items = "".join(
+        f'<li><b>{e(place(l))}</b>{" · home base" if l.get("home") else ""}'
+        f'{(" · " + e(", ".join(l["roles"]))) if l.get("roles") else ""}'
+        f'{" <span class=soft>(county center)</span>" if l.get("geo") == "county" else ""}</li>' for l in locs)
+    pts = [[l["lat"], l["lng"], place(l)] for l in locs if l.get("lat") is not None]
+    mp = ""
+    if pts:
+        mp = (f'<div id="pmap" class="pmap"></div><link rel="stylesheet" href="{pre}assets/leaflet/leaflet.css">'
+              f'<script src="{pre}assets/leaflet/leaflet.js"></script><script>{{const P={json.dumps(pts)};'
+              "const m=L.map('pmap',{scrollWheelZoom:false,dragging:!L.Browser.mobile});"
+              "L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:16,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);"
+              "P.forEach(p=>L.circleMarker([p[0],p[1]],{radius:8,color:'#fff',weight:2,fillColor:'#d94e16',fillOpacity:.95}).bindTooltip(p[2]).addTo(m));"
+              "P.length>1?m.fitBounds(P.map(p=>[p[0],p[1]]),{padding:[30,30]}):m.setView([P[0][0],P[0][1]],11);}</script>")
+    return f'<h2>Where</h2><ul class="locs">{items}</ul>{mp}'
+
+
+def contact_buttons(p):
+    b = []
+    if p.get("website"):
+        b.append(f'<a class="btn" href="{e(utm(p["website"], p["slug"]))}" target="_blank" rel="noopener" data-track="site_click">Visit {e(host(p["website"]))}</a>')
+    if p.get("email"):
+        b.append(f'<a class="btn ghost" href="{e(mailto(p["email"], p["name"]))}" data-track="email_click">Email the program</a>')
+    if p.get("phone"):
+        b.append(f'<a class="btn ghost" href="tel:{e(re.sub(r"[^0-9+]", "", p["phone"]))}" data-track="phone_click">Call {e(p["phone"])}</a>')
+    return f'<p class="cta-row">{"".join(b)}</p>' if b else ""
+
+
 def d(s):
     return dt.date.fromisoformat(s)
 
@@ -199,7 +252,7 @@ def program_page(p, programs, events, programs_by_name):
     near = sorted([x for x in programs if x["region"] == p["region"] and x is not p and x["status"] != "Inactive"],
                   key=lambda x: (rank[x["status"]], not x.get("girlsOnly"), x["name"]))[:6]
     facts = [("Type", p.get("type")), ("Girls", p.get("girls")), ("Grades / ages", p.get("ages")),
-             ("Area", p.get("area")), ("Region", p.get("region"))]
+             ("Region", p.get("region"))]
     rows = "".join(f"<tr><th>{e(k)}</th><td>{e(v)}</td></tr>" for k, v in facts if v and v != "Not listed")
     upd = f"{pre}index.html?update={urllib.parse.quote(p['name'])}#suggest"
     claim = f"{pre}index.html?claim={urllib.parse.quote(p['name'])}#suggest"
@@ -208,7 +261,7 @@ def program_page(p, programs, events, programs_by_name):
 <section class="band phead"><div class="wrap">
   <p class="crumb"><a href="{pre}index.html#find">Programs</a> › {e(p['region'])}</p>
   <h1>{e(p['name'])}</h1>
-  <p class="where">{e(p.get('area'))} · {e(p['region'])}</p>
+  <p class="where">{e(place(next((l for l in p.get('locations') or [] if l.get('home')), {})) or p.get('area'))}{f" · +{len(p['locations'])-1} more location{'s' if len(p['locations'])>2 else ''}" if len(p.get('locations') or [])>1 else ''} · {e(p['region'])}</p>
   <div class="tags">{'<span class="tag g">Girls-only</span>' if p.get('girlsOnly') else ''}<span class="tag">{e(p.get('cat'))}</span>{f'<span class="tag">{e(p["ages"])}</span>' if p.get('ages') and p['ages'] != 'Not listed' else ''}</div>
 </div></section>
 <section class="band"><div class="wrap pgrid">
@@ -216,7 +269,9 @@ def program_page(p, programs, events, programs_by_name):
     <div class="status st {dot}"><i></i><div><b>{e(p.get('statusText', st))}</b>{f" · last confirmed {e(p['last'])}" if p.get('last') else ''}<p>{e(STATUS_NOTE.get(st, ''))}</p></div></div>
     <h2>What we found</h2>
     <p>{e(p.get('evidence'))}</p>
-    {f'<p><a class="btn" href="{e(p["source"])}" target="_blank" rel="noopener">Visit {e(host(p["source"]))}</a></p>' if p.get('source') else ''}
+    {contact_buttons(p)}
+    {f'<p class="soft">Where we found this: <a href="{e(p["source"])}" target="_blank" rel="noopener" data-track="source">{e(host(p["source"]))}</a></p>' if p.get('source') and p.get('source') != p.get('website') else ''}
+    {where_section(p, pre)}
     <h2>Details</h2>
     <table class="facts">{rows}</table>
     <h2>Upcoming dates</h2>
@@ -243,8 +298,8 @@ def program_page(p, programs, events, programs_by_name):
             f'{" · Girls-only" if x.get("girlsOnly") else ""}</span></a>' for x in near)
         out.append(f'<section class="band alt"><div class="wrap"><h2>More programs in {e(p["region"])}</h2><div class="minis">{cards}</div></div></section>\n')
     track = ("<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view'," + json.dumps(p['slug']) +
-             ");document.querySelectorAll('a[target=_blank]').forEach(a=>a.addEventListener('click',()=>LHH.track('site_click',"
-             + json.dumps(p['slug']) + ",a.hostname)))})</script>\n")
+             ");document.querySelectorAll('a[data-track]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.track!=='source')LHH.track(a.dataset.track,"
+             + json.dumps(p['slug']) + ",a.hostname||'email')}))})</script>\n")
     out.append("</main>\n" + (WHEN_JS if mine else "") + track + FOOT)
     return "".join(out)
 

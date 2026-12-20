@@ -12,24 +12,24 @@ OVR={'manhattan':'new york','harlem':'new york','greenwich village':'new york','
      'canton':'canton','west hempstead':'west hempstead','yorktown':'yorktown heights','dix hills':'huntington station','west seneca':'buffalo','hudson valley (orange':'@orange','kendall':'kendall','twin tiers':'elmira','greenvale park':'poughkeepsie','irvington':'irvington'}
 COUNTY_WORDS={'orange':'orange','westchester':'westchester','rockland':'rockland','dutchess':'dutchess','ulster':'ulster','sullivan':'sullivan','putnam':'putnam','chautauqua':'chautauqua','orleans':'orleans','nassau':'nassau','suffolk':'suffolk','albany':'albany'}
 def geo(p):
-    if p.get('region')=='Statewide': return None,None
+    if p.get('region')=='Statewide': return None,None,None
     a=(p.get('area') or '')
     low=a.lower()
     for k,v in OVR.items():
         if k in low:
-            if v.startswith('@'): return county[v[1:]],'county'
-            if v in city: return city[v],'town'
+            if v.startswith('@'): return county[v[1:]],'county',v[1:].title()+' County'
+            if v in city: return city[v],'town',v.title()
     low=low.replace('hudson valley','')
     parts=[x.strip() for x in re.split(r'[/,()&+;]| and | - ',low) if x.strip()]
     names=sorted(city,key=len,reverse=True)
     for part in parts:
         part=re.sub(r'^(town of|city of|village of|greater|near|area)\s+','',part).replace(' area','').strip()
-        if part in city: return city[part],'town'
+        if part in city: return city[part],'town',part.title()
     for n in names:
-        if len(n)>=5 and re.search(r'\b'+re.escape(n)+r'\b',low): return city[n],'town'
+        if len(n)>=5 and re.search(r'\b'+re.escape(n)+r'\b',low): return city[n],'town',n.title()
     for w,c in COUNTY_WORDS.items():
-        if re.search(r'\b'+w+r'\b',low) and c in county: return county[c],'county'
-    return None,None
+        if re.search(r'\b'+w+r'\b',low) and c in county: return county[c],'county',c.title()+' County'
+    return None,None,None
 if __name__=='__main__':
     P=json.load(open('/home/claude/letherhoop/programs.json'))
     miss=[]

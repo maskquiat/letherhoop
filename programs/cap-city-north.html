@@ -48,9 +48,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="status st Likely"><i></i><div><b>Likely active</b> · last confirmed Spring 2025<p>Our proof is older or undated, so check with the program before you plan around it.</p></div></div>
     <h2>What we found</h2>
     <p>New AAU club practicing in Plattsburgh, spring 2025</p>
-    <p><a class="btn" href="https://www.mynbc5.com/article/new-aau-team-takes-the-north-country-basketball-courts-this-spring/43593747" target="_blank" rel="noopener">Visit mynbc5.com</a></p>
+    
+    <p class="soft">Where we found this: <a href="https://www.mynbc5.com/article/new-aau-team-takes-the-north-country-basketball-courts-this-spring/43593747" target="_blank" rel="noopener" data-track="source">mynbc5.com</a></p>
+    <h2>Where</h2><ul class="locs"><li><b>Plattsburgh</b> · home base</li></ul><div id="pmap" class="pmap"></div><link rel="stylesheet" href="../assets/leaflet/leaflet.css"><script src="../assets/leaflet/leaflet.js"></script><script>{const P=[[44.6891, -73.4567, "Plattsburgh"]];const m=L.map('pmap',{scrollWheelZoom:false,dragging:!L.Browser.mobile});L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:16,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);P.forEach(p=>L.circleMarker([p[0],p[1]],{radius:8,color:'#fff',weight:2,fillColor:'#d94e16',fillOpacity:.95}).bindTooltip(p[2]).addTo(m));P.length>1?m.fitBounds(P.map(p=>[p[0],p[1]]),{padding:[30,30]}):m.setView([P[0][0],P[0][1]],11);}</script>
     <h2>Details</h2>
-    <table class="facts"><tr><th>Type</th><td>AAU club (Cap City Scrappers affiliate)</td></tr><tr><th>Girls</th><td>Co-ed (unconfirmed girls)</td></tr><tr><th>Grades / ages</th><td>Youth</td></tr><tr><th>Area</th><td>Plattsburgh</td></tr><tr><th>Region</th><td>North Country</td></tr></table>
+    <table class="facts"><tr><th>Type</th><td>AAU club (Cap City Scrappers affiliate)</td></tr><tr><th>Girls</th><td>Co-ed (unconfirmed girls)</td></tr><tr><th>Grades / ages</th><td>Youth</td></tr><tr><th>Region</th><td>North Country</td></tr></table>
     <h2>Upcoming dates</h2>
     <p class="soft">No tryouts, camps or deadlines on file yet. If you run this program, send us your dates and we will add them to the calendar.</p>
   </div>
@@ -69,7 +71,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div></section>
 <section class="band alt"><div class="wrap"><h2>More programs in North Country</h2><div class="minis"><a class="mini" href="up-north-nets.html"><b>Up North Nets</b><span>North Country (presumed)</span><span class="st Unverified"><i></i>Unverified</span></a></div></div></section>
 </main>
-<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view',"cap-city-north");document.querySelectorAll('a[target=_blank]').forEach(a=>a.addEventListener('click',()=>LHH.track('site_click',"cap-city-north",a.hostname)))})</script>
+<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view',"cap-city-north");document.querySelectorAll('a[data-track]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.track!=='source')LHH.track(a.dataset.track,"cap-city-north",a.hostname||'email')}))})</script>
 <footer class="foot band"><div class="wrap">
   <p><b>Let Her Hoop</b> · Girls' basketball programs across New York, with the date we last confirmed each one.</p>
   <p>Powered by Hoopers Academy. Hoopers Academy gets no special placement. Paid listings are always labeled, and verification is never sold.</p>

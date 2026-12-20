@@ -48,9 +48,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="status st Unverified"><i></i><div><b>Unverified</b><p>It is listed somewhere, but we have not confirmed it is running yet.</p></div></div>
     <h2>What we found</h2>
     <p>Listed in Prep Girls Hoops NY club database (no city given)</p>
-    <p><a class="btn" href="https://prepgirlshoops.com/new-york/clubs/club-programs/" target="_blank" rel="noopener">Visit prepgirlshoops.com</a></p>
+    
+    <p class="soft">Where we found this: <a href="https://prepgirlshoops.com/new-york/clubs/club-programs/" target="_blank" rel="noopener" data-track="source">prepgirlshoops.com</a></p>
+    <h2>Where</h2><p class="soft">No location on file yet. If you know where this program meets, please update the listing.</p>
     <h2>Details</h2>
-    <table class="facts"><tr><th>Type</th><td>AAU club</td></tr><tr><th>Girls</th><td>Girls teams</td></tr><tr><th>Area</th><td>Not stated</td></tr><tr><th>Region</th><td>Location not confirmed</td></tr></table>
+    <table class="facts"><tr><th>Type</th><td>AAU club</td></tr><tr><th>Girls</th><td>Girls teams</td></tr><tr><th>Region</th><td>Location not confirmed</td></tr></table>
     <h2>Upcoming dates</h2>
     <p class="soft">No tryouts, camps or deadlines on file yet. If you run this program, send us your dates and we will add them to the calendar.</p>
   </div>
@@ -69,7 +71,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div></section>
 <section class="band alt"><div class="wrap"><h2>More programs in Location not confirmed</h2><div class="minis"><a class="mini" href="icc-truth-girls-basketball.html"><b>ICC Truth Girls Basketball</b><span>Not stated</span><span class="st Unverified"><i></i>Unverified · Girls-only</span></a><a class="mini" href="lady-choz.html"><b>Lady Choz</b><span>Not stated</span><span class="st Unverified"><i></i>Unverified · Girls-only</span></a><a class="mini" href="lady-knuckleheads.html"><b>Lady Knuckleheads</b><span>Not stated</span><span class="st Unverified"><i></i>Unverified · Girls-only</span></a><a class="mini" href="lady-ratz-elite.html"><b>Lady Ratz Elite</b><span>Not stated</span><span class="st Unverified"><i></i>Unverified · Girls-only</span></a><a class="mini" href="lady-sizzlers.html"><b>Lady Sizzlers</b><span>Not stated</span><span class="st Unverified"><i></i>Unverified · Girls-only</span></a><a class="mini" href="lady-x-men.html"><b>Lady X-Men</b><span>Not stated</span><span class="st Unverified"><i></i>Unverified · Girls-only</span></a></div></div></section>
 </main>
-<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view',"five-star-basketball");document.querySelectorAll('a[target=_blank]').forEach(a=>a.addEventListener('click',()=>LHH.track('site_click',"five-star-basketball",a.hostname)))})</script>
+<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view',"five-star-basketball");document.querySelectorAll('a[data-track]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.track!=='source')LHH.track(a.dataset.track,"five-star-basketball",a.hostname||'email')}))})</script>
 <footer class="foot band"><div class="wrap">
   <p><b>Let Her Hoop</b> · Girls' basketball programs across New York, with the date we last confirmed each one.</p>
   <p>Powered by Hoopers Academy. Hoopers Academy gets no special placement. Paid listings are always labeled, and verification is never sold.</p>

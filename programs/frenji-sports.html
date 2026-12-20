@@ -40,7 +40,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="band phead"><div class="wrap">
   <p class="crumb"><a href="../index.html#find">Programs</a> › Westchester</p>
   <h1>Frenji Sports</h1>
-  <p class="where">Greenburgh (TDY Community Center) · Westchester</p>
+  <p class="where">Hartsdale · Westchester</p>
   <div class="tags"><span class="tag">AAU / travel club</span><span class="tag">Youth</span></div>
 </div></section>
 <section class="band"><div class="wrap pgrid">
@@ -48,9 +48,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="status st Likely"><i></i><div><b>Likely active</b> · last confirmed 2026 (listing)<p>Our proof is older or undated, so check with the program before you plan around it.</p></div></div>
     <h2>What we found</h2>
     <p>Listed on Edgemont Hoops resources page</p>
-    <p><a class="btn" href="https://edgemont-hoops.com/resources-training/" target="_blank" rel="noopener">Visit edgemont-hoops.com</a></p>
+    
+    <p class="soft">Where we found this: <a href="https://edgemont-hoops.com/resources-training/" target="_blank" rel="noopener" data-track="source">edgemont-hoops.com</a></p>
+    <h2>Where</h2><ul class="locs"><li><b>Hartsdale</b> · home base</li></ul><div id="pmap" class="pmap"></div><link rel="stylesheet" href="../assets/leaflet/leaflet.css"><script src="../assets/leaflet/leaflet.js"></script><script>{const P=[[41.0197, -73.8074, "Hartsdale"]];const m=L.map('pmap',{scrollWheelZoom:false,dragging:!L.Browser.mobile});L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:16,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);P.forEach(p=>L.circleMarker([p[0],p[1]],{radius:8,color:'#fff',weight:2,fillColor:'#d94e16',fillOpacity:.95}).bindTooltip(p[2]).addTo(m));P.length>1?m.fitBounds(P.map(p=>[p[0],p[1]]),{padding:[30,30]}):m.setView([P[0][0],P[0][1]],11);}</script>
     <h2>Details</h2>
-    <table class="facts"><tr><th>Type</th><td>Training / AAU</td></tr><tr><th>Girls</th><td>Co-ed</td></tr><tr><th>Grades / ages</th><td>Youth</td></tr><tr><th>Area</th><td>Greenburgh (TDY Community Center)</td></tr><tr><th>Region</th><td>Westchester</td></tr></table>
+    <table class="facts"><tr><th>Type</th><td>Training / AAU</td></tr><tr><th>Girls</th><td>Co-ed</td></tr><tr><th>Grades / ages</th><td>Youth</td></tr><tr><th>Region</th><td>Westchester</td></tr></table>
     <h2>Upcoming dates</h2>
     <p class="soft">No tryouts, camps or deadlines on file yet. If you run this program, send us your dates and we will add them to the calendar.</p>
   </div>
@@ -69,7 +71,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div></section>
 <section class="band alt"><div class="wrap"><h2>More programs in Westchester</h2><div class="minis"><a class="mini" href="nike-girls-basketball-camp-at-mercy-university.html"><b>Nike Girls Basketball Camp at Mercy University</b><span>Dobbs Ferry</span><span class="st Active"><i></i>Active · Girls-only</span></a><a class="mini" href="nike-girls-basketball-camp-at-pace-university.html"><b>Nike Girls Basketball Camp at Pace University</b><span>Pleasantville</span><span class="st Active"><i></i>Active · Girls-only</span></a><a class="mini" href="yorktown-athletic-club-yac-girls-travel.html"><b>Yorktown Athletic Club (YAC) Girls Travel</b><span>Yorktown</span><span class="st Active"><i></i>Active · Girls-only</span></a><a class="mini" href="cyo-westchester-putnam-wpcyo.html"><b>CYO - Westchester/Putnam (WPCYO)</b><span>Westchester &amp; Putnam parishes</span><span class="st Active"><i></i>Active</span></a><a class="mini" href="carmel-sports-club.html"><b>Carmel Sports Club</b><span>Carmel (Putnam)</span><span class="st Active"><i></i>Active</span></a><a class="mini" href="house-of-sports-ardsley.html"><b>House of Sports (Ardsley)</b><span>Ardsley</span><span class="st Active"><i></i>Active</span></a></div></div></section>
 </main>
-<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view',"frenji-sports");document.querySelectorAll('a[target=_blank]').forEach(a=>a.addEventListener('click',()=>LHH.track('site_click',"frenji-sports",a.hostname)))})</script>
+<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view',"frenji-sports");document.querySelectorAll('a[data-track]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.track!=='source')LHH.track(a.dataset.track,"frenji-sports",a.hostname||'email')}))})</script>
 <footer class="foot band"><div class="wrap">
   <p><b>Let Her Hoop</b> · Girls' basketball programs across New York, with the date we last confirmed each one.</p>
   <p>Powered by Hoopers Academy. Hoopers Academy gets no special placement. Paid listings are always labeled, and verification is never sold.</p>

@@ -48,9 +48,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="status st Inactive"><i></i><div><b>Unknown - last seen 2022</b> · last confirmed 2021-22<p>We found no recent activity. It may have stopped, merged or renamed.</p></div></div>
     <h2>What we found</h2>
     <p>Elmira Fusion 2021/2022 games</p>
-    <p><a class="btn" href="https://empirestatetakeover.blogspot.com/2020/" target="_blank" rel="noopener">Visit empirestatetakeover.blogspot.com</a></p>
+    
+    <p class="soft">Where we found this: <a href="https://empirestatetakeover.blogspot.com/2020/" target="_blank" rel="noopener" data-track="source">empirestatetakeover.blogspot.com</a></p>
+    <h2>Where</h2><ul class="locs"><li><b>Elmira</b> · home base</li></ul><div id="pmap" class="pmap"></div><link rel="stylesheet" href="../assets/leaflet/leaflet.css"><script src="../assets/leaflet/leaflet.js"></script><script>{const P=[[42.0921, -76.8286, "Elmira"]];const m=L.map('pmap',{scrollWheelZoom:false,dragging:!L.Browser.mobile});L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:16,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);P.forEach(p=>L.circleMarker([p[0],p[1]],{radius:8,color:'#fff',weight:2,fillColor:'#d94e16',fillOpacity:.95}).bindTooltip(p[2]).addTo(m));P.length>1?m.fitBounds(P.map(p=>[p[0],p[1]]),{padding:[30,30]}):m.setView([P[0][0],P[0][1]],11);}</script>
     <h2>Details</h2>
-    <table class="facts"><tr><th>Type</th><td>AAU club</td></tr><tr><th>Girls</th><td>Girls teams</td></tr><tr><th>Grades / ages</th><td>High school</td></tr><tr><th>Area</th><td>Elmira</td></tr><tr><th>Region</th><td>Southern Tier</td></tr></table>
+    <table class="facts"><tr><th>Type</th><td>AAU club</td></tr><tr><th>Girls</th><td>Girls teams</td></tr><tr><th>Grades / ages</th><td>High school</td></tr><tr><th>Region</th><td>Southern Tier</td></tr></table>
     <h2>Upcoming dates</h2>
     <p class="soft">No tryouts, camps or deadlines on file yet. If you run this program, send us your dates and we will add them to the calendar.</p>
   </div>
@@ -69,7 +71,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div></section>
 <section class="band alt"><div class="wrap"><h2>More programs in Southern Tier</h2><div class="minis"><a class="mini" href="binghamton-bulldogs-aau.html"><b>Binghamton Bulldogs AAU</b><span>Binghamton (Bulldogs Sports Complex)</span><span class="st Active"><i></i>Active</span></a><a class="mini" href="twin-tier-elite.html"><b>Twin Tier Elite</b><span>Twin Tiers (NY/PA)</span><span class="st Unverified"><i></i>Unverified</span></a></div></div></section>
 </main>
-<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view',"elmira-fusion");document.querySelectorAll('a[target=_blank]').forEach(a=>a.addEventListener('click',()=>LHH.track('site_click',"elmira-fusion",a.hostname)))})</script>
+<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view',"elmira-fusion");document.querySelectorAll('a[data-track]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.track!=='source')LHH.track(a.dataset.track,"elmira-fusion",a.hostname||'email')}))})</script>
 <footer class="foot band"><div class="wrap">
   <p><b>Let Her Hoop</b> · Girls' basketball programs across New York, with the date we last confirmed each one.</p>
   <p>Powered by Hoopers Academy. Hoopers Academy gets no special placement. Paid listings are always labeled, and verification is never sold.</p>
