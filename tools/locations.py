@@ -22,7 +22,7 @@ NOT_PROGRAM_SITES = ['prepgirlshoops', 'exposureevents', 'yelp.', 'mapquest', 'a
     'mommypoppins', 'newyorkfamily', 'edgemont-hoops', 'fieldlevel', 'localgymsandfitness', 'pressreader',
     'westsidenewsny', 'post-journal', 'thedailyreview', 'watertowndailytimes', 'mynbc5', 'orleanshub',
     'wnyathletics', 'healthybuffalo', 'blog.timesunion', 'sites.google', 'x.com', 'jotform', 'sullivanny.gov',
-    'myhometownbronxville', 'sienasaints']
+    'myhometownbronxville', 'sienasaints', 'macaronikid', '.pdf']
 NAMES = {'New York': 'New York City', 'Jamaica': 'Queens'}
 
 # Locations confirmed directly by a program's owner (Ken, Dec 20, 2026)
