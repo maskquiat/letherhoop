@@ -19,7 +19,19 @@
 "slug": "exodus-nyc",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": "https://nikegirlseybl.com/exodus-2026"
 },
 {
 "name": "New York Grit",
@@ -42,7 +54,19 @@
 "slug": "new-york-grit",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Riverside Hawks (girls program)",
@@ -64,7 +88,19 @@
 "slug": "riverside-hawks-girls-program",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": "https://riversidehawks.org/programs/lhit"
 },
 {
 "name": "Hoops Academy NYC - Girls Only (Coach Gigi)",
@@ -88,7 +124,19 @@
 "slug": "hoops-academy-nyc-girls-only-coach-gigi",
 "lat": 40.653,
 "lng": -73.956,
+"geo": "town",
+"locations": [
+{
+"town": "Brooklyn",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.653,
+"lng": -73.956,
 "geo": "town"
+}
+],
+"website": "https://newyorkhoopsacademy.com/we-offer/girls-only/"
 },
 {
 "name": "Greenwich Village Girls Basketball League (Greenwich House)",
@@ -111,7 +159,19 @@
 "slug": "greenwich-village-girls-basketball-league-greenwich-house",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": "https://greenwichhouse.org/youth-services/girls-basketball/"
 },
 {
 "name": "Staten Island Diamonds",
@@ -133,7 +193,19 @@
 "slug": "staten-island-diamonds",
 "lat": 40.5885,
 "lng": -74.1466,
+"geo": "town",
+"locations": [
+{
+"town": "Staten Island",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.5885,
+"lng": -74.1466,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Staten Island Stingrays",
@@ -153,7 +225,19 @@
 "slug": "staten-island-stingrays",
 "lat": 40.5885,
 "lng": -74.1466,
+"geo": "town",
+"locations": [
+{
+"town": "Staten Island",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.5885,
+"lng": -74.1466,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Staten Island Bulldogs",
@@ -173,7 +257,19 @@
 "slug": "staten-island-bulldogs",
 "lat": 40.5885,
 "lng": -74.1466,
+"geo": "town",
+"locations": [
+{
+"town": "Staten Island",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.5885,
+"lng": -74.1466,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "New Heights NYC",
@@ -195,7 +291,19 @@
 "slug": "new-heights-nyc",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Lady Irish NYC",
@@ -215,7 +323,19 @@
 "slug": "lady-irish-nyc",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Sisters Keeper NYC",
@@ -235,7 +355,19 @@
 "slug": "sisters-keeper-nyc",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "NY Gauchos (girls)",
@@ -258,7 +390,19 @@
 "slug": "ny-gauchos-girls",
 "lat": 40.849,
 "lng": -73.8781,
+"geo": "town",
+"locations": [
+{
+"town": "Bronx",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.849,
+"lng": -73.8781,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "NY Renaissance (girls)",
@@ -278,7 +422,19 @@
 "slug": "ny-renaissance-girls",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Downtown Giants",
@@ -298,7 +454,19 @@
 "slug": "downtown-giants",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Lady Knuckleheads",
@@ -315,7 +483,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "lady-knuckleheads"
+"slug": "lady-knuckleheads",
+"locations": [],
+"website": ""
 },
 {
 "name": "Lady Ratz Elite",
@@ -332,7 +502,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "lady-ratz-elite"
+"slug": "lady-ratz-elite",
+"locations": [],
+"website": ""
 },
 {
 "name": "Lady Sizzlers",
@@ -349,7 +521,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "lady-sizzlers"
+"slug": "lady-sizzlers",
+"locations": [],
+"website": ""
 },
 {
 "name": "Lady X-Men",
@@ -366,7 +540,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "lady-x-men"
+"slug": "lady-x-men",
+"locations": [],
+"website": ""
 },
 {
 "name": "Lady Choz",
@@ -383,7 +559,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "lady-choz"
+"slug": "lady-choz",
+"locations": [],
+"website": ""
 },
 {
 "name": "Top Notch Lady Ballers",
@@ -400,7 +578,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "top-notch-lady-ballers"
+"slug": "top-notch-lady-ballers",
+"locations": [],
+"website": ""
 },
 {
 "name": "ICC Truth Girls Basketball",
@@ -417,7 +597,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "icc-truth-girls-basketball"
+"slug": "icc-truth-girls-basketball",
+"locations": [],
+"website": ""
 },
 {
 "name": "Aim High",
@@ -434,7 +616,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "aim-high"
+"slug": "aim-high",
+"locations": [],
+"website": ""
 },
 {
 "name": "ARTS Sports Academy (ASA)",
@@ -451,7 +635,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "arts-sports-academy-asa"
+"slug": "arts-sports-academy-asa",
+"locations": [],
+"website": ""
 },
 {
 "name": "BBA Nets",
@@ -468,7 +654,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "bba-nets"
+"slug": "bba-nets",
+"locations": [],
+"website": ""
 },
 {
 "name": "Castle Athletics 3SSB",
@@ -485,7 +673,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "castle-athletics-3ssb"
+"slug": "castle-athletics-3ssb",
+"locations": [],
+"website": ""
 },
 {
 "name": "Central Western",
@@ -502,7 +692,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "central-western"
+"slug": "central-western",
+"locations": [],
+"website": ""
 },
 {
 "name": "Chase The Dream",
@@ -519,7 +711,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "chase-the-dream"
+"slug": "chase-the-dream",
+"locations": [],
+"website": ""
 },
 {
 "name": "Empire State Blue Flames",
@@ -536,7 +730,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "empire-state-blue-flames"
+"slug": "empire-state-blue-flames",
+"locations": [],
+"website": ""
 },
 {
 "name": "Five-Star Basketball",
@@ -553,7 +749,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "five-star-basketball"
+"slug": "five-star-basketball",
+"locations": [],
+"website": ""
 },
 {
 "name": "Full Court Hoops",
@@ -570,7 +768,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "full-court-hoops"
+"slug": "full-court-hoops",
+"locations": [],
+"website": ""
 },
 {
 "name": "Lightning Hart",
@@ -587,7 +787,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "lightning-hart"
+"slug": "lightning-hart",
+"locations": [],
+"website": ""
 },
 {
 "name": "New York Basketball Academy",
@@ -604,7 +806,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "new-york-basketball-academy"
+"slug": "new-york-basketball-academy",
+"locations": [],
+"website": ""
 },
 {
 "name": "NSS Naturals AAU Basketball",
@@ -621,7 +825,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "nss-naturals-aau-basketball"
+"slug": "nss-naturals-aau-basketball",
+"locations": [],
+"website": ""
 },
 {
 "name": "Palisades Elite",
@@ -638,7 +844,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "palisades-elite"
+"slug": "palisades-elite",
+"locations": [],
+"website": ""
 },
 {
 "name": "Playmakers Academy Pumas (Playmaker U Pumas)",
@@ -658,7 +866,19 @@
 "slug": "playmakers-academy-pumas-playmaker-u-pumas",
 "lat": 41.6971,
 "lng": -73.8869,
+"geo": "town",
+"locations": [
+{
+"town": "Poughkeepsie",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.6971,
+"lng": -73.8869,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Positive Direction",
@@ -675,7 +895,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "positive-direction"
+"slug": "positive-direction",
+"locations": [],
+"website": ""
 },
 {
 "name": "Team Lightning Melious 17U",
@@ -692,7 +914,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "team-lightning-melious-17u"
+"slug": "team-lightning-melious-17u",
+"locations": [],
+"website": ""
 },
 {
 "name": "Victory Bulldogs",
@@ -709,7 +933,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "victory-bulldogs"
+"slug": "victory-bulldogs",
+"locations": [],
+"website": ""
 },
 {
 "name": "Pro Skills Basketball - NYC",
@@ -732,7 +958,19 @@
 "slug": "pro-skills-basketball-nyc",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": "https://proskillsbasketball.com/new-york-city"
 },
 {
 "name": "CYO - Archdiocese of New York (Bronx/Manhattan, Staten Island regions)",
@@ -756,7 +994,19 @@
 "slug": "cyo-archdiocese-of-new-york-bronx-manhattan-staten-island-regions",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": "https://cyony.org/basketball"
 },
 {
 "name": "CYO - Diocese of Brooklyn",
@@ -779,7 +1029,19 @@
 "slug": "cyo-diocese-of-brooklyn",
 "lat": 40.6855,
 "lng": -73.7914,
+"geo": "town",
+"locations": [
+{
+"town": "Queens",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.6855,
+"lng": -73.7914,
 "geo": "town"
+}
+],
+"website": "https://ourladyofhopeparish.org/cyo"
 },
 {
 "name": "Long Island Lightning",
@@ -802,7 +1064,19 @@
 "slug": "long-island-lightning",
 "lat": 40.6929,
 "lng": -73.6539,
+"geo": "town",
+"locations": [
+{
+"town": "West Hempstead",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.6929,
+"lng": -73.6539,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Level Up Basketball (Level Up LI)",
@@ -826,7 +1100,19 @@
 "slug": "level-up-basketball-level-up-li",
 "lat": 40.7882,
 "lng": -73.5875,
+"geo": "town",
+"locations": [
+{
+"town": "Old Westbury",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7882,
+"lng": -73.5875,
 "geo": "town"
+}
+],
+"website": "https://www.levelupli.com/"
 },
 {
 "name": "Long Island Renegades",
@@ -845,7 +1131,9 @@
 "last": "Oct 2024",
 "evidence": "Players cited with the club in Prep Girls Hoops (Oct 2024)",
 "source": "https://www.facebook.com/LIRenBB/",
-"slug": "long-island-renegades"
+"slug": "long-island-renegades",
+"locations": [],
+"website": "https://www.facebook.com/LIRenBB/"
 },
 {
 "name": "Long Island Heat Basketball",
@@ -869,7 +1157,19 @@
 "slug": "long-island-heat-basketball",
 "lat": 40.7866,
 "lng": -73.1961,
+"geo": "town",
+"locations": [
+{
+"town": "Central Islip",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7866,
+"lng": -73.1961,
 "geo": "town"
+}
+],
+"website": "https://longislandheatbasketball.com/aau-tryouts/"
 },
 {
 "name": "Samantha Prahalis Academy (Premier Basketball NY)",
@@ -893,7 +1193,19 @@
 "slug": "samantha-prahalis-academy-premier-basketball-ny",
 "lat": 40.8143,
 "lng": -73.3634,
+"geo": "town",
+"locations": [
+{
+"town": "Huntington Station",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.8143,
+"lng": -73.3634,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Pro Skills Basketball - Long Island",
@@ -913,7 +1225,9 @@
 "last": "2026",
 "evidence": "2026 tryouts/academies listed; clinics & academies boys and girls",
 "source": "https://proskillsbasketball.com/long-island/academies",
-"slug": "pro-skills-basketball-long-island"
+"slug": "pro-skills-basketball-long-island",
+"locations": [],
+"website": "https://proskillsbasketball.com/long-island/academies"
 },
 {
 "name": "Spartans Basketball League (incl. Spartans Select travel)",
@@ -937,7 +1251,19 @@
 "slug": "spartans-basketball-league-incl-spartans-select-travel",
 "lat": 40.8676,
 "lng": -73.4102,
+"geo": "town",
+"locations": [
+{
+"town": "Huntington",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.8676,
+"lng": -73.4102,
 "geo": "town"
+}
+],
+"website": "https://www.spartansbasketballleague.com/"
 },
 {
 "name": "CYO of Long Island (Diocese of Rockville Centre)",
@@ -961,7 +1287,19 @@
 "slug": "cyo-of-long-island-diocese-of-rockville-centre",
 "lat": 40.7623,
 "lng": -73.523,
+"geo": "town",
+"locations": [
+{
+"town": "Hicksville",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7623,
+"lng": -73.523,
 "geo": "town"
+}
+],
+"website": "https://www.sportsengine.com/org/cyo-of-long-island"
 },
 {
 "name": "NY Metro AAU Girls 'D League' (school-team training league)",
@@ -980,7 +1318,9 @@
 "last": "Jun 2024",
 "evidence": "6-week clinic league, 100+ girls; expansion planned for fall 2024",
 "source": "https://aausports.org/boys-basketball/news/article?id=3926",
-"slug": "ny-metro-aau-girls-d-league-school-team-training-league"
+"slug": "ny-metro-aau-girls-d-league-school-team-training-league",
+"locations": [],
+"website": ""
 },
 {
 "name": "Long Island Bulldogs Elite Basketball",
@@ -1003,7 +1343,19 @@
 "slug": "long-island-bulldogs-elite-basketball",
 "lat": 40.8705,
 "lng": -73.0822,
+"geo": "town",
+"locations": [
+{
+"town": "Centereach",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.8705,
+"lng": -73.0822,
 "geo": "town"
+}
+],
+"website": "https://www.sportsengine.com/org/the-long-island-bulldogs"
 },
 {
 "name": "Long Island Basketball (Coach Jake Ellis)",
@@ -1023,7 +1375,9 @@
 "last": "",
 "evidence": "Former St. Dominic girls varsity & LI Lightning coach; training/camps by booking",
 "source": "https://longislandbasketball.leagueapps.com/pages/coaches",
-"slug": "long-island-basketball-coach-jake-ellis"
+"slug": "long-island-basketball-coach-jake-ellis",
+"locations": [],
+"website": "https://longislandbasketball.leagueapps.com/pages/coaches"
 },
 {
 "name": "Nike Girls Basketball Camp at Stony Brook University",
@@ -1047,7 +1401,19 @@
 "slug": "nike-girls-basketball-camp-at-stony-brook-university",
 "lat": 40.9068,
 "lng": -73.1277,
+"geo": "town",
+"locations": [
+{
+"town": "Stony Brook",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.9068,
+"lng": -73.1277,
 "geo": "town"
+}
+],
+"website": "https://www.ussportscamps.com/basketball/nike/nike-girls-basketball-camp-stony-brook-university"
 },
 {
 "name": "NY Extreme Hoops",
@@ -1071,7 +1437,19 @@
 "slug": "ny-extreme-hoops",
 "lat": 41.1075,
 "lng": -73.7786,
+"geo": "county",
+"locations": [
+{
+"town": "Westchester County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1075,
+"lng": -73.7786,
 "geo": "county"
+}
+],
+"website": "https://www.nyextremehoops.com/tryouts"
 },
 {
 "name": "Legacy Hoopers",
@@ -1093,7 +1471,19 @@
 "slug": "legacy-hoopers",
 "lat": 41.1075,
 "lng": -73.7786,
+"geo": "county",
+"locations": [
+{
+"town": "Westchester County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1075,
+"lng": -73.7786,
 "geo": "county"
+}
+],
+"website": "https://www.legacyhoopers.org/home"
 },
 {
 "name": "Hoopers NY",
@@ -1117,7 +1507,19 @@
 "slug": "hoopers-ny",
 "lat": 40.922,
 "lng": -73.785,
+"geo": "town",
+"locations": [
+{
+"town": "New Rochelle",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.922,
+"lng": -73.785,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Westchester Hoopers (girls AAU)",
@@ -1141,7 +1543,19 @@
 "slug": "westchester-hoopers-girls-aau",
 "lat": 40.9132,
 "lng": -73.83,
+"geo": "town",
+"locations": [
+{
+"town": "Mount Vernon",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.9132,
+"lng": -73.83,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Hooperstown",
@@ -1165,7 +1579,19 @@
 "slug": "hooperstown",
 "lat": 40.9132,
 "lng": -73.83,
+"geo": "town",
+"locations": [
+{
+"town": "Mount Vernon",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.9132,
+"lng": -73.83,
 "geo": "town"
+}
+],
+"website": "https://www.facebook.com/Hooperstown/"
 },
 {
 "name": "A-Game Sports",
@@ -1188,7 +1614,19 @@
 "slug": "a-game-sports",
 "lat": 41.1075,
 "lng": -73.7786,
+"geo": "county",
+"locations": [
+{
+"town": "Westchester County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1075,
+"lng": -73.7786,
 "geo": "county"
+}
+],
+"website": ""
 },
 {
 "name": "Chris Ward Basketball",
@@ -1211,7 +1649,19 @@
 "slug": "chris-ward-basketball",
 "lat": 41.0572,
 "lng": -73.8136,
+"geo": "town",
+"locations": [
+{
+"town": "Elmsford",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.0572,
+"lng": -73.8136,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "CYO - Westchester/Putnam (WPCYO)",
@@ -1235,7 +1685,19 @@
 "slug": "cyo-westchester-putnam-wpcyo",
 "lat": 41.1075,
 "lng": -73.7786,
+"geo": "county",
+"locations": [
+{
+"town": "Westchester County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1075,
+"lng": -73.7786,
 "geo": "county"
+}
+],
+"website": "https://cyony.org/wp-basketball"
 },
 {
 "name": "Hudson Valley Travel Basketball League (HVTBL)",
@@ -1258,7 +1720,19 @@
 "slug": "hudson-valley-travel-basketball-league-hvtbl",
 "lat": 41.1075,
 "lng": -73.7786,
+"geo": "county",
+"locations": [
+{
+"town": "Westchester County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1075,
+"lng": -73.7786,
 "geo": "county"
+}
+],
+"website": "https://hudsonvalleyhoops.com/"
 },
 {
 "name": "Yorktown Athletic Club (YAC) Girls Travel",
@@ -1281,7 +1755,19 @@
 "slug": "yorktown-athletic-club-yac-girls-travel",
 "lat": 41.2999,
 "lng": -73.7924,
+"geo": "town",
+"locations": [
+{
+"town": "Yorktown Heights",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.2999,
+"lng": -73.7924,
 "geo": "town"
+}
+],
+"website": "https://playyacsports.com/girls-basketball/girls-basketball-travel/"
 },
 {
 "name": "Town of Cortlandt Girls Basketball (league + travel)",
@@ -1303,7 +1789,19 @@
 "slug": "town-of-cortlandt-girls-basketball-league-travel",
 "lat": 41.2849,
 "lng": -73.9091,
+"geo": "town",
+"locations": [
+{
+"town": "Cortlandt Manor",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.2849,
+"lng": -73.9091,
 "geo": "town"
+}
+],
+"website": "https://www.townofcortlandtny.gov/cn/FAQ/?TID=20u0026TPID%3D2450"
 },
 {
 "name": "Tri-County Basketball League (TCBL)",
@@ -1326,7 +1824,19 @@
 "slug": "tri-county-basketball-league-tcbl",
 "lat": 41.1075,
 "lng": -73.7786,
+"geo": "county",
+"locations": [
+{
+"town": "Westchester County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1075,
+"lng": -73.7786,
 "geo": "county"
+}
+],
+"website": "https://scheduler.leaguelobster.com/o/687771/tri-county-basketball-league"
 },
 {
 "name": "Eastchester Instructional Basketball League",
@@ -1349,7 +1859,19 @@
 "slug": "eastchester-instructional-basketball-league",
 "lat": 40.955,
 "lng": -73.8086,
+"geo": "town",
+"locations": [
+{
+"town": "Eastchester",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.955,
+"lng": -73.8086,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Westchester Youth Summer League (Gametime Tourneys)",
@@ -1373,7 +1895,19 @@
 "slug": "westchester-youth-summer-league-gametime-tourneys",
 "lat": 41.1075,
 "lng": -73.7786,
+"geo": "county",
+"locations": [
+{
+"town": "Westchester County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1075,
+"lng": -73.7786,
 "geo": "county"
+}
+],
+"website": ""
 },
 {
 "name": "Nike Girls Basketball Camp at Mercy University",
@@ -1396,7 +1930,19 @@
 "slug": "nike-girls-basketball-camp-at-mercy-university",
 "lat": 41.0118,
 "lng": -73.8665,
+"geo": "town",
+"locations": [
+{
+"town": "Dobbs Ferry",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.0118,
+"lng": -73.8665,
 "geo": "town"
+}
+],
+"website": "https://www.ussportscamps.com/basketball/new-york"
 },
 {
 "name": "Nike Girls Basketball Camp at Pace University",
@@ -1419,7 +1965,19 @@
 "slug": "nike-girls-basketball-camp-at-pace-university",
 "lat": 41.135,
 "lng": -73.7845,
+"geo": "town",
+"locations": [
+{
+"town": "Pleasantville",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.135,
+"lng": -73.7845,
 "geo": "town"
+}
+],
+"website": "https://www.ussportscamps.com/basketball/new-york"
 },
 {
 "name": "Rockland Spartans",
@@ -1443,7 +2001,19 @@
 "slug": "rockland-spartans",
 "lat": 41.131,
 "lng": -74.0024,
+"geo": "county",
+"locations": [
+{
+"town": "Rockland County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.131,
+"lng": -74.0024,
 "geo": "county"
+}
+],
+"website": ""
 },
 {
 "name": "Rockland Rockets",
@@ -1463,7 +2033,19 @@
 "slug": "rockland-rockets",
 "lat": 41.131,
 "lng": -74.0024,
+"geo": "county",
+"locations": [
+{
+"town": "Rockland County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.131,
+"lng": -74.0024,
 "geo": "county"
+}
+],
+"website": ""
 },
 {
 "name": "CYO - Rockland County (girls)",
@@ -1486,12 +2068,24 @@
 "slug": "cyo-rockland-county-girls",
 "lat": 41.131,
 "lng": -74.0024,
+"geo": "county",
+"locations": [
+{
+"town": "Rockland County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.131,
+"lng": -74.0024,
 "geo": "county"
+}
+],
+"website": "https://cyony.org/basketball"
 },
 {
 "name": "Hoopers Academy",
 "region": "Mid-Hudson",
-"area": "Hudson Valley",
+"area": "New Windsor (Orange)",
 "type": "Training program",
 "cat": "Training",
 "girls": "Girls-only",
@@ -1506,7 +2100,44 @@
 "last": "2026",
 "evidence": "Girls' fundamentals and skills training",
 "source": "https://hoopersacademy.org",
-"slug": "hoopers-academy"
+"slug": "hoopers-academy",
+"locations": [
+{
+"town": "New Windsor",
+"venue": "",
+"roles": [
+"Training"
+],
+"home": true,
+"lat": 41.4724,
+"lng": -74.0566,
+"geo": "town"
+},
+{
+"town": "Cornwall",
+"venue": "",
+"roles": [
+"Camps"
+],
+"lat": 41.4156,
+"lng": -74.0196,
+"geo": "town"
+},
+{
+"town": "Washingtonville",
+"venue": "",
+"roles": [
+"Camps"
+],
+"lat": 41.4237,
+"lng": -74.1601,
+"geo": "town"
+}
+],
+"lat": 41.4724,
+"lng": -74.0566,
+"geo": "town",
+"website": "https://hoopersacademy.org"
 },
 {
 "name": "Hudson Valley Knights",
@@ -1528,7 +2159,19 @@
 "slug": "hudson-valley-knights",
 "lat": 41.6971,
 "lng": -73.8869,
+"geo": "town",
+"locations": [
+{
+"town": "Poughkeepsie",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.6971,
+"lng": -73.8869,
 "geo": "town"
+}
+],
+"website": "https://hvknights.org/"
 },
 {
 "name": "845 Venom",
@@ -1550,7 +2193,19 @@
 "slug": "845-venom",
 "lat": 41.7887,
 "lng": -73.9063,
+"geo": "town",
+"locations": [
+{
+"town": "Hyde Park",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.7887,
+"lng": -73.9063,
 "geo": "town"
+}
+],
+"website": "https://www.845venom.com/program/girls-program/7715"
 },
 {
 "name": "845 Elite",
@@ -1570,7 +2225,19 @@
 "slug": "845-elite",
 "lat": 41.4017,
 "lng": -74.2872,
+"geo": "county",
+"locations": [
+{
+"town": "Orange County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.4017,
+"lng": -74.2872,
 "geo": "county"
+}
+],
+"website": "https://www.htosports.com/teams/default.asp?u=BASKETBALL845ELITE&s=basketball&p=about"
 },
 {
 "name": "GymRatz Performance",
@@ -1593,7 +2260,19 @@
 "slug": "gymratz-performance",
 "lat": 41.4699,
 "lng": -74.4076,
+"geo": "town",
+"locations": [
+{
+"town": "Middletown",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.4699,
+"lng": -74.4076,
 "geo": "town"
+}
+],
+"website": "https://www.gymratzperformance.com/camps/summer"
 },
 {
 "name": "CYO - Orange & Ulster parishes",
@@ -1616,7 +2295,19 @@
 "slug": "cyo-orange-ulster-parishes",
 "lat": 41.4017,
 "lng": -74.2872,
+"geo": "county",
+"locations": [
+{
+"town": "Orange County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.4017,
+"lng": -74.2872,
 "geo": "county"
+}
+],
+"website": "https://tshq.bluesombrero.com/holycrosscyobball"
 },
 {
 "name": "CYO - Dutchess parishes",
@@ -1639,7 +2330,19 @@
 "slug": "cyo-dutchess-parishes",
 "lat": 41.7564,
 "lng": -73.7592,
+"geo": "county",
+"locations": [
+{
+"town": "Dutchess County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.7564,
+"lng": -73.7592,
 "geo": "county"
+}
+],
+"website": "https://cyony.org/hv-basketball"
 },
 {
 "name": "Triple Threat Elite / Elite Girls Basketball",
@@ -1661,7 +2364,19 @@
 "slug": "triple-threat-elite-elite-girls-basketball",
 "lat": 41.5372,
 "lng": -74.0526,
+"geo": "town",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5372,
+"lng": -74.0526,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Newburgh Armory Unity Center AAU girls teams",
@@ -1684,7 +2399,19 @@
 "slug": "newburgh-armory-unity-center-aau-girls-teams",
 "lat": 41.5372,
 "lng": -74.0526,
+"geo": "town",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5372,
+"lng": -74.0526,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Ring City Elite",
@@ -1706,7 +2433,19 @@
 "slug": "ring-city-elite",
 "lat": 41.4017,
 "lng": -74.2872,
+"geo": "county",
+"locations": [
+{
+"town": "Orange County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.4017,
+"lng": -74.2872,
 "geo": "county"
+}
+],
+"website": ""
 },
 {
 "name": "Hudson Valley Elite",
@@ -1725,7 +2464,9 @@
 "last": "~2017",
 "evidence": "GymRat Challenge champion (class of 2018 players)",
 "source": "https://sports.yahoo.com/girls-gymrat-challenge-championships-200000889.html",
-"slug": "hudson-valley-elite"
+"slug": "hudson-valley-elite",
+"locations": [],
+"website": ""
 },
 {
 "name": "City Rocks (Albany City Rocks) - girls",
@@ -1749,7 +2490,19 @@
 "slug": "city-rocks-albany-city-rocks-girls",
 "lat": 42.6686,
 "lng": -73.7764,
+"geo": "town",
+"locations": [
+{
+"town": "Albany",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.6686,
+"lng": -73.7764,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Albany Capitals / Team McBride",
@@ -1773,7 +2526,19 @@
 "slug": "albany-capitals-team-mcbride",
 "lat": 42.6686,
 "lng": -73.7764,
+"geo": "town",
+"locations": [
+{
+"town": "Albany",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.6686,
+"lng": -73.7764,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Albany County Herricanes",
@@ -1793,7 +2558,19 @@
 "slug": "albany-county-herricanes",
 "lat": 42.6686,
 "lng": -73.7764,
+"geo": "town",
+"locations": [
+{
+"town": "Albany",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.6686,
+"lng": -73.7764,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Books & Basketball Academy (BBA NY)",
@@ -1810,7 +2587,9 @@
 "last": "",
 "evidence": "518 Basketball girls programs list",
 "source": "https://sites.google.com/view/518bball/aau-programs",
-"slug": "books-basketball-academy-bba-ny"
+"slug": "books-basketball-academy-bba-ny",
+"locations": [],
+"website": ""
 },
 {
 "name": "Lady Scrappers / Cap City Scrappers",
@@ -1830,7 +2609,19 @@
 "slug": "lady-scrappers-cap-city-scrappers",
 "lat": 42.6686,
 "lng": -73.7764,
+"geo": "town",
+"locations": [
+{
+"town": "Albany",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.6686,
+"lng": -73.7764,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "NY Havoc",
@@ -1849,7 +2640,9 @@
 "last": "2024",
 "evidence": "NY Havoc 2024 Silver vs I-90 Elite (Empire State Takeover)",
 "source": "https://empirestatetakeover.blogspot.com/2020/",
-"slug": "ny-havoc"
+"slug": "ny-havoc",
+"locations": [],
+"website": ""
 },
 {
 "name": "NY Warriors",
@@ -1866,7 +2659,9 @@
 "last": "",
 "evidence": "518 Basketball girls programs list",
 "source": "https://sites.google.com/view/518bball/aau-programs",
-"slug": "ny-warriors"
+"slug": "ny-warriors",
+"locations": [],
+"website": ""
 },
 {
 "name": "Saratoga Sparks",
@@ -1886,7 +2681,19 @@
 "slug": "saratoga-sparks",
 "lat": 43.0708,
 "lng": -73.7408,
+"geo": "town",
+"locations": [
+{
+"town": "Saratoga Springs",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.0708,
+"lng": -73.7408,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "XMen Basketball USA",
@@ -1903,7 +2710,9 @@
 "last": "",
 "evidence": "518 Basketball list (girls section)",
 "source": "https://sites.google.com/view/518bball/aau-programs",
-"slug": "xmen-basketball-usa"
+"slug": "xmen-basketball-usa",
+"locations": [],
+"website": ""
 },
 {
 "name": "Albany Lady Stars",
@@ -1923,7 +2732,19 @@
 "slug": "albany-lady-stars",
 "lat": 42.6686,
 "lng": -73.7764,
+"geo": "town",
+"locations": [
+{
+"town": "Albany",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.6686,
+"lng": -73.7764,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Electric City Surge",
@@ -1945,7 +2766,19 @@
 "slug": "electric-city-surge",
 "lat": 42.8106,
 "lng": -73.9365,
+"geo": "town",
+"locations": [
+{
+"town": "Schenectady",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.8106,
+"lng": -73.9365,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Siena University Girls' Basketball Camp",
@@ -1968,7 +2801,19 @@
 "slug": "siena-university-girls-basketball-camp",
 "lat": 42.6686,
 "lng": -73.7764,
+"geo": "town",
+"locations": [
+{
+"town": "Albany",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.6686,
+"lng": -73.7764,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Cap City North",
@@ -1991,7 +2836,19 @@
 "slug": "cap-city-north",
 "lat": 44.6891,
 "lng": -73.4567,
+"geo": "town",
+"locations": [
+{
+"town": "Plattsburgh",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 44.6891,
+"lng": -73.4567,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "North Country Fury",
@@ -2013,7 +2870,19 @@
 "slug": "north-country-fury",
 "lat": 44.5924,
 "lng": -75.1628,
+"geo": "town",
+"locations": [
+{
+"town": "Canton",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 44.5924,
+"lng": -75.1628,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Lake Effect Storm",
@@ -2035,7 +2904,19 @@
 "slug": "lake-effect-storm",
 "lat": 43.9415,
 "lng": -75.9044,
+"geo": "town",
+"locations": [
+{
+"town": "Watertown",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.9415,
+"lng": -75.9044,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Up North Nets",
@@ -2052,7 +2933,9 @@
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
 "source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "up-north-nets"
+"slug": "up-north-nets",
+"locations": [],
+"website": ""
 },
 {
 "name": "Team Northeast",
@@ -2071,7 +2954,9 @@
 "last": "Spring 2026",
 "evidence": "2025-26 All-CNY player: 'final AAU season with Team Northeast'",
 "source": "https://www.syracuse.com/highschoolsports/2026/05/meet-syracusecoms-2025-26-all-cny-large-school-girls-basketball-team.html",
-"slug": "team-northeast"
+"slug": "team-northeast",
+"locations": [],
+"website": ""
 },
 {
 "name": "Synergy Hoops",
@@ -2093,7 +2978,19 @@
 "slug": "synergy-hoops",
 "lat": 43.0734,
 "lng": -76.0558,
+"geo": "town",
+"locations": [
+{
+"town": "East Syracuse",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.0734,
+"lng": -76.0558,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Syracuse Nets AAU",
@@ -2115,7 +3012,19 @@
 "slug": "syracuse-nets-aau",
 "lat": 43.0507,
 "lng": -76.1519,
+"geo": "town",
+"locations": [
+{
+"town": "Syracuse",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.0507,
+"lng": -76.1519,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Syracuse United Basketball",
@@ -2138,7 +3047,19 @@
 "slug": "syracuse-united-basketball",
 "lat": 43.0507,
 "lng": -76.1519,
+"geo": "town",
+"locations": [
+{
+"town": "Syracuse",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.0507,
+"lng": -76.1519,
 "geo": "town"
+}
+],
+"website": "https://www.facebook.com/syracuseunitedbasketball/"
 },
 {
 "name": "I-90 Elite",
@@ -2160,7 +3081,19 @@
 "slug": "i-90-elite",
 "lat": 43.0507,
 "lng": -76.1519,
+"geo": "town",
+"locations": [
+{
+"town": "Syracuse",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.0507,
+"lng": -76.1519,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Empire (Empire State Basketball Club)",
@@ -2179,7 +3112,9 @@
 "last": "2024",
 "evidence": "Empire 2024 vs I-90 Elite",
 "source": "https://empirestatetakeover.blogspot.com/2020/",
-"slug": "empire-empire-state-basketball-club"
+"slug": "empire-empire-state-basketball-club",
+"locations": [],
+"website": ""
 },
 {
 "name": "Syracuse Royals",
@@ -2201,7 +3136,19 @@
 "slug": "syracuse-royals",
 "lat": 43.0507,
 "lng": -76.1519,
+"geo": "town",
+"locations": [
+{
+"town": "Syracuse",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.0507,
+"lng": -76.1519,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Utica Lady Knicks",
@@ -2223,7 +3170,19 @@
 "slug": "utica-lady-knicks",
 "lat": 43.0969,
 "lng": -75.2314,
+"geo": "town",
+"locations": [
+{
+"town": "Utica",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.0969,
+"lng": -75.2314,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Syracuse Select / Syracuse Sports Center",
@@ -2245,7 +3204,19 @@
 "slug": "syracuse-select-syracuse-sports-center",
 "lat": 43.0507,
 "lng": -76.1519,
+"geo": "town",
+"locations": [
+{
+"town": "Syracuse",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.0507,
+"lng": -76.1519,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Binghamton Bulldogs AAU",
@@ -2268,7 +3239,19 @@
 "slug": "binghamton-bulldogs-aau",
 "lat": 42.1149,
 "lng": -75.8951,
+"geo": "town",
+"locations": [
+{
+"town": "Binghamton",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.1149,
+"lng": -75.8951,
 "geo": "town"
+}
+],
+"website": "https://www.hometeamsonline.com/teams/default.asp?u=BINGHAMTONBULLDOGS&s=basketball&p=custom&pagename=AAU+Basketball"
 },
 {
 "name": "Elmira Fusion",
@@ -2290,7 +3273,19 @@
 "slug": "elmira-fusion",
 "lat": 42.0921,
 "lng": -76.8286,
+"geo": "town",
+"locations": [
+{
+"town": "Elmira",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.0921,
+"lng": -76.8286,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Twin Tier Elite",
@@ -2310,7 +3305,19 @@
 "slug": "twin-tier-elite",
 "lat": 42.0921,
 "lng": -76.8286,
+"geo": "town",
+"locations": [
+{
+"town": "Elmira",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.0921,
+"lng": -76.8286,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Elmira Fury",
@@ -2330,7 +3337,19 @@
 "slug": "elmira-fury",
 "lat": 42.0921,
 "lng": -76.8286,
+"geo": "town",
+"locations": [
+{
+"town": "Elmira",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.0921,
+"lng": -76.8286,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Finger Lakes Fury Basketball Club",
@@ -2351,7 +3370,9 @@
 "last": "2026",
 "evidence": "Parent club of Northshore Fury (2026)",
 "source": "https://orleanshub.com/?p=240125",
-"slug": "finger-lakes-fury-basketball-club"
+"slug": "finger-lakes-fury-basketball-club",
+"locations": [],
+"website": ""
 },
 {
 "name": "Northshore Fury",
@@ -2373,7 +3394,19 @@
 "slug": "northshore-fury",
 "lat": 43.2786,
 "lng": -78.2214,
+"geo": "county",
+"locations": [
+{
+"town": "Orleans County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.2786,
+"lng": -78.2214,
 "geo": "county"
+}
+],
+"website": ""
 },
 {
 "name": "Rochester Premier",
@@ -2393,7 +3426,19 @@
 "slug": "rochester-premier",
 "lat": 43.1683,
 "lng": -77.6191,
+"geo": "town",
+"locations": [
+{
+"town": "Rochester",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.1683,
+"lng": -77.6191,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Fairport Warriors",
@@ -2416,7 +3461,19 @@
 "slug": "fairport-warriors",
 "lat": 43.0892,
 "lng": -77.436,
+"geo": "town",
+"locations": [
+{
+"town": "Fairport",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.0892,
+"lng": -77.436,
 "geo": "town"
+}
+],
+"website": "https://pittsford.macaronikid.com/articles/67055edfb260332f1a7d6dbc/registration-now-open--the-fairport-warriors"
 },
 {
 "name": "WNY Lady Lakers",
@@ -2438,7 +3495,19 @@
 "slug": "wny-lady-lakers",
 "lat": 43.3284,
 "lng": -78.0304,
+"geo": "town",
+"locations": [
+{
+"town": "Kendall",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.3284,
+"lng": -78.0304,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Rochester Warriors",
@@ -2461,7 +3530,19 @@
 "slug": "rochester-warriors",
 "lat": 43.1683,
 "lng": -77.6191,
+"geo": "town",
+"locations": [
+{
+"town": "Rochester",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.1683,
+"lng": -77.6191,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Nike Girls Basketball Camp at Roberts Wesleyan",
@@ -2484,7 +3565,19 @@
 "slug": "nike-girls-basketball-camp-at-roberts-wesleyan",
 "lat": 43.1683,
 "lng": -77.6191,
+"geo": "town",
+"locations": [
+{
+"town": "Rochester",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.1683,
+"lng": -77.6191,
 "geo": "town"
+}
+],
+"website": "https://www.ussportscamps.com/basketball/nike/nike-girls-basketball-camp-roberts-wesleyan-university"
 },
 {
 "name": "University of Rochester Girls Basketball Camp",
@@ -2507,7 +3600,19 @@
 "slug": "university-of-rochester-girls-basketball-camp",
 "lat": 43.1683,
 "lng": -77.6191,
+"geo": "town",
+"locations": [
+{
+"town": "Rochester",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 43.1683,
+"lng": -77.6191,
 "geo": "town"
+}
+],
+"website": "https://www.rochester.edu/athletics/assets/pdf/clinics/basketball/2020-urwbbfundamentalcamp.pdf"
 },
 {
 "name": "Buffalo Girls Traveling Basketball",
@@ -2530,7 +3635,19 @@
 "slug": "buffalo-girls-traveling-basketball",
 "lat": 42.9098,
 "lng": -78.8296,
+"geo": "town",
+"locations": [
+{
+"town": "Buffalo",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.9098,
+"lng": -78.8296,
 "geo": "town"
+}
+],
+"website": "https://www.buffalogirlshoops.org/"
 },
 {
 "name": "Buffalo Titans",
@@ -2554,7 +3671,19 @@
 "slug": "buffalo-titans",
 "lat": 42.9098,
 "lng": -78.8296,
+"geo": "town",
+"locations": [
+{
+"town": "Buffalo",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.9098,
+"lng": -78.8296,
 "geo": "town"
+}
+],
+"website": "https://www.buffalotitans.com/faq"
 },
 {
 "name": "XGen Elite",
@@ -2578,7 +3707,19 @@
 "slug": "xgen-elite",
 "lat": 42.9098,
 "lng": -78.8296,
+"geo": "town",
+"locations": [
+{
+"town": "Buffalo",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.9098,
+"lng": -78.8296,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Chautauqua Fusion",
@@ -2598,7 +3739,19 @@
 "slug": "chautauqua-fusion",
 "lat": 42.2442,
 "lng": -79.3666,
+"geo": "county",
+"locations": [
+{
+"town": "Chautauqua County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.2442,
+"lng": -79.3666,
 "geo": "county"
+}
+],
+"website": ""
 },
 {
 "name": "Jamestown Elite",
@@ -2620,7 +3773,19 @@
 "slug": "jamestown-elite",
 "lat": 42.0928,
 "lng": -79.244,
+"geo": "town",
+"locations": [
+{
+"town": "Jamestown",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.0928,
+"lng": -79.244,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "716ers Elite AAU",
@@ -2643,7 +3808,19 @@
 "slug": "716ers-elite-aau",
 "lat": 42.9098,
 "lng": -78.8296,
+"geo": "town",
+"locations": [
+{
+"town": "Buffalo",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.9098,
+"lng": -78.8296,
 "geo": "town"
+}
+],
+"website": "https://716erselite.leagueapps.com/"
 },
 {
 "name": "WNY Elite AAU (girls)",
@@ -2663,7 +3840,19 @@
 "slug": "wny-elite-aau-girls",
 "lat": 42.9098,
 "lng": -78.8296,
+"geo": "town",
+"locations": [
+{
+"town": "Buffalo",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.9098,
+"lng": -78.8296,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "BCANY Girls Summer Hoops Festival (regional teams)",
@@ -2682,7 +3871,9 @@
 "last": "Aug 2026",
 "evidence": "2026 festival; Rochester girls three-time reigning champs",
 "source": "https://pickinsplinters.com/2026/08/07/local-squads-ready-for-bcany-summer-hoops-festival/",
-"slug": "bcany-girls-summer-hoops-festival-regional-teams"
+"slug": "bcany-girls-summer-hoops-festival-regional-teams",
+"locations": [],
+"website": ""
 },
 {
 "name": "Newburgh Youth Basketball (NYB)",
@@ -2705,7 +3896,19 @@
 "slug": "newburgh-youth-basketball-nyb",
 "lat": 41.5372,
 "lng": -74.0526,
+"geo": "town",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5372,
+"lng": -74.0526,
 "geo": "town"
+}
+],
+"website": "https://newburghyouthbasketball.sportngin.com/"
 },
 {
 "name": "City of Newburgh Recreation - youth basketball & clinics",
@@ -2728,7 +3931,19 @@
 "slug": "city-of-newburgh-recreation-youth-basketball-clinics",
 "lat": 41.5372,
 "lng": -74.0526,
+"geo": "town",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5372,
+"lng": -74.0526,
 "geo": "town"
+}
+],
+"website": "https://cityofnewburgh.recdesk.com/Community/Program/ClearFilters"
 },
 {
 "name": "Town of Newburgh - Chadwick Hoop Stars summer camp",
@@ -2751,7 +3966,19 @@
 "slug": "town-of-newburgh-chadwick-hoop-stars-summer-camp",
 "lat": 41.5372,
 "lng": -74.0526,
+"geo": "town",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5372,
+"lng": -74.0526,
 "geo": "town"
+}
+],
+"website": "https://townofnewburgh.recdesk.com/Community/Program/Detail?programId=2529"
 },
 {
 "name": "Mount Saint Mary College Girls Basketball Camp",
@@ -2775,7 +4002,19 @@
 "slug": "mount-saint-mary-college-girls-basketball-camp",
 "lat": 41.5372,
 "lng": -74.0526,
+"geo": "town",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5372,
+"lng": -74.0526,
 "geo": "town"
+}
+],
+"website": "https://events.msmc.edu/event/girls-basketball-camp"
 },
 {
 "name": "CYO Hudson Valley Spring Basketball",
@@ -2798,7 +4037,19 @@
 "slug": "cyo-hudson-valley-spring-basketball",
 "lat": 41.4017,
 "lng": -74.2872,
+"geo": "county",
+"locations": [
+{
+"town": "Orange County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.4017,
+"lng": -74.2872,
 "geo": "county"
+}
+],
+"website": "https://cyony.org/hv-basketball"
 },
 {
 "name": "Beacon Hoops Summer League (girls division)",
@@ -2821,7 +4072,19 @@
 "slug": "beacon-hoops-summer-league-girls-division",
 "lat": 41.5097,
 "lng": -73.9634,
+"geo": "town",
+"locations": [
+{
+"town": "Beacon",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5097,
+"lng": -73.9634,
 "geo": "town"
+}
+],
+"website": "https://beaconny.myrec.com/info/activities/program_details.aspx?ProgramID=29956"
 },
 {
 "name": "Saugerties Athletic Association - Girls Only League",
@@ -2844,7 +4107,19 @@
 "slug": "saugerties-athletic-association-girls-only-league",
 "lat": 42.0738,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "Saugerties",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 42.0738,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": "https://www.saaleagues.com/home"
 },
 {
 "name": "Town of Ulster Biddy Basketball League",
@@ -2866,7 +4141,19 @@
 "slug": "town-of-ulster-biddy-basketball-league",
 "lat": 41.9918,
 "lng": -73.9924,
+"geo": "town",
+"locations": [
+{
+"town": "Lake Katrine",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.9918,
+"lng": -73.9924,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "GGI Basketball - Skills & Drills (Town of Poughkeepsie Rec)",
@@ -2889,7 +4176,19 @@
 "slug": "ggi-basketball-skills-drills-town-of-poughkeepsie-rec",
 "lat": 41.6971,
 "lng": -73.8869,
+"geo": "town",
+"locations": [
+{
+"town": "Poughkeepsie",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.6971,
+"lng": -73.8869,
 "geo": "town"
+}
+],
+"website": "https://poughkeepsieny.myrec.com/info/activities/program_details.aspx?ProgramID=29926"
 },
 {
 "name": "Elite Basketball of the Hudson Valley",
@@ -2913,7 +4212,19 @@
 "slug": "elite-basketball-of-the-hudson-valley",
 "lat": 41.6971,
 "lng": -73.8869,
+"geo": "town",
+"locations": [
+{
+"town": "Poughkeepsie",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.6971,
+"lng": -73.8869,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Triple Threat Basketball Training Academy",
@@ -2936,7 +4247,19 @@
 "slug": "triple-threat-basketball-training-academy",
 "lat": 41.6971,
 "lng": -73.8869,
+"geo": "town",
+"locations": [
+{
+"town": "Poughkeepsie",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.6971,
+"lng": -73.8869,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Purpose Basketball",
@@ -2959,7 +4282,19 @@
 "slug": "purpose-basketball",
 "lat": 41.6971,
 "lng": -73.8869,
+"geo": "town",
+"locations": [
+{
+"town": "Poughkeepsie",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.6971,
+"lng": -73.8869,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Town of Thompson youth basketball leagues (free)",
@@ -2983,7 +4318,19 @@
 "slug": "town-of-thompson-youth-basketball-leagues-free",
 "lat": 41.6516,
 "lng": -74.7007,
+"geo": "town",
+"locations": [
+{
+"town": "Monticello",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.6516,
+"lng": -74.7007,
 "geo": "town"
+}
+],
+"website": "https://thompsonny.gov/?p=16082"
 },
 {
 "name": "Newburgh Zion Lions (girls AAU + All-Girls League)",
@@ -3007,7 +4354,19 @@
 "slug": "newburgh-zion-lions-girls-aau-all-girls-league",
 "lat": 41.5372,
 "lng": -74.0526,
+"geo": "town",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5372,
+"lng": -74.0526,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "East Coast Storm",
@@ -3030,7 +4389,19 @@
 "slug": "east-coast-storm",
 "lat": 41.1075,
 "lng": -73.7786,
+"geo": "county",
+"locations": [
+{
+"town": "Westchester County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1075,
+"lng": -73.7786,
 "geo": "county"
+}
+],
+"website": "https://www.instagram.com/eastcoaststormbasketball/"
 },
 {
 "name": "Team Finest (New York's Finest Athletes)",
@@ -3052,7 +4423,19 @@
 "slug": "team-finest-new-yorks-finest-athletes",
 "lat": 41.4699,
 "lng": -74.4076,
+"geo": "town",
+"locations": [
+{
+"town": "Middletown",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.4699,
+"lng": -74.4076,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Northeast Elite",
@@ -3074,7 +4457,19 @@
 "slug": "northeast-elite",
 "lat": 41.0113,
 "lng": -73.8413,
+"geo": "town",
+"locations": [
+{
+"town": "Ardsley",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.0113,
+"lng": -73.8413,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Newburgh Armory Unity Center - All-City Wide Basketball League",
@@ -3098,7 +4493,19 @@
 "slug": "newburgh-armory-unity-center-all-city-wide-basketball-league",
 "lat": 41.5372,
 "lng": -74.0526,
+"geo": "town",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5372,
+"lng": -74.0526,
 "geo": "town"
+}
+],
+"website": "https://app.amilia.com/store/en/newburgharmoryunitycenter/shop/programs"
 },
 {
 "name": "i9 Sports - Orange / S. Ulster (Newburgh Armory)",
@@ -3118,7 +4525,19 @@
 "slug": "i9-sports-orange-s-ulster-newburgh-armory",
 "lat": 41.5372,
 "lng": -74.0526,
+"geo": "town",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5372,
+"lng": -74.0526,
 "geo": "town"
+}
+],
+"website": "https://www.i9sports.com/venues/orange-newburgh-army-unity-center-youth-sports-programs/basketball/11879"
 },
 {
 "name": "i9 Sports Rockland - Girls Winter Basketball League",
@@ -3140,7 +4559,19 @@
 "slug": "i9-sports-rockland-girls-winter-basketball-league",
 "lat": 41.1472,
 "lng": -73.9962,
+"geo": "town",
+"locations": [
+{
+"town": "New City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1472,
+"lng": -73.9962,
 "geo": "town"
+}
+],
+"website": "https://www.i9sports.com/programs/ramapo-torne-valley-sports-bubble-multi-sport-discovery-program-april-2026/156000"
 },
 {
 "name": "Rockland County YMCA - Girls Youth Basketball",
@@ -3160,7 +4591,19 @@
 "slug": "rockland-county-ymca-girls-youth-basketball",
 "lat": 41.131,
 "lng": -74.0024,
+"geo": "county",
+"locations": [
+{
+"town": "Rockland County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.131,
+"lng": -74.0024,
 "geo": "county"
+}
+],
+"website": "https://www.rocklandymca.org/main/girls-youth-basketball/"
 },
 {
 "name": "South Orange Family YMCA - Girls Basketball",
@@ -3182,7 +4625,19 @@
 "slug": "south-orange-family-ymca-girls-basketball",
 "lat": 41.4699,
 "lng": -74.4076,
+"geo": "town",
+"locations": [
+{
+"town": "Middletown",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.4699,
+"lng": -74.4076,
 "geo": "town"
+}
+],
+"website": "https://middletownymca.org/programs/"
 },
 {
 "name": "New Paltz Youth Basketball Association",
@@ -3205,7 +4660,19 @@
 "slug": "new-paltz-youth-basketball-association",
 "lat": 41.7464,
 "lng": -74.1092,
+"geo": "town",
+"locations": [
+{
+"town": "New Paltz",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.7464,
+"lng": -74.1092,
 "geo": "town"
+}
+],
+"website": "https://newpaltzyouthbasketballassociation.teamsnapsites.com/"
 },
 {
 "name": "Fishkill Recreation - Summer Hoops League",
@@ -3225,7 +4692,19 @@
 "slug": "fishkill-recreation-summer-hoops-league",
 "lat": 41.5404,
 "lng": -73.8979,
+"geo": "town",
+"locations": [
+{
+"town": "Fishkill",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5404,
+"lng": -73.8979,
 "geo": "town"
+}
+],
+"website": "https://www.fishkillrecreation.com/summer-hoops-league.html"
 },
 {
 "name": "Town of East Fishkill Recreation - Youth Basketball",
@@ -3248,7 +4727,19 @@
 "slug": "town-of-east-fishkill-recreation-youth-basketball",
 "lat": 41.5603,
 "lng": -73.7939,
+"geo": "town",
+"locations": [
+{
+"town": "Hopewell Junction",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.5603,
+"lng": -73.7939,
 "geo": "town"
+}
+],
+"website": "https://eastfishkillny.myrec.com/info/activities/"
 },
 {
 "name": "Village of Warwick Summer Recreation - Basketball",
@@ -3270,7 +4761,19 @@
 "slug": "village-of-warwick-summer-recreation-basketball",
 "lat": 41.2656,
 "lng": -74.3604,
+"geo": "town",
+"locations": [
+{
+"town": "Warwick",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.2656,
+"lng": -74.3604,
 "geo": "town"
+}
+],
+"website": "https://villageofwarwickny.gov/summer-recreation/"
 },
 {
 "name": "Orange County Heat - basketball training",
@@ -3292,7 +4795,19 @@
 "slug": "orange-county-heat-basketball-training",
 "lat": 41.3946,
 "lng": -74.3302,
+"geo": "town",
+"locations": [
+{
+"town": "Goshen",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.3946,
+"lng": -74.3302,
 "geo": "town"
+}
+],
+"website": "https://www.orangecountyheat.org/training"
 },
 {
 "name": "The Jump (Goshen Sports Complex)",
@@ -3316,7 +4831,19 @@
 "slug": "the-jump-goshen-sports-complex",
 "lat": 41.3946,
 "lng": -74.3302,
+"geo": "town",
+"locations": [
+{
+"town": "Goshen",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.3946,
+"lng": -74.3302,
 "geo": "town"
+}
+],
+"website": "https://thejump845.com/programs-and-lessons"
 },
 {
 "name": "Edge Athletics Summer Basketball",
@@ -3338,7 +4865,19 @@
 "slug": "edge-athletics-summer-basketball",
 "lat": 41.6971,
 "lng": -73.8869,
+"geo": "town",
+"locations": [
+{
+"town": "Poughkeepsie",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.6971,
+"lng": -73.8869,
 "geo": "town"
+}
+],
+"website": "https://www.edgeathletics.com/summer-programs/traditional-camp/"
 },
 {
 "name": "SUNY Sullivan Boys & Girls Basketball Camp",
@@ -3360,7 +4899,19 @@
 "slug": "suny-sullivan-boys-girls-basketball-camp",
 "lat": 41.7789,
 "lng": -74.6614,
+"geo": "town",
+"locations": [
+{
+"town": "Loch Sheldrake",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.7789,
+"lng": -74.6614,
 "geo": "town"
+}
+],
+"website": "https://sunysullivan.edu/2025/07/suny-sullivan-2025-boys-girls-basketball-camp-offered-aug-11-aug-15/"
 },
 {
 "name": "Town of Fallsburg Youth Basketball",
@@ -3383,7 +4934,19 @@
 "slug": "town-of-fallsburg-youth-basketball",
 "lat": 41.7273,
 "lng": -74.6154,
+"geo": "town",
+"locations": [
+{
+"town": "Fallsburg",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.7273,
+"lng": -74.6154,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Carmel Sports Club",
@@ -3405,7 +4968,19 @@
 "slug": "carmel-sports-club",
 "lat": 41.4432,
 "lng": -73.6815,
+"geo": "town",
+"locations": [
+{
+"town": "Carmel",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.4432,
+"lng": -73.6815,
 "geo": "town"
+}
+],
+"website": "https://carmelsportsclub.com/"
 },
 {
 "name": "Faith and Grind",
@@ -3427,7 +5002,19 @@
 "slug": "faith-and-grind",
 "lat": 41.0381,
 "lng": -73.8597,
+"geo": "town",
+"locations": [
+{
+"town": "Irvington",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.0381,
+"lng": -73.8597,
 "geo": "town"
+}
+],
+"website": "https://faithandgrind.org/clinics"
 },
 {
 "name": "MVP Basketball (camps & clinics)",
@@ -3449,7 +5036,19 @@
 "slug": "mvp-basketball-camps-clinics",
 "lat": 41.1075,
 "lng": -73.7786,
+"geo": "county",
+"locations": [
+{
+"town": "Westchester County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1075,
+"lng": -73.7786,
 "geo": "county"
+}
+],
+"website": "https://mvpbasketballcamp.org/clinics/"
 },
 {
 "name": "House of Sports (Ardsley)",
@@ -3473,7 +5072,19 @@
 "slug": "house-of-sports-ardsley",
 "lat": 41.0113,
 "lng": -73.8413,
+"geo": "town",
+"locations": [
+{
+"town": "Ardsley",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.0113,
+"lng": -73.8413,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Frenji Sports",
@@ -3496,7 +5107,19 @@
 "slug": "frenji-sports",
 "lat": 41.0197,
 "lng": -73.8074,
+"geo": "town",
+"locations": [
+{
+"town": "Hartsdale",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.0197,
+"lng": -73.8074,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "The Facility (Yonkers)",
@@ -3516,7 +5139,19 @@
 "slug": "the-facility-yonkers",
 "lat": 40.9398,
 "lng": -73.87,
+"geo": "town",
+"locations": [
+{
+"town": "Yonkers",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.9398,
+"lng": -73.87,
 "geo": "town"
+}
+],
+"website": ""
 },
 {
 "name": "Brooklyn Basketball",
@@ -3540,7 +5175,19 @@
 "slug": "brooklyn-basketball",
 "lat": 40.653,
 "lng": -73.956,
+"geo": "town",
+"locations": [
+{
+"town": "Brooklyn",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.653,
+"lng": -73.956,
 "geo": "town"
+}
+],
+"website": "https://brooklyn-basketball.com/programs"
 },
 {
 "name": "Safe Haven West Side Basketball League",
@@ -3563,7 +5210,19 @@
 "slug": "safe-haven-west-side-basketball-league",
 "lat": 40.7568,
 "lng": -73.9797,
+"geo": "town",
+"locations": [
+{
+"town": "New York City",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 40.7568,
+"lng": -73.9797,
 "geo": "town"
+}
+],
+"website": "https://www.safehavenhoops.net/"
 },
 {
 "name": "The Westchester Gym - basketball clinics",
@@ -3587,6 +5246,18 @@
 "slug": "the-westchester-gym-basketball-clinics",
 "lat": 41.1075,
 "lng": -73.7786,
+"geo": "county",
+"locations": [
+{
+"town": "Westchester County",
+"venue": "",
+"roles": [],
+"home": true,
+"lat": 41.1075,
+"lng": -73.7786,
 "geo": "county"
+}
+],
+"website": "https://thewestchestergym.com/sports/"
 }
 ]

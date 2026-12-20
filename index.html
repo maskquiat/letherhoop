@@ -121,6 +121,10 @@ nav a:hover{color:var(--orange)}
 .views button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 #map{height:min(70vh,560px);border-radius:16px;border:1px solid var(--line);margin-bottom:14px;z-index:0}
 .dist{font-weight:700;color:var(--orange)}
+.more{font-weight:600}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:10px;margin:0}
+fieldset legend{font-weight:700;padding:0 6px}
+.roles{display:flex;flex-wrap:wrap;gap:6px 14px}
 .leaflet-popup-content{font:14px/1.4 Archivo,system-ui,sans-serif}.leaflet-popup-content a{font-weight:700}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
 .p{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:8px;align-content:start}
@@ -210,6 +214,18 @@ label.inline input{width:20px;min-height:20px}
       <label>Program name<input id="sName" required maxlength="300"></label>
       <label id="sTownWrap">Town<input id="sTown" maxlength="120"></label>
       <label>What should we know?<textarea id="sDetails" rows="3" maxlength="3000" placeholder="Tryout dates, ages, girls-only, a new contact, or that it has closed"></textarea></label>
+      <label class="inline"><input type="checkbox" id="locToggle"> Add or change a location</label>
+      <fieldset id="locBox" hidden>
+        <legend>Location</legend>
+        <label>Town<input id="locTown" maxlength="120" placeholder="e.g. New Windsor"></label>
+        <label>Gym, school or park (optional)<input id="locVenue" maxlength="200" placeholder="e.g. Temple Hill Academy gym"></label>
+        <div><span style="font-weight:600;font-size:14px">What happens there?</span><div class="roles" id="locRoles">
+          <label class="inline"><input type="checkbox" value="Training"> Training</label><label class="inline"><input type="checkbox" value="Practices"> Practices</label>
+          <label class="inline"><input type="checkbox" value="Games"> Games</label><label class="inline"><input type="checkbox" value="Camps"> Camps</label>
+          <label class="inline"><input type="checkbox" value="Tryouts"> Tryouts</label></div></div>
+        <label>Is this…<select id="locReplaces"><option value="add">An additional location</option></select></label>
+        <p class="note">Public places only, like gyms, schools and parks. Please don't list a home address.</p>
+      </fieldset>
       <label>Website or social link that shows it<input id="sLink" type="url" placeholder="https://" maxlength="1000"></label>
       <label>Your name<input id="sYou" required maxlength="200" autocomplete="name"></label>
       <label>Your email<input id="sEmail" type="email" required maxlength="254" autocomplete="email"></label>
@@ -273,14 +289,15 @@ async function setZip(){
 function render(){
   const q = $('q').value.trim().toLowerCase(), r = $('region').value, c = $('cat').value, l = $('level').value, s = $('status').value, g = $('girlsOnly').checked;
   const near = Array.isArray(here), rad = Number($('radius').value) || Infinity;
-  for (const p of all) p.dist = near && p.lat ? miles(here, [p.lat, p.lng]) : null;
+  for (const p of all) { p.dist = null; p.nearLoc = null;
+    if (near) for (const l of p.locations || []) if (l.lat != null) { const d = miles(here, [l.lat, l.lng]); if (p.dist === null || d < p.dist) { p.dist = d; p.nearLoc = l; } } }
   const rows = all.filter(p => (!near || (p.dist !== null && p.dist <= rad)) &&
     (!q || [p.name,p.area,p.region,p.type].join(' ').toLowerCase().includes(q)) &&
     (!r || p.region === r) && (!c || p.cat === c) && (!l || p.levels.includes(l)) && (!g || p.girlsOnly) &&
     (s === 'all' || (s === 'Active' ? p.status === 'Active' : p.status !== 'Inactive')));
   const rank = {Active:0,'Likely active':1,Unverified:2,Inactive:3};
   rows.sort((a,b) => (near ? a.dist - b.dist : 0) || rank[a.status]-rank[b.status] || regionOrder.indexOf(a.region)-regionOrder.indexOf(b.region) || a.name.localeCompare(b.name));
-  const unpinned = near ? all.filter(p => p.lat == null && p.status !== 'Inactive').length : 0;
+  const unpinned = near ? all.filter(p => !(p.locations || []).some(l => l.lat != null) && p.status !== 'Inactive').length : 0;
   $('count').textContent = here === 'unknown' ? "We don't recognize that New York ZIP code. Try a nearby one." :
     `${rows.length} program${rows.length===1?'':'s'}${near ? ` within ${rad === Infinity ? 'any distance' : rad + ' miles'} of ${$('zip').value}, nearest first. ${unpinned} programs with no town listed aren't included.` : ''}`;
   lastRows = rows; if (view === 'map') drawMap();
@@ -288,6 +305,14 @@ function render(){
 }
 
 let lastRows = [];
+const place = l => [l.venue, l.town].filter(Boolean).join(', ') + (l.roles?.length ? ` (${l.roles.join(', ')})` : '');
+function whereLine(p){
+  const locs = p.locations || [], home = locs.find(l => l.home) || locs[0], more = locs.length - 1;
+  if (p.dist != null) { const l = p.nearLoc;
+    return `<span class="dist">${p.dist < 1 ? 'Under 1' : Math.round(p.dist)} mi</span> · ${esc(place(l))}${l.geo === 'county' ? ' (county center)' : ''}${more > 0 ? ` · ${more + 1} locations` : ''} · ${esc(p.region)}`; }
+  if (!home) return `${esc(p.area)} · ${esc(p.region)}`;
+  return `${esc(place(home))}${more > 0 ? ` · <span class="more">+${more} more location${more > 1 ? 's' : ''}</span>` : ''} · ${esc(p.region)}`;
+}
 const COLORS = {Active:'#1f9d55','Likely active':'#e0a106',Unverified:'#9a9086',Inactive:'#b53a2a'};
 function loadLeaflet(){ return window.L ? Promise.resolve() : new Promise((ok, no) => { const sc = document.createElement('script'); sc.src = 'assets/leaflet/leaflet.js'; sc.onload = ok; sc.onerror = no; document.head.append(sc); }); }
 async function drawMap(){
@@ -296,11 +321,11 @@ async function drawMap(){
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:17, attribution:'&copy; OpenStreetMap contributors'}).addTo(map); }
   if (layer) layer.remove(); layer = L.layerGroup().addTo(map);
   const pts = [], seen = {};
-  for (const p of lastRows) { if (p.lat == null) continue;
-    const k = p.lat + ',' + p.lng, n = seen[k] = (seen[k] || 0) + 1, off = (n - 1) * 0.004;
-    const ll = [p.lat + off, p.lng + off]; pts.push(ll);
-    L.circleMarker(ll, {radius:8, color:'#fff', weight:2, fillColor:COLORS[p.status], fillOpacity:.95})
-      .bindPopup(`<a href="programs/${esc(p.slug)}.html">${esc(p.name)}</a><br>${esc(p.area)}<br>${esc(p.statusText)}${p.girlsOnly ? ' · Girls-only' : ''}${p.geo === 'county' ? '<br><small>Pinned to the county center</small>' : ''}`).addTo(layer); }
+  for (const p of lastRows) for (const l of p.locations || []) { if (l.lat == null) continue;
+    const k = l.lat + ',' + l.lng, n = seen[k] = (seen[k] || 0) + 1, off = (n - 1) * 0.004;
+    const ll = [l.lat + off, l.lng + off]; pts.push(ll);
+    L.circleMarker(ll, {radius: l.home ? 8 : 6, color:'#fff', weight:2, fillColor:COLORS[p.status], fillOpacity:.95})
+      .bindPopup(`<a href="programs/${esc(p.slug)}.html">${esc(p.name)}</a><br>${esc(place(l))}<br>${esc(p.statusText)}${p.girlsOnly ? ' · Girls-only' : ''}${l.geo === 'county' ? '<br><small>Pinned to the county center</small>' : ''}`).addTo(layer); }
   if (Array.isArray(here)) { L.circle(here, {radius:(Number($('radius').value) || 30) * 1609, color:'#d94e16', weight:1, fillOpacity:.05}).addTo(layer); pts.push(here); }
   map.invalidateSize(); if (pts.length) map.fitBounds(pts, {padding:[30,30], maxZoom:11});
 }
@@ -312,11 +337,11 @@ function card(p){
   const host = p.source ? (()=>{ try { return new URL(p.source).hostname.replace(/^www\./,''); } catch { return 'source'; } })() : '';
   return `<article class="p">
     <h3><a href="programs/${esc(p.slug)}.html">${esc(p.name)}</a></h3>
-    <div class="where">${p.dist != null ? `<span class="dist">${p.dist < 1 ? 'Under 1' : Math.round(p.dist)} mi${p.geo === 'county' ? ' (county center)' : ''}</span> · ` : ''}${esc(p.area)} · ${esc(p.region)}</div>
+    <div class="where">${whereLine(p)}</div>
     <div class="tags">${p.girlsOnly ? '<span class="tag g">Girls-only</span>' : `<span class="tag">${esc(p.girls)}</span>`}<span class="tag">${esc(p.cat)}</span>${p.ages && p.ages !== 'Not listed' ? `<span class="tag">${esc(p.ages)}</span>` : ''}</div>
     <div class="st ${dot}"><i></i><span><b>${esc(p.statusText)}</b>${p.last ? ` · last confirmed ${esc(p.last)}` : ''}</span></div>
     <div class="ev">${esc(p.evidence)}</div>
-    <div class="row">${p.source ? `<a href="${esc(p.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a>` : ''}<a href="programs/${esc(p.slug)}.html">Details</a><button type="button" data-fix="${esc(p.slug)}">Update this listing</button></div>
+    <div class="row">${p.website ? `<a href="${esc(LHH.utm(p.website, p.slug))}" target="_blank" rel="noopener" data-track="site_click">Website</a>` : ''}${p.email ? `<a href="${esc(LHH.mail(p.email, p.name))}" data-track="email_click">Email</a>` : ''}${p.source && p.source !== p.website ? `<a href="${esc(p.source)}" target="_blank" rel="noopener" data-track="source">Source: ${esc(host)}</a>` : ''}<a href="programs/${esc(p.slug)}.html">Details</a><button type="button" data-fix="${esc(p.slug)}">Update this listing</button></div>
   </article>`;
 }
 
@@ -364,6 +389,16 @@ function setMode(kind, p){
   $('sLead').textContent = kind === 'claim' ? 'Tell us who you are. We confirm every claim before handing over the listing, and it stays free.' : kind === 'update' ? 'Tell us what changed and where you saw it. A person checks every update.' : "Lots of great programs only live on Instagram or Facebook. Tell us and we'll verify it.";
   $('sBtn').textContent = kind === 'new_program' ? 'Send suggestion' : kind === 'claim' ? 'Send claim' : 'Send update';
   if (kind === 'claim') $('sRole').value = 'I run this program';
+  $('locReplaces').innerHTML = '<option value="add">An additional location</option>' + (p?.locations || []).map((l, i) =>
+    `<option value="${i}">Replacing ${esc(place(l))}${l.home ? ' (home base)' : ''}</option>`).join('') + (p ? '<option value="home">The new home base</option>' : '');
+}
+$('locToggle').addEventListener('change', () => { $('locBox').hidden = !$('locToggle').checked; if ($('locToggle').checked) $('locTown').focus(); });
+function locationChange(){
+  if (!$('locToggle').checked || !$('locTown').value.trim()) return {};
+  const p = all.find(x => x.slug === $('sSlug').value), r = $('locReplaces').value, old = /^\d+$/.test(r) ? p?.locations?.[+r] : null;
+  return { location: { town: $('locTown').value.trim(), venue: $('locVenue').value.trim(),
+    roles: [...$('locRoles').querySelectorAll('input:checked')].map(x => x.value),
+    action: r === 'add' ? 'add' : r === 'home' ? 'new_home' : 'replace', replaces: old ? place(old) : null } };
 }
 { const qs = new URLSearchParams(location.search), name = qs.get('update') || qs.get('claim');
   if (name) addEventListener('lhh:data', () => { const p = all.find(x => x.name === name || x.slug === name); setMode(qs.get('claim') ? 'claim' : 'update', p); if (!p) $('sName').value = name; $('suggest').scrollIntoView(); $('sDetails').focus(); }, {once:true}); }
@@ -373,7 +408,7 @@ function setMode(kind, p){
 function wire(form, doneId, send, okMsg){
   form.addEventListener('submit', async e => {
     e.preventDefault(); const d = $(doneId), b = form.querySelector('button'); b.disabled = true; d.hidden = false; d.className = 'done'; d.textContent = 'Sending…';
-    try { await send(); LHH.event(form.id === 'alertForm' ? 'sign_up' : 'generate_lead', {form: form.id === 'alertForm' ? 'tryout_alerts' : $('sKind').value}); d.textContent = okMsg(); form.reset(); if (form.id === 'suggestForm') setMode('new_program'); }
+    try { await send(); if (form.id === 'suggestForm') { $('locToggle').checked = false; $('locBox').hidden = true; } LHH.event(form.id === 'alertForm' ? 'sign_up' : 'generate_lead', {form: form.id === 'alertForm' ? 'tryout_alerts' : $('sKind').value}); d.textContent = okMsg(); form.reset(); if (form.id === 'suggestForm') setMode('new_program'); }
     catch (err) { d.className = 'err'; d.textContent = err.message || 'Something went wrong. Please try again.'; }
     finally { b.disabled = false; }
   });
@@ -384,9 +419,9 @@ wire($('suggestForm'), 'sDone', () => {
   const kind = $('sKind').value, town = $('sTown').value.trim();
   return LHH.rpc('submit_listing_update', {p_kind:kind, p_program_slug:$('sSlug').value || null, p_program_name:$('sName').value,
     p_details:[town && `Town: ${town}`, $('sDetails').value.trim()].filter(Boolean).join('\n'), p_source_url:$('sLink').value || null,
-    p_name:$('sYou').value, p_email:$('sEmail').value, p_role:$('sRole').value, p_newsletter:$('sNews').checked});
+    p_name:$('sYou').value, p_email:$('sEmail').value, p_role:$('sRole').value, p_newsletter:$('sNews').checked, p_changes:locationChange()});
 }, () => 'Thank you. We got it, and a person will check it within a few days. We may email you with a question.');
-$('list').addEventListener('click', e => { const a = e.target.closest('a[target=_blank]'); if (a) LHH.track('site_click', a.closest('.p')?.querySelector('[data-fix]')?.dataset.fix, a.hostname); });
+$('list').addEventListener('click', e => { const a = e.target.closest('a[data-track]'); if (a && a.dataset.track !== 'source') LHH.track(a.dataset.track, a.closest('.p')?.querySelector('[data-fix]')?.dataset.fix, a.hostname || 'email'); });
 
 addEventListener('claude:export', e => e.detail.setRows('#list', all.map(p => ({Program:p.name, Region:p.region, Area:p.area, Type:p.type, Girls:p.girls, Ages:p.ages, Status:p.statusText, 'Last confirmed':p.last, Source:p.source}))));
 }

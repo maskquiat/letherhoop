@@ -48,9 +48,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="status st Likely"><i></i><div><b>Likely active</b> · last confirmed 2024-25 season<p>Our proof is older or undated, so check with the program before you plan around it.</p></div></div>
     <h2>What we found</h2>
     <p>Girls teams scheduled Sep 2024 - Feb 2025 in NJ leagues; 12U girls spring title (FB)</p>
-    <p><a class="btn" href="https://hoopsearch.com/teams/rockland-spartans" target="_blank" rel="noopener">Visit hoopsearch.com</a></p>
+    
+    <p class="soft">Where we found this: <a href="https://hoopsearch.com/teams/rockland-spartans" target="_blank" rel="noopener" data-track="source">hoopsearch.com</a></p>
+    <h2>Where</h2><ul class="locs"><li><b>Rockland County</b> · home base <span class=soft>(county center)</span></li></ul><div id="pmap" class="pmap"></div><link rel="stylesheet" href="../assets/leaflet/leaflet.css"><script src="../assets/leaflet/leaflet.js"></script><script>{const P=[[41.131, -74.0024, "Rockland County"]];const m=L.map('pmap',{scrollWheelZoom:false,dragging:!L.Browser.mobile});L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:16,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);P.forEach(p=>L.circleMarker([p[0],p[1]],{radius:8,color:'#fff',weight:2,fillColor:'#d94e16',fillOpacity:.95}).bindTooltip(p[2]).addTo(m));P.length>1?m.fitBounds(P.map(p=>[p[0],p[1]]),{padding:[30,30]}):m.setView([P[0][0],P[0][1]],11);}</script>
     <h2>Details</h2>
-    <table class="facts"><tr><th>Type</th><td>AAU club</td></tr><tr><th>Girls</th><td>Girls teams</td></tr><tr><th>Grades / ages</th><td>11U-17U; girls 4th grade-HS</td></tr><tr><th>Area</th><td>Rockland County</td></tr><tr><th>Region</th><td>Rockland</td></tr></table>
+    <table class="facts"><tr><th>Type</th><td>AAU club</td></tr><tr><th>Girls</th><td>Girls teams</td></tr><tr><th>Grades / ages</th><td>11U-17U; girls 4th grade-HS</td></tr><tr><th>Region</th><td>Rockland</td></tr></table>
     <h2>Upcoming dates</h2>
     <p class="soft">No tryouts, camps or deadlines on file yet. If you run this program, send us your dates and we will add them to the calendar.</p>
   </div>
@@ -69,7 +71,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div></section>
 <section class="band alt"><div class="wrap"><h2>More programs in Rockland</h2><div class="minis"><a class="mini" href="rockland-county-ymca-girls-youth-basketball.html"><b>Rockland County YMCA - Girls Youth Basketball</b><span>Rockland County YMCA</span><span class="st Active"><i></i>Active · Girls-only</span></a><a class="mini" href="i9-sports-rockland-girls-winter-basketball-league.html"><b>i9 Sports Rockland - Girls Winter Basketball League</b><span>Clarkstown (Laurel Plains Elementary)</span><span class="st Active"><i></i>Active · Girls-only</span></a><a class="mini" href="cyo-rockland-county-girls.html"><b>CYO - Rockland County (girls)</b><span>Rockland parishes</span><span class="st Active"><i></i>Active</span></a></div></div></section>
 </main>
-<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view',"rockland-spartans");document.querySelectorAll('a[target=_blank]').forEach(a=>a.addEventListener('click',()=>LHH.track('site_click',"rockland-spartans",a.hostname)))})</script>
+<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view',"rockland-spartans");document.querySelectorAll('a[data-track]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.track!=='source')LHH.track(a.dataset.track,"rockland-spartans",a.hostname||'email')}))})</script>
 <footer class="foot band"><div class="wrap">
   <p><b>Let Her Hoop</b> · Girls' basketball programs across New York, with the date we last confirmed each one.</p>
   <p>Powered by Hoopers Academy. Hoopers Academy gets no special placement. Paid listings are always labeled, and verification is never sold.</p>

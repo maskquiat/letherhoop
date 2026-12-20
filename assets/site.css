@@ -82,3 +82,7 @@ label.check input{width:22px;min-height:22px}
 .cta{margin-top:28px}
 .foot{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
 .foot p{margin:0 0 6px}
+
+.cta-row{display:flex;gap:10px;flex-wrap:wrap}
+.locs{padding-left:18px;margin:0 0 12px}.locs li{margin:4px 0}
+.pmap{height:260px;border-radius:14px;border:1px solid var(--line);z-index:0}
