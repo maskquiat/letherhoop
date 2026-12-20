@@ -17,6 +17,12 @@ window.LHH = (() => {
     }
     return r.status === 204 ? null : r.json().catch(() => null);
   }
-  const track = (kind, slug = null, detail = null) => { rpc('log_page_event', { p_kind: kind, p_program_slug: slug, p_detail: detail }, true).catch(() => {}); };
-  return { rpc, track };
+  // Also tell Google Tag Manager, so GA4 can count the same actions.
+  const event = (name, params = {}) => { try { (window.dataLayer = window.dataLayer || []).push({ event: name, ...params }); } catch {} };
+  const GA = { listing_view: 'view_listing', site_click: 'outbound_click', search: 'zip_search' };
+  const track = (kind, slug = null, detail = null) => {
+    rpc('log_page_event', { p_kind: kind, p_program_slug: slug, p_detail: detail }, true).catch(() => {});
+    event(GA[kind] || kind, { program: slug || undefined, detail: detail || undefined });
+  };
+  return { rpc, track, event };
 })();

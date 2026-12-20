@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MMTLGXQV');</script>
+<!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Let Her Hoop · Girls' basketball programs, tryouts and camps in New York</title>
@@ -32,6 +39,10 @@ label{font-weight:600;font-size:14px;display:grid;gap:4px}
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MMTLGXQV"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <style>
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -291,7 +302,7 @@ async function drawMap(){
   map.invalidateSize(); if (pts.length) map.fitBounds(pts, {padding:[30,30], maxZoom:11});
 }
 function setView(v){ view = v; $('vList').setAttribute('aria-pressed', v === 'list'); $('vMap').setAttribute('aria-pressed', v === 'map');
-  $('map').hidden = v !== 'map'; $('list').hidden = v === 'map'; if (v === 'map') drawMap(); }
+  $('map').hidden = v !== 'map'; $('list').hidden = v === 'map'; if (v === 'map') { drawMap(); LHH.event('map_view'); } }
 $('vList').addEventListener('click', () => setView('list')); $('vMap').addEventListener('click', () => setView('map'));
 function card(p){
   const dot = p.status === 'Likely active' ? 'Likely' : p.status;
@@ -321,7 +332,7 @@ fetch('programs.json').then(r => r.json()).then(data => {
 }).catch(() => { $('list').innerHTML = '<div class="empty">Programs could not load. Please refresh.</div>'; });
 
 for (const id of ['zip','radius','q','region','cat','level','status','girlsOnly']) $(id).addEventListener('input', () => {
-  if (id === 'zip' || id === 'radius') setZip(); else render();
+  if (id === 'zip' || id === 'radius') { setZip(); if (id === 'zip' && /^\d{5}$/.test($('zip').value)) LHH.track('search', null, 'zip'); } else render();
   try { localStorage.setItem('lhh-filters', JSON.stringify({zip:$('zip').value,radius:$('radius').value,region:$('region').value,cat:$('cat').value,level:$('level').value,status:$('status').value,girlsOnly:$('girlsOnly').checked})); } catch {}
 });
 
@@ -359,7 +370,7 @@ function setMode(kind, p){
 function wire(form, doneId, send, okMsg){
   form.addEventListener('submit', async e => {
     e.preventDefault(); const d = $(doneId), b = form.querySelector('button'); b.disabled = true; d.hidden = false; d.className = 'done'; d.textContent = 'Sending…';
-    try { await send(); d.textContent = okMsg(); form.reset(); if (form.id === 'suggestForm') setMode('new_program'); }
+    try { await send(); LHH.event(form.id === 'alertForm' ? 'sign_up' : 'generate_lead', {form: form.id === 'alertForm' ? 'tryout_alerts' : $('sKind').value}); d.textContent = okMsg(); form.reset(); if (form.id === 'suggestForm') setMode('new_program'); }
     catch (err) { d.className = 'err'; d.textContent = err.message || 'Something went wrong. Please try again.'; }
     finally { b.disabled = false; }
   });
