@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Let Her Hoop</title>
+<title>Let Her Hoop · Girls' basketball programs, tryouts and camps in New York</title>
+<meta name="description" content="Find girls' basketball near you: AAU and travel teams, rec leagues, CYO, training, camps and tryout dates across New York, each with the date we last confirmed it.">
+<link rel="canonical" href="https://letherhoop.com/">
+<meta property="og:image" content="https://letherhoop.com/hero-court.jpg">
 <meta name="claude:search" content="A directory website for finding girls' basketball programs in New York: AAU and travel clubs, rec leagues, CYO leagues, training and camps. Families search and filter by region, program type, age level and girls-only, and see when each listing was last confirmed. Includes tryout alert sign-up, a suggest-a-program form and a page for programs. Dark illustrated arena hero with pink and basketball-orange accents, like a youth sports finder.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
@@ -33,13 +36,16 @@ header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px so
 header .wrap{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
 .logo{font-weight:900;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:8px}
 .logo i{width:24px;height:24px;border-radius:50%;background:var(--orange);display:inline-block;box-shadow:inset -5px -4px 0 rgba(0,0,0,.18)}
-nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap;font-weight:600;font-size:15px}
+nav{display:flex;gap:18px;margin-left:auto;font-weight:600;font-size:15px}
+.menu{display:none;margin-left:auto;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;cursor:pointer}
+@media(max-width:860px){.menu{display:block}nav{display:none;width:100%;flex-direction:column;gap:0;margin:0}nav.open{display:flex}nav a{padding:12px 0;border-top:1px solid var(--line)}}
 nav a{text-decoration:none}
 nav a:hover{color:var(--orange)}
 </style>
 <header><div class="wrap">
   <a class="logo" href="#find"><i></i>Let Her Hoop</a>
-  <nav><a href="#find">Find programs</a><a href="#alerts">Tryout alerts</a><a href="#suggest">Suggest a program</a><a href="#programs">For programs</a></nav>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><a href="#find">Find programs</a><a href="calendar.html">Tryouts &amp; camps</a><a href="#alerts">Tryout alerts</a><a href="#suggest">Suggest a program</a><a href="#programs">For programs</a></nav>
 </div></header>
 
 <style>
@@ -62,10 +68,30 @@ nav a:hover{color:var(--orange)}
   <div class="wrap"><div class="copy">
     <h1>Find girls' basketball near you.</h1>
     <p>AAU and travel teams, rec leagues, CYO, training and camps across New York, each with the date we last confirmed it was running. Free for families.</p>
-    <form id="heroSearch"><input id="heroQ" type="search" placeholder="Town, county or program name" aria-label="Search programs"><button class="btn">Search</button></form>
+    <form id="heroSearch"><input id="heroQ" type="search" placeholder="Town or program" aria-label="Search programs"><button class="btn">Search</button></form>
     <div class="stats"><div><b id="sTotal">0</b><span>programs listed</span></div><div><b id="sActive">0</b><span>confirmed active</span></div><div><b id="sRegions">0</b><span>NY regions</span></div></div>
   </div></div>
 </section>
+
+<style>
+.upnext{background:#0d0b10;color:#fff;padding-top:0}
+.upnext .head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:1px solid #2c2630;padding-top:22px}
+.upnext h2{font-size:clamp(22px,3vw,28px);margin:0}
+.upnext .head a{color:#ff6fae;font-weight:700}
+.ups{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:14px}
+.up{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:14px;border-radius:14px;background:#1b1720;border:1px solid #2c2630;text-decoration:none;color:#fff}
+.up .d{text-align:center;border-radius:10px;background:#2a2330;padding:6px 0;align-self:start}
+.up .d span{display:block;font-size:12px;text-transform:uppercase;color:#ff6fae;font-weight:700}
+.up .d b{display:block;font-size:22px;font-weight:900;line-height:1.1}
+.up small{display:block;color:#ff9a6b;font-weight:800;font-size:12px}
+.up strong{display:block;line-height:1.25;margin:2px 0}
+.up em{font-style:normal;color:#cfc6bd;font-size:13px}
+.up:hover strong{color:#ff6fae}
+</style>
+<section class="band upnext" id="upnext" hidden><div class="wrap">
+  <div class="head"><h2>Coming up</h2><a href="calendar.html">See all tryouts, camps and deadlines →</a></div>
+  <div class="ups" id="ups"></div>
+</div></section>
 
 <style>
 .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
@@ -76,6 +102,7 @@ nav a:hover{color:var(--orange)}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
 .p{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:8px;align-content:start}
 .p h3{font-size:19px;font-weight:800;line-height:1.2;margin:0}
+.p h3 a{text-decoration:none}.p h3 a:hover{color:var(--orange);text-decoration:underline}
 .p .where{color:var(--soft);font-size:14px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
@@ -213,12 +240,12 @@ function card(p){
   const dot = p.status === 'Likely active' ? 'Likely' : p.status;
   const host = p.source ? (()=>{ try { return new URL(p.source).hostname.replace(/^www\./,''); } catch { return 'source'; } })() : '';
   return `<article class="p">
-    <h3>${esc(p.name)}</h3>
+    <h3><a href="programs/${esc(p.slug)}.html">${esc(p.name)}</a></h3>
     <div class="where">${esc(p.area)} · ${esc(p.region)}</div>
     <div class="tags">${p.girlsOnly ? '<span class="tag g">Girls-only</span>' : `<span class="tag">${esc(p.girls)}</span>`}<span class="tag">${esc(p.cat)}</span>${p.ages && p.ages !== 'Not listed' ? `<span class="tag">${esc(p.ages)}</span>` : ''}</div>
     <div class="st ${dot}"><i></i><span><b>${esc(p.statusText)}</b>${p.last ? ` · last confirmed ${esc(p.last)}` : ''}</span></div>
     <div class="ev">${esc(p.evidence)}</div>
-    <div class="row">${p.source ? `<a href="${esc(p.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a>` : ''}<button type="button" data-fix="${esc(p.name)}">Update this listing</button></div>
+    <div class="row">${p.source ? `<a href="${esc(p.source)}" target="_blank" rel="noopener">Source: ${esc(host)}</a>` : ''}<a href="programs/${esc(p.slug)}.html">Details</a><button type="button" data-fix="${esc(p.name)}">Update this listing</button></div>
   </article>`;
 }
 
@@ -248,6 +275,20 @@ $('list').addEventListener('click', e => {
   $('sName').value = name; $('sRole').value = 'Yes, I run this program';
   $('suggest').scrollIntoView({behavior:'smooth'}); $('sTown').focus();
 });
+
+fetch('events.json').then(r => r.json()).then(evs => {
+  const pad = n => String(n).padStart(2,'0'), t = new Date(), today = `${t.getFullYear()}-${pad(t.getMonth()+1)}-${pad(t.getDate())}`;
+  const next = evs.filter(x => x.end >= today).slice(0, 4);
+  if (!next.length) return;
+  $('ups').innerHTML = next.map(x => { const d = new Date(x.start + 'T12:00'); const live = x.start <= today;
+    return `<a class="up" href="programs/${esc(x.slug)}.html"><div class="d"><span>${d.toLocaleDateString('en-US',{month:'short'})}</span><b>${d.getDate()}</b></div><div><small>${live ? 'Happening now' : esc(x.label)}${x.girlsOnly ? ' · Girls-only' : ''}</small><strong>${esc(x.title)}</strong><em>${esc(x.program)} · ${esc(x.where)}</em></div></a>`; }).join('');
+  $('upnext').hidden = false;
+}).catch(() => {});
+
+{ const qs = new URLSearchParams(location.search), name = qs.get('update') || qs.get('claim');
+  if (name) { $('sName').value = name; $('sRole').value = qs.get('claim') ? 'Yes, I run this program' : $('sRole').value; addEventListener('load', () => { $('suggest').scrollIntoView(); $('sTown').focus(); }); } }
+
+{ const b = document.querySelector('.menu'), n = $('nav'); b.addEventListener('click', () => b.setAttribute('aria-expanded', n.classList.toggle('open'))); n.addEventListener('click', e => { if (e.target.closest('a')) { n.classList.remove('open'); b.setAttribute('aria-expanded', false); } }); }
 
 function previewSubmit(form, doneId, msg){
   form.addEventListener('submit', e => { e.preventDefault(); const d = $(doneId); d.hidden = false; d.textContent = msg; form.reset(); });

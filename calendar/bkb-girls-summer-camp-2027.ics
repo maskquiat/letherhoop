@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:bkb-girls-summer-camp-2027@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270904
+SUMMARY:All-Girls Summer Camp (weekly sessions) (Brooklyn Basketball)
+LOCATION:Downtown Brooklyn
+DESCRIPTION:9:00 AM - 3:00 PM\nDetails: https://brooklyn-basketball.com/programs/camps\nhttps://letherhoop.com/calendar
+URL:https://brooklyn-basketball.com/programs/camps
+END:VEVENT
+END:VCALENDAR

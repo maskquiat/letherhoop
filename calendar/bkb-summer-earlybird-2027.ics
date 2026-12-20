@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:bkb-summer-earlybird-2027@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Summer camp early-bird pricing ends (all-girls camp available) (Brooklyn Basketball)
+LOCATION:Brooklyn
+DESCRIPTION:\nDetails: https://brooklyn-basketball.com/programs/camps\nhttps://letherhoop.com/calendar
+URL:https://brooklyn-basketball.com/programs/camps
+END:VEVENT
+END:VCALENDAR

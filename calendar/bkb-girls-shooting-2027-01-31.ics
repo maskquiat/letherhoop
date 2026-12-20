@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:bkb-girls-shooting-2027-01-31@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:All-Girls Shooting Clinic (Brooklyn Basketball)
+LOCATION:Brooklyn
+DESCRIPTION:\nDetails: https://brooklyn-basketball.com/programs\nhttps://letherhoop.com/calendar
+URL:https://brooklyn-basketball.com/programs
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:soymca-winter-session-2027@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270412
+SUMMARY:Winter session: girls basketball (South Orange Family YMCA - Girls Basketball)
+LOCATION:Middletown
+DESCRIPTION:\nDetails: https://middletownymca.org/programs/\nhttps://letherhoop.com/calendar
+URL:https://middletownymca.org/programs/
+END:VEVENT
+END:VCALENDAR

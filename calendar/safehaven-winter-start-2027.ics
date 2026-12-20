@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:safehaven-winter-start-2027@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270322
+SUMMARY:Winter league team play begins (Safe Haven West Side Basketball League)
+LOCATION:Upper West Side\, Manhattan
+DESCRIPTION:\nDetails: https://www.safehavenhoops.net/\nhttps://letherhoop.com/calendar
+URL:https://www.safehavenhoops.net/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:bkb-girls-passing-2027-01-03@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:All-Girls Passing & Decision-Making Clinic (Brooklyn Basketball)
+LOCATION:Brooklyn
+DESCRIPTION:9:30 AM - 1:00 PM\nDetails: https://brooklyn-basketball.com/programs\nhttps://letherhoop.com/calendar
+URL:https://brooklyn-basketball.com/programs
+END:VEVENT
+END:VCALENDAR

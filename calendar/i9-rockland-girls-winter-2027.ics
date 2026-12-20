@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:i9-rockland-girls-winter-2027@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270201
+SUMMARY:Girls winter league in season (grades 2-5) (i9 Sports Rockland - Girls Winter Basketball League)
+LOCATION:Laurel Plains Elementary\, Clarkstown
+DESCRIPTION:\nDetails: https://www.i9sports.com/programs/ramapo-torne-valley-sports-bubble-multi-sport-discovery-program-april-2026/156000\nhttps://letherhoop.com/calendar
+URL:https://www.i9sports.com/programs/ramapo-torne-valley-sports-bubble-multi-sport-discovery-program-april-2026/156000
+END:VEVENT
+END:VCALENDAR

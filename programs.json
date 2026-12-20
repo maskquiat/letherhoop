@@ -15,7 +15,8 @@
 "statusText": "Active",
 "last": "2026",
 "evidence": "2026 Nike Girls EYBL roster page; founded 1998",
-"source": "https://nikegirlseybl.com/exodus-2026"
+"source": "https://nikegirlseybl.com/exodus-2026",
+"slug": "exodus-nyc"
 },
 {
 "name": "New York Grit",
@@ -34,7 +35,8 @@
 "statusText": "Likely active",
 "last": "Jun 2025",
 "evidence": "Prep Girls Hoops 'Prime East Notes - New York Grit Standouts' (June 2025)",
-"source": "https://sportsrecruits.com/organization/newyork_grit"
+"source": "https://sportsrecruits.com/organization/newyork_grit",
+"slug": "new-york-grit"
 },
 {
 "name": "Riverside Hawks (girls program)",
@@ -52,7 +54,8 @@
 "statusText": "Active",
 "last": "Fall 2026",
 "evidence": "Fall 2026 Lady Hawks in Training listing; spring 2026 sessions w/ NYC DYCD",
-"source": "https://riversidehawks.org/programs/lhit"
+"source": "https://riversidehawks.org/programs/lhit",
+"slug": "riverside-hawks-girls-program"
 },
 {
 "name": "Hoops Academy NYC - Girls Only (Coach Gigi)",
@@ -72,7 +75,8 @@
 "statusText": "Active",
 "last": "2026",
 "evidence": "Girls-only page updated 2026; development league, 3-on-3 league, AAU travel team",
-"source": "https://newyorkhoopsacademy.com/we-offer/girls-only/"
+"source": "https://newyorkhoopsacademy.com/we-offer/girls-only/",
+"slug": "hoops-academy-nyc-girls-only-coach-gigi"
 },
 {
 "name": "Greenwich Village Girls Basketball League (Greenwich House)",
@@ -91,7 +95,8 @@
 "statusText": "Active",
 "last": "2026-27 season",
 "evidence": "Season Oct 23, 2026 - Mar 13, 2027",
-"source": "https://greenwichhouse.org/youth-services/girls-basketball/"
+"source": "https://greenwichhouse.org/youth-services/girls-basketball/",
+"slug": "greenwich-village-girls-basketball-league-greenwich-house"
 },
 {
 "name": "Staten Island Diamonds",
@@ -109,7 +114,8 @@
 "statusText": "Active",
 "last": "Apr 2026",
 "evidence": "Girls 5th-grade team played The Main Event, Apr 25-26, 2026; girls travel org founded 1989",
-"source": "https://basketball.exposureevents.com/257894/the-main-event/divisions/schedulestandingsbrackets/1411651"
+"source": "https://basketball.exposureevents.com/257894/the-main-event/divisions/schedulestandingsbrackets/1411651",
+"slug": "staten-island-diamonds"
 },
 {
 "name": "Staten Island Stingrays",
@@ -125,7 +131,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "staten-island-stingrays"
 },
 {
 "name": "Staten Island Bulldogs",
@@ -141,7 +148,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "staten-island-bulldogs"
 },
 {
 "name": "New Heights NYC",
@@ -159,7 +167,8 @@
 "statusText": "Likely active",
 "last": "Oct 2024",
 "evidence": "Players cited with New Heights 14U in Prep Girls Hoops (Oct 2024); 4-0 at Spooky Nook 2023",
-"source": "https://prepgirlshoops.com/2024/10/akiems-long-island-2026-guards-to-watch-part-1/"
+"source": "https://prepgirlshoops.com/2024/10/akiems-long-island-2026-guards-to-watch-part-1/",
+"slug": "new-heights-nyc"
 },
 {
 "name": "Lady Irish NYC",
@@ -175,7 +184,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "lady-irish-nyc"
 },
 {
 "name": "Sisters Keeper NYC",
@@ -191,7 +201,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "sisters-keeper-nyc"
 },
 {
 "name": "NY Gauchos (girls)",
@@ -210,7 +221,8 @@
 "statusText": "Unverified",
 "last": "2023 (profile)",
 "evidence": "Prep Girls Hoops program profile (~2023); historic girls power (GymRat 2010)",
-"source": "https://prepgirlshoops.com/program/ny-gauchos/"
+"source": "https://prepgirlshoops.com/program/ny-gauchos/",
+"slug": "ny-gauchos-girls"
 },
 {
 "name": "NY Renaissance (girls)",
@@ -226,7 +238,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (best known for boys Nike EYBL)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "ny-renaissance-girls"
 },
 {
 "name": "Downtown Giants",
@@ -242,7 +255,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "downtown-giants"
 },
 {
 "name": "Lady Knuckleheads",
@@ -258,7 +272,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "lady-knuckleheads"
 },
 {
 "name": "Lady Ratz Elite",
@@ -274,7 +289,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "lady-ratz-elite"
 },
 {
 "name": "Lady Sizzlers",
@@ -290,7 +306,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "lady-sizzlers"
 },
 {
 "name": "Lady X-Men",
@@ -306,7 +323,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "lady-x-men"
 },
 {
 "name": "Lady Choz",
@@ -322,7 +340,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "lady-choz"
 },
 {
 "name": "Top Notch Lady Ballers",
@@ -338,7 +357,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "top-notch-lady-ballers"
 },
 {
 "name": "ICC Truth Girls Basketball",
@@ -354,7 +374,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "icc-truth-girls-basketball"
 },
 {
 "name": "Aim High",
@@ -370,7 +391,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "aim-high"
 },
 {
 "name": "ARTS Sports Academy (ASA)",
@@ -386,7 +408,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "arts-sports-academy-asa"
 },
 {
 "name": "BBA Nets",
@@ -402,7 +425,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "bba-nets"
 },
 {
 "name": "Castle Athletics 3SSB",
@@ -418,7 +442,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "castle-athletics-3ssb"
 },
 {
 "name": "Central Western",
@@ -434,7 +459,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "central-western"
 },
 {
 "name": "Chase The Dream",
@@ -450,7 +476,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "chase-the-dream"
 },
 {
 "name": "Empire State Blue Flames",
@@ -466,7 +493,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "empire-state-blue-flames"
 },
 {
 "name": "Five-Star Basketball",
@@ -482,7 +510,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "five-star-basketball"
 },
 {
 "name": "Full Court Hoops",
@@ -498,7 +527,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "full-court-hoops"
 },
 {
 "name": "Lightning Hart",
@@ -514,7 +544,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "lightning-hart"
 },
 {
 "name": "New York Basketball Academy",
@@ -530,7 +561,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "new-york-basketball-academy"
 },
 {
 "name": "NSS Naturals AAU Basketball",
@@ -546,7 +578,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "nss-naturals-aau-basketball"
 },
 {
 "name": "Palisades Elite",
@@ -562,7 +595,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "palisades-elite"
 },
 {
 "name": "Playmakers Academy Pumas (Playmaker U Pumas)",
@@ -578,7 +612,8 @@
 "statusText": "Likely active",
 "last": "Aug 2025",
 "evidence": "In Prep Girls Hoops NY club DB; 'Playmaker U Pumas' on Poughkeepsie Yelp list (Aug 2025)",
-"source": "https://www.yelp.com/search?cflt=basketballcourts&find_loc=Poughkeepsie,+NY"
+"source": "https://www.yelp.com/search?cflt=basketballcourts&find_loc=Poughkeepsie,+NY",
+"slug": "playmakers-academy-pumas-playmaker-u-pumas"
 },
 {
 "name": "Positive Direction",
@@ -594,7 +629,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "positive-direction"
 },
 {
 "name": "Team Lightning Melious 17U",
@@ -610,7 +646,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "team-lightning-melious-17u"
 },
 {
 "name": "Victory Bulldogs",
@@ -626,7 +663,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "victory-bulldogs"
 },
 {
 "name": "Pro Skills Basketball - NYC",
@@ -645,7 +683,8 @@
 "statusText": "Likely active",
 "last": "2026 (site current)",
 "evidence": "Camps open to boys and girls; club teams boys only",
-"source": "https://proskillsbasketball.com/new-york-city"
+"source": "https://proskillsbasketball.com/new-york-city",
+"slug": "pro-skills-basketball-nyc"
 },
 {
 "name": "CYO - Archdiocese of New York (Bronx/Manhattan, Staten Island regions)",
@@ -665,7 +704,8 @@
 "statusText": "Active",
 "last": "2026-27 season",
 "evidence": "Archdiocese CYO winter basketball, ~1,400+ teams, Nov-Mar",
-"source": "https://cyony.org/basketball"
+"source": "https://cyony.org/basketball",
+"slug": "cyo-archdiocese-of-new-york-bronx-manhattan-staten-island-regions"
 },
 {
 "name": "CYO - Diocese of Brooklyn",
@@ -684,7 +724,8 @@
 "statusText": "Active",
 "last": "2025",
 "evidence": "Parish CYO pages (e.g., Our Lady of Hope, Middle Village) list girls basketball for 2025",
-"source": "https://ourladyofhopeparish.org/cyo"
+"source": "https://ourladyofhopeparish.org/cyo",
+"slug": "cyo-diocese-of-brooklyn"
 },
 {
 "name": "Long Island Lightning",
@@ -703,7 +744,8 @@
 "statusText": "Likely active",
 "last": "Apr 2024",
 "evidence": "Named at AAU Baller Bash, Apr 2024; 'LI Lightning Flynn' 2023",
-"source": "https://aausports.org/boys-basketball/news/article?id=3694"
+"source": "https://aausports.org/boys-basketball/news/article?id=3694",
+"slug": "long-island-lightning"
 },
 {
 "name": "Level Up Basketball (Level Up LI)",
@@ -723,7 +765,8 @@
 "statusText": "Active",
 "last": "2026",
 "evidence": "Site lists 2026 clinic series and 2026-27 school-break camps; Jr. Knicks affiliate",
-"source": "https://www.levelupli.com/"
+"source": "https://www.levelupli.com/",
+"slug": "level-up-basketball-level-up-li"
 },
 {
 "name": "Long Island Renegades",
@@ -741,7 +784,8 @@
 "statusText": "Likely active",
 "last": "Oct 2024",
 "evidence": "Players cited with the club in Prep Girls Hoops (Oct 2024)",
-"source": "https://www.facebook.com/LIRenBB/"
+"source": "https://www.facebook.com/LIRenBB/",
+"slug": "long-island-renegades"
 },
 {
 "name": "Long Island Heat Basketball",
@@ -761,7 +805,8 @@
 "statusText": "Active",
 "last": "Mar 2026",
 "evidence": "2026 season tryouts March 3/11/19, 2026",
-"source": "https://longislandheatbasketball.com/aau-tryouts/"
+"source": "https://longislandheatbasketball.com/aau-tryouts/",
+"slug": "long-island-heat-basketball"
 },
 {
 "name": "Samantha Prahalis Academy (Premier Basketball NY)",
@@ -781,7 +826,8 @@
 "statusText": "Active",
 "last": "Jul 2026",
 "evidence": "Launched July 2026: girls training, AAU teams, skills, leadership",
-"source": "https://www.longisland.com/news/07-02-26/former-long-island-star-returns-home-to-build-the-next-generation-of-girls-basketball.html"
+"source": "https://www.longisland.com/news/07-02-26/former-long-island-star-returns-home-to-build-the-next-generation-of-girls-basketball.html",
+"slug": "samantha-prahalis-academy-premier-basketball-ny"
 },
 {
 "name": "Pro Skills Basketball - Long Island",
@@ -800,7 +846,8 @@
 "statusText": "Active",
 "last": "2026",
 "evidence": "2026 tryouts/academies listed; clinics & academies boys and girls",
-"source": "https://proskillsbasketball.com/long-island/academies"
+"source": "https://proskillsbasketball.com/long-island/academies",
+"slug": "pro-skills-basketball-long-island"
 },
 {
 "name": "Spartans Basketball League (incl. Spartans Select travel)",
@@ -820,7 +867,8 @@
 "statusText": "Active",
 "last": "2026",
 "evidence": "Year-round youth leagues and Spartans Select travel",
-"source": "https://www.spartansbasketballleague.com/"
+"source": "https://www.spartansbasketballleague.com/",
+"slug": "spartans-basketball-league-incl-spartans-select-travel"
 },
 {
 "name": "CYO of Long Island (Diocese of Rockville Centre)",
@@ -840,7 +888,8 @@
 "statusText": "Likely active",
 "last": "2019 (listing)",
 "evidence": "Long-running CYO (est. 1958); SportsEngine girls HS league listing dated 2019",
-"source": "https://www.sportsengine.com/org/cyo-of-long-island"
+"source": "https://www.sportsengine.com/org/cyo-of-long-island",
+"slug": "cyo-of-long-island-diocese-of-rockville-centre"
 },
 {
 "name": "NY Metro AAU Girls 'D League' (school-team training league)",
@@ -858,7 +907,8 @@
 "statusText": "Likely active",
 "last": "Jun 2024",
 "evidence": "6-week clinic league, 100+ girls; expansion planned for fall 2024",
-"source": "https://aausports.org/boys-basketball/news/article?id=3926"
+"source": "https://aausports.org/boys-basketball/news/article?id=3926",
+"slug": "ny-metro-aau-girls-d-league-school-team-training-league"
 },
 {
 "name": "Long Island Bulldogs Elite Basketball",
@@ -877,7 +927,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "SportsEngine org listing; no dated activity found",
-"source": "https://www.sportsengine.com/org/the-long-island-bulldogs"
+"source": "https://www.sportsengine.com/org/the-long-island-bulldogs",
+"slug": "long-island-bulldogs-elite-basketball"
 },
 {
 "name": "Long Island Basketball (Coach Jake Ellis)",
@@ -896,7 +947,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Former St. Dominic girls varsity & LI Lightning coach; training/camps by booking",
-"source": "https://longislandbasketball.leagueapps.com/pages/coaches"
+"source": "https://longislandbasketball.leagueapps.com/pages/coaches",
+"slug": "long-island-basketball-coach-jake-ellis"
 },
 {
 "name": "Nike Girls Basketball Camp at Stony Brook University",
@@ -916,7 +968,8 @@
 "statusText": "Active (seasonal)",
 "last": "2026",
 "evidence": "Listed for 2026; 'new dates coming soon'",
-"source": "https://www.ussportscamps.com/basketball/nike/nike-girls-basketball-camp-stony-brook-university"
+"source": "https://www.ussportscamps.com/basketball/nike/nike-girls-basketball-camp-stony-brook-university",
+"slug": "nike-girls-basketball-camp-at-stony-brook-university"
 },
 {
 "name": "NY Extreme Hoops",
@@ -936,7 +989,8 @@
 "statusText": "Active",
 "last": "Aug 2026",
 "evidence": "Fall 2026 AAU tryouts Aug 18, 2026; ~35 boys & girls teams",
-"source": "https://www.nyextremehoops.com/tryouts"
+"source": "https://www.nyextremehoops.com/tryouts",
+"slug": "ny-extreme-hoops"
 },
 {
 "name": "Legacy Hoopers",
@@ -954,7 +1008,8 @@
 "statusText": "Active",
 "last": "2025-26",
 "evidence": "First-year program; 11U girls finished Zero Gravity winter season 7-3",
-"source": "https://www.legacyhoopers.org/home"
+"source": "https://www.legacyhoopers.org/home",
+"slug": "legacy-hoopers"
 },
 {
 "name": "Hoopers NY",
@@ -974,7 +1029,8 @@
 "statusText": "Likely active",
 "last": "Feb 2026",
 "evidence": "Listed on Yelp (Feb 2026); 'Hoopers NY' and 'Hoopers NY Nike' in Prep Girls Hoops DB",
-"source": "https://www.yelp.com/search?cflt=basketballcourts&find_loc=Mount+Vernon,+NY"
+"source": "https://www.yelp.com/search?cflt=basketballcourts&find_loc=Mount+Vernon,+NY",
+"slug": "hoopers-ny"
 },
 {
 "name": "Westchester Hoopers (girls AAU)",
@@ -994,7 +1050,8 @@
 "statusText": "Unknown - last seen 2013",
 "last": "Jan 2013",
 "evidence": "Tryouts for 2013 teams; possibly evolved into Hoopers NY (not confirmed)",
-"source": "https://dailyvoice.com/new-york/mountvernon/sports/westchester-aau-girls-basketball-team-to-hold-tryouts/561486/"
+"source": "https://dailyvoice.com/new-york/mountvernon/sports/westchester-aau-girls-basketball-team-to-hold-tryouts/561486/",
+"slug": "westchester-hoopers-girls-aau"
 },
 {
 "name": "Hooperstown",
@@ -1014,7 +1071,8 @@
 "statusText": "Likely active",
 "last": "Undated",
 "evidence": "Facility FB page; year-round clinics, leagues, AAU tournaments",
-"source": "https://www.facebook.com/Hooperstown/"
+"source": "https://www.facebook.com/Hooperstown/",
+"slug": "hooperstown"
 },
 {
 "name": "A-Game Sports",
@@ -1033,7 +1091,8 @@
 "statusText": "Likely active",
 "last": "2020 (AAU launch)",
 "evidence": "Travel, spring break & summer programs; first AAU season spring 2020",
-"source": "https://www.newyorkfamily.com/5-great-basketball-programs-for-westchester-kids"
+"source": "https://www.newyorkfamily.com/5-great-basketball-programs-for-westchester-kids",
+"slug": "a-game-sports"
 },
 {
 "name": "Chris Ward Basketball",
@@ -1052,7 +1111,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Player development clinics & camps year-round (directory listing)",
-"source": "https://mommypoppins.com/index%2ephp/westchester-kids/directory/classes/chris-ward-basketball"
+"source": "https://mommypoppins.com/index%2ephp/westchester-kids/directory/classes/chris-ward-basketball",
+"slug": "chris-ward-basketball"
 },
 {
 "name": "CYO - Westchester/Putnam (WPCYO)",
@@ -1072,7 +1132,8 @@
 "statusText": "Active",
 "last": "2026-27 season",
 "evidence": "Winter Nov-Mar; girls grades 3-8, 9-10, 11-12",
-"source": "https://cyony.org/wp-basketball"
+"source": "https://cyony.org/wp-basketball",
+"slug": "cyo-westchester-putnam-wpcyo"
 },
 {
 "name": "Hudson Valley Travel Basketball League (HVTBL)",
@@ -1091,7 +1152,8 @@
 "statusText": "Active",
 "last": "2026-27 season",
 "evidence": "Inaugural 2026-27 season; girls standings",
-"source": "https://hudsonvalleyhoops.com/"
+"source": "https://hudsonvalleyhoops.com/",
+"slug": "hudson-valley-travel-basketball-league-hvtbl"
 },
 {
 "name": "Yorktown Athletic Club (YAC) Girls Travel",
@@ -1110,7 +1172,8 @@
 "statusText": "Active",
 "last": "2026-27",
 "evidence": "Girls travel teams governed by HVTBL rules",
-"source": "https://playyacsports.com/girls-basketball/girls-basketball-travel/"
+"source": "https://playyacsports.com/girls-basketball/girls-basketball-travel/",
+"slug": "yorktown-athletic-club-yac-girls-travel"
 },
 {
 "name": "Town of Cortlandt Girls Basketball (league + travel)",
@@ -1128,7 +1191,8 @@
 "statusText": "Likely active",
 "last": "Undated",
 "evidence": "Town FAQ lists girls league and girls travel",
-"source": "https://www.townofcortlandtny.gov/cn/FAQ/?TID=20u0026TPID%3D2450"
+"source": "https://www.townofcortlandtny.gov/cn/FAQ/?TID=20u0026TPID%3D2450",
+"slug": "town-of-cortlandt-girls-basketball-league-travel"
 },
 {
 "name": "Tri-County Basketball League (TCBL)",
@@ -1147,7 +1211,8 @@
 "statusText": "Likely active",
 "last": "Undated",
 "evidence": "Founded 1997; league scheduler online",
-"source": "https://scheduler.leaguelobster.com/o/687771/tri-county-basketball-league"
+"source": "https://scheduler.leaguelobster.com/o/687771/tri-county-basketball-league",
+"slug": "tri-county-basketball-league-tcbl"
 },
 {
 "name": "Eastchester Instructional Basketball League",
@@ -1166,7 +1231,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Eastchester Recreation listing",
-"source": "https://myhometownbronxville.com/sports"
+"source": "https://myhometownbronxville.com/sports",
+"slug": "eastchester-instructional-basketball-league"
 },
 {
 "name": "Westchester Youth Summer League (Gametime Tourneys)",
@@ -1186,7 +1252,8 @@
 "statusText": "Active (seasonal)",
 "last": "Summer 2026",
 "evidence": "Jun 23 - Aug 18, 2026 at House of Sports, Ardsley; boys & girls grades 3-12",
-"source": "https://basketball.exposureevents.com/215080/westchester-summer-league"
+"source": "https://basketball.exposureevents.com/215080/westchester-summer-league",
+"slug": "westchester-youth-summer-league-gametime-tourneys"
 },
 {
 "name": "Nike Girls Basketball Camp at Mercy University",
@@ -1205,7 +1272,8 @@
 "statusText": "Active (seasonal)",
 "last": "2026",
 "evidence": "Listed for 2026-27; new dates coming",
-"source": "https://www.ussportscamps.com/basketball/new-york"
+"source": "https://www.ussportscamps.com/basketball/new-york",
+"slug": "nike-girls-basketball-camp-at-mercy-university"
 },
 {
 "name": "Nike Girls Basketball Camp at Pace University",
@@ -1224,7 +1292,8 @@
 "statusText": "Active (seasonal)",
 "last": "2026",
 "evidence": "Listed for 2026-27; new dates coming",
-"source": "https://www.ussportscamps.com/basketball/new-york"
+"source": "https://www.ussportscamps.com/basketball/new-york",
+"slug": "nike-girls-basketball-camp-at-pace-university"
 },
 {
 "name": "Rockland Spartans",
@@ -1244,7 +1313,8 @@
 "statusText": "Likely active",
 "last": "2024-25 season",
 "evidence": "Girls teams scheduled Sep 2024 - Feb 2025 in NJ leagues; 12U girls spring title (FB)",
-"source": "https://hoopsearch.com/teams/rockland-spartans"
+"source": "https://hoopsearch.com/teams/rockland-spartans",
+"slug": "rockland-spartans"
 },
 {
 "name": "Rockland Rockets",
@@ -1260,7 +1330,8 @@
 "statusText": "Likely inactive",
 "last": "~2009",
 "evidence": "Only on old ESPN HoopGurlz national club list",
-"source": "https://www.espn.com/high-school/girls-basketball/story/_/id/4546087/national-club-team-listings"
+"source": "https://www.espn.com/high-school/girls-basketball/story/_/id/4546087/national-club-team-listings",
+"slug": "rockland-rockets"
 },
 {
 "name": "CYO - Rockland County (girls)",
@@ -1279,7 +1350,8 @@
 "statusText": "Active",
 "last": "2026-27 season",
 "evidence": "Rockland is a CYONY region; county girls CYO commissioner named by Albertus Magnus",
-"source": "https://cyony.org/basketball"
+"source": "https://cyony.org/basketball",
+"slug": "cyo-rockland-county-girls"
 },
 {
 "name": "Hoopers Academy",
@@ -1298,7 +1370,8 @@
 "statusText": "Active",
 "last": "2026",
 "evidence": "Girls' fundamentals and skills training",
-"source": "https://hoopersacademy.org"
+"source": "https://hoopersacademy.org",
+"slug": "hoopers-academy"
 },
 {
 "name": "Hudson Valley Knights",
@@ -1316,7 +1389,8 @@
 "statusText": "Active",
 "last": "Feb 2026",
 "evidence": "2026 AAU tryouts Feb 22, 2026",
-"source": "https://hvknights.org/"
+"source": "https://hvknights.org/",
+"slug": "hudson-valley-knights"
 },
 {
 "name": "845 Venom",
@@ -1334,7 +1408,8 @@
 "statusText": "Active",
 "last": "Spring 2026",
 "evidence": "Spring 2026 girls program; tryouts Dec/Jan, season to end of June",
-"source": "https://www.845venom.com/program/girls-program/7715"
+"source": "https://www.845venom.com/program/girls-program/7715",
+"slug": "845-venom"
 },
 {
 "name": "845 Elite",
@@ -1350,7 +1425,8 @@
 "statusText": "Unverified",
 "last": "~2023 (profile)",
 "evidence": "Team site undated; Prep Girls Hoops profile ~2023",
-"source": "https://www.htosports.com/teams/default.asp?u=BASKETBALL845ELITE&s=basketball&p=about"
+"source": "https://www.htosports.com/teams/default.asp?u=BASKETBALL845ELITE&s=basketball&p=about",
+"slug": "845-elite"
 },
 {
 "name": "GymRatz Performance",
@@ -1369,7 +1445,8 @@
 "statusText": "Active",
 "last": "Jul 2026",
 "evidence": "2026 summer camp series (boys & girls 10-15); private and group training, clinics, AAU",
-"source": "https://www.gymratzperformance.com/camps/summer"
+"source": "https://www.gymratzperformance.com/camps/summer",
+"slug": "gymratz-performance"
 },
 {
 "name": "CYO - Orange & Ulster parishes",
@@ -1388,7 +1465,8 @@
 "statusText": "Active",
 "last": "2025-26 season",
 "evidence": "Holy Cross parish registration for 2025-26; St. Stephen (Warwick) girls to state finals 2024",
-"source": "https://tshq.bluesombrero.com/holycrosscyobball"
+"source": "https://tshq.bluesombrero.com/holycrosscyobball",
+"slug": "cyo-orange-ulster-parishes"
 },
 {
 "name": "CYO - Dutchess parishes",
@@ -1407,7 +1485,8 @@
 "statusText": "Active",
 "last": "2026-27 season",
 "evidence": "CYONY Hudson Valley region (Dutchess, Orange, Ulster): winter league + spring league Apr-Jun",
-"source": "https://cyony.org/hv-basketball"
+"source": "https://cyony.org/hv-basketball",
+"slug": "cyo-dutchess-parishes"
 },
 {
 "name": "Triple Threat Elite / Elite Girls Basketball",
@@ -1425,7 +1504,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Directory listing; no dated activity found",
-"source": "https://www.localgymsandfitness.com/US/Newburgh/270095689764856/Triple-Threat-Elite"
+"source": "https://www.localgymsandfitness.com/US/Newburgh/270095689764856/Triple-Threat-Elite",
+"slug": "triple-threat-elite-elite-girls-basketball"
 },
 {
 "name": "Newburgh Armory Unity Center AAU girls teams",
@@ -1444,7 +1524,8 @@
 "statusText": "Unknown - last seen 2021",
 "last": "Jun 2021",
 "evidence": "Two girls teams launched June 2021",
-"source": "https://hudsonvalleypress.com/2021/06/16/new-aau-ladies-basketball-teams-announced/"
+"source": "https://hudsonvalleypress.com/2021/06/16/new-aau-ladies-basketball-teams-announced/",
+"slug": "newburgh-armory-unity-center-aau-girls-teams"
 },
 {
 "name": "Ring City Elite",
@@ -1462,7 +1543,8 @@
 "statusText": "Unknown - last seen ~2019",
 "last": "~2019",
 "evidence": "USJN 17U nationals recap (class of 2020 players); GymRat 16U champs 2012",
-"source": "https://gymratchallenge.com/2012-girls-gymrat-challenge-re-cap"
+"source": "https://gymratchallenge.com/2012-girls-gymrat-challenge-re-cap",
+"slug": "ring-city-elite"
 },
 {
 "name": "Hudson Valley Elite",
@@ -1480,7 +1562,8 @@
 "statusText": "Unknown - last seen ~2017",
 "last": "~2017",
 "evidence": "GymRat Challenge champion (class of 2018 players)",
-"source": "https://sports.yahoo.com/girls-gymrat-challenge-championships-200000889.html"
+"source": "https://sports.yahoo.com/girls-gymrat-challenge-championships-200000889.html",
+"slug": "hudson-valley-elite"
 },
 {
 "name": "City Rocks (Albany City Rocks) - girls",
@@ -1500,7 +1583,8 @@
 "statusText": "Likely active",
 "last": "May 2023",
 "evidence": "16U game results May 2023; listed on 518 Basketball girls programs",
-"source": "https://www.draftexpress.com/clubhouse/Albany-City-Rocks-16U-10917/stats-history"
+"source": "https://www.draftexpress.com/clubhouse/Albany-City-Rocks-16U-10917/stats-history",
+"slug": "city-rocks-albany-city-rocks-girls"
 },
 {
 "name": "Albany Capitals / Team McBride",
@@ -1520,7 +1604,8 @@
 "statusText": "Likely active",
 "last": "",
 "evidence": "518 Basketball girls programs list; Prep Girls Hoops DB",
-"source": "https://sites.google.com/view/518bball/aau-programs"
+"source": "https://sites.google.com/view/518bball/aau-programs",
+"slug": "albany-capitals-team-mcbride"
 },
 {
 "name": "Albany County Herricanes",
@@ -1536,7 +1621,8 @@
 "statusText": "Likely active",
 "last": "",
 "evidence": "518 Basketball girls programs list",
-"source": "https://sites.google.com/view/518bball/aau-programs"
+"source": "https://sites.google.com/view/518bball/aau-programs",
+"slug": "albany-county-herricanes"
 },
 {
 "name": "Books & Basketball Academy (BBA NY)",
@@ -1552,7 +1638,8 @@
 "statusText": "Likely active",
 "last": "",
 "evidence": "518 Basketball girls programs list",
-"source": "https://sites.google.com/view/518bball/aau-programs"
+"source": "https://sites.google.com/view/518bball/aau-programs",
+"slug": "books-basketball-academy-bba-ny"
 },
 {
 "name": "Lady Scrappers / Cap City Scrappers",
@@ -1568,7 +1655,8 @@
 "statusText": "Likely active",
 "last": "2025",
 "evidence": "518 Basketball list; launched Cap City North affiliate in Plattsburgh (2025)",
-"source": "https://sites.google.com/view/518bball/aau-programs"
+"source": "https://sites.google.com/view/518bball/aau-programs",
+"slug": "lady-scrappers-cap-city-scrappers"
 },
 {
 "name": "NY Havoc",
@@ -1586,7 +1674,8 @@
 "statusText": "Likely active",
 "last": "2024",
 "evidence": "NY Havoc 2024 Silver vs I-90 Elite (Empire State Takeover)",
-"source": "https://empirestatetakeover.blogspot.com/2020/"
+"source": "https://empirestatetakeover.blogspot.com/2020/",
+"slug": "ny-havoc"
 },
 {
 "name": "NY Warriors",
@@ -1602,7 +1691,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "518 Basketball girls programs list",
-"source": "https://sites.google.com/view/518bball/aau-programs"
+"source": "https://sites.google.com/view/518bball/aau-programs",
+"slug": "ny-warriors"
 },
 {
 "name": "Saratoga Sparks",
@@ -1618,7 +1708,8 @@
 "statusText": "Unverified",
 "last": "2010 (last dated)",
 "evidence": "14U 6th at 2010 AAU nationals; still on 518 Basketball list",
-"source": "https://blog.timesunion.com/youthsports/?p=1712"
+"source": "https://blog.timesunion.com/youthsports/?p=1712",
+"slug": "saratoga-sparks"
 },
 {
 "name": "XMen Basketball USA",
@@ -1634,7 +1725,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "518 Basketball list (girls section)",
-"source": "https://sites.google.com/view/518bball/aau-programs"
+"source": "https://sites.google.com/view/518bball/aau-programs",
+"slug": "xmen-basketball-usa"
 },
 {
 "name": "Albany Lady Stars",
@@ -1650,7 +1742,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "albany-lady-stars"
 },
 {
 "name": "Electric City Surge",
@@ -1668,7 +1761,8 @@
 "statusText": "Unknown - last seen 2021",
 "last": "2021",
 "evidence": "Played Utica Lady Knicks & Syracuse Royals (Empire State Takeover)",
-"source": "https://empirestatetakeover.blogspot.com/2020/"
+"source": "https://empirestatetakeover.blogspot.com/2020/",
+"slug": "electric-city-surge"
 },
 {
 "name": "Siena University Girls' Basketball Camp",
@@ -1687,7 +1781,8 @@
 "statusText": "Active (seasonal)",
 "last": "Jun-Jul 2026",
 "evidence": "June 29 - July 2, 2026",
-"source": "https://sienasaints.com/news/2026/5/13/baseball-siena-announces-2026-summer-sports-camps.aspx"
+"source": "https://sienasaints.com/news/2026/5/13/baseball-siena-announces-2026-summer-sports-camps.aspx",
+"slug": "siena-university-girls-basketball-camp"
 },
 {
 "name": "Cap City North",
@@ -1706,7 +1801,8 @@
 "statusText": "Likely active",
 "last": "Spring 2025",
 "evidence": "New AAU club practicing in Plattsburgh, spring 2025",
-"source": "https://www.mynbc5.com/article/new-aau-team-takes-the-north-country-basketball-courts-this-spring/43593747"
+"source": "https://www.mynbc5.com/article/new-aau-team-takes-the-north-country-basketball-courts-this-spring/43593747",
+"slug": "cap-city-north"
 },
 {
 "name": "North Country Fury",
@@ -1724,7 +1820,8 @@
 "statusText": "Unknown - last seen 2017",
 "last": "2017",
 "evidence": "Formed ~2016-17 by Canton girls varsity coach",
-"source": "https://www.watertowndailytimes.com/sports/high-school-basketball-growth-of-aau-teams-provides-greater-opportunity-travel-for-area-college-hopefuls-20170813&"
+"source": "https://www.watertowndailytimes.com/sports/high-school-basketball-growth-of-aau-teams-provides-greater-opportunity-travel-for-area-college-hopefuls-20170813&",
+"slug": "north-country-fury"
 },
 {
 "name": "Lake Effect Storm",
@@ -1742,7 +1839,8 @@
 "statusText": "Unknown - last seen 2017",
 "last": "2017",
 "evidence": "Formed ~2014 for elite Frontier League girls",
-"source": "https://www.watertowndailytimes.com/sports/high-school-basketball-growth-of-aau-teams-provides-greater-opportunity-travel-for-area-college-hopefuls-20170813&"
+"source": "https://www.watertowndailytimes.com/sports/high-school-basketball-growth-of-aau-teams-provides-greater-opportunity-travel-for-area-college-hopefuls-20170813&",
+"slug": "lake-effect-storm"
 },
 {
 "name": "Up North Nets",
@@ -1758,7 +1856,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "up-north-nets"
 },
 {
 "name": "Team Northeast",
@@ -1776,7 +1875,8 @@
 "statusText": "Active",
 "last": "Spring 2026",
 "evidence": "2025-26 All-CNY player: 'final AAU season with Team Northeast'",
-"source": "https://www.syracuse.com/highschoolsports/2026/05/meet-syracusecoms-2025-26-all-cny-large-school-girls-basketball-team.html"
+"source": "https://www.syracuse.com/highschoolsports/2026/05/meet-syracusecoms-2025-26-all-cny-large-school-girls-basketball-team.html",
+"slug": "team-northeast"
 },
 {
 "name": "Synergy Hoops",
@@ -1794,7 +1894,8 @@
 "statusText": "Active",
 "last": "Aug 2026",
 "evidence": "2026 Fall AAU girls sign-up; tryouts Aug 18",
-"source": "https://form.jotform.com/261817009473156"
+"source": "https://form.jotform.com/261817009473156",
+"slug": "synergy-hoops"
 },
 {
 "name": "Syracuse Nets AAU",
@@ -1812,7 +1913,8 @@
 "statusText": "Likely active",
 "last": "2025",
 "evidence": "X account active with girls recruiting posts (Jun & Aug)",
-"source": "https://x.com/syracusenetsaau?lang=en"
+"source": "https://x.com/syracusenetsaau?lang=en",
+"slug": "syracuse-nets-aau"
 },
 {
 "name": "Syracuse United Basketball",
@@ -1831,7 +1933,8 @@
 "statusText": "Likely active",
 "last": "Undated",
 "evidence": "FB page: multiple boys & girls teams",
-"source": "https://www.facebook.com/syracuseunitedbasketball/"
+"source": "https://www.facebook.com/syracuseunitedbasketball/",
+"slug": "syracuse-united-basketball"
 },
 {
 "name": "I-90 Elite",
@@ -1849,7 +1952,8 @@
 "statusText": "Likely active",
 "last": "2024",
 "evidence": "I-90 Elite 2024 games (Empire State Takeover)",
-"source": "https://empirestatetakeover.blogspot.com/2020/"
+"source": "https://empirestatetakeover.blogspot.com/2020/",
+"slug": "i-90-elite"
 },
 {
 "name": "Empire (Empire State Basketball Club)",
@@ -1867,7 +1971,8 @@
 "statusText": "Likely active",
 "last": "2024",
 "evidence": "Empire 2024 vs I-90 Elite",
-"source": "https://empirestatetakeover.blogspot.com/2020/"
+"source": "https://empirestatetakeover.blogspot.com/2020/",
+"slug": "empire-empire-state-basketball-club"
 },
 {
 "name": "Syracuse Royals",
@@ -1885,7 +1990,8 @@
 "statusText": "Unknown - last seen 2021",
 "last": "2021",
 "evidence": "Syracuse Royals 2021/2022 games",
-"source": "https://empirestatetakeover.blogspot.com/2020/"
+"source": "https://empirestatetakeover.blogspot.com/2020/",
+"slug": "syracuse-royals"
 },
 {
 "name": "Utica Lady Knicks",
@@ -1903,7 +2009,8 @@
 "statusText": "Unknown - last seen 2021",
 "last": "2021",
 "evidence": "Games vs Elmira Fusion 2021",
-"source": "https://empirestatetakeover.blogspot.com/2020/"
+"source": "https://empirestatetakeover.blogspot.com/2020/",
+"slug": "utica-lady-knicks"
 },
 {
 "name": "Syracuse Select / Syracuse Sports Center",
@@ -1921,7 +2028,8 @@
 "statusText": "Active",
 "last": "Jun 2026",
 "evidence": "Runs girls/boys AAU events (Gorges Shootout, June 2026)",
-"source": "https://basketball.exposureevents.com/266518/the-gorges-shootout/teams"
+"source": "https://basketball.exposureevents.com/266518/the-gorges-shootout/teams",
+"slug": "syracuse-select-syracuse-sports-center"
 },
 {
 "name": "Binghamton Bulldogs AAU",
@@ -1940,7 +2048,8 @@
 "statusText": "Active",
 "last": "Aug 2026",
 "evidence": "Fall 2026 girls tryouts Aug 2026; 10th season",
-"source": "https://www.hometeamsonline.com/teams/default.asp?u=BINGHAMTONBULLDOGS&s=basketball&p=custom&pagename=AAU+Basketball"
+"source": "https://www.hometeamsonline.com/teams/default.asp?u=BINGHAMTONBULLDOGS&s=basketball&p=custom&pagename=AAU+Basketball",
+"slug": "binghamton-bulldogs-aau"
 },
 {
 "name": "Elmira Fusion",
@@ -1958,7 +2067,8 @@
 "statusText": "Unknown - last seen 2022",
 "last": "2021-22",
 "evidence": "Elmira Fusion 2021/2022 games",
-"source": "https://empirestatetakeover.blogspot.com/2020/"
+"source": "https://empirestatetakeover.blogspot.com/2020/",
+"slug": "elmira-fusion"
 },
 {
 "name": "Twin Tier Elite",
@@ -1974,7 +2084,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "twin-tier-elite"
 },
 {
 "name": "Elmira Fury",
@@ -1990,7 +2101,8 @@
 "statusText": "Unknown - last seen ~2017",
 "last": "~2017",
 "evidence": "Mentioned as started 'last year' in a ~2017 article",
-"source": "https://www.thedailyreview.com/sports/aau-girls-hoops-team-coming-to-the-area/article_757850d7-7e4d-51e9-a4c1-8fe27a6ffecb.html"
+"source": "https://www.thedailyreview.com/sports/aau-girls-hoops-team-coming-to-the-area/article_757850d7-7e4d-51e9-a4c1-8fe27a6ffecb.html",
+"slug": "elmira-fury"
 },
 {
 "name": "Finger Lakes Fury Basketball Club",
@@ -2010,7 +2122,8 @@
 "statusText": "Active",
 "last": "2026",
 "evidence": "Parent club of Northshore Fury (2026)",
-"source": "https://orleanshub.com/?p=240125"
+"source": "https://orleanshub.com/?p=240125",
+"slug": "finger-lakes-fury-basketball-club"
 },
 {
 "name": "Northshore Fury",
@@ -2028,7 +2141,8 @@
 "statusText": "Active",
 "last": "Summer 2026",
 "evidence": "Spring 2026 season; 2nd at Harborfest Showdown",
-"source": "https://orleanshub.com/?p=245530"
+"source": "https://orleanshub.com/?p=245530",
+"slug": "northshore-fury"
 },
 {
 "name": "Rochester Premier",
@@ -2044,7 +2158,8 @@
 "statusText": "Unverified",
 "last": "2013 (last dated)",
 "evidence": "First GymRat title in 2013; in Prep Girls Hoops DB",
-"source": "https://gymratchallenge.com/girls-event/tournament-history/2013-girls-gymrat-challenge-re-cap"
+"source": "https://gymratchallenge.com/girls-event/tournament-history/2013-girls-gymrat-challenge-re-cap",
+"slug": "rochester-premier"
 },
 {
 "name": "Fairport Warriors",
@@ -2063,7 +2178,8 @@
 "statusText": "Likely active",
 "last": "Oct 2024",
 "evidence": "New AAU program launched fall 2024 (girls teams not confirmed)",
-"source": "https://pittsford.macaronikid.com/articles/67055edfb260332f1a7d6dbc/registration-now-open--the-fairport-warriors"
+"source": "https://pittsford.macaronikid.com/articles/67055edfb260332f1a7d6dbc/registration-now-open--the-fairport-warriors",
+"slug": "fairport-warriors"
 },
 {
 "name": "WNY Lady Lakers",
@@ -2081,7 +2197,8 @@
 "statusText": "Unknown - last seen 2019",
 "last": "2019",
 "evidence": "2019-2021 teams under Jeff Parizek",
-"source": "https://pickinsplinters.com/2019/05/01/aau-features-plenty-of-section-v-talent/"
+"source": "https://pickinsplinters.com/2019/05/01/aau-features-plenty-of-section-v-talent/",
+"slug": "wny-lady-lakers"
 },
 {
 "name": "Rochester Warriors",
@@ -2100,7 +2217,8 @@
 "statusText": "Likely inactive",
 "last": "2007",
 "evidence": "Only 2006-07 newspaper items found",
-"source": "https://westsidenewsny.com/pastarchives/OldSite/westside/news/2007/0422/sports/rochesterwarriors.html"
+"source": "https://westsidenewsny.com/pastarchives/OldSite/westside/news/2007/0422/sports/rochesterwarriors.html",
+"slug": "rochester-warriors"
 },
 {
 "name": "Nike Girls Basketball Camp at Roberts Wesleyan",
@@ -2119,7 +2237,8 @@
 "statusText": "Likely active (seasonal)",
 "last": "Summer 2025",
 "evidence": "Summer 2025 listing",
-"source": "https://www.ussportscamps.com/basketball/nike/nike-girls-basketball-camp-roberts-wesleyan-university"
+"source": "https://www.ussportscamps.com/basketball/nike/nike-girls-basketball-camp-roberts-wesleyan-university",
+"slug": "nike-girls-basketball-camp-at-roberts-wesleyan"
 },
 {
 "name": "University of Rochester Girls Basketball Camp",
@@ -2138,7 +2257,8 @@
 "statusText": "Unknown - last seen 2020",
 "last": "Jul 2020",
 "evidence": "2020 fundamental skills camp brochure",
-"source": "https://www.rochester.edu/athletics/assets/pdf/clinics/basketball/2020-urwbbfundamentalcamp.pdf"
+"source": "https://www.rochester.edu/athletics/assets/pdf/clinics/basketball/2020-urwbbfundamentalcamp.pdf",
+"slug": "university-of-rochester-girls-basketball-camp"
 },
 {
 "name": "Buffalo Girls Traveling Basketball",
@@ -2157,7 +2277,8 @@
 "statusText": "Active",
 "last": "2026-27 season",
 "evidence": "Registration open for 2026-27; season Oct-Feb; summer clinics",
-"source": "https://www.buffalogirlshoops.org/"
+"source": "https://www.buffalogirlshoops.org/",
+"slug": "buffalo-girls-traveling-basketball"
 },
 {
 "name": "Buffalo Titans",
@@ -2177,7 +2298,8 @@
 "statusText": "Likely active",
 "last": "Undated (site current)",
 "evidence": "Spring travel season, fall tryouts",
-"source": "https://www.buffalotitans.com/faq"
+"source": "https://www.buffalotitans.com/faq",
+"slug": "buffalo-titans"
 },
 {
 "name": "XGen Elite",
@@ -2197,7 +2319,8 @@
 "statusText": "Likely active",
 "last": "~2025",
 "evidence": "Facility described as a top WNY AAU resource (~2025)",
-"source": "https://www.wnyathletics.com/post/finally-buffalo-girls-join-the-hoop-elite"
+"source": "https://www.wnyathletics.com/post/finally-buffalo-girls-join-the-hoop-elite",
+"slug": "xgen-elite"
 },
 {
 "name": "Chautauqua Fusion",
@@ -2213,7 +2336,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Listed in Prep Girls Hoops NY club database",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/"
+"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
+"slug": "chautauqua-fusion"
 },
 {
 "name": "Jamestown Elite",
@@ -2231,7 +2355,8 @@
 "statusText": "Unknown - last seen 2019",
 "last": "Apr 2019",
 "evidence": "Won Buffalo Storm Tournament A Division, Apr 2019",
-"source": "https://www.post-journal.com/sports/local-sports/2019/04/jamestown-elite-off-to-good-start/"
+"source": "https://www.post-journal.com/sports/local-sports/2019/04/jamestown-elite-off-to-good-start/",
+"slug": "jamestown-elite"
 },
 {
 "name": "716ers Elite AAU",
@@ -2250,7 +2375,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "LeagueApps site; girls teams not confirmed",
-"source": "https://716erselite.leagueapps.com/"
+"source": "https://716erselite.leagueapps.com/",
+"slug": "716ers-elite-aau"
 },
 {
 "name": "WNY Elite AAU (girls)",
@@ -2266,7 +2392,8 @@
 "statusText": "Likely inactive",
 "last": "~2012",
 "evidence": "Only an old sponsor page found",
-"source": "https://healthybuffalo.org/wny-elite-aau-basketball/"
+"source": "https://healthybuffalo.org/wny-elite-aau-basketball/",
+"slug": "wny-elite-aau-girls"
 },
 {
 "name": "BCANY Girls Summer Hoops Festival (regional teams)",
@@ -2284,7 +2411,8 @@
 "statusText": "Active",
 "last": "Aug 2026",
 "evidence": "2026 festival; Rochester girls three-time reigning champs",
-"source": "https://pickinsplinters.com/2026/08/07/local-squads-ready-for-bcany-summer-hoops-festival/"
+"source": "https://pickinsplinters.com/2026/08/07/local-squads-ready-for-bcany-summer-hoops-festival/",
+"slug": "bcany-girls-summer-hoops-festival-regional-teams"
 },
 {
 "name": "Newburgh Youth Basketball (NYB)",
@@ -2303,7 +2431,8 @@
 "statusText": "Active",
 "last": "2026-27 season",
 "evidence": "2026-27 rec season registration; NYB Girls Winter Bash for school feeder teams Jan 30-31",
-"source": "https://newburghyouthbasketball.sportngin.com/"
+"source": "https://newburghyouthbasketball.sportngin.com/",
+"slug": "newburgh-youth-basketball-nyb"
 },
 {
 "name": "City of Newburgh Recreation - youth basketball & clinics",
@@ -2322,7 +2451,8 @@
 "statusText": "Active",
 "last": "Mar 2027 (scheduled)",
 "evidence": "Winter youth basketball 2025-26; late-winter clinics grades 6-8 set for Mar 2027",
-"source": "https://cityofnewburgh.recdesk.com/Community/Program/ClearFilters"
+"source": "https://cityofnewburgh.recdesk.com/Community/Program/ClearFilters",
+"slug": "city-of-newburgh-recreation-youth-basketball-clinics"
 },
 {
 "name": "Town of Newburgh - Chadwick Hoop Stars summer camp",
@@ -2341,7 +2471,8 @@
 "statusText": "Active (seasonal)",
 "last": "Summer 2026",
 "evidence": "Summer 2026 camp, enrollment Mar-Aug 2026",
-"source": "https://townofnewburgh.recdesk.com/Community/Program/Detail?programId=2529"
+"source": "https://townofnewburgh.recdesk.com/Community/Program/Detail?programId=2529",
+"slug": "town-of-newburgh-chadwick-hoop-stars-summer-camp"
 },
 {
 "name": "Mount Saint Mary College Girls Basketball Camp",
@@ -2361,7 +2492,8 @@
 "statusText": "Active (seasonal)",
 "last": "Jul 2026",
 "evidence": "July 20-23, 2026, run by MSMC women's basketball",
-"source": "https://events.msmc.edu/event/girls-basketball-camp"
+"source": "https://events.msmc.edu/event/girls-basketball-camp",
+"slug": "mount-saint-mary-college-girls-basketball-camp"
 },
 {
 "name": "CYO Hudson Valley Spring Basketball",
@@ -2380,7 +2512,8 @@
 "statusText": "Likely active",
 "last": "",
 "evidence": "CYONY lists an HV spring league (Apr-Jun)",
-"source": "https://cyony.org/hv-basketball"
+"source": "https://cyony.org/hv-basketball",
+"slug": "cyo-hudson-valley-spring-basketball"
 },
 {
 "name": "Beacon Hoops Summer League (girls division)",
@@ -2399,7 +2532,8 @@
 "statusText": "Active (seasonal)",
 "last": "Summer 2026",
 "evidence": "City of Beacon Rec: girls division returned for Jul-Aug 2026",
-"source": "https://beaconny.myrec.com/info/activities/program_details.aspx?ProgramID=29956"
+"source": "https://beaconny.myrec.com/info/activities/program_details.aspx?ProgramID=29956",
+"slug": "beacon-hoops-summer-league-girls-division"
 },
 {
 "name": "Saugerties Athletic Association - Girls Only League",
@@ -2418,7 +2552,8 @@
 "statusText": "Active",
 "last": "2026-27 season",
 "evidence": "Season Jan 4 - Mar 31, 2027; registration open",
-"source": "https://www.saaleagues.com/home"
+"source": "https://www.saaleagues.com/home",
+"slug": "saugerties-athletic-association-girls-only-league"
 },
 {
 "name": "Town of Ulster Biddy Basketball League",
@@ -2436,7 +2571,8 @@
 "statusText": "Unknown - last seen 2016",
 "last": "Oct 2016",
 "evidence": "Daily Freeman listing: girls 9-14 played Mondays",
-"source": "https://www.pressreader.com/usa/daily-freeman-kingston-ny/20161028/281977492169377"
+"source": "https://www.pressreader.com/usa/daily-freeman-kingston-ny/20161028/281977492169377",
+"slug": "town-of-ulster-biddy-basketball-league"
 },
 {
 "name": "GGI Basketball - Skills & Drills (Town of Poughkeepsie Rec)",
@@ -2455,7 +2591,8 @@
 "statusText": "Likely active",
 "last": "Summer 2024",
 "evidence": "Girls sessions Mondays; instructors Amber & Kareem Dorsey (dates fit 2024)",
-"source": "https://poughkeepsieny.myrec.com/info/activities/program_details.aspx?ProgramID=29926"
+"source": "https://poughkeepsieny.myrec.com/info/activities/program_details.aspx?ProgramID=29926",
+"slug": "ggi-basketball-skills-drills-town-of-poughkeepsie-rec"
 },
 {
 "name": "Elite Basketball of the Hudson Valley",
@@ -2475,7 +2612,8 @@
 "statusText": "Likely active",
 "last": "Aug 2025",
 "evidence": "Basketball training facility; on Poughkeepsie Yelp list (Aug 2025)",
-"source": "https://www.mapquest.com/us/new-york/elite-basketball-of-the-hudson-valley-421669523"
+"source": "https://www.mapquest.com/us/new-york/elite-basketball-of-the-hudson-valley-421669523",
+"slug": "elite-basketball-of-the-hudson-valley"
 },
 {
 "name": "Triple Threat Basketball Training Academy",
@@ -2494,7 +2632,8 @@
 "statusText": "Likely active",
 "last": "Aug 2025",
 "evidence": "Poughkeepsie Yelp list (Aug 2025)",
-"source": "https://www.yelp.com/search?cflt=basketballcourts&find_loc=Poughkeepsie,+NY"
+"source": "https://www.yelp.com/search?cflt=basketballcourts&find_loc=Poughkeepsie,+NY",
+"slug": "triple-threat-basketball-training-academy"
 },
 {
 "name": "Purpose Basketball",
@@ -2513,7 +2652,8 @@
 "statusText": "Likely active",
 "last": "Aug 2025",
 "evidence": "Poughkeepsie Yelp list, 5.0 rating (Aug 2025)",
-"source": "https://www.yelp.com/search?cflt=basketballcourts&find_loc=Poughkeepsie,+NY"
+"source": "https://www.yelp.com/search?cflt=basketballcourts&find_loc=Poughkeepsie,+NY",
+"slug": "purpose-basketball"
 },
 {
 "name": "Town of Thompson youth basketball leagues (free)",
@@ -2533,7 +2673,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Free county-funded leagues at Kaiser Middle School; year not shown",
-"source": "https://thompsonny.gov/?p=16082"
+"source": "https://thompsonny.gov/?p=16082",
+"slug": "town-of-thompson-youth-basketball-leagues-free"
 },
 {
 "name": "Newburgh Zion Lions (girls AAU + All-Girls League)",
@@ -2553,7 +2694,8 @@
 "statusText": "Likely active",
 "last": "Jun 2025",
 "evidence": "16U & 17U Elite girls won titles in Maryland (Apr 2025); entered 2025 Girls GymRat Challenge; all-girls league started ~2023",
-"source": "https://www.timeshudsonvalley.com/stories/zion-lions-bring-home-titles-from-maryland,169108"
+"source": "https://www.timeshudsonvalley.com/stories/zion-lions-bring-home-titles-from-maryland,169108",
+"slug": "newburgh-zion-lions-girls-aau-all-girls-league"
 },
 {
 "name": "East Coast Storm",
@@ -2572,7 +2714,8 @@
 "statusText": "Likely active",
 "last": "2026 (listing)",
 "evidence": "Listed as girls-only AAU and clinics program on Edgemont Hoops resources page (2026); Instagram describes it as the largest girls AAU program in greater Westchester",
-"source": "https://www.instagram.com/eastcoaststormbasketball/"
+"source": "https://www.instagram.com/eastcoaststormbasketball/",
+"slug": "east-coast-storm"
 },
 {
 "name": "Team Finest (New York's Finest Athletes)",
@@ -2590,7 +2733,8 @@
 "statusText": "Unverified",
 "last": "",
 "evidence": "Club/travel women's basketball team listed on FieldLevel; formerly Middletown's Finest",
-"source": "https://fieldlevel.com/app/teams?athleticAssociation=1024&sportEnum=basketballwomen&state=ny"
+"source": "https://fieldlevel.com/app/teams?athleticAssociation=1024&sportEnum=basketballwomen&state=ny",
+"slug": "team-finest-new-yorks-finest-athletes"
 },
 {
 "name": "Northeast Elite",
@@ -2608,7 +2752,8 @@
 "statusText": "Active",
 "last": "Apr 2026",
 "evidence": "Girls 5th-grade team played The Main Event, Apr 25-26, 2026; boys and girls AAU, camps, clinics",
-"source": "https://basketball.exposureevents.com/257894/the-main-event/divisions/schedulestandingsbrackets/1411651"
+"source": "https://basketball.exposureevents.com/257894/the-main-event/divisions/schedulestandingsbrackets/1411651",
+"slug": "northeast-elite"
 },
 {
 "name": "Newburgh Armory Unity Center - All-City Wide Basketball League",
@@ -2628,7 +2773,8 @@
 "statusText": "Active",
 "last": "Fall 2026",
 "evidence": "2026 All-City Wide Fall Basketball League registration; free programming",
-"source": "https://app.amilia.com/store/en/newburgharmoryunitycenter/shop/programs"
+"source": "https://app.amilia.com/store/en/newburgharmoryunitycenter/shop/programs",
+"slug": "newburgh-armory-unity-center-all-city-wide-basketball-league"
 },
 {
 "name": "i9 Sports - Orange / S. Ulster (Newburgh Armory)",
@@ -2644,7 +2790,8 @@
 "statusText": "Active",
 "last": "Nov 2026",
 "evidence": "Basketball programs at the Newburgh Armory; parent reviews dated Nov-Dec 2026",
-"source": "https://www.i9sports.com/venues/orange-newburgh-army-unity-center-youth-sports-programs/basketball/11879"
+"source": "https://www.i9sports.com/venues/orange-newburgh-army-unity-center-youth-sports-programs/basketball/11879",
+"slug": "i9-sports-orange-s-ulster-newburgh-armory"
 },
 {
 "name": "i9 Sports Rockland - Girls Winter Basketball League",
@@ -2662,7 +2809,8 @@
 "statusText": "Active",
 "last": "Winter 2026-27",
 "evidence": "Girls Winter 2027 league, Dec 6, 2026 - Jan 31, 2027",
-"source": "https://www.i9sports.com/programs/ramapo-torne-valley-sports-bubble-multi-sport-discovery-program-april-2026/156000"
+"source": "https://www.i9sports.com/programs/ramapo-torne-valley-sports-bubble-multi-sport-discovery-program-april-2026/156000",
+"slug": "i9-sports-rockland-girls-winter-basketball-league"
 },
 {
 "name": "Rockland County YMCA - Girls Youth Basketball",
@@ -2678,7 +2826,8 @@
 "statusText": "Active",
 "last": "Fall 2026",
 "evidence": "Girls basketball sessions Thursday nights, Sep-Dec 2026",
-"source": "https://www.rocklandymca.org/main/girls-youth-basketball/"
+"source": "https://www.rocklandymca.org/main/girls-youth-basketball/",
+"slug": "rockland-county-ymca-girls-youth-basketball"
 },
 {
 "name": "South Orange Family YMCA - Girls Basketball",
@@ -2696,7 +2845,8 @@
 "statusText": "Active",
 "last": "Fall 2026",
 "evidence": "Girls basketball in Fall 2 session, Nov 16, 2026 - Jan 31, 2027; also co-ed middle school league",
-"source": "https://middletownymca.org/programs/"
+"source": "https://middletownymca.org/programs/",
+"slug": "south-orange-family-ymca-girls-basketball"
 },
 {
 "name": "New Paltz Youth Basketball Association",
@@ -2715,7 +2865,8 @@
 "statusText": "Active",
 "last": "Winter 2026-27",
 "evidence": "Winter season registration (closed Nov 20, 2026)",
-"source": "https://newpaltzyouthbasketballassociation.teamsnapsites.com/"
+"source": "https://newpaltzyouthbasketballassociation.teamsnapsites.com/",
+"slug": "new-paltz-youth-basketball-association"
 },
 {
 "name": "Fishkill Recreation - Summer Hoops League",
@@ -2731,7 +2882,8 @@
 "statusText": "Active (seasonal)",
 "last": "Summer 2026",
 "evidence": "2026 summer league; divisions split by grade and gender",
-"source": "https://www.fishkillrecreation.com/summer-hoops-league.html"
+"source": "https://www.fishkillrecreation.com/summer-hoops-league.html",
+"slug": "fishkill-recreation-summer-hoops-league"
 },
 {
 "name": "Town of East Fishkill Recreation - Youth Basketball",
@@ -2750,7 +2902,8 @@
 "statusText": "Likely active",
 "last": "2026 (guide)",
 "evidence": "Winter youth basketball listed in 2026 recreation guide",
-"source": "https://eastfishkillny.myrec.com/info/activities/"
+"source": "https://eastfishkillny.myrec.com/info/activities/",
+"slug": "town-of-east-fishkill-recreation-youth-basketball"
 },
 {
 "name": "Village of Warwick Summer Recreation - Basketball",
@@ -2768,7 +2921,8 @@
 "statusText": "Active (seasonal)",
 "last": "Summer 2026",
 "evidence": "Fundamentals program Jun 29 - Jul 31, 2026",
-"source": "https://villageofwarwickny.gov/summer-recreation/"
+"source": "https://villageofwarwickny.gov/summer-recreation/",
+"slug": "village-of-warwick-summer-recreation-basketball"
 },
 {
 "name": "Orange County Heat - basketball training",
@@ -2786,7 +2940,8 @@
 "statusText": "Active",
 "last": "Winter 2026-27",
 "evidence": "Individual and group training; winter group training Nov 21, 2026 - Feb 14, 2027",
-"source": "https://www.orangecountyheat.org/training"
+"source": "https://www.orangecountyheat.org/training",
+"slug": "orange-county-heat-basketball-training"
 },
 {
 "name": "The Jump (Goshen Sports Complex)",
@@ -2806,7 +2961,8 @@
 "statusText": "Active",
 "last": "2026",
 "evidence": "Hosts basketball skills training partners and a summer high school league (2026)",
-"source": "https://thejump845.com/programs-and-lessons"
+"source": "https://thejump845.com/programs-and-lessons",
+"slug": "the-jump-goshen-sports-complex"
 },
 {
 "name": "Edge Athletics Summer Basketball",
@@ -2824,7 +2980,8 @@
 "statusText": "Active (seasonal)",
 "last": "Summer 2026",
 "evidence": "2026 summer programs with a separate girls division",
-"source": "https://www.edgeathletics.com/summer-programs/traditional-camp/"
+"source": "https://www.edgeathletics.com/summer-programs/traditional-camp/",
+"slug": "edge-athletics-summer-basketball"
 },
 {
 "name": "SUNY Sullivan Boys & Girls Basketball Camp",
@@ -2842,7 +2999,8 @@
 "statusText": "Likely active (seasonal)",
 "last": "Aug 2025",
 "evidence": "Annual camp, Aug 11-15, 2025; run 20+ years",
-"source": "https://sunysullivan.edu/2025/07/suny-sullivan-2025-boys-girls-basketball-camp-offered-aug-11-aug-15/"
+"source": "https://sunysullivan.edu/2025/07/suny-sullivan-2025-boys-girls-basketball-camp-offered-aug-11-aug-15/",
+"slug": "suny-sullivan-boys-girls-basketball-camp"
 },
 {
 "name": "Town of Fallsburg Youth Basketball",
@@ -2861,7 +3019,8 @@
 "statusText": "Likely active",
 "last": "2024",
 "evidence": "Listed among Sullivan County 2024 funded youth programs",
-"source": "https://www.sullivanny.gov/Departments/Youthbureau/Fundedyouthprograms"
+"source": "https://www.sullivanny.gov/Departments/Youthbureau/Fundedyouthprograms",
+"slug": "town-of-fallsburg-youth-basketball"
 },
 {
 "name": "Carmel Sports Club",
@@ -2879,7 +3038,8 @@
 "statusText": "Active",
 "last": "2026 (site current)",
 "evidence": "Ten-week basketball skill clinics for grades K-12, leagues, camps",
-"source": "https://carmelsportsclub.com/"
+"source": "https://carmelsportsclub.com/",
+"slug": "carmel-sports-club"
 },
 {
 "name": "Faith and Grind",
@@ -2897,7 +3057,8 @@
 "statusText": "Likely active",
 "last": "2026 (listing)",
 "evidence": "Local AAU and clinics, listed on Edgemont Hoops resources page",
-"source": "https://faithandgrind.org/clinics"
+"source": "https://faithandgrind.org/clinics",
+"slug": "faith-and-grind"
 },
 {
 "name": "MVP Basketball (camps & clinics)",
@@ -2915,7 +3076,8 @@
 "statusText": "Likely active",
 "last": "2026 (listing)",
 "evidence": "Fall clinics and camps listed on Edgemont Hoops resources page",
-"source": "https://mvpbasketballcamp.org/clinics/"
+"source": "https://mvpbasketballcamp.org/clinics/",
+"slug": "mvp-basketball-camps-clinics"
 },
 {
 "name": "House of Sports (Ardsley)",
@@ -2935,7 +3097,8 @@
 "statusText": "Active (seasonal)",
 "last": "Summer 2026",
 "evidence": "Hosts the Westchester Summer League (boys & girls, Jun-Aug 2026) and NY LOB AAU",
-"source": "https://basketball.exposureevents.com/215080/westchester-summer-league"
+"source": "https://basketball.exposureevents.com/215080/westchester-summer-league",
+"slug": "house-of-sports-ardsley"
 },
 {
 "name": "Frenji Sports",
@@ -2954,7 +3117,8 @@
 "statusText": "Likely active",
 "last": "2026 (listing)",
 "evidence": "Listed on Edgemont Hoops resources page",
-"source": "https://edgemont-hoops.com/resources-training/"
+"source": "https://edgemont-hoops.com/resources-training/",
+"slug": "frenji-sports"
 },
 {
 "name": "The Facility (Yonkers)",
@@ -2970,6 +3134,69 @@
 "statusText": "Likely active",
 "last": "2026 (listing)",
 "evidence": "Training for all ages; listed on Edgemont Hoops resources page",
-"source": "https://edgemont-hoops.com/resources-training/"
+"source": "https://edgemont-hoops.com/resources-training/",
+"slug": "the-facility-yonkers"
+},
+{
+"name": "Brooklyn Basketball",
+"region": "NYC",
+"area": "Brooklyn (Downtown, Bushwick, Greenpoint)",
+"type": "Camps, clinics & after-school club",
+"cat": "Camp or clinic",
+"girls": "All-girls clinics and camps, plus co-ed",
+"girlsOnly": false,
+"ages": "Ages 6-17",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Dec 2026",
+"evidence": "Winter 2026-27 clinics include all-girls sessions (Jan 3 and Jan 31, 2027); all-girls summer camp Jul 5 - Sep 3, 2027",
+"source": "https://brooklyn-basketball.com/programs",
+"slug": "brooklyn-basketball"
+},
+{
+"name": "Safe Haven West Side Basketball League",
+"region": "NYC",
+"area": "Upper West Side, Manhattan",
+"type": "Rec league + camps",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Youth",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "2026-27",
+"evidence": "38th season; winter league team play starts Jan 9-10, 2027; spring Sundays Apr 11 - Jun 13, 2027",
+"source": "https://www.safehavenhoops.net/",
+"slug": "safe-haven-west-side-basketball-league"
+},
+{
+"name": "The Westchester Gym - basketball clinics",
+"region": "Westchester",
+"area": "Westchester County",
+"type": "Clinics",
+"cat": "Training",
+"girls": "Girls-only clinic (Tuesdays)",
+"girlsOnly": false,
+"ages": "All ages",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"statusText": "Likely active",
+"last": "2026 (site)",
+"evidence": "10-week clinic sessions; Tuesday 5:30-6:30 pm clinic is girls only",
+"source": "https://thewestchestergym.com/sports/",
+"slug": "the-westchester-gym-basketball-clinics"
 }
 ]

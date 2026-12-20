@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:soymca-winter-reg-2027@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Winter session registration opens (girls basketball\, ages 6-13) (South Orange Family YMCA - Girls Basketball)
+LOCATION:Middletown
+DESCRIPTION:\nDetails: https://middletownymca.org/programs/\nhttps://letherhoop.com/calendar
+URL:https://middletownymca.org/programs/
+END:VEVENT
+END:VCALENDAR
