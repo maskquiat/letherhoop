@@ -72,6 +72,24 @@
 "label": "Registration"
 },
 {
+"id": "hoopers-winter-training-2027",
+"program": "Hoopers Academy",
+"kind": "season",
+"title": "Winter skills training, 8 Sundays (registration open)",
+"start": "2027-01-03",
+"end": "2027-02-21",
+"time": "Sundays 10:30 AM - 12:00 PM",
+"ages": "Ages 10+",
+"girlsOnly": true,
+"where": "New Windsor",
+"source": "https://www.hoopersacademy.org/training",
+"checked": "2026-12-20",
+"slug": "hoopers-academy",
+"region": "Mid-Hudson",
+"range": "Jan 3 – Feb 21, 2027",
+"label": "Season"
+},
+{
 "id": "safehaven-winter-start-2027",
 "program": "Safe Haven West Side Basketball League",
 "kind": "season",
@@ -218,7 +236,7 @@
 {
 "program": "Hoopers Academy",
 "girlsOnly": true,
-"where": "Orange County",
+"where": "Cornwall",
 "source": "https://www.hoopersacademy.org",
 "checked": "2026-12-20",
 "id": "hoopers-summer-intensive-2027-wk1",
@@ -236,7 +254,7 @@
 {
 "program": "Hoopers Academy",
 "girlsOnly": true,
-"where": "Orange County",
+"where": "Cornwall",
 "source": "https://www.hoopersacademy.org",
 "checked": "2026-12-20",
 "id": "hoopers-summer-intensive-2027-wk2",
@@ -272,7 +290,7 @@
 {
 "program": "Hoopers Academy",
 "girlsOnly": true,
-"where": "Orange County",
+"where": "Washingtonville",
 "source": "https://www.hoopersacademy.org",
 "checked": "2026-12-20",
 "id": "hoopers-summer-intensive-2027-wk3",
@@ -290,7 +308,7 @@
 {
 "program": "Hoopers Academy",
 "girlsOnly": true,
-"where": "Orange County",
+"where": "Washingtonville",
 "source": "https://www.hoopersacademy.org",
 "checked": "2026-12-20",
 "id": "hoopers-summer-intensive-2027-wk4",

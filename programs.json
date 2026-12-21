@@ -2164,7 +2164,17 @@
 "Coaches are CPR certified.",
 "Coaches have been fingerprinted and cleared by the Department of Education through their jobs in education."
 ],
-"learnMore": "https://www.hoopersacademy.org/training"
+"learnMore": "https://www.hoopersacademy.org/training",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/hoopersacademybasketball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/people/Hoopers-Academy/61557034509121/"
+}
+]
 },
 {
 "name": "Hudson Valley Knights",
