@@ -296,7 +296,7 @@ function render(){
     if (near) for (const l of p.locations || []) if (l.lat != null) { const d = miles(here, [l.lat, l.lng]); if (p.dist === null || d < p.dist) { p.dist = d; p.nearLoc = l; } } }
   const rows = all.filter(p => (!near || (p.dist !== null && p.dist <= rad)) &&
     (!q || [p.name,p.area,p.region,p.type].join(' ').toLowerCase().includes(q)) &&
-    (!r || p.region === r) && (!c || p.cat === c) && (!l || p.levels.includes(l)) && (!g || p.girlsOnly) &&
+    (!r || p.region === r) && (!c || p.cat === c || (p.alsoCats||[]).includes(c)) && (!l || p.levels.includes(l)) && (!g || p.girlsOnly) &&
     (s === 'all' || (s === 'Active' ? p.status === 'Active' : p.status !== 'Inactive')));
   const rank = {Active:0,'Likely active':1,Unverified:2,Inactive:3};
   rows.sort((a,b) => (near ? a.dist - b.dist : 0) || rank[a.status]-rank[b.status] || regionOrder.indexOf(a.region)-regionOrder.indexOf(b.region) || a.name.localeCompare(b.name));
@@ -341,7 +341,7 @@ function card(p){
   return `<article class="p">
     <h3><a href="programs/${esc(p.slug)}.html">${esc(p.name)}</a></h3>
     <div class="where">${whereLine(p)}</div>
-    <div class="tags">${p.girlsOnly ? '<span class="tag g">Girls-only</span>' : `<span class="tag">${esc(p.girls)}</span>`}<span class="tag">${esc(p.cat)}</span>${p.ages && p.ages !== 'Not listed' ? `<span class="tag">${esc(p.ages)}</span>` : ''}</div>
+    <div class="tags">${p.girlsOnly ? '<span class="tag g">Girls-only</span>' : `<span class="tag">${esc(p.girls)}</span>`}<span class="tag">${esc(p.cat)}</span>${(p.alsoCats||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join('')}${p.ages && p.ages !== 'Not listed' ? `<span class="tag">${esc(p.ages)}</span>` : ''}</div>
     <div class="st ${dot}"><i></i><span><b>${esc(p.statusText)}</b>${p.last ? ` · last confirmed ${esc(p.last)}` : ''}</span></div>
     <div class="ev">${esc(p.evidence)}</div>
     <div class="row">${p.website ? `<a href="${esc(LHH.utm(p.website, p.slug))}" target="_blank" rel="noopener" data-track="site_click">Website</a>` : ''}${p.email ? `<a href="${esc(LHH.mail(p.email, p.name))}" data-track="email_click">Email</a>` : ''}${p.source && p.source !== p.website ? `<a href="${esc(p.source)}" target="_blank" rel="noopener" data-track="source">Source: ${esc(host)}</a>` : ''}<a href="programs/${esc(p.slug)}.html">Details</a><button type="button" data-fix="${esc(p.slug)}">Update this listing</button></div>

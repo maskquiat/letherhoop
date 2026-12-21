@@ -71,8 +71,8 @@ async function go(){
     const lv=p.levels||[];if(lv.length&&!lv.includes(ans.grade))continue;
     let best=null;for(const l of p.locations||[])if(l.lat!=null){const d=miles(here,[l.lat,l.lng]);if(!best||d<best.d)best={d,l};}
     if(!best||best.d>rad)continue;
-    const why=[];let sc=(W[ans.goal][p.cat]||0)+(X[ans.exp][p.cat]||0);
-    if(WHY[p.cat])why.push('It\'s '+WHY[p.cat]+'.');
+    const cats=[p.cat,...(p.alsoCats||[])],why=[];let sc=Math.max(...cats.map(c=>(W[ans.goal][c]||0)+(X[ans.exp][c]||0)));
+    if(WHY[p.cat])why.push('It\'s '+WHY[p.cat]+'.');(p.alsoCats||[]).forEach(c=>why.push('Also offers '+(WHY[c]||c).split(':')[0].replace(/^an? /,'')+'.'));
     if(p.girlsOnly){sc+=ans.girls==='prefer'?2:ans.girls==='must'?1:0;why.push('Girls-only.');}
     if(lv.length)why.push('Takes '+ans.grade.toLowerCase()+' players ('+esc(p.ages)+').');else{sc-=1;why.push('Ages aren\'t listed, so check with the program.');}
     sc+={'Active':2,'Likely active':1,'Unverified':-1}[p.status]||0;

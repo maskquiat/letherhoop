@@ -234,6 +234,21 @@ document.querySelectorAll('.ev[data-state=past]').forEach(x=>x.hidden=true);
 }</script>"""
 
 
+def profile_extras(p):
+    out = ""
+    if p.get("offerings"):
+        items = "".join(f'<div class="offer"><h3>{e(o["name"])}</h3><p>{e(o.get("detail", ""))}</p></div>' for o in p["offerings"])
+        out += f'<h2>What they offer</h2><div class="offers">{items}</div>'
+        if p.get("learnMore"):
+            out += (f'<p><a class="btn ghost" href="{e(utm(p["learnMore"], p["slug"]))}" target="_blank" rel="noopener" data-track="site">'
+                    f'Schedule, prices and sign-up on {e(host(p["learnMore"]))}</a></p>')
+    if p.get("trust"):
+        items = "".join(f"<li>{e(t)}</li>" for t in p["trust"])
+        out += (f'<h2>Safety</h2><ul class="trust">{items}</ul>'
+                f'<p class="soft">Reported by the program. Let Her Hoop has not checked these documents.</p>')
+    return out
+
+
 def program_page(p, programs, events, programs_by_name):
     pre = "../"
     url = f"{SITE}/programs/{p['slug']}"
@@ -262,7 +277,7 @@ def program_page(p, programs, events, programs_by_name):
   <p class="crumb"><a href="{pre}index.html#find">Programs</a> › {e(p['region'])}</p>
   <h1>{e(p['name'])}</h1>
   <p class="where">{e(place(next((l for l in p.get('locations') or [] if l.get('home')), {})) or p.get('area'))}{f" · +{len(p['locations'])-1} more location{'s' if len(p['locations'])>2 else ''}" if len(p.get('locations') or [])>1 else ''} · {e(p['region'])}</p>
-  <div class="tags">{'<span class="tag g">Girls-only</span>' if p.get('girlsOnly') else ''}<span class="tag">{e(p.get('cat'))}</span>{f'<span class="tag">{e(p["ages"])}</span>' if p.get('ages') and p['ages'] != 'Not listed' else ''}</div>
+  <div class="tags">{'<span class="tag g">Girls-only</span>' if p.get('girlsOnly') else ''}<span class="tag">{e(p.get('cat'))}</span>{''.join(f'<span class="tag">{e(c)}</span>' for c in p.get('alsoCats') or [])}{f'<span class="tag">{e(p["ages"])}</span>' if p.get('ages') and p['ages'] != 'Not listed' else ''}</div>
 </div></section>
 <section class="band"><div class="wrap pgrid">
   <div>
@@ -270,6 +285,7 @@ def program_page(p, programs, events, programs_by_name):
     <h2>What we found</h2>
     <p>{e(p.get('evidence'))}</p>
     {contact_buttons(p)}
+    {profile_extras(p)}
     {f'<p class="soft">Where we found this: <a href="{e(p["source"])}" target="_blank" rel="noopener" data-track="source">{e(host(p["source"]))}</a></p>' if p.get('source') and p.get('source') != p.get('website') else ''}
     {where_section(p, pre)}
     <h2>Details</h2>
@@ -403,8 +419,8 @@ async function go(){{
     const lv=p.levels||[];if(lv.length&&!lv.includes(ans.grade))continue;
     let best=null;for(const l of p.locations||[])if(l.lat!=null){{const d=miles(here,[l.lat,l.lng]);if(!best||d<best.d)best={{d,l}};}}
     if(!best||best.d>rad)continue;
-    const why=[];let sc=(W[ans.goal][p.cat]||0)+(X[ans.exp][p.cat]||0);
-    if(WHY[p.cat])why.push('It\\'s '+WHY[p.cat]+'.');
+    const cats=[p.cat,...(p.alsoCats||[])],why=[];let sc=Math.max(...cats.map(c=>(W[ans.goal][c]||0)+(X[ans.exp][c]||0)));
+    if(WHY[p.cat])why.push('It\\'s '+WHY[p.cat]+'.');(p.alsoCats||[]).forEach(c=>why.push('Also offers '+(WHY[c]||c).split(':')[0].replace(/^an? /,'')+'.'));
     if(p.girlsOnly){{sc+=ans.girls==='prefer'?2:ans.girls==='must'?1:0;why.push('Girls-only.');}}
     if(lv.length)why.push('Takes '+ans.grade.toLowerCase()+' players ('+esc(p.ages)+').');else{{sc-=1;why.push('Ages aren\\'t listed, so check with the program.');}}
     sc+={{'Active':2,'Likely active':1,'Unverified':-1}}[p.status]||0;
