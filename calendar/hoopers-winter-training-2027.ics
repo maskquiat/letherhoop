@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hoopers-winter-training-2027@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270222
+SUMMARY:Winter skills training\, 8 Sundays (registration open) (Hoopers Academy)
+LOCATION:New Windsor
+DESCRIPTION:Sundays 10:30 AM - 12:00 PM\nDetails: https://www.hoopersacademy.org/training\nhttps://letherhoop.com/calendar
+URL:https://www.hoopersacademy.org/training
+END:VEVENT
+END:VCALENDAR
