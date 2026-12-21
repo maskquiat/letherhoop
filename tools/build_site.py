@@ -173,9 +173,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canonical)}">
 <meta property="og:image" content="{SITE}/hero-court.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="icon" href="{pre}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{pre}assets/site.css">
+<link rel="stylesheet" href="{pre}assets/fonts.css">
 <script src="{pre}assets/lhh.js" defer></script>
 {extra}</head>
 <body>
@@ -184,9 +184,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <header class="top"><div class="wrap">
-  <a class="logo" href="{pre}index.html"><i></i>Let Her Hoop</a>
+  <a class="logo" href="{pre}index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4.5 17A11.5 3.6 0 0 1 27.5 17" fill="none" stroke="#ff6a2b" stroke-width="2.6" stroke-linecap="round"/><path d="M16 2.5 24 11h-4.6v18.5h-6.8V11H8z" fill="#ff3d8b"/><path d="M4.5 17A11.5 3.6 0 0 0 27.5 17" fill="none" stroke="#ff6a2b" stroke-width="2.6" stroke-linecap="round"/></svg>Let Her Hoop</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav"><a href="{pre}index.html#find">Find programs</a><a href="{pre}calendar.html">Tryouts &amp; camps</a><a href="{pre}index.html#alerts">Tryout alerts</a><a href="{pre}index.html#suggest">Suggest a program</a><a href="{pre}index.html#programs">For programs</a></nav>
+  <nav id="nav"><a href="{pre}path.html">Find her path</a><a href="{pre}index.html#find">Find programs</a><a href="{pre}calendar.html">Tryouts &amp; camps</a><a href="{pre}index.html#alerts">Tryout alerts</a><a href="{pre}index.html#suggest">Suggest a program</a><a href="{pre}index.html#programs">For programs</a></nav>
 </div></header>
 """
 
@@ -349,6 +349,88 @@ try{{const s=JSON.parse(localStorage.getItem('lhh-cal')||'{{}}');if(s.r!==undefi
 """ + FOOT
 
 
+
+def path_page():
+    pre = ""
+    desc = "Answer five quick questions about your daughter and get a shortlist of girls' basketball programs near you that fit her age, level and goals."
+    q = [
+        ("grade", "How old is she?", [("Elementary", "Grades K–5"), ("Middle school", "Grades 6–8"), ("High school", "Grades 9–12")]),
+        ("exp", "Where is she now?", [("new", "Just starting out"), ("rec", "Plays rec or school ball"), ("comp", "Competitive and wants a challenge"), ("elite", "Elite, thinking about college")]),
+        ("goal", "What does she want most?", [("fun", "Have fun and make friends"), ("skills", "Get better at her skills"), ("team", "Play on a team, in real games"), ("compete", "Compete at a high level and get seen")]),
+        ("girls", "Girls-only?", [("must", "Girls-only, please"), ("prefer", "Prefer girls-only"), ("any", "Doesn't matter")]),
+    ]
+    steps = ""
+    for i, (key, title, opts) in enumerate(q):
+        buttons = "".join(f'<button type="button" class="opt" data-k="{key}" data-v="{e(v)}">{e(label)}</button>' for v, label in opts)
+        steps += f'<section class="step" data-step="{i}" {"hidden" if i else ""}><p class="stepno">Question {i + 1} of 5</p><h2>{e(title)}</h2><div class="opts">{buttons}</div></section>'
+    steps += ('<section class="step" data-step="4" hidden><p class="stepno">Question 5 of 5</p><h2>Where do you live?</h2>'
+              '<div class="where5"><label>ZIP code<input id="pzip" inputmode="numeric" maxlength="5" pattern="[0-9]{5}" placeholder="e.g. 12553" autocomplete="postal-code"></label>'
+              '<label>How far will you drive?<select id="prad"><option value="10">10 miles</option><option value="20" selected>20 miles</option><option value="30">30 miles</option><option value="50">50 miles</option></select></label></div>'
+              '<p id="perr" class="err" hidden></p><button type="button" class="btn" id="pgo">Show her matches</button></section>')
+    return head("Find her path: the right girls' basketball program for your daughter | Let Her Hoop", desc, f"{SITE}/path", pre) + f"""<main>
+<section class="band phead"><div class="wrap">
+  <h1>Find her path</h1>
+  <p class="lead">Five quick questions, then a shortlist of programs near you that fit her age, level and what she wants from the game. Nothing is sold here: paid listings never change who shows up.</p>
+</div></section>
+<section class="band"><div class="wrap narrow">
+  <div class="bar" aria-hidden="true"><i id="pbar"></i></div>
+  <form id="pathForm" onsubmit="return false">{steps}</form>
+  <div id="results" hidden></div>
+  <p><button type="button" class="linkbtn" id="pback" hidden>← Back</button></p>
+</div></section>
+</main>
+<script>{{
+const $=i=>document.getElementById(i),ans={{}},esc=s=>String(s??'').replace(/[&<>"']/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}})[c]);
+let step=0,P=[],E=[],Z=null;
+const show=n=>{{step=n;document.querySelectorAll('.step').forEach(s=>s.hidden=+s.dataset.step!==n);$('pbar').style.width=(n/5*100)+'%';$('pback').hidden=n===0;$('results').hidden=true;$('pathForm').hidden=false;}};
+document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{{ans[b.dataset.k]=b.dataset.v;document.querySelectorAll(`.opt[data-k="${{b.dataset.k}}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));show(step+1);if(step===4)$('pzip').focus();}}));
+$('pback').addEventListener('click',()=>show(Math.max(0,step-1)));
+try{{const s=JSON.parse(localStorage.getItem('lhh-path')||'{{}}');if(s.zip)$('pzip').value=s.zip;if(s.rad)$('prad').value=s.rad;}}catch{{}}
+const miles=(a,b)=>{{const R=3958.8,t=Math.PI/180,dLa=(b[0]-a[0])*t,dLo=(b[1]-a[1])*t,h=Math.sin(dLa/2)**2+Math.cos(a[0]*t)*Math.cos(b[0]*t)*Math.sin(dLo/2)**2;return 2*R*Math.asin(Math.sqrt(h));}};
+const W={{fun:{{'Rec league':3,'CYO':3,'Camp or clinic':2,'Training':1,'Town travel':1}},skills:{{'Training':3,'Camp or clinic':3,'AAU / travel club':1,'Rec league':1,'CYO':1,'Town travel':1}},team:{{'CYO':3,'Town travel':3,'Rec league':2,'AAU / travel club':2}},compete:{{'AAU / travel club':3,'Town travel':2,'Training':2,'Camp or clinic':1,'CYO':1}}}};
+const X={{new:{{'Rec league':1,'CYO':1,'Camp or clinic':1,'AAU / travel club':-2}},rec:{{'Town travel':1,'CYO':1}},comp:{{'AAU / travel club':1,'Town travel':1,'Rec league':-1}},elite:{{'AAU / travel club':2,'Rec league':-2,'CYO':-1}}}};
+const WHY={{'Rec league':'a rec league: low pressure, close to home','CYO':'a CYO parish league: real games, usually low cost','Camp or clinic':'camps and clinics: short and skill-focused','Training':'skills training','Town travel':'a town travel team: games against nearby towns','AAU / travel club':'an AAU or travel club: tryouts and tournaments'}};
+async function go(){{
+  const z=$('pzip').value.trim(),rad=+$('prad').value;$('perr').hidden=true;
+  if(!/^\\d{{5}}$/.test(z)){{$('perr').textContent='Please enter a 5-digit ZIP code.';$('perr').hidden=false;return;}}
+  [P,E,Z]=await Promise.all([P.length?P:fetch('programs.json').then(r=>r.json()),E.length?E:fetch('events.json').then(r=>r.json()).catch(()=>[]),Z||fetch('data/ny-zips.json').then(r=>r.json())]);
+  const here=Z[z];if(!here){{$('perr').textContent="We don't recognize that New York ZIP code. Try a nearby one.";$('perr').hidden=false;return;}}
+  try{{localStorage.setItem('lhh-path',JSON.stringify({{zip:z,rad}}))}}catch{{}}
+  const res=[];
+  for(const p of P){{
+    if(p.status==='Inactive')continue;
+    if(ans.girls==='must'&&!p.girlsOnly)continue;
+    const lv=p.levels||[];if(lv.length&&!lv.includes(ans.grade))continue;
+    let best=null;for(const l of p.locations||[])if(l.lat!=null){{const d=miles(here,[l.lat,l.lng]);if(!best||d<best.d)best={{d,l}};}}
+    if(!best||best.d>rad)continue;
+    const why=[];let sc=(W[ans.goal][p.cat]||0)+(X[ans.exp][p.cat]||0);
+    if(WHY[p.cat])why.push('It\\'s '+WHY[p.cat]+'.');
+    if(p.girlsOnly){{sc+=ans.girls==='prefer'?2:ans.girls==='must'?1:0;why.push('Girls-only.');}}
+    if(lv.length)why.push('Takes '+ans.grade.toLowerCase()+' players ('+esc(p.ages)+').');else{{sc-=1;why.push('Ages aren\\'t listed, so check with the program.');}}
+    sc+={{'Active':2,'Likely active':1,'Unverified':-1}}[p.status]||0;
+    if(p.status==='Active')why.push('Confirmed active ('+esc(p.last)+').');
+    const ev=E.find(x=>x.slug===p.slug);if(ev){{sc+=1;why.push('Coming up: '+esc(ev.title)+', '+esc(ev.range)+'.');}}
+    sc+=(rad-best.d)/rad*2;
+    res.push({{p,sc,d:best.d,l:best.l,why}});
+  }}
+  res.sort((a,b)=>b.sc-a.sc||a.d-b.d);
+  LHH.event('path_complete',{{grade:ans.grade,level:ans.exp,goal:ans.goal,girls:ans.girls,matches:res.length}});
+  const card=r=>`<article class="match"><div class="mtop"><h3><a href="programs/${{esc(r.p.slug)}}.html">${{esc(r.p.name)}}</a></h3><span class="dist">${{r.d<1?'Under 1':Math.round(r.d)}} mi</span></div>
+    <p class="mwhere">${{esc([r.l.venue,r.l.town].filter(Boolean).join(', '))}}${{r.l.roles&&r.l.roles.length?' ('+esc(r.l.roles.join(', '))+')':''}} · ${{esc(r.p.statusText)}}</p>
+    <ul>${{r.why.map(w=>'<li>'+w+'</li>').join('')}}</ul>
+    <p class="mlinks"><a href="programs/${{esc(r.p.slug)}}.html">See the program</a>${{r.p.website?`<a href="${{esc(LHH.utm(r.p.website,r.p.slug))}}" target="_blank" rel="noopener" data-slug="${{esc(r.p.slug)}}">Visit their site</a>`:''}}</p></article>`;
+  const top=res.slice(0,6),rest=res.slice(6);
+  $('results').innerHTML=res.length?`<h2>Her best matches</h2><p class="soft">${{res.length}} program${{res.length===1?'':'s'}} within ${{rad}} miles of ${{esc(z)}} fit. The best fits are first; always confirm dates and costs with the program.</p>${{top.map(card).join('')}}${{rest.length?`<details><summary>Show ${{rest.length}} more</summary>${{rest.map(card).join('')}}</details>`:''}}<p class="soft">Missing a program? <a href="index.html#suggest">Tell us about it.</a></p><p><button type="button" class="btn ghost" id="again">Start over</button></p>`
+    :`<h2>No close matches yet</h2><p>Nothing within ${{rad}} miles fits all of her answers. Try a longer drive, or "Doesn't matter" for girls-only. Our directory is growing every week; <a href="index.html#alerts">get tryout alerts</a> and we'll email you when programs near you post dates.</p><p><button type="button" class="btn ghost" id="again">Start over</button></p>`;
+  $('pathForm').hidden=true;$('results').hidden=false;$('pbar').style.width='100%';$('results').scrollIntoView({{behavior:'smooth'}});
+  $('again').addEventListener('click',()=>show(0));
+  $('results').querySelectorAll('a[data-slug]').forEach(a=>a.addEventListener('click',()=>LHH.track('site_click',a.dataset.slug,a.hostname)));
+}}
+$('pgo').addEventListener('click',go);$('pzip').addEventListener('keydown',e=>{{if(e.key==='Enter')go();}});
+}}</script>
+""" + FOOT
+
+
 def main():
     programs = json.loads((ROOT / "programs.json").read_text())
     events = json.loads((ROOT / "data/events.json").read_text())
@@ -373,13 +455,14 @@ def main():
     for x in events:
         (ROOT / "calendar" / f"{x['id']}.ics").write_text(ics(x, f"{SITE}/calendar"))
     (ROOT / "calendar.html").write_text(calendar_page(events, by_name))
+    (ROOT / "path.html").write_text(path_page())
 
     up = sorted([dict(x, slug=by_name[x["program"]]["slug"], region=by_name[x["program"]]["region"],
                       range=date_range(x), label=KIND.get(x["kind"], ("Date", ""))[0])
                  for x in events if d(x["end"]) >= TODAY], key=lambda x: (x["start"], x["end"]))
     (ROOT / "events.json").write_text(json.dumps(up, ensure_ascii=False, indent=0))
 
-    urls = [f"{SITE}/", f"{SITE}/calendar"] + [f"{SITE}/programs/{p['slug']}" for p in programs]
+    urls = [f"{SITE}/", f"{SITE}/calendar", f"{SITE}/path"] + [f"{SITE}/programs/{p['slug']}" for p in programs]
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")

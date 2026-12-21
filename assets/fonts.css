@@ -1,0 +1,15 @@
+/* Self-hosted fonts (SIL Open Font License): Big Shoulders Display for headlines, Hanken Grotesk for text */
+@font-face{font-family:"Big Shoulders Display";font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/big-shoulders-display-latin-wght-normal.woff2) format("woff2-variations")}
+@font-face{font-family:"Hanken Grotesk";font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2-variations")}
+@font-face{font-family:"Hanken Grotesk";font-style:italic;font-display:swap;font-weight:100 900;src:url(fonts/hanken-grotesk-latin-wght-italic.woff2) format("woff2-variations")}
+:root{--display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--text:"Hanken Grotesk",system-ui,sans-serif}
+body{font-family:var(--text)!important}
+h1,h2,h3,.display{font-family:var(--display);font-weight:800;letter-spacing:.005em;text-transform:uppercase;line-height:.98}
+h1{font-size:clamp(46px,7.2vw,92px)}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:24px;line-height:1.05}
+.logo{font-family:var(--display);font-weight:900;font-size:27px;letter-spacing:.01em;text-transform:uppercase;display:flex;align-items:center;gap:9px;text-decoration:none}
+.logo svg{width:30px;height:30px;flex:none}
+.logo i{display:none}
+.btn{font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase}
+.leaflet-popup-content{font-family:var(--text)!important}
