@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:greater-rochester-area-basketball-grab-season-2026-12-26@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270101
+SUMMARY:GRAB Holiday Classic (Greater Rochester Area Basketball (GRAB))
+LOCATION:Rochester\, NY
+DESCRIPTION:\nDetails: https://www.facebook.com/groups/2005212859734888/permalink/4591229071133241/\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/groups/2005212859734888/permalink/4591229071133241/
+END:VEVENT
+END:VCALENDAR

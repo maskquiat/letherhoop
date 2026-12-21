@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:springville-youth-inc-girls-travel-basketball-clinic-2027-01-05@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270129
+SUMMARY:Girls grades 5-6 travel practice (Springville Youth\, Inc. Girls' Travel Basketball)
+LOCATION:Springville-Griffith Institute Elementary School Gym\, Springville
+DESCRIPTION:7:00-8:30 PM\nDetails: http://www.syionline.org/Sports-Programs/Basketball/Travel-Basketball.aspx\nhttps://letherhoop.com/calendar
+URL:http://www.syionline.org/Sports-Programs/Basketball/Travel-Basketball.aspx
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:shane-the-dribble-machine-holiday-classic-skills-clinic-clinic-2026-12-29@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261231
+SUMMARY:Youth Basketball Skills & Development Clinic (boys and girls) + girls tournament (Shane The Dribble Machine Holiday Classic & Skills Clinic)
+LOCATION:New Rochelle\; Salesian High School
+DESCRIPTION:\nDetails: https://www.instagram.com/p/Dg2rNqqFiEM/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/Dg2rNqqFiEM/
+END:VEVENT
+END:VCALENDAR

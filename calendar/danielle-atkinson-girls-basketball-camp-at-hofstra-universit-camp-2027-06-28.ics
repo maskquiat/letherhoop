@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:danielle-atkinson-girls-basketball-camp-at-hofstra-universit-camp-2027-06-28@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270703
+SUMMARY:Girls Basketball Camp Week 1 (Danielle Atkinson Girls Basketball Camp at Hofstra University)
+LOCATION:Hempstead\; David S. Mack Sports Complex\, Hofstra University
+DESCRIPTION:\nDetails: https://www.hofstra.edu/academics/ce/summer-camp/girls-basketball-camps.html\nhttps://letherhoop.com/calendar
+URL:https://www.hofstra.edu/academics/ce/summer-camp/girls-basketball-camps.html
+END:VEVENT
+END:VCALENDAR

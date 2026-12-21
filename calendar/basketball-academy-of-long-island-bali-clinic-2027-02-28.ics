@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:basketball-academy-of-long-island-bali-clinic-2027-02-28@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Winter 2 clinics start (Basketball Academy of Long Island (BALI))
+LOCATION:Huntington Station\; Next Level Sports Center\, 156 Railroad St
+DESCRIPTION:\nDetails: https://wherewehoopin.com/youth/basketball-academy-of-long-island\nhttps://letherhoop.com/calendar
+URL:https://wherewehoopin.com/youth/basketball-academy-of-long-island
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:wantagh-seaford-pal-basketball-deadline-2026-12-31@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Winter league waitlist registration closes (Wantagh-Seaford PAL Basketball)
+LOCATION:Wantagh\; Wantagh/Seaford schools
+DESCRIPTION:\nDetails: https://www.wantaghseafordpal.org/basketball\nhttps://letherhoop.com/calendar
+URL:https://www.wantaghseafordpal.org/basketball
+END:VEVENT
+END:VCALENDAR

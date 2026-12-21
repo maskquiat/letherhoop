@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:impact-youth-league-nyc-season-2027-01-02@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270328
+SUMMARY:Impact Youth League Winter League (Impact Youth League NYC)
+LOCATION:Harlem\, Manhattan\; P.S. 161 Pedro A. Campos\, 499 W 133rd Street
+DESCRIPTION:\nDetails: https://www.impactyouthleaguenyc.com/\nhttps://letherhoop.com/calendar
+URL:https://www.impactyouthleaguenyc.com/
+END:VEVENT
+END:VCALENDAR

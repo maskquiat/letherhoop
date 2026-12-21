@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:campbell-savona-youth-basketball-season-2027-01-03@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270308
+SUMMARY:Season opener / Opening Day (Campbell-Savona Youth Basketball)
+LOCATION:Campbell-Savona
+DESCRIPTION:Sundays\nDetails: https://www.facebook.com/CampbellSavonaYouthBasketball/posts/pfbid0hsrpsgN9M8SnVkrfQL6xCthio1RqMVxUWoycYeJMpAsQKxoBtFxddD4vjXbvYRGDl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/CampbellSavonaYouthBasketball/posts/pfbid0hsrpsgN9M8SnVkrfQL6xCthio1RqMVxUWoycYeJMpAsQKxoBtFxddD4vjXbvYRGDl
+END:VEVENT
+END:VCALENDAR

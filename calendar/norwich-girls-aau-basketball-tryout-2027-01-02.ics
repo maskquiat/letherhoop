@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:norwich-girls-aau-basketball-tryout-2027-01-02@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+SUMMARY:Norwich Girls 7th & 8th Grade AAU 2027 Open Tryouts (Norwich Girls AAU Basketball)
+LOCATION:Norwich YMCA
+DESCRIPTION:Jan 2 5:00-6:30 PM\; Jan 3 9:00-10:30 AM\nDetails: https://www.facebook.com/permalink.php?story_fbid=pfbid03GgjCRKwYVjoVAc3bjuqJTtSCHBTvPAiuyKZconZoaAGX4zMjHcM1M992gYnuCaGl&id=61579169339920\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid03GgjCRKwYVjoVAc3bjuqJTtSCHBTvPAiuyKZconZoaAGX4zMjHcM1M992gYnuCaGl&id=61579169339920
+END:VEVENT
+END:VCALENDAR

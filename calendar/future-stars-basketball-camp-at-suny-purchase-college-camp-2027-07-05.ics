@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:future-stars-basketball-camp-at-suny-purchase-college-camp-2027-07-05@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+SUMMARY:Girls-only basketball camp session (Future Stars Basketball Camp at SUNY Purchase College)
+LOCATION:Purchase\; SUNY Purchase College
+DESCRIPTION:\nDetails: https://www.fscamps.com/purchase/basketball-camp\nhttps://letherhoop.com/calendar
+URL:https://www.fscamps.com/purchase/basketball-camp
+END:VEVENT
+END:VCALENDAR

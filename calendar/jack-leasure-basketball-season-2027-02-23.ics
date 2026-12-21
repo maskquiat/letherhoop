@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jack-leasure-basketball-season-2027-02-23@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270320
+SUMMARY:2027 Learn to Play League (Jack Leasure Basketball)
+LOCATION:Canandaigua Elementary School
+DESCRIPTION:Tue/Fri nights\, 1-hour games 5:30 or 6:45 PM\nDetails: https://jackleasurebasketball.leagueapps.com/leagues/basketball/5202154-2027-learn-to-play-league?ngmp_2023_iframe_transition=1\nhttps://letherhoop.com/calendar
+URL:https://jackleasurebasketball.leagueapps.com/leagues/basketball/5202154-2027-learn-to-play-league?ngmp_2023_iframe_transition=1
+END:VEVENT
+END:VCALENDAR

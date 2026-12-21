@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:city-of-hudson-department-of-youth-youth-dept-basketball-lea-season-2027-01-04@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270307
+SUMMARY:YDBL season (City of Hudson Department of Youth - Youth Dept Basketball League (YDBL))
+LOCATION:Hudson
+DESCRIPTION:\nDetails: https://www.govserv.org/US/Hudson/1693447497581895/City-of-Hudson-Department-of-Youth\nhttps://letherhoop.com/calendar
+URL:https://www.govserv.org/US/Hudson/1693447497581895/City-of-Hudson-Department-of-Youth
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:southampton-youth-services-sys-hoops-season-2027-01-09@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Winter Basketball League starts - grades 3-4 co-ed and grades 5-6 girls (Southampton Youth Services (SYS) Hoops)
+LOCATION:Southampton\; Southampton Youth Services\, 1370A Majors Path
+DESCRIPTION:\nDetails: https://www.sysinc.org/pages/basketball\nhttps://letherhoop.com/calendar
+URL:https://www.sysinc.org/pages/basketball
+END:VEVENT
+END:VCALENDAR

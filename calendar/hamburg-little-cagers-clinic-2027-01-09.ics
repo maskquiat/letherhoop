@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hamburg-little-cagers-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270207
+SUMMARY:7-9 Girls Developmental sessions (Hamburg Little Cagers)
+LOCATION:Armor Elementary School\, Hamburg
+DESCRIPTION:\nDetails: https://www.hamburglittlecagers.com/_files/ugd/7b1f0f_bebf5cc4a85e4389ac50d51ea85eb3ed.pdf\nhttps://letherhoop.com/calendar
+URL:https://www.hamburglittlecagers.com/_files/ugd/7b1f0f_bebf5cc4a85e4389ac50d51ea85eb3ed.pdf
+END:VEVENT
+END:VCALENDAR

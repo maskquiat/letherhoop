@@ -1,0 +1,304 @@
+"""Import a Muse research run (programs CSV + dates CSV) into programs.json and data/events.json.
+
+Usage: python3 tools/import_muse.py PROGRAMS.csv DATES.csv OUT.sql
+Writes the site data files in place and a SQL file that mirrors the same changes into Supabase.
+"""
+import csv, json, re, sys, os, datetime
+sys.path.insert(0, os.path.dirname(__file__))
+from geocode import geo, city, county as county_pts
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TODAY = datetime.date.today().isoformat()
+SOURCE = "agent:muse (Dec 2026 research)"
+
+REGION = {}
+for r, cs in {
+    "NYC": "new york,kings,queens,bronx,richmond",
+    "Long Island": "nassau,suffolk",
+    "Westchester": "westchester",
+    "Rockland": "rockland",
+    "Mid-Hudson": "orange,ulster,dutchess,putnam,sullivan",
+    "Capital Region": "albany,rensselaer,schenectady,saratoga,warren,washington,columbia,greene,montgomery,fulton,schoharie",
+    "North Country": "clinton,essex,franklin,st. lawrence,jefferson,lewis,hamilton",
+    "Central NY": "onondaga,oneida,herkimer,madison,oswego,cayuga,cortland,otsego,chenango",
+    "Rochester / Finger Lakes": "monroe,ontario,wayne,livingston,seneca,yates,genesee",
+    "Western NY": "erie,niagara,chautauqua,cattaraugus,allegany,wyoming,orleans",
+    "Southern Tier": "broome,tioga,chemung,steuben,schuyler,tompkins,delaware",
+}.items():
+    for c in cs.split(","):
+        REGION[c] = r
+
+CATS = ["AAU / travel club", "Town travel", "Rec league", "CYO", "Training", "Camp or clinic", "Other"]
+LEVELS = ["Elementary", "Middle school", "High school"]
+KINDS = {"tryout", "camp", "clinic", "season", "registration", "deadline"}
+ALIAS = {  # Muse names for programs already listed under another name
+    "Faith and Grind (Faith & Grind Basketball School)": "Faith and Grind",
+    "Frenji Sports (Team Frenji Lady Stars)": "Frenji Sports",
+    "East Fishkill Basketball Camp": "Town of East Fishkill Recreation - Youth Basketball",
+    "Cap City Scrappers / Lady Scrappers": "Lady Scrappers / Cap City Scrappers",
+}
+COUNTY_FIX = {"st lawrence": "st. lawrence", "new york city": "new york", "manhattan": "new york", "brooklyn": "kings", "staten island": "richmond"}
+
+
+def split(s):
+    return [x.strip() for x in re.split(r"[;\n]", s or "") if x.strip()]
+
+
+def counties(s):
+    out = []
+    for c in re.split(r"[;&,/]| and ", (s or "").lower()):
+        c = re.sub(r"\bcounty\b", "", c).strip()
+        c = COUNTY_FIX.get(c, c)
+        if c:
+            out.append(c)
+    return out
+
+
+def slugify(name, taken):
+    s = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:60].strip("-")
+    base, i = s, 2
+    while s in taken:
+        s, i = f"{base}-{i}", i + 1
+    taken.add(s)
+    return s
+
+
+def levels_from(text, given):
+    lv = [l for l in LEVELS if l.lower() in (given or "").lower()]
+    if lv:
+        return lv
+    t = (text or "").lower()
+    nums = [int(n) for n in re.findall(r"(\d{1,2})", t)]
+    if not nums:
+        return []
+    if "u" in t and re.search(r"\d{1,2}u\b", t):
+        nums = [n - 1 for n in nums]  # 12U is roughly age 11, so treat as an age
+        kind = "age"
+    elif "grade" in t or re.search(r"\b(k|pre-?k)\b", t):
+        kind = "grade"
+    else:
+        kind = "age"
+    lo, hi = min(nums), max(nums)
+    if re.search(r"\b(k|pre-?k|kindergarten)\b", t):
+        lo = 0
+    out = []
+    if kind == "grade":
+        if lo <= 5: out.append("Elementary")
+        if lo <= 8 and hi >= 6: out.append("Middle school")
+        if hi >= 9: out.append("High school")
+    else:
+        if lo <= 10: out.append("Elementary")
+        if lo <= 13 and hi >= 11: out.append("Middle school")
+        if hi >= 14: out.append("High school")
+    return out
+
+
+def url(u):
+    u = (u or "").strip()
+    if not u or " " in u:
+        return ""
+    return u if u.startswith("http") else "https://" + u
+
+
+def socials(r):
+    out = []
+    ig = (r.get("instagram") or "").strip()
+    if ig:
+        h = re.sub(r"^https?://(www\.)?instagram\.com/", "", ig).strip("@/ ").split("/")[0].split("?")[0]
+        if h and h not in ("p", "reel") and re.fullmatch(r"[A-Za-z0-9._]+", h):
+            out.append({"name": "Instagram", "url": f"https://www.instagram.com/{h}"})
+    fb = (r.get("facebook") or "").strip()
+    if fb.startswith("http") and not re.search(r"/posts/|permalink|/groups/|/reel/|/share/|story_fbid", fb):
+        out.append({"name": "Facebook", "url": fb})
+    elif fb.startswith("@"):
+        out.append({"name": "Facebook", "url": "https://www.facebook.com/" + fb.strip("@")})
+    return out
+
+
+def locate(town, cty):
+    g, lvl, name = geo({"area": town})
+    if g:
+        return g, lvl
+    for c in counties(cty):
+        if c in county_pts:
+            return county_pts[c], "county"
+    return None, None
+
+
+def locations(r):
+    towns, venues = split(r["towns"]), split(r["venues"])
+    locs = [{"town": re.sub(r"\s*\(.*?\)\s*$", "", t).strip() or t, "venue": "", "roles": []} for t in towns]
+    left = []
+    for v in venues:
+        hit = next((l for l in locs if l["town"] and l["town"].lower() in v.lower() and not l["venue"]), None) \
+            or next((l for l in locs if l["town"] and l["town"].lower() in v.lower()), None)
+        if hit:
+            v = re.sub(r",\s*" + re.escape(hit["town"]) + r"\s*$", "", v, flags=re.I)
+            hit["venue"] = f'{hit["venue"]}; {v}' if hit["venue"] else v
+        else:
+            left.append(v)
+    if left:
+        if len(left) == len([l for l in locs if not l["venue"]]):
+            for l, v in zip([l for l in locs if not l["venue"]], left):
+                l["venue"] = v
+        elif locs:
+            l0 = locs[0]
+            l0["venue"] = "; ".join(([l0["venue"]] if l0["venue"] else []) + left)
+    seen, out = set(), []
+    for l in locs:
+        g, lvl = locate(l["town"], r["county"])
+        if g:
+            if (g, l["venue"]) in seen:
+                continue
+            seen.add((g, l["venue"]))
+            l.update(lat=g[0], lng=g[1], geo=lvl)
+        out.append(l)
+    if out:
+        out[0]["home"] = True
+    return out
+
+
+def region_of(r):
+    for c in counties(r["county"]):
+        if c in REGION:
+            return REGION[c]
+    return "Location not confirmed"
+
+
+def to_program(r, slug):
+    cat = r["category"] if r["category"] in CATS else "Other"
+    also = [c for c in split(r["also_offers"]) if c in CATS and c != cat]
+    locs = locations(r)
+    home = next((l for l in locs if l.get("home")), {})
+    cty = counties(r["county"])
+    area = (home.get("town") or r["towns"]) + (f" ({cty[0].title()})" if len(cty) == 1 else "")
+    p = {
+        "name": r["program_name"].strip(), "region": region_of(r), "area": area,
+        "type": cat, "cat": cat, "girls": r["girls_offering"] or "Not confirmed",
+        "girlsOnly": r["girls_offering"] == "Girls-only",
+        "ages": r["ages_or_grades"] or "Not listed",
+        "levels": levels_from(r["ages_or_grades"], r["levels"]),
+        "status": r["status"] if r["status"] in ("Active", "Likely active", "Inactive") else "Unverified",
+        "last": r["last_seen_running"], "evidence": r["what_they_do"],
+        "source": url(r["proof_link"]), "slug": slug, "locations": locs,
+        "notes": r["notes"], "addedBy": SOURCE, "added": TODAY,
+    }
+    p["statusText"] = p["status"]
+    if also: p["alsoCats"] = also
+    if url(r["website"]): p["website"] = url(r["website"])
+    if r["public_email"].strip(): p["email"] = r["public_email"].strip()
+    if r["public_phone"].strip(): p["phone"] = r["public_phone"].strip()
+    so = socials(r)
+    if so: p["social"] = so
+    if home.get("lat") is not None:
+        p.update(lat=home["lat"], lng=home["lng"], geo=home["geo"])
+    return p
+
+
+def main(pcsv, dcsv, out_sql):
+    P = json.load(open(f"{ROOT}/programs.json"))
+    by_name = {p["name"]: p for p in P}
+    taken = {p["slug"] for p in P}
+    rows = list(csv.DictReader(open(pcsv)))
+    added, updated = [], []
+    for r in rows:
+        name = ALIAS.get(r["program_name"].strip(), r["program_name"].strip())
+        if r["new_or_update"].strip() == "update" and name in by_name:
+            old = by_name[name]
+            new = to_program(dict(r, program_name=name), old["slug"])
+            if name == "Town of East Fishkill Recreation - Youth Basketball":
+                # Muse found the town's summer camp: add it, keep the league listing as it is
+                old["alsoCats"] = sorted(set(old.get("alsoCats", [])) | {"Camp or clinic"})
+                old["evidence"] = old.get("evidence", "") + " Also runs a week-long summer camp for grades 4-9."
+                old["notes"] = r["notes"]
+            else:
+                keep = {k: old[k] for k in ("slug", "name", "offerings", "trust", "learnMore") if k in old}
+                for k in ("website", "email", "phone", "social", "alsoCats"):
+                    if k in old and k not in new:
+                        keep[k] = old[k]
+                old.clear(); old.update(new); old.update(keep)
+                old.pop("addedBy", None); old.pop("added", None); old["updatedBy"] = SOURCE
+            updated.append(old)
+        elif name in by_name:
+            continue
+        else:
+            p = to_program(r, slugify(name, taken))
+            P.append(p); by_name[p["name"]] = p; added.append(p)
+
+    # Pro Skills Long Island: Muse found only boys club teams for 2027
+    ps = by_name.get("Pro Skills Basketball - Long Island")
+    if ps:
+        ps["girls"] = "Co-ed (2027 club teams listed are boys only)"
+
+    E = json.load(open(f"{ROOT}/data/events.json"))
+    ids = {e["id"] for e in E}
+    newev = []
+    for d in csv.DictReader(open(dcsv)):
+        if d["date_type"] not in KINDS or not d["start_date"]:
+            continue
+        end = d["end_date"] or d["start_date"]
+        if end < TODAY:
+            continue
+        title, _, extra = d["title"].partition(" — ")
+        base = re.sub(r"[^a-z0-9]+", "-", f'{by_name.get(d["program_name"], {}).get("slug", d["program_name"])}-{d["date_type"]}-{d["start_date"]}'.lower())[:80]
+        i, eid = 2, base
+        while eid in ids:
+            eid, i = f"{base}-{i}", i + 1
+        ids.add(eid)
+        ev = {"id": eid, "program": d["program_name"], "kind": d["date_type"], "title": title.strip(),
+              "start": d["start_date"], "end": end, "time": d["time"], "ages": d["ages"],
+              "girlsOnly": d["girls_only"].strip().lower() == "yes", "where": d["town_or_venue"],
+              "source": url(d["proof_link"]), "checked": TODAY}
+        if extra: ev["note"] = extra.strip()
+        if not d["end_date"]: ev["openEnded"] = True
+        E.append(ev); newev.append(ev)
+
+    json.dump(P, open(f"{ROOT}/programs.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(E, open(f"{ROOT}/data/events.json", "w"), indent=1, ensure_ascii=False)
+    write_sql(added, updated, newev, out_sql)
+    print(f"{len(added)} added, {len(updated)} updated, {len(newev)} dates; total {len(P)} programs")
+    print("no location:", sum(1 for p in added + updated if p.get("lat") is None))
+
+
+def q(v):
+    if v is None or v == "":
+        return "null"
+    if isinstance(v, bool):
+        return "true" if v else "false"
+    if isinstance(v, (int, float)):
+        return str(v)
+    if isinstance(v, list):
+        return "array[" + ",".join(q(x) for x in v) + "]::text[]" if v else "'{}'::text[]"
+    return "'" + str(v).replace("'", "''") + "'"
+
+
+def write_sql(added, updated, events, path):
+    out = []
+    for p in added + updated:
+        cols = dict(slug=p["slug"], name=p["name"], region=p["region"], area=p["area"], type_text=p["type"],
+                    category=p["cat"], girls_offering=p["girls"], girls_only=p["girlsOnly"], ages_text=p["ages"],
+                    levels=p["levels"], website=p.get("website"), public_email=p.get("email"), phone=p.get("phone"),
+                    status=p["status"], status_text=p["statusText"], last_confirmed_label=p.get("last"),
+                    evidence=p.get("evidence"), source_url=p.get("source"), lat=p.get("lat"), lng=p.get("lng"),
+                    geo_level=p.get("geo"), published=True)
+        names = ",".join(cols)
+        vals = ",".join(q(v) for v in cols.values())
+        sets = ",".join(f"{k}=excluded.{k}" for k in cols if k != "slug") + ",updated_at=now()"
+        out.append(f"insert into programs ({names}) values ({vals}) on conflict (slug) do update set {sets};")
+        pid = f"(select id from programs where slug={q(p['slug'])})"
+        out.append(f"update program_locations set active=false, updated_at=now() where program_id={pid};")
+        for l in p.get("locations", []):
+            out.append("insert into program_locations (program_id,town,venue,roles,is_home,lat,lng,geo_level,active) values "
+                       f"({pid},{q(l['town'])},{q(l.get('venue'))},{q(l.get('roles', []))},{q(bool(l.get('home')))},{q(l.get('lat'))},{q(l.get('lng'))},{q(l.get('geo'))},true);")
+        if p.get("source"):
+            out.append(f"insert into sources (program_id,url,kind,note,seen_at) values ({pid},{q(p['source'])},'muse',{q(p.get('notes'))},{q(TODAY)});")
+        out.append(f"insert into verifications (program_id,checked_by,result,evidence,source_url) values ({pid},{q(SOURCE)},{q('updated' if p in updated else 'imported')},{q(p.get('evidence'))},{q(p.get('source'))});")
+    for e in events:
+        out.append("insert into events (key,program_id,kind,title,starts_on,ends_on,time_text,ages_text,girls_only,location,source_url,checked_on,verified) "
+                   f"select {q(e['id'])},id,{q(e['kind'])},{q(e['title'])},{q(e['start'])},{q(e['end'])},{q(e['time'])},{q(e['ages'])},{q(e['girlsOnly'])},{q(e['where'])},{q(e['source'])},{q(e['checked'])},false "
+                   f"from programs where name={q(e['program'])} and not exists (select 1 from events where key={q(e['id'])}) limit 1;")
+    open(path, "w").write("\n".join(out) + "\n")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:4])

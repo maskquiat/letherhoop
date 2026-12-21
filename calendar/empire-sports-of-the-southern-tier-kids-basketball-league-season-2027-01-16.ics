@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:empire-sports-of-the-southern-tier-kids-basketball-league-season-2027-01-16@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Kids Winter Basketball League starts (Empire Sports of the Southern Tier - Kids Basketball League)
+LOCATION:Empire Sports\, Elmira
+DESCRIPTION:\nDetails: https://www.facebook.com/permalink.php?story_fbid=pfbid02fXZWBeSSbKAQFTe5qiFyN5v6n4yhMdzteMjPcGP4osG68AFoSGuaaQc8ZEiPPVosl&id=100068820283052\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02fXZWBeSSbKAQFTe5qiFyN5v6n4yhMdzteMjPcGP4osG68AFoSGuaaQc8ZEiPPVosl&id=100068820283052
+END:VEVENT
+END:VCALENDAR

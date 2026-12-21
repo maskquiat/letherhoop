@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:harrison-youth-basketball-season-2027-01-08@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:2027 Youth Basketball league play begins (Harrison Youth Basketball)
+LOCATION:Harrison
+DESCRIPTION:\nDetails: https://www.harrison-ny.gov/recreation/files/3rd-8th-grade-basketball-0\nhttps://letherhoop.com/calendar
+URL:https://www.harrison-ny.gov/recreation/files/3rd-8th-grade-basketball-0
+END:VEVENT
+END:VCALENDAR

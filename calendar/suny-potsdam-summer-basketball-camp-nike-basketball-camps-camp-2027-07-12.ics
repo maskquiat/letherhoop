@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:suny-potsdam-summer-basketball-camp-nike-basketball-camps-camp-2027-07-12@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270716
+SUMMARY:SUNY Potsdam Summer Basketball Camp (SUNY Potsdam Summer Basketball Camp (Nike Basketball Camps))
+LOCATION:Maxcy Hall\, SUNY Potsdam\, Potsdam
+DESCRIPTION:9:00am-4:00pm\nDetails: https://www.ussportscamps.com/basketball/nike/suny-potsdam-summer-basketball-camp\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/suny-potsdam-summer-basketball-camp
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:town-of-clarkstown-parks-recreation-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Basketball League (ages 12-14 section) (Town of Clarkstown Parks & Recreation - Youth Basketball)
+LOCATION:Nanuet\; Pascack Community Center 87 New Clarkstown Rd
+DESCRIPTION:\nDetails: https://www.rec.us/sections/2655d46f-8e5a-49d6-800f-d852c28589f2\nhttps://letherhoop.com/calendar
+URL:https://www.rec.us/sections/2655d46f-8e5a-49d6-800f-d852c28589f2
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:i9-sports-greenburgh-white-plains-woodlands-season-2027-01-10@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270215
+SUMMARY:2027 Winter Basketball League (co-ed) (i9 Sports Greenburgh/White Plains (Woodlands))
+LOCATION:Hartsdale\; Woodlands (475 W Hartsdale Avenue)
+DESCRIPTION:\nDetails: https://www.i9sports.com/programs/greenburgh-white-plains-woodlands-basketball-league-january-2027/198262\nhttps://letherhoop.com/calendar
+URL:https://www.i9sports.com/programs/greenburgh-white-plains-woodlands-basketball-league-january-2027/198262
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hoops-101-clinics-mini-camps-clinic-2027-01-18@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:January 18 1-Day Mini Camp (Hoops 101 Clinics & Mini-Camps)
+LOCATION:Port Washington\; Lutheran Church\, 12 Franklin Avenue
+DESCRIPTION:\nDetails: https://www.hoops101.net/portwashmanhassetclinics\nhttps://letherhoop.com/calendar
+URL:https://www.hoops101.net/portwashmanhassetclinics
+END:VEVENT
+END:VCALENDAR

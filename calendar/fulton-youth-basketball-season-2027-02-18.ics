@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:fulton-youth-basketball-season-2027-02-18@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+SUMMARY:Fulton Youth Basketball playoffs (Fulton Youth Basketball)
+LOCATION:Fulton
+DESCRIPTION:\nDetails: https://www.facebook.com/TetroMediaServices/posts/pfbid02LmPRZus3vS7KPQpFsMRbFzYhvqbx5HoxQDrvGFyqCwq5jpF2Fo3gYAqgNcJD4mjhl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/TetroMediaServices/posts/pfbid02LmPRZus3vS7KPQpFsMRbFzYhvqbx5HoxQDrvGFyqCwq5jpF2Fo3gYAqgNcJD4mjhl
+END:VEVENT
+END:VCALENDAR

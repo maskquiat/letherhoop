@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mba-elite-basketball-tryout-2027-01-24@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:MBA Elite Girls Basketball Tryouts - Spring 2027 (MBA Elite Basketball)
+LOCATION:121 Stillwater Road Unit 18C\, Mahopac
+DESCRIPTION:3rd/4th 3-4pm\; 5th/6th 4-5pm\; 7th/8th 5-6pm\nDetails: https://www.instagram.com/p/DgDEMtMibFM/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DgDEMtMibFM/
+END:VEVENT
+END:VCALENDAR

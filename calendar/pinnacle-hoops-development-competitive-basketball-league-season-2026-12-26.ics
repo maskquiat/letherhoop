@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:pinnacle-hoops-development-competitive-basketball-league-season-2026-12-26@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+SUMMARY:Holiday Hoopfest (Pinnacle Hoops Development Competitive Basketball League)
+LOCATION:Endicott
+DESCRIPTION:\nDetails: https://www.instagram.com/reel/Dew0MfIxmOM/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/reel/Dew0MfIxmOM/
+END:VEVENT
+END:VCALENDAR

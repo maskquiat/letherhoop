@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:long-island-panthers-basketball-incl-lady-panthers-deadline-2027-01-05@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Player Development Training registration closes (Long Island Panthers Basketball (incl. Lady Panthers))
+LOCATION:Malverne\; Howard T. Herber Middle School
+DESCRIPTION:\nDetails: https://wherewehoopin.com/youth/long-island-panthers\nhttps://letherhoop.com/calendar
+URL:https://wherewehoopin.com/youth/long-island-panthers
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:queens-marksmen-dac-sports-deadline-2027-01-03@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Marksmen Basketball Winter League 2026-2027 registration deadline (Queens Marksmen (DAC Sports))
+LOCATION:Whitestone\, Queens\; JHS 194 Whitestone / P.S. 188
+DESCRIPTION:\nDetails: https://dacsports.leagueapps.com/leagues/basketball/5169791?ngmp_2023_iframe_transition=1\nhttps://letherhoop.com/calendar
+URL:https://dacsports.leagueapps.com/leagues/basketball/5169791?ngmp_2023_iframe_transition=1
+END:VEVENT
+END:VCALENDAR

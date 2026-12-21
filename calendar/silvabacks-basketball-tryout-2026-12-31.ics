@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:silvabacks-basketball-tryout-2026-12-31@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Winter/Spring AAU Tryouts - Girls ages 11-13 (Silvabacks Basketball)
+LOCATION:Islip\; 401 Main Street
+DESCRIPTION:\nDetails: https://www.instagram.com/reel/Dg7vi6xM37N/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/reel/Dg7vi6xM37N/
+END:VEVENT
+END:VCALENDAR

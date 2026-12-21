@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lewis-jcc-jcc-rockland-elevate-basketball-academy-clinic-2027-01-03@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Elevate Basketball Academy Girls Division Winter 2027 (Lewis JCC (JCC Rockland) - Elevate Basketball Academy)
+LOCATION:West Nyack\; Lewis JCC 450 West Nyack Road
+DESCRIPTION:\nDetails: https://lewisjcc.org/tribe-event-series/elevate-basketball-academy-girls-division-winter-2027/\nhttps://letherhoop.com/calendar
+URL:https://lewisjcc.org/tribe-event-series/elevate-basketball-academy-girls-division-winter-2027/
+END:VEVENT
+END:VCALENDAR

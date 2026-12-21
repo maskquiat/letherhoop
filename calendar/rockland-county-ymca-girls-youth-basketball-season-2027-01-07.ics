@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:rockland-county-ymca-girls-youth-basketball-season-2027-01-07@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270312
+SUMMARY:Girls Basketball Winter Thursdays (Rockland County YMCA - Girls Youth Basketball)
+LOCATION:Nyack\; Rockland County YMCA
+DESCRIPTION:\nDetails: https://www.rocklandymca.org/youthbasketball\nhttps://letherhoop.com/calendar
+URL:https://www.rocklandymca.org/youthbasketball
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:averill-park-youth-basketball-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270214
+SUMMARY:Hoop Camp K-3 Girls (Averill Park Youth Basketball)
+LOCATION:AMS\, Averill Park
+DESCRIPTION:11:15am-12:30pm\nDetails: https://averillparkyouthbasketball.teamsnapsites.com/hoop-camp/\nhttps://letherhoop.com/calendar
+URL:https://averillparkyouthbasketball.teamsnapsites.com/hoop-camp/
+END:VEVENT
+END:VCALENDAR

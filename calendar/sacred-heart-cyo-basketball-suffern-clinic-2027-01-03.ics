@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:sacred-heart-cyo-basketball-suffern-clinic-2027-01-03@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sacred Heart Basketball Clinic (Sacred Heart CYO Basketball (Suffern))
+LOCATION:Suffern\; Sacred Heart
+DESCRIPTION:\nDetails: https://www.instagram.com/p/DhB6nG_pxId/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DhB6nG_pxId/
+END:VEVENT
+END:VCALENDAR

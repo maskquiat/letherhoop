@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:town-of-new-castle-recreation-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Saturday league games begin (Town of New Castle Recreation Youth Basketball)
+LOCATION:New Castle
+DESCRIPTION:\nDetails: https://www.instagram.com/p/DewqA5IIj7f/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DewqA5IIj7f/
+END:VEVENT
+END:VCALENDAR

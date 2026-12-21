@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:westside-basketball-club-tryout-2027-01-03@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Free AAU tryouts (Westside Basketball Club)
+LOCATION:Roberts Wesleyan University
+DESCRIPTION:Grades 3-6 5:30-7 PM\; Grades 7-11 7:30-9 PM\nDetails: https://westsidebasketballclubny.com/\nhttps://letherhoop.com/calendar
+URL:https://westsidebasketballclubny.com/
+END:VEVENT
+END:VCALENDAR

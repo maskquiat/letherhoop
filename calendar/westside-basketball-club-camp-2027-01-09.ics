@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:westside-basketball-club-camp-2027-01-09@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270214
+SUMMARY:WBC Greece Hoopers Academy (Westside Basketball Club)
+LOCATION:Pine Brook Elementary\, Greece
+DESCRIPTION:Six Saturdays\nDetails: https://westsidebasketballclubny.com/\nhttps://letherhoop.com/calendar
+URL:https://westsidebasketballclubny.com/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:brooklyn-girls-league-season-2027-02-28@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270308
+SUMMARY:Brooklyn Girls League Winter 2026-27 Playoffs and End of Season Party (Brooklyn Girls League)
+LOCATION:Brooklyn\; Brooklyn Basketball Training Center\; Major Owens Recreation Center
+DESCRIPTION:\nDetails: https://www.brooklyngirlsleague.org/schedule\nhttps://letherhoop.com/calendar
+URL:https://www.brooklyngirlsleague.org/schedule
+END:VEVENT
+END:VCALENDAR

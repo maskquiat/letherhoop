@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:watertown-family-ymca-developmental-basketball-basketball-10-season-2027-01-08-2@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270213
+SUMMARY:Rookie Hoops winter session (Watertown Family YMCA Developmental Basketball / Basketball 101)
+LOCATION:Fairgrounds YMCA courts\, Watertown
+DESCRIPTION:Fridays 4:45-5:30pm\nDetails: https://clicknny.com/featured/watertown-ymca-winter-sports-sign-ups-2026\nhttps://letherhoop.com/calendar
+URL:https://clicknny.com/featured/watertown-ymca-winter-sports-sign-ups-2026
+END:VEVENT
+END:VCALENDAR

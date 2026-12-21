@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:z360-hoopz-camp-2026-12-27@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Z360 HoopZ Post Christmas Basketball Camp (Z360 HoopZ)
+LOCATION:Game Point Sports East Syracuse
+DESCRIPTION:12:00 PM-3:00 PM\nDetails: https://www.instagram.com/p/Dg_b4yHlFGW/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/Dg_b4yHlFGW/
+END:VEVENT
+END:VCALENDAR

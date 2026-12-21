@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:seneca-falls-recreation-youth-basketball-season-2027-01-02@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Travel Basketball season begins (Seneca Falls Recreation Youth Basketball)
+LOCATION:Seneca Falls
+DESCRIPTION:Games Saturdays and Sundays\, variable times\nDetails: https://www.facebook.com/SenecaFallsRec/posts/pfbid027KWn3YYXt1J1Q6YEbxVr1tBXh5BsJ9K9Vr8VyVmSbrWuuKZKz6c8W1tFCuMgToQml\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/SenecaFallsRec/posts/pfbid027KWn3YYXt1J1Q6YEbxVr1tBXh5BsJ9K9Vr8VyVmSbrWuuKZKz6c8W1tFCuMgToQml
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:village-of-lewiston-recreation-red-brick-basketball-winter-h-season-2027-01-10@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270308
+SUMMARY:Winter House League 2027 - girls games Sundays (Village of Lewiston Recreation Red Brick Basketball Winter House League)
+LOCATION:Red Brick Indoor Court\, Lewiston
+DESCRIPTION:\nDetails: https://www.instagram.com/p/DgyLtrpAoZu/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DgyLtrpAoZu/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jamestown-area-ymca-youth-basketball-league-tom-buttafaro-yo-season-2027-01-02@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Games begin - 2026-2027 Youth Basketball League (Jamestown Area YMCA Youth Basketball League (Tom Buttafaro Youth Basketball Program))
+LOCATION:Jamestown Area YMCA
+DESCRIPTION:\nDetails: https://www.jamestownymca.org/sportsaquaticsrecreation/youthbasketball\nhttps://letherhoop.com/calendar
+URL:https://www.jamestownymca.org/sportsaquaticsrecreation/youthbasketball
+END:VEVENT
+END:VCALENDAR

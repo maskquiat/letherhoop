@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lewisboro-parks-recreation-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270308
+SUMMARY:Game weekends resume\; playoffs and championships (Lewisboro Parks & Recreation Youth Basketball)
+LOCATION:Lewisboro\; Katonah-Lewisboro school gyms and neighboring towns
+DESCRIPTION:\nDetails: https://www.lewisbororecreation.com/youthbasketball\nhttps://letherhoop.com/calendar
+URL:https://www.lewisbororecreation.com/youthbasketball
+END:VEVENT
+END:VCALENDAR

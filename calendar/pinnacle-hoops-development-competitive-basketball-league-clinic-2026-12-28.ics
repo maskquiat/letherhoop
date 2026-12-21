@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:pinnacle-hoops-development-competitive-basketball-league-clinic-2026-12-28@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Free Holiday Hoops Training (Rage Athletic Club / Pinnacle Hoops) (Pinnacle Hoops Development Competitive Basketball League)
+LOCATION:Crescent Academy\, Endicott
+DESCRIPTION:5-7 PM and 7-9 PM by grade/gender\nDetails: https://www.instagram.com/p/Dg-atnvRiH0/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/Dg-atnvRiH0/
+END:VEVENT
+END:VCALENDAR

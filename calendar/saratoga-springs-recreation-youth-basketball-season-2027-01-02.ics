@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:saratoga-springs-recreation-youth-basketball-season-2027-01-02@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270209
+SUMMARY:Little Hoopsters Winter Session (Saratoga Springs Recreation Youth Basketball)
+LOCATION:Saratoga Springs
+DESCRIPTION:\nDetails: https://www.saratogaspringsny.gov/2628/Basketball\nhttps://letherhoop.com/calendar
+URL:https://www.saratogaspringsny.gov/2628/Basketball
+END:VEVENT
+END:VCALENDAR

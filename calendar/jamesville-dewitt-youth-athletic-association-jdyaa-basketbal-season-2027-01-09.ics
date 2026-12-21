@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jamesville-dewitt-youth-athletic-association-jdyaa-basketbal-season-2027-01-09@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270307
+SUMMARY:JDYAA Basketball 2027 season (Jamesville-DeWitt Youth Athletic Association (JDYAA) Basketball)
+LOCATION:Jamesville-DeWitt
+DESCRIPTION:\nDetails: https://www.instagram.com/p/DgipaV0MmQ_/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DgipaV0MmQ_/
+END:VEVENT
+END:VCALENDAR

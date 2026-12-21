@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:delhi-youth-sports-booster-club-dysbc-youth-basketball-tourn-season-2027-01-10@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:DYSBC Youth Basketball Tournament (Delhi Youth Sports Booster Club (DYSBC) Youth Basketball Tournament)
+LOCATION:Delaware Academy Delhi
+DESCRIPTION:All day\nDetails: https://www.facebook.com/groups/378198520618991/permalink/1705777841194379/\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/groups/378198520618991/permalink/1705777841194379/
+END:VEVENT
+END:VCALENDAR

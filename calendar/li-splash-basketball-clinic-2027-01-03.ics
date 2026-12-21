@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:li-splash-basketball-clinic-2027-01-03@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270208
+SUMMARY:Pre-CYO Basketball Clinic with St. Martin of Tours CYO - girls session (LI Splash Basketball)
+LOCATION:Plainview\; St. Pius\, 270 Washington Avenue
+DESCRIPTION:\nDetails: https://www.facebook.com/groups/219596078202054/permalink/3689098227918471/\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/groups/219596078202054/permalink/3689098227918471/
+END:VEVENT
+END:VCALENDAR

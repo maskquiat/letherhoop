@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:vestal-youth-basketball-organization-vybo-season-2027-01-09@letherhoop.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270307
+SUMMARY:VYBO Saturday games (Vestal Youth Basketball Organization (VYBO))
+LOCATION:Clayton Avenue Elementary / Vestal HS / Vestal MS
+DESCRIPTION:Saturdays 9:00 AM-2:45 PM by age\nDetails: https://vestalny.myrec.com/info/activities/program_details.aspx?ProgramID=29869\nhttps://letherhoop.com/calendar
+URL:https://vestalny.myrec.com/info/activities/program_details.aspx?ProgramID=29869
+END:VEVENT
+END:VCALENDAR
