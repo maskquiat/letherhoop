@@ -108,6 +108,8 @@ def contact_buttons(p):
         b.append(f'<a class="btn ghost" href="{e(mailto(p["email"], p["name"]))}" data-track="email_click">Email the program</a>')
     if p.get("phone"):
         b.append(f'<a class="btn ghost" href="tel:{e(re.sub(r"[^0-9+]", "", p["phone"]))}" data-track="phone_click">Call {e(p["phone"])}</a>')
+    for so in p.get("social") or []:
+        b.append(f'<a class="btn ghost" href="{e(so["url"])}" target="_blank" rel="noopener" data-track="social_click">{e(so["name"])}</a>')
     return f'<p class="cta-row">{"".join(b)}</p>' if b else ""
 
 
@@ -240,7 +242,7 @@ def profile_extras(p):
         items = "".join(f'<div class="offer"><h3>{e(o["name"])}</h3><p>{e(o.get("detail", ""))}</p></div>' for o in p["offerings"])
         out += f'<h2>What they offer</h2><div class="offers">{items}</div>'
         if p.get("learnMore"):
-            out += (f'<p><a class="btn ghost" href="{e(utm(p["learnMore"], p["slug"]))}" target="_blank" rel="noopener" data-track="site">'
+            out += (f'<p><a class="btn ghost" href="{e(utm(p["learnMore"], p["slug"]))}" target="_blank" rel="noopener" data-track="site_click">'
                     f'Schedule, prices and sign-up on {e(host(p["learnMore"]))}</a></p>')
     if p.get("trust"):
         items = "".join(f"<li>{e(t)}</li>" for t in p["trust"])
