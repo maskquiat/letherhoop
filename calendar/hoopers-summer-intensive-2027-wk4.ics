@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hoopers-summer-intensive-2027-wk4@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270724
+SUMMARY:No Offseason Summer Intensive\, week 4 (Hoopers Academy)
+LOCATION:Orange County
+DESCRIPTION:Full day\nDetails: https://www.hoopersacademy.org\nhttps://letherhoop.com/calendar
+URL:https://www.hoopersacademy.org
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hoopers-camp-registration-2027@letherhoop.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Summer camp registration opens (Hoopers Academy)
+LOCATION:Orange County
+DESCRIPTION:\nDetails: https://www.hoopersacademy.org\nhttps://letherhoop.com/calendar
+URL:https://www.hoopersacademy.org
+END:VEVENT
+END:VCALENDAR

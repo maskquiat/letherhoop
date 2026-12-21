@@ -2086,19 +2086,20 @@
 "name": "Hoopers Academy",
 "region": "Mid-Hudson",
 "area": "New Windsor (Orange)",
-"type": "Training program",
+"type": "Training program, camps and pick-up games",
 "cat": "Training",
 "girls": "Girls-only",
 "girlsOnly": true,
-"ages": "Youth",
+"ages": "Ages 10+",
 "levels": [
 "Elementary",
-"Middle school"
+"Middle school",
+"High school"
 ],
 "status": "Active",
 "statusText": "Active",
-"last": "2026",
-"evidence": "Girls' fundamentals and skills training",
+"last": "Dec 2026",
+"evidence": "Small-group training in fundamental and advanced skills, full-day summer camps, organized pick-up games and college trips for girls ages 10 and up.",
 "source": "https://hoopersacademy.org",
 "slug": "hoopers-academy",
 "locations": [
@@ -2137,7 +2138,33 @@
 "lat": 41.4724,
 "lng": -74.0566,
 "geo": "town",
-"website": "https://hoopersacademy.org"
+"website": "https://www.hoopersacademy.org/training",
+"alsoCats": [
+"Camp or clinic"
+],
+"offerings": [
+{
+"name": "Small-group skills training",
+"detail": "Fundamental and advanced skills sessions on Sundays."
+},
+{
+"name": "Summer camps",
+"detail": "Full-day girls' camps. Summer Intensive for ages 10–16, best for intermediate and advanced players."
+},
+{
+"name": "Organized pick-up games",
+"detail": "Game play with other girls in the program."
+},
+{
+"name": "College trips",
+"detail": "Visits so far: Rutgers University, Yale University and West Point."
+}
+],
+"trust": [
+"Coaches are CPR certified.",
+"Coaches have been fingerprinted and cleared by the Department of Education through their jobs in education."
+],
+"learnMore": "https://www.hoopersacademy.org/training"
 },
 {
 "name": "Hudson Valley Knights",
