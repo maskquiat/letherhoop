@@ -19,8 +19,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:image" content="https://letherhoop.com/hero-court.jpg">
 <meta name="claude:search" content="A directory website for finding girls' basketball programs in New York: AAU and travel clubs, rec leagues, CYO leagues, training and camps. Families search and filter by region, program type, age level and girls-only, and see when each listing was last confirmed. Includes tryout alert sign-up, a suggest-a-program form and a page for programs. Dark illustrated arena hero with pink and basketball-orange accents, like a youth sports finder.">
 <link rel="stylesheet" href="assets/leaflet/leaflet.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/big-shoulders-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fbf7f1,#16120e);--ink:light-dark(#1d1915,#f3ece3);--soft:light-dark(#5d544b,#bdb2a5);--wood:light-dark(#ecc58e,#3a2a19);--orange:light-dark(#d94e16,#ff7a3d);--teal:light-dark(#b8165a,#ff6fae);--card:light-dark(#ffffff,#221b15);--line:light-dark(#e4d9cb,#3a3028)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -40,6 +40,8 @@ input,select{min-height:44px;padding:8px 12px;border-radius:10px;border:1px soli
 label{font-weight:600;font-size:14px;display:grid;gap:4px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="assets/fonts.css">
+<style>.pathcta{margin:0 0 14px}.pathcta a{color:#ffd3e6;text-decoration:none;font-size:17px}.pathcta b{color:#fff;text-decoration:underline;text-decoration-color:#ff3d8b;text-underline-offset:4px}</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -59,9 +61,9 @@ nav a{text-decoration:none}
 nav a:hover{color:var(--orange)}
 </style>
 <header><div class="wrap">
-  <a class="logo" href="#find"><i></i>Let Her Hoop</a>
+  <a class="logo" href="#find"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4.5 17A11.5 3.6 0 0 1 27.5 17" fill="none" stroke="#ff6a2b" stroke-width="2.6" stroke-linecap="round"/><path d="M16 2.5 24 11h-4.6v18.5h-6.8V11H8z" fill="#ff3d8b"/><path d="M4.5 17A11.5 3.6 0 0 0 27.5 17" fill="none" stroke="#ff6a2b" stroke-width="2.6" stroke-linecap="round"/></svg>Let Her Hoop</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav"><a href="#find">Find programs</a><a href="calendar.html">Tryouts &amp; camps</a><a href="#alerts">Tryout alerts</a><a href="#suggest">Suggest a program</a><a href="#programs">For programs</a></nav>
+  <nav id="nav"><a href="path.html">Find her path</a><a href="#find">Find programs</a><a href="calendar.html">Tryouts &amp; camps</a><a href="#alerts">Tryout alerts</a><a href="#suggest">Suggest a program</a><a href="#programs">For programs</a></nav>
 </div></header>
 
 <style>
@@ -84,6 +86,7 @@ nav a:hover{color:var(--orange)}
   <div class="wrap"><div class="copy">
     <h1>Find girls' basketball near you.</h1>
     <p>AAU and travel teams, rec leagues, CYO, training and camps across New York, each with the date we last confirmed it was running. Free for families.</p>
+    <p class="pathcta"><a href="path.html">Not sure where to start? <b>Find her path</b> in 5 quick questions →</a></p>
     <form id="heroSearch"><input id="heroQ" type="search" placeholder="ZIP, town or program" aria-label="Search programs by ZIP code, town or name"><button class="btn">Search</button></form>
     <div class="stats"><div><b id="sTotal">0</b><span>programs listed</span></div><div><b id="sActive">0</b><span>confirmed active</span></div><div><b id="sRegions">0</b><span>NY regions</span></div></div>
   </div></div>
@@ -125,7 +128,7 @@ nav a:hover{color:var(--orange)}
 fieldset{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:10px;margin:0}
 fieldset legend{font-weight:700;padding:0 6px}
 .roles{display:flex;flex-wrap:wrap;gap:6px 14px}
-.leaflet-popup-content{font:14px/1.4 Archivo,system-ui,sans-serif}.leaflet-popup-content a{font-weight:700}
+.leaflet-popup-content{font:14px/1.4 "Hanken Grotesk",system-ui,sans-serif}.leaflet-popup-content a{font-weight:700}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
 .p{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:8px;align-content:start}
 .p h3{font-size:19px;font-weight:800;line-height:1.2;margin:0}
