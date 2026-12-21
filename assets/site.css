@@ -103,3 +103,9 @@ label.check input{width:22px;min-height:22px}
 .mlinks{display:flex;gap:16px;flex-wrap:wrap;font-weight:700;margin:0}
 details summary{cursor:pointer;font-weight:700;margin:12px 0}
 @media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 16px}
+.offer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--pink,#ff3d8b);border-radius:12px;padding:14px 16px}
+.offer h3{margin:0 0 6px;font-size:22px}.offer p{margin:0}
+.trust{list-style:none;padding:0;margin:10px 0}.trust li{padding-left:28px;position:relative;margin:8px 0}
+.trust li:before{content:"✓";position:absolute;left:0;top:0;font-weight:900;color:var(--teal)}
