@@ -19,7 +19,6 @@ window.LHH = (() => {
   }
   // Also send the same actions to Google Analytics (GA4) and Tag Manager.
   const event = (name, params = {}) => {
-    try { (window.dataLayer = window.dataLayer || []).push({ event: name, ...params }); } catch {}
     try { if (window.gtag) gtag('event', name, params); } catch {}
   };
   const GA = { listing_view: 'view_listing', site_click: 'outbound_click', email_click: 'contact_email', phone_click: 'contact_phone', social_click: 'outbound_social', search: 'zip_search' };
