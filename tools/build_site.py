@@ -156,6 +156,9 @@ def head(title, desc, canonical, pre, extra=""):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5CLZCZ8CPF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-5CLZCZ8CPF');</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
