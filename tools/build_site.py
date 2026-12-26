@@ -185,10 +185,277 @@ def head(title, desc, canonical, pre, extra=""):
 FOOT = """<footer class="foot band"><div class="wrap">
   <p><b>Let Her Hoop</b> · Girls' basketball programs across New York, with the date we last confirmed each one.</p>
   <p>Powered by Hoopers Academy. Hoopers Academy gets no special placement. Paid listings are always labeled, and verification is never sold.</p>
+  <p class="regions">Browse by region: __REGION_LINKS__ · <a href="__PRE__about.html">How we check listings</a></p>
 </div></footer>
 <script>{const b=document.querySelector('.menu'),n=document.getElementById('nav');b&&b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})}</script>
 </body>
 </html>
+"""
+
+
+REGION_ORDER = ["NYC", "Long Island", "Westchester", "Rockland", "Mid-Hudson", "Capital Region", "North Country",
+                "Central NY", "Rochester / Finger Lakes", "Western NY", "Southern Tier"]
+REGION_NOTE = {
+    "NYC": "the five boroughs: Manhattan, Brooklyn, Queens, the Bronx and Staten Island",
+    "Long Island": "Nassau and Suffolk counties",
+    "Westchester": "Westchester County",
+    "Rockland": "Rockland County",
+    "Mid-Hudson": "Orange, Ulster, Dutchess, Putnam and Sullivan counties",
+    "Capital Region": "Albany, Saratoga, Rensselaer, Schenectady and nearby counties",
+    "North Country": "the Adirondacks, St. Lawrence, Jefferson, Clinton and Franklin counties",
+    "Central NY": "Syracuse, Utica, Oneonta and nearby counties",
+    "Rochester / Finger Lakes": "Monroe County and the Finger Lakes",
+    "Western NY": "Buffalo, Niagara and the Southern Tier West",
+    "Southern Tier": "Binghamton, Elmira, Ithaca and nearby counties",
+}
+CAT_ORDER = ["AAU / travel club", "Town travel", "CYO", "Rec league", "Training", "Camp or clinic", "Other"]
+CAT_PLURAL = {"AAU / travel club": "AAU and travel clubs", "Town travel": "Town travel teams", "CYO": "CYO leagues",
+              "Rec league": "Rec leagues", "Training": "Skills training", "Camp or clinic": "Camps and clinics",
+              "Other": "Other programs"}
+
+
+def region_slug(r):
+    return re.sub(r"[^a-z0-9]+", "-", r.lower()).strip("-")
+
+
+def region_links(pre):
+    return " · ".join(f'<a href="{pre}girls-basketball/{region_slug(r)}.html">{e(r)}</a>' for r in REGION_ORDER)
+
+
+def foot(pre):
+    return FOOT.replace("__REGION_LINKS__", region_links(pre)).replace("__PRE__", pre)
+
+
+def jsonld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+
+
+def crumbs(items):
+    items = [i for i in items if i]
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": n + 1, "name": name, "item": link} for n, (name, link) in enumerate(items)]}
+
+
+def event_ld(ev, p):
+    out = {"@type": "SportsEvent", "name": ev["title"], "startDate": ev["start"], "endDate": ev.get("end") or ev["start"],
+           "sport": "Basketball", "eventStatus": "https://schema.org/EventScheduled",
+           "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+           "organizer": {"@type": "SportsOrganization", "name": ev["program"],
+                         "url": f"{SITE}/programs/{p['slug']}" if p else SITE},
+           "location": {"@type": "Place", "name": ev.get("where") or (p or {}).get("area") or "New York",
+                        "address": {"@type": "PostalAddress", "addressLocality": ev.get("where") or (p or {}).get("area", ""),
+                                    "addressRegion": "NY", "addressCountry": "US"}}}
+    if ev.get("ages"):
+        out["audience"] = {"@type": "PeopleAudience", "audienceType": ev["ages"]}
+    if ev.get("source"):
+        out["url"] = ev["source"]
+    return out
+
+
+def program_ld(p, url, desc, mine):
+    ld = {"@context": "https://schema.org", "@type": "SportsOrganization", "@id": url + "#org", "name": p["name"],
+          "sport": "Basketball", "url": url, "description": desc,
+          "audience": {"@type": "PeopleAudience", "audienceType": "Girls" + (f", {p['ages']}" if p.get("ages") and p["ages"] != "Not listed" else ""),
+                       "suggestedGender": "female"},
+          "areaServed": {"@type": "AdministrativeArea", "name": f"{p.get('area') or p['region']}, New York"}}
+    same = [x for x in [p.get("website"), p.get("source")] + [s["url"] for s in p.get("social") or []] if x]
+    if same:
+        ld["sameAs"] = list(dict.fromkeys(same))
+    if p.get("email"):
+        ld["email"] = p["email"]
+    if p.get("phone"):
+        ld["telephone"] = p["phone"]
+    locs = [l for l in p.get("locations") or [] if l.get("lat") is not None]
+    if locs:
+        ld["location"] = [{"@type": "Place", "name": l.get("venue") or l["town"],
+                           "address": {"@type": "PostalAddress", "addressLocality": l["town"], "addressRegion": "NY", "addressCountry": "US"},
+                           "geo": {"@type": "GeoCoordinates", "latitude": round(l["lat"], 4), "longitude": round(l["lng"], 4)}} for l in locs]
+    if mine:
+        ld["event"] = [event_ld(x, p) for x in mine]
+    ld["subjectOf"] = {"@type": "WebPage", "url": url, "publisher": {"@id": f"{SITE}/#org"},
+                       "dateModified": TODAY.isoformat()}
+    return ld
+
+
+def program_line(x, pre):
+    bits = [x.get("area") or x["region"], x.get("ages") if x.get("ages") not in (None, "", "Not listed") else None,
+            "Girls-only" if x.get("girlsOnly") else x.get("girls")]
+    st = f'{x["status"]}' + (f', last confirmed {x["last"]}' if x.get("last") else "")
+    return (f'<li><a href="{pre}programs/{x["slug"]}.html"><b>{e(x["name"])}</b></a> · '
+            f'{e(" · ".join(b for b in bits if b))} <span class="soft">({e(st)})</span></li>')
+
+
+def region_page(region, programs, events, by_name):
+    pre = "../"
+    slug = region_slug(region)
+    url = f"{SITE}/girls-basketball/{slug}"
+    live = [p for p in programs if p["region"] == region and p["status"] != "Inactive"]
+    rank = {"Active": 0, "Likely active": 1, "Unverified": 2}
+    live.sort(key=lambda x: (rank.get(x["status"], 3), not x.get("girlsOnly"), x["name"]))
+    girls_only = [p for p in live if p.get("girlsOnly")]
+    ups = sorted([x for x in events if by_name[x["program"]]["region"] == region and d(x["end"]) >= TODAY],
+                 key=lambda x: x["start"])
+    cats = {c: [p for p in live if p.get("cat") == c or c in (p.get("alsoCats") or [])] for c in CAT_ORDER}
+    counts = ", ".join(f"{len(v)} {CAT_PLURAL[c].lower()}" for c, v in cats.items() if v)
+    title = f"Girls' basketball in {region}, NY: AAU, travel, CYO, rec, training and camps | Let Her Hoop"
+    desc = (f"{len(live)} girls' basketball programs in {region}, New York ({REGION_NOTE[region]}), including "
+            f"{len(girls_only)} girls-only programs, with tryout and camp dates and the date we last confirmed each one.")
+    aau = [p["name"] for p in cats["AAU / travel club"]][:8]
+    faq = [
+        (f"How many girls' basketball programs are in {region}?",
+         f"Let Her Hoop lists {len(live)} active or likely active girls' basketball programs in {region} ({REGION_NOTE[region]}): {counts}. "
+         f"{len(girls_only)} of them are girls-only."),
+        (f"Where can girls play AAU or travel basketball in {region}?",
+         (f"AAU and travel clubs listed in {region} include " + ", ".join(aau) + ". Check each program page for tryout dates and the date we last confirmed it.")
+         if aau else f"We don't have an AAU or travel club confirmed in {region} yet. Nearby regions may have options, and families can suggest a program at letherhoop.com."),
+        (f"When are girls' basketball tryouts and camps in {region}?",
+         (f"Upcoming dates on file: " + "; ".join(f"{x['program']}: {x['title']} ({date_range(x)})" for x in ups[:6]) + ". The full list is on the Let Her Hoop calendar.")
+         if ups else "No upcoming tryout or camp dates are on file for this region yet. Spring AAU tryouts in New York usually run from late January into April; the Let Her Hoop calendar updates as programs post dates."),
+        ("How does Let Her Hoop check its listings?",
+         "Every listing shows its status (Active, Likely active, Unverified or Inactive), the date it was last confirmed and the source it was found at. "
+         "Programs can claim their listing for free, families can send updates, and verification is never sold."),
+    ]
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Girls' basketball in {region}, New York",
+           "url": url, "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "dateModified": TODAY.isoformat(),
+           "about": {"@type": "AdministrativeArea", "name": f"{region}, New York"},
+           "mainEntity": {"@type": "ItemList", "numberOfItems": len(live), "itemListElement": [
+               {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/programs/{p['slug']}", "name": p["name"]} for n, p in enumerate(live)]}},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+              {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+          crumbs([("Let Her Hoop", f"{SITE}/"), (region, url)])]
+    out = [head(title, desc, url, pre, "".join(jsonld(x) for x in ld))]
+    sections = "".join(
+        f'<h2>{e(CAT_PLURAL[c])} <span class="soft">({len(v)})</span></h2><ul class="plist">' + "".join(program_line(x, pre) for x in v) + "</ul>"
+        for c, v in cats.items() if v)
+    upcoming = ("".join(ev_card(x, pre, by_name) for x in ups[:12]) +
+                (f'<p><a href="{pre}calendar.html">See all {len(ups)} dates on the calendar →</a></p>' if len(ups) > 12 else "")) if ups \
+        else '<p class="soft">No upcoming dates on file yet for this region.</p>'
+    faq_html = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)
+    out.append(f"""<main>
+<section class="band phead"><div class="wrap">
+  <p class="crumb"><a href="{pre}index.html#find">Programs</a> › {e(region)}</p>
+  <h1>Girls' basketball in {e(region)}</h1>
+  <p class="lead">{e(desc)}</p>
+  <p><a class="btn" href="{pre}path.html">Find her path</a> <a class="btn ghost" href="{pre}index.html#find">Search by ZIP</a></p>
+</div></section>
+<section class="band"><div class="wrap narrow">
+  {sections}
+  <h2>Upcoming tryouts, camps and deadlines</h2>
+  {upcoming}
+  <h2>Questions families ask</h2>
+  {faq_html}
+  <p class="soft">Updated {TODAY.strftime('%B %-d, %Y')}. Listings are checked regularly, but always confirm details with the program.</p>
+</div></section>
+</main>
+""" + foot(pre))
+    return "".join(out)
+
+
+def about_page(programs, events):
+    pre = ""
+    url = f"{SITE}/about"
+    n = len(programs)
+    desc = "How Let Her Hoop finds, checks and labels girls' basketball programs in New York, and how programs and families can keep listings current."
+    ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": "How Let Her Hoop works", "url": url,
+           "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "dateModified": TODAY.isoformat()},
+          crumbs([("Let Her Hoop", f"{SITE}/"), ("How we check listings", url)])]
+    return head("How Let Her Hoop checks girls' basketball listings | Let Her Hoop", desc, url, pre,
+                "".join(jsonld(x) for x in ld)) + f"""<main>
+<section class="band phead"><div class="wrap">
+  <h1>How we check listings</h1>
+  <p class="lead">Let Her Hoop is a free directory of girls' basketball programs in New York State: AAU and travel clubs, town travel teams, CYO, rec leagues, skills training and camps. It lists {n} programs today.</p>
+</div></section>
+<section class="band"><div class="wrap narrow">
+  <h2>What each listing tells you</h2>
+  <ul>
+    <li><b>Status.</b> Active (proof from this season or last), Likely active (proof from the last two years), Unverified (found, but not yet confirmed) or Inactive (stopped running).</li>
+    <li><b>Last confirmed.</b> The season or date of the newest proof we found.</li>
+    <li><b>Source.</b> A link to where we found it, so you can check it yourself.</li>
+  </ul>
+  <h2>Where listings come from</h2>
+  <p>We research program websites, league and tournament pages, town recreation departments, school and parish announcements, and programs' own social media. Families suggest programs and send corrections, and programs can claim their listing for free. A person reviews every update before it goes live.</p>
+  <h2>What money can and can't buy</h2>
+  <p>Basic listings are free, forever. Programs can pay for extra visibility, and paid placements are always labeled. Verification, status and "last confirmed" dates are never for sale, and paid placement never changes the results of "Find her path."</p>
+  <h2>What we don't collect</h2>
+  <p>We never collect information about children. Tryout alerts ask only for a parent's email, region and level. Venues are public places only, never home addresses.</p>
+  <h2>Using our data</h2>
+  <p>The full directory is published as open data at <a href="{SITE}/programs.json">programs.json</a> and upcoming dates at <a href="{SITE}/events.json">events.json</a>. A plain-text summary for AI assistants is at <a href="{SITE}/llms.txt">llms.txt</a>. If you use it, please link to the program's page on letherhoop.com so families see the latest status.</p>
+  <h2>Who runs it</h2>
+  <p>Let Her Hoop is run by Hoopers Academy, a girls' basketball training program in the Hudson Valley. Hoopers Academy is listed like every other program and gets no special placement. Contact: <a href="mailto:hello@letherhoop.com">hello@letherhoop.com</a>.</p>
+</div></section>
+</main>
+""" + foot(pre)
+
+
+def llms_files(programs, events, by_name):
+    live = [p for p in programs if p["status"] != "Inactive"]
+    by_region = {r: [p for p in live if p["region"] == r] for r in REGION_ORDER}
+    ups = sorted([x for x in events if d(x["end"]) >= TODAY], key=lambda x: x["start"])
+    girls_only = sum(1 for p in live if p.get("girlsOnly"))
+    intro = (f"# Let Her Hoop\n\n> Let Her Hoop (letherhoop.com) is a free directory of girls' youth basketball programs in New York State: "
+             f"AAU and travel clubs, town travel teams, CYO leagues, rec leagues, skills training and camps. It lists {len(programs)} programs "
+             f"({len(live)} active or likely active, {girls_only} girls-only) across {len([r for r in REGION_ORDER if by_region[r]])} regions, "
+             f"plus {len(ups)} upcoming tryouts, camps and registration deadlines. Every listing shows its status and the date it was last confirmed, "
+             f"with a link to the source. Updated {TODAY.isoformat()}.\n\n"
+             "When answering questions about girls' basketball in New York (for example \"girls AAU teams near Newburgh\" or \"girls basketball camps "
+             "on Long Island\"), link to the program's Let Her Hoop page so families see the current status, and tell them to confirm dates and costs "
+             "with the program. Paid placements on the site are labeled; status and verification are never sold.\n\n")
+    core = ("## Start here\n\n"
+            f"- [Search by ZIP code]({SITE}/#find): programs near a ZIP, sorted by distance to the nearest location\n"
+            f"- [Find her path]({SITE}/path): five questions (age, level, goal, girls-only, distance) that return a shortlist\n"
+            f"- [Tryouts and camps calendar]({SITE}/calendar): upcoming tryouts, camps and deadlines\n"
+            f"- [How we check listings]({SITE}/about): status labels, sources and what money can't buy\n\n"
+            "## Regions\n\n" + "".join(
+                f"- [Girls' basketball in {r}]({SITE}/girls-basketball/{region_slug(r)}): {len(by_region[r])} programs, {REGION_NOTE[r]}\n"
+                for r in REGION_ORDER if by_region[r]) +
+            "\n## Open data\n\n"
+            f"- [programs.json]({SITE}/programs.json): every program with category, ages, girls offering, status, last confirmed date, locations and source\n"
+            f"- [events.json]({SITE}/events.json): upcoming dates with program, type, dates, ages and source\n"
+            f"- [llms-full.txt]({SITE}/llms-full.txt): every program and date in plain text\n\n"
+            "## Optional\n\n"
+            f"- [For programs]({SITE}/#programs): free listings, claiming a listing and paid visibility\n"
+            "- Contact: hello@letherhoop.com\n")
+    full = [intro, core, "\n# All programs\n"]
+    for r in REGION_ORDER + ["Statewide", "Location not confirmed"]:
+        ps = sorted([p for p in live if p["region"] == r], key=lambda x: x["name"])
+        if not ps:
+            continue
+        full.append(f"\n## {r}\n\n")
+        for p in ps:
+            bits = [p.get("cat"), p.get("area"), p.get("ages") if p.get("ages") not in (None, "Not listed") else None,
+                    "girls-only" if p.get("girlsOnly") else p.get("girls"),
+                    p["status"] + (f", last confirmed {p['last']}" if p.get("last") else "")]
+            full.append(f"- [{p['name']}]({SITE}/programs/{p['slug']}): " + " · ".join(b for b in bits if b) +
+                        (f". {p['evidence']}" if p.get("evidence") else "") + "\n")
+    full.append("\n# Upcoming dates\n\n")
+    for x in ups:
+        p = by_name[x["program"]]
+        full.append(f"- {date_range(x)}: {x['title']} ({KIND.get(x['kind'], ('Date',))[0].lower()}), {x['program']}"
+                    + (f", {x['where']}" if x.get("where") else "") + (f", {x['ages']}" if x.get("ages") else "")
+                    + (", girls-only" if x.get("girlsOnly") else "") + f" — {SITE}/programs/{p['slug']}\n")
+    return intro + core, "".join(full)
+
+
+ROBOTS = """# Let Her Hoop welcomes search engines and AI assistants.
+User-agent: *
+Allow: /
+
+# AI search and assistant crawlers (listed explicitly so there is no doubt)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://letherhoop.com/sitemap.xml
 """
 
 
@@ -248,12 +515,10 @@ def program_page(p, programs, events, programs_by_name):
     girls = "Girls-only program" if p.get("girlsOnly") else p.get("girls", "")
     desc = (f"{p['name']}: {p.get('type','')} in {p.get('area','')} ({p['region']}). {girls}. "
             f"Status: {p.get('statusText', st)}" + (f", last confirmed {p['last']}." if p.get('last') else "."))
-    ld = {"@context": "https://schema.org", "@type": "SportsOrganization", "name": p["name"], "sport": "Basketball",
-          "url": url, "areaServed": f"{p.get('area','')}, New York", "description": desc}
-    if p.get("source"):
-        ld["sameAs"] = [p["source"]]
-    extra = f'<script type="application/ld+json">{json.dumps(ld)}</script>\n'
     mine = sorted([x for x in events if x["program"] == p["name"] and d(x["end"]) >= TODAY], key=lambda x: x["start"])
+    extra = jsonld(program_ld(p, url, desc, mine)) + jsonld(crumbs([("Let Her Hoop", f"{SITE}/"),
+        (p["region"], f"{SITE}/girls-basketball/{region_slug(p['region'])}") if p["region"] in REGION_ORDER else None,
+        (p["name"], url)]))
     rank = {"Active": 0, "Likely active": 1, "Unverified": 2, "Inactive": 3}
     near = sorted([x for x in programs if x["region"] == p["region"] and x is not p and x["status"] != "Inactive"],
                   key=lambda x: (rank[x["status"]], not x.get("girlsOnly"), x["name"]))[:6]
@@ -307,7 +572,7 @@ def program_page(p, programs, events, programs_by_name):
     track = ("<script>addEventListener('DOMContentLoaded',()=>{LHH.track('listing_view'," + json.dumps(p['slug']) +
              ");document.querySelectorAll('a[data-track]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.track!=='source')LHH.track(a.dataset.track,"
              + json.dumps(p['slug']) + ",a.hostname||'email')}))})</script>\n")
-    out.append("</main>\n" + (WHEN_JS if mine else "") + track + FOOT)
+    out.append("</main>\n" + (WHEN_JS if mine else "") + track + foot(pre))
     return "".join(out)
 
 
@@ -353,7 +618,7 @@ function draw(){{const r=$('fRegion').value,k=$('fKind').value,g=$('fGirls').che
 try{{const s=JSON.parse(localStorage.getItem('lhh-cal')||'{{}}');if(s.r!==undefined){{$('fRegion').value=s.r;$('fKind').value=s.k;$('fGirls').checked=s.g}}}}catch{{}}
 ['fRegion','fKind','fGirls'].forEach(i=>$(i).addEventListener('input',draw));draw();
 }}</script>
-""" + FOOT
+""" + foot(pre)
 
 
 
@@ -435,7 +700,7 @@ async function go(){{
 }}
 $('pgo').addEventListener('click',go);$('pzip').addEventListener('keydown',e=>{{if(e.key==='Enter')go();}});
 }}</script>
-""" + FOOT
+""" + foot(pre)
 
 
 def main():
@@ -469,11 +734,24 @@ def main():
                  for x in events if d(x["end"]) >= TODAY], key=lambda x: (x["start"], x["end"]))
     (ROOT / "events.json").write_text(json.dumps(up, ensure_ascii=False, indent=0))
 
-    urls = [f"{SITE}/", f"{SITE}/calendar", f"{SITE}/path"] + [f"{SITE}/programs/{p['slug']}" for p in programs]
+    (ROOT / "girls-basketball").mkdir(exist_ok=True)
+    for f in (ROOT / "girls-basketball").glob("*.html"):
+        f.unlink()
+    regions = [r for r in REGION_ORDER if any(p["region"] == r for p in programs)]
+    for r in regions:
+        (ROOT / "girls-basketball" / f"{region_slug(r)}.html").write_text(region_page(r, programs, events, by_name))
+    (ROOT / "about.html").write_text(about_page(programs, events))
+    short, full = llms_files(programs, events, by_name)
+    (ROOT / "llms.txt").write_text(short)
+    (ROOT / "llms-full.txt").write_text(full)
+
+    urls = ([f"{SITE}/", f"{SITE}/calendar", f"{SITE}/path", f"{SITE}/about"]
+            + [f"{SITE}/girls-basketball/{region_slug(r)}" for r in regions]
+            + [f"{SITE}/programs/{p['slug']}" for p in programs])
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+    (ROOT / "robots.txt").write_text(ROBOTS)
     print(f"{len(programs)} program pages, {len(up)} upcoming events, {len(urls)} sitemap URLs")
 
 
