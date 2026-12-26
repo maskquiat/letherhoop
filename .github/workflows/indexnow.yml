@@ -1,0 +1,27 @@
+name: IndexNow
+
+# After each change to the live site, tell Bing which pages changed.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Send every page (use once after setup)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Send changed pages to IndexNow
+        run: python3 tools/indexnow.py ${{ inputs.all && '--all' || '' }}
