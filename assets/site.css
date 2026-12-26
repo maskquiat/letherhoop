@@ -109,3 +109,7 @@ details summary{cursor:pointer;font-weight:700;margin:12px 0}
 .offer h3{margin:0 0 6px;font-size:22px}.offer p{margin:0}
 .trust{list-style:none;padding:0;margin:10px 0}.trust li{padding-left:28px;position:relative;margin:8px 0}
 .trust li:before{content:"✓";position:absolute;left:0;top:0;font-weight:900;color:var(--teal)}
+
+.plist{list-style:none;padding:0;margin:8px 0 20px}.plist li{padding:8px 0;border-bottom:1px solid var(--line)}
+.regions{display:block;margin-top:8px;font-size:14px;line-height:1.7}.regions a{white-space:nowrap}
+.phead .btn.ghost{color:#fff;border-color:rgba(255,255,255,.65);background:transparent}

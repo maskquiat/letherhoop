@@ -29,7 +29,7 @@
   <h1>Tryouts, camps and deadlines</h1>
   <p class="lead">Every date links to the program's own page, and shows when we last checked it. Dates change, so confirm before you go.</p>
   <div class="filters">
-    <label>Region<select id="fRegion"><option value="">All of New York</option><option>Mid-Hudson</option><option>Westchester</option><option>Rockland</option><option>NYC</option><option>Long Island</option><option>Capital Region</option><option>Central NY</option><option>Southern Tier</option><option>Rochester / Finger Lakes</option><option>Western NY</option><option>North Country</option></select></label>
+    <label>Region<select id="fRegion"><option value="">All of New York</option><option>NYC</option><option>Long Island</option><option>Westchester</option><option>Rockland</option><option>Mid-Hudson</option><option>Capital Region</option><option>North Country</option><option>Central NY</option><option>Rochester / Finger Lakes</option><option>Western NY</option><option>Southern Tier</option></select></label>
     <label>What<select id="fKind"><option value="">Everything</option><option value="tryout">Tryouts</option><option value="registration deadline">Registration and deadlines</option><option value="camp clinic">Camps and clinics</option><option value="season">Seasons in progress</option></select></label>
     <label class="check"><input type="checkbox" id="fGirls"> Girls-only</label>
   </div>
@@ -962,6 +962,7 @@ try{const s=JSON.parse(localStorage.getItem('lhh-cal')||'{}');if(s.r!==undefined
 <footer class="foot band"><div class="wrap">
   <p><b>Let Her Hoop</b> · Girls' basketball programs across New York, with the date we last confirmed each one.</p>
   <p>Powered by Hoopers Academy. Hoopers Academy gets no special placement. Paid listings are always labeled, and verification is never sold.</p>
+  <p class="regions">Browse by region: <a href="girls-basketball/nyc.html">NYC</a> · <a href="girls-basketball/long-island.html">Long Island</a> · <a href="girls-basketball/westchester.html">Westchester</a> · <a href="girls-basketball/rockland.html">Rockland</a> · <a href="girls-basketball/mid-hudson.html">Mid-Hudson</a> · <a href="girls-basketball/capital-region.html">Capital Region</a> · <a href="girls-basketball/north-country.html">North Country</a> · <a href="girls-basketball/central-ny.html">Central NY</a> · <a href="girls-basketball/rochester-finger-lakes.html">Rochester / Finger Lakes</a> · <a href="girls-basketball/western-ny.html">Western NY</a> · <a href="girls-basketball/southern-tier.html">Southern Tier</a> · <a href="about.html">How we check listings</a></p>
 </div></footer>
 <script>{const b=document.querySelector('.menu'),n=document.getElementById('nav');b&&b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})}</script>
 </body>
