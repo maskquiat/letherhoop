@@ -113,3 +113,6 @@ details summary{cursor:pointer;font-weight:700;margin:12px 0}
 .plist{list-style:none;padding:0;margin:8px 0 20px}.plist li{padding:8px 0;border-bottom:1px solid var(--line)}
 .regions{display:block;margin-top:8px;font-size:14px;line-height:1.7}.regions a{white-space:nowrap}
 .phead .btn.ghost{color:#fff;border-color:rgba(255,255,255,.65);background:transparent}
+.phead .stats{display:flex;gap:28px;margin-top:24px;flex-wrap:wrap}
+.phead .stats b{display:block;font-size:32px;font-weight:900;color:#ff6fae}
+.phead .stats span{font-size:14px;color:#ddd}

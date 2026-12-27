@@ -3,6 +3,8 @@
 
 Writes:
   programs/<slug>.html   one page per program
+  about.html             who we are, coverage and common questions
+  how-we-check.html      how listings are found, checked and labeled
   calendar.html          tryouts, camps and deadlines
   events.json            upcoming events, read by the home page
   sitemap.xml, robots.txt
@@ -19,6 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://letherhoop.com"
+EMAIL = ""  # set to "hello@letherhoop.com" once that inbox works; blank hides it everywhere
 TODAY = dt.date.today()
 e = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -180,7 +183,7 @@ def head(title, desc, canonical, pre, extra=""):
 <header class="top"><div class="wrap">
   <a class="logo" href="{pre}index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4.5 17A11.5 3.6 0 0 1 27.5 17" fill="none" stroke="#ff6a2b" stroke-width="2.6" stroke-linecap="round"/><path d="M16 2.5 24 11h-4.6v18.5h-6.8V11H8z" fill="#ff3d8b"/><path d="M4.5 17A11.5 3.6 0 0 0 27.5 17" fill="none" stroke="#ff6a2b" stroke-width="2.6" stroke-linecap="round"/></svg>Let Her Hoop</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav"><a href="{pre}path.html">Find her path</a><a href="{pre}index.html#find">Find programs</a><a href="{pre}calendar.html">Tryouts &amp; camps</a><a href="{pre}index.html#alerts">Tryout alerts</a><a href="{pre}index.html#suggest">Suggest a program</a><a href="{pre}index.html#programs">For programs</a></nav>
+  <nav id="nav"><a href="{pre}path.html">Find her path</a><a href="{pre}index.html#find">Find programs</a><a href="{pre}calendar.html">Tryouts &amp; camps</a><a href="{pre}index.html#alerts">Tryout alerts</a><a href="{pre}index.html#suggest">Suggest a program</a><a href="{pre}index.html#programs">For programs</a><a href="{pre}about.html">About</a></nav>
 </div></header>
 """
 
@@ -188,7 +191,7 @@ def head(title, desc, canonical, pre, extra=""):
 FOOT = """<footer class="foot band"><div class="wrap">
   <p><b>Let Her Hoop</b> · Girls' basketball programs across __COVER__, with the date we last confirmed each one.</p>
   <p>Powered by Hoopers Academy. Hoopers Academy gets no special placement. Paid listings are always labeled, and verification is never sold.</p>
-  <p class="regions">Browse by region: __REGION_LINKS__ · <a href="__PRE__about.html">How we check listings</a></p>
+  <p class="regions">Browse by region: __REGION_LINKS__ · <a href="__PRE__about.html">About</a> · <a href="__PRE__how-we-check.html">How we check listings</a></p>
 </div></footer>
 <script>{const b=document.querySelector('.menu'),n=document.getElementById('nav');b&&b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})}</script>
 </body>
@@ -414,12 +417,77 @@ def region_page(region, programs, events, by_name):
     return "".join(out)
 
 
-def about_page(programs, events):
+def contact_line():
+    form = 'To add or correct a program, use the <a href="index.html#suggest">Suggest a program form</a>.'
+    if EMAIL:
+        return f'{form} For anything else, email <a href="mailto:{EMAIL}">{EMAIL}</a>.'
+    return f'{form} For anything else, reach us through <a href="https://hoopersacademy.org">Hoopers Academy</a>.'
+
+
+def site_counts(programs):
+    """The four counters on the home page, keyed by element id."""
+    return {"sTotal": len(programs), "sActive": sum(p["status"] == "Active" for p in programs),
+            "sStates": len({st(p) for p in programs}), "sRegions": len(ACTIVE_REGIONS)}
+
+
+def about_page(programs):
     pre = ""
     url = f"{SITE}/about"
+    c = site_counts(programs)
+    girls_only = sum(1 for p in programs if p["status"] == "Active" and p.get("girlsOnly"))
+    desc = (f"Let Her Hoop is a free directory of girls' basketball programs, run by Hoopers Academy. It covers {COVER} today, "
+            "with more states on the way.")
+    faq = [
+        ("Is Let Her Hoop free?", "Yes. Searching is free for families, and a basic listing is free for programs."),
+        ("Which states do you cover?", f"{COVER}. We are adding more states, and our goal is a national directory."),
+        ("What kinds of programs are listed?", "AAU and travel clubs, town travel teams, CYO, rec leagues, skills training, camps and clinics. "
+         "Co-ed programs are included when girls can join."),
+        ("How do I add or correct a program?", "Use the Suggest a program form on the home page. Parents, coaches and program directors can all send updates."),
+        ("Does Let Her Hoop run these programs?", "No. We help families find them. Each program sets its own tryouts, prices and schedule, so please confirm details with the program directly."),
+    ]
+    ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": "About Let Her Hoop", "url": url,
+           "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": f"{SITE}/#org"}, "dateModified": TODAY.isoformat()},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+              {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+          crumbs([("Let Her Hoop", f"{SITE}/"), ("About", url)])]
+    stats = "".join(f"<div><b>{v:,}</b><span>{k}</span></div>" for v, k in
+                    [(c["sTotal"], "programs listed"), (c["sActive"], "confirmed active"), (girls_only, "active and girls-only"),
+                     (c["sStates"], "states"), (c["sRegions"], "regions")])
+    return head("About Let Her Hoop | Girls' basketball directory", desc, url, pre, "".join(jsonld(x) for x in ld)) + f"""<main>
+<section class="band phead"><div class="wrap">
+  <h1>About Let Her Hoop</h1>
+  <p class="lead">Let Her Hoop is a free directory of girls' basketball programs. We currently cover {COVER}, and we're adding more states as we work toward a national directory.</p>
+  <div class="stats">{stats}</div>
+</div></section>
+<section class="band"><div class="wrap narrow">
+  <h2>Why we built it</h2>
+  <p>Finding a place for a girl to play often comes down to word of mouth, or to search results for teams that stopped running years ago. We wanted one place where families can see what's near them and when each program was last confirmed.</p>
+  <h2>What you can do here</h2>
+  <ul>
+    <li><a href="index.html#find">Search programs near you</a> by ZIP code, state, level and type.</li>
+    <li><a href="path.html">Find her path</a> with five quick questions if you're not sure where to start.</li>
+    <li><a href="calendar.html">See upcoming tryouts and camps</a> on the calendar.</li>
+    <li><a href="index.html#suggest">Tell us about a program</a> we've missed or need to correct.</li>
+  </ul>
+  <h2>Who runs it</h2>
+  <p>Let Her Hoop is run by <a href="https://hoopersacademy.org">Hoopers Academy</a>, a girls' basketball training program in New York's Hudson Valley. Hoopers Academy is listed like every other program and gets no special placement.</p>
+  <h2>How it stays free</h2>
+  <p>Families never pay. Programs can choose to pay for extra visibility, and those placements are always labeled. Status and "last confirmed" dates are never for sale. Read more about <a href="how-we-check.html">how we check listings</a>.</p>
+  <h2>Common questions</h2>
+  {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
+  <h2>Contact</h2>
+  <p>{contact_line()}</p>
+</div></section>
+</main>
+""" + foot(pre)
+
+
+def check_page(programs):
+    pre = ""
+    url = f"{SITE}/how-we-check"
     n = len(programs)
     desc = "How Let Her Hoop finds, checks and labels girls' basketball programs in " + COVER + ", and how programs and families can keep listings current."
-    ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": "How Let Her Hoop works", "url": url,
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": "How Let Her Hoop checks listings", "url": url,
            "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "dateModified": TODAY.isoformat()},
           crumbs([("Let Her Hoop", f"{SITE}/"), ("How we check listings", url)])]
     return head("How Let Her Hoop checks girls' basketball listings | Let Her Hoop", desc, url, pre,
@@ -436,7 +504,7 @@ def about_page(programs, events):
     <li><b>Source.</b> A link to where we found it, so you can check it yourself.</li>
   </ul>
   <h2>Where listings come from</h2>
-  <p>We research program websites, league and tournament pages, town recreation departments, school and parish announcements, and programs' own social media. Families suggest programs and send corrections, and programs can claim their listing for free. A person reviews every update before it goes live.</p>
+  <p>We research program websites, league and tournament pages, town recreation departments, school and parish announcements, and programs' own social media. Families suggest programs and send corrections, and programs can claim their listing for free. We review what families and programs send us before it goes live. Not every listing from our own research has been checked by hand, so we show you its status and link to the source whenever we have one. If something looks off, please <a href="index.html#suggest">let us know</a>.</p>
   <h2>What money can and can't buy</h2>
   <p>Basic listings are free, forever. Programs can pay for extra visibility, and paid placements are always labeled. Verification, status and "last confirmed" dates are never for sale, and paid placement never changes the results of "Find her path."</p>
   <h2>What we don't collect</h2>
@@ -444,7 +512,7 @@ def about_page(programs, events):
   <h2>Using our data</h2>
   <p>The full directory is published as open data at <a href="{SITE}/programs.json">programs.json</a> and upcoming dates at <a href="{SITE}/events.json">events.json</a>. A plain-text summary for AI assistants is at <a href="{SITE}/llms.txt">llms.txt</a>. If you use it, please link to the program's page on letherhoop.com so families see the latest status.</p>
   <h2>Who runs it</h2>
-  <p>Let Her Hoop is run by Hoopers Academy, a girls' basketball training program in the Hudson Valley. Hoopers Academy is listed like every other program and gets no special placement. Contact: <a href="mailto:hello@letherhoop.com">hello@letherhoop.com</a>.</p>
+  <p>Let Her Hoop is run by Hoopers Academy, a girls' basketball training program in the Hudson Valley. Hoopers Academy is listed like every other program and gets no special placement. {contact_line()}</p>
 </div></section>
 </main>
 """ + foot(pre)
@@ -467,7 +535,8 @@ def llms_files(programs, events, by_name):
             f"- [Search by ZIP code]({SITE}/#find): programs near a ZIP, sorted by distance to the nearest location\n"
             f"- [Find her path]({SITE}/path): five questions (age, level, goal, girls-only, distance) that return a shortlist\n"
             f"- [Tryouts and camps calendar]({SITE}/calendar): upcoming tryouts, camps and deadlines\n"
-            f"- [How we check listings]({SITE}/about): status labels, sources and what money can't buy\n\n"
+            f"- [About Let Her Hoop]({SITE}/about): who runs it, what it covers and where it is going\n"
+            f"- [How we check listings]({SITE}/how-we-check): status labels, sources and what money can't buy\n\n"
             "## Regions\n\n" + "".join(
                 f"- [Girls' basketball in {r}]({SITE}/girls-basketball/{region_slug(r)}): {len(by_region[r])} programs, {REGION_NOTE[r]}\n"
                 for r in REGION_ORDER if by_region[r]) +
@@ -477,7 +546,7 @@ def llms_files(programs, events, by_name):
             f"- [llms-full.txt]({SITE}/llms-full.txt): every program and date in plain text\n\n"
             "## Optional\n\n"
             f"- [For programs]({SITE}/#programs): free listings, claiming a listing and paid visibility\n"
-            "- Contact: hello@letherhoop.com\n")
+            f"- Contact: {EMAIL or SITE + '/#suggest'}\n")
     full = [intro, core, "\n# All programs\n"]
     for r in REGION_ORDER + ["Statewide", "Location not confirmed"]:
         ps = sorted([p for p in live if p["region"] == r], key=lambda x: x["name"])
@@ -815,15 +884,20 @@ def main():
         (ROOT / "girls-basketball" / f"{region_slug(r)}.html").write_text(region_page(r, programs, events, by_name))
     home = (ROOT / "index.html").read_text()
     home = re.sub(r'<span class="regions">.*?</span>',
-                  f'<span class="regions">Browse by region: {region_links("")} · <a href="about.html">How we check listings</a></span>',
+                  f'<span class="regions">Browse by region: {region_links("")} · <a href="about.html">About</a> · <a href="how-we-check.html">How we check listings</a></span>',
                   home, count=1, flags=re.S)
+    # Real numbers in the page itself, so visitors and search engines never see a zero.
+    for key, val in site_counts(programs).items():
+        home = re.sub(rf'(<b id="{key}">)[^<]*(</b>)', rf'\g<1>{val}\g<2>', home, count=1)
+    home = re.sub(r'("logo": "[^"]*", )(?:"email": "[^"]*", )?', lambda m: m[1] + (f'"email": "{EMAIL}", ' if EMAIL else ""), home, count=1)
     (ROOT / "index.html").write_text(home)
-    (ROOT / "about.html").write_text(about_page(programs, events))
+    (ROOT / "about.html").write_text(about_page(programs))
+    (ROOT / "how-we-check.html").write_text(check_page(programs))
     short, full = llms_files(programs, events, by_name)
     (ROOT / "llms.txt").write_text(short)
     (ROOT / "llms-full.txt").write_text(full)
 
-    urls = ([f"{SITE}/", f"{SITE}/calendar", f"{SITE}/path", f"{SITE}/about"]
+    urls = ([f"{SITE}/", f"{SITE}/calendar", f"{SITE}/path", f"{SITE}/about", f"{SITE}/how-we-check"]
             + [f"{SITE}/girls-basketball/{region_slug(r)}" for r in regions]
             + [f"{SITE}/programs/{p['slug']}" for p in programs])
     (ROOT / "sitemap.xml").write_text(
