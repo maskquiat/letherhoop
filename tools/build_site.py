@@ -21,6 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://letherhoop.com"
+EMAIL = ""  # set to "hello@letherhoop.com" once that inbox works; blank hides it everywhere
 TODAY = dt.date.today()
 e = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -416,6 +417,13 @@ def region_page(region, programs, events, by_name):
     return "".join(out)
 
 
+def contact_line():
+    form = 'To add or correct a program, use the <a href="index.html#suggest">Suggest a program form</a>.'
+    if EMAIL:
+        return f'{form} For anything else, email <a href="mailto:{EMAIL}">{EMAIL}</a>.'
+    return f'{form} For anything else, reach us through <a href="https://hoopersacademy.org">Hoopers Academy</a>.'
+
+
 def site_counts(programs):
     """The four counters on the home page, keyed by element id."""
     return {"sTotal": len(programs), "sActive": sum(p["status"] == "Active" for p in programs),
@@ -468,7 +476,7 @@ def about_page(programs):
   <h2>Common questions</h2>
   {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
   <h2>Contact</h2>
-  <p>Email <a href="mailto:hello@letherhoop.com">hello@letherhoop.com</a>.</p>
+  <p>{contact_line()}</p>
 </div></section>
 </main>
 """ + foot(pre)
@@ -496,7 +504,7 @@ def check_page(programs):
     <li><b>Source.</b> A link to where we found it, so you can check it yourself.</li>
   </ul>
   <h2>Where listings come from</h2>
-  <p>We research program websites, league and tournament pages, town recreation departments, school and parish announcements, and programs' own social media. Families suggest programs and send corrections, and programs can claim their listing for free. A person reviews every update before it goes live.</p>
+  <p>We research program websites, league and tournament pages, town recreation departments, school and parish announcements, and programs' own social media. Families suggest programs and send corrections, and programs can claim their listing for free. We review what families and programs send us before it goes live. Not every listing from our own research has been checked by hand, so we show you its status and link to the source whenever we have one. If something looks off, please <a href="index.html#suggest">let us know</a>.</p>
   <h2>What money can and can't buy</h2>
   <p>Basic listings are free, forever. Programs can pay for extra visibility, and paid placements are always labeled. Verification, status and "last confirmed" dates are never for sale, and paid placement never changes the results of "Find her path."</p>
   <h2>What we don't collect</h2>
@@ -504,7 +512,7 @@ def check_page(programs):
   <h2>Using our data</h2>
   <p>The full directory is published as open data at <a href="{SITE}/programs.json">programs.json</a> and upcoming dates at <a href="{SITE}/events.json">events.json</a>. A plain-text summary for AI assistants is at <a href="{SITE}/llms.txt">llms.txt</a>. If you use it, please link to the program's page on letherhoop.com so families see the latest status.</p>
   <h2>Who runs it</h2>
-  <p>Let Her Hoop is run by Hoopers Academy, a girls' basketball training program in the Hudson Valley. Hoopers Academy is listed like every other program and gets no special placement. Contact: <a href="mailto:hello@letherhoop.com">hello@letherhoop.com</a>.</p>
+  <p>Let Her Hoop is run by Hoopers Academy, a girls' basketball training program in the Hudson Valley. Hoopers Academy is listed like every other program and gets no special placement. {contact_line()}</p>
 </div></section>
 </main>
 """ + foot(pre)
@@ -538,7 +546,7 @@ def llms_files(programs, events, by_name):
             f"- [llms-full.txt]({SITE}/llms-full.txt): every program and date in plain text\n\n"
             "## Optional\n\n"
             f"- [For programs]({SITE}/#programs): free listings, claiming a listing and paid visibility\n"
-            "- Contact: hello@letherhoop.com\n")
+            f"- Contact: {EMAIL or SITE + '/#suggest'}\n")
     full = [intro, core, "\n# All programs\n"]
     for r in REGION_ORDER + ["Statewide", "Location not confirmed"]:
         ps = sorted([p for p in live if p["region"] == r], key=lambda x: x["name"])
@@ -881,6 +889,7 @@ def main():
     # Real numbers in the page itself, so visitors and search engines never see a zero.
     for key, val in site_counts(programs).items():
         home = re.sub(rf'(<b id="{key}">)[^<]*(</b>)', rf'\g<1>{val}\g<2>', home, count=1)
+    home = re.sub(r'("logo": "[^"]*", )(?:"email": "[^"]*", )?', lambda m: m[1] + (f'"email": "{EMAIL}", ' if EMAIL else ""), home, count=1)
     (ROOT / "index.html").write_text(home)
     (ROOT / "about.html").write_text(about_page(programs))
     (ROOT / "how-we-check.html").write_text(check_page(programs))
