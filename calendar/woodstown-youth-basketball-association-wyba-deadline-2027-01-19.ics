@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:woodstown-youth-basketball-association-wyba-deadline-2027-01-19@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:WYBA 2027 Clinic registration closes (Woodstown Youth Basketball Association (WYBA))
+LOCATION:Woodstown
+DESCRIPTION:12:00 AM\nDetails: https://leagues.bluesombrero.com/Default.aspx?tabid=1905047\nhttps://letherhoop.com/calendar
+URL:https://leagues.bluesombrero.com/Default.aspx?tabid=1905047
+END:VEVENT
+END:VCALENDAR

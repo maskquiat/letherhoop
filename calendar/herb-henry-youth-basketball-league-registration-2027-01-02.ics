@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:herb-henry-youth-basketball-league-registration-2027-01-02@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:HHYB Basketball League final sign-up (Herb Henry Youth Basketball League)
+LOCATION:CompleteCare Corporate Office\, Bridgeton
+DESCRIPTION:6:00-8:00 PM\nDetails: https://www.facebook.com/groups/825007167127426/permalink/1177800395181433/\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/groups/825007167127426/permalink/1177800395181433/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:south-mountain-ymca-youth-basketball-camp-2027-06-21@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270821
+SUMMARY:Girls Basketball Camp (also co-ed camp) Grades 2-6 (South Mountain YMCA Youth Basketball)
+LOCATION:St. Joseph Church\, Maplewood
+DESCRIPTION:\nDetails: https://maplewoodymcacamp.org/basketballcamp\nhttps://letherhoop.com/calendar
+URL:https://maplewoodymcacamp.org/basketballcamp
+END:VEVENT
+END:VCALENDAR

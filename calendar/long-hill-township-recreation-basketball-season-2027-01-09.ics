@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:long-hill-township-recreation-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270307
+SUMMARY:Recreation Basketball Saturday sessions (remaining dates) (Long Hill Township Recreation Basketball)
+LOCATION:Millington School and Central Middle School\, Long Hill
+DESCRIPTION:Saturday mornings\nDetails: https://www.longhillnj.com/pages/recreation-basketball\nhttps://letherhoop.com/calendar
+URL:https://www.longhillnj.com/pages/recreation-basketball
+END:VEVENT
+END:VCALENDAR

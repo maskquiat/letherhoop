@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:greater-somerset-county-ymca-youth-sports-leagues-season-2027-01-04@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270301
+SUMMARY:Youth basketball league (Tue/Wed) (Greater Somerset County YMCA Youth Sports Leagues)
+LOCATION:Somerset Hills YMCA\, Basking Ridge
+DESCRIPTION:5:00-7:00 PM\nDetails: https://www.gscymca.org/2026/12/youth-sports-leagues/\nhttps://letherhoop.com/calendar
+URL:https://www.gscymca.org/2026/12/youth-sports-leagues/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:casiello-basketball-camp-2027-07-05-2@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270709
+SUMMARY:Casiello Summer Basketball Camp - Avalon Week 2 (Casiello Basketball)
+LOCATION:Avalon Week 2
+DESCRIPTION:9:15-11:15 AM\nDetails: https://casiellobasketball.com/avalon\nhttps://letherhoop.com/calendar
+URL:https://casiellobasketball.com/avalon
+END:VEVENT
+END:VCALENDAR

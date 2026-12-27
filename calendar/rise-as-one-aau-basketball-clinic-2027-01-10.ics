@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:rise-as-one-aau-basketball-clinic-2027-01-10@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Free winter workout grades 3-6 Sundays (Rise As One AAU Basketball)
+LOCATION:Sparta
+DESCRIPTION:10:00-11:30 AM\nDetails: https://riseasoneaau.com/\nhttps://letherhoop.com/calendar
+URL:https://riseasoneaau.com/
+END:VEVENT
+END:VCALENDAR

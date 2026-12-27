@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:golden-eagles-basketball-camp-camp-2027-07-12@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270716
+SUMMARY:Golden Eagles Basketball Camp Week 3 (Golden Eagles Basketball Camp)
+LOCATION:Morris Knolls High School\, Denville
+DESCRIPTION:9:00 AM-2:00 PM Mon-Thu\nDetails: https://www.goldeneaglesbball.com/\nhttps://letherhoop.com/calendar
+URL:https://www.goldeneaglesbball.com/
+END:VEVENT
+END:VCALENDAR

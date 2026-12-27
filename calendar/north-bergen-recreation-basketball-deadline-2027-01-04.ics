@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:north-bergen-recreation-basketball-deadline-2027-01-04@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Basketball registration ends boys & girls ages 7-17 (North Bergen Recreation Basketball)
+LOCATION:North Bergen Recreation Centers
+DESCRIPTION:\nDetails: https://www.northbergen.org/News/View/12097/basketball-registration-open-now-for-boys-and-girls-ages-7-to-17\nhttps://letherhoop.com/calendar
+URL:https://www.northbergen.org/News/View/12097/basketball-registration-open-now-for-boys-and-girls-ages-7-to-17
+END:VEVENT
+END:VCALENDAR

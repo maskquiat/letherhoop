@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:silverbacks-basketball-lady-silverbacks-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270228
+SUMMARY:Winter 2027 girls-only Friday rec league (Silverbacks Basketball / Lady Silverbacks)
+LOCATION:Shooting Lab Ridgewood
+DESCRIPTION:4:30-5:15 PM\nDetails: https://www.silverbacksbasketball.com/winterleague\nhttps://letherhoop.com/calendar
+URL:https://www.silverbacksbasketball.com/winterleague
+END:VEVENT
+END:VCALENDAR

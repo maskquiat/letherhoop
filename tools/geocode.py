@@ -45,3 +45,55 @@ if __name__=='__main__':
     json.dump(P,open('/home/claude/geo/programs.geo.json','w'),ensure_ascii=False,indent=0)
     zl={z['zip_code']:[round(float(z['lat']),3),round(float(z['long']),3)] for z in zipcodes.filter_by(state='NY') if z['lat']}
     json.dump(zl,open('/home/claude/geo/ny-zips.json','w'),separators=(',',':'))
+
+
+# ---- Any supported state (added for New Jersey, Dec 2026) ----
+STATE_NAMES = {'NY': 'New York', 'NJ': 'New Jersey', 'CT': 'Connecticut', 'PA': 'Pennsylvania'}
+_by_state = {}
+
+
+def tables(state):
+    """Town and county centers for one state, built from ZIP code centers."""
+    if state not in _by_state:
+        c, k, ck = {}, {}, {}
+        for z in zipcodes.filter_by(state=state):
+            if z['zip_code_type'] != 'STANDARD' or not z['lat']:
+                continue
+            p = (float(z['lat']), float(z['long']))
+            cty = z['county'].lower().replace(' county', '')
+            c.setdefault(z['city'].lower(), []).append(p)
+            k.setdefault(cty, []).append(p)
+            ck.setdefault((z['city'].lower(), cty), []).append(p)
+        _by_state[state] = ({n: mean(v) for n, v in c.items()}, {n: mean(v) for n, v in k.items()},
+                            {n: mean(v) for n, v in ck.items()})
+    return _by_state[state]
+
+
+def clean_town(t):
+    t = re.sub(r"\(.*?\)", "", t.lower())
+    t = re.sub(r"\b(township|twp\.?|borough|boro|city of|town of|village of)\b", "", t)
+    return re.sub(r"\s+", " ", t).strip(" ,.-")
+
+
+def geo_state(town, county_text, state):
+    """(lat, lng), level for a town in a given state, falling back to its county center."""
+    if state == 'NY':
+        g, lvl, _ = geo({'area': town})
+        if g:
+            return g, lvl
+    cities, counties_, in_county = tables(state)
+    ctys = [re.sub(r"\bcounty\b", "", c).strip() for c in re.split(r"[;&,/]| and ", (county_text or '').lower())]
+    ctys = [c for c in ctys if c]
+    if 'count' not in town.lower():
+        cands = [town.lower().strip(), clean_town(town)] + [p.strip() for p in re.split(r"[/;,]| and ", clean_town(town))]
+        for cand in cands:  # a town of that name inside the program's county first
+            for c in ctys:
+                if (cand, c) in in_county:
+                    return in_county[(cand, c)], 'town'
+        for cand in cands:
+            if cand in cities and not ctys:
+                return cities[cand], 'town'
+    for c in ctys:
+        if c in counties_:
+            return counties_[c], 'county'
+    return None, None

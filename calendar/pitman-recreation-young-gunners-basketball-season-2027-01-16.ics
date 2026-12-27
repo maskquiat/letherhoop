@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:pitman-recreation-young-gunners-basketball-season-2027-01-16@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270214
+SUMMARY:Young Gunners Basketball Program (Pitman Recreation Young Gunners Basketball)
+LOCATION:Pitman Elementary School Gym
+DESCRIPTION:Saturdays 9:00-10:00 AM\nDetails: https://www.facebook.com/permalink.php?story_fbid=pfbid02xcxskwKzjsMaSLzJB7b6tTfNzEWFJ9NEemgXsAaG8z18cEx2hLPhA87FXAfYHofel&id=100069341554079\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02xcxskwKzjsMaSLzJB7b6tTfNzEWFJ9NEemgXsAaG8z18cEx2hLPhA87FXAfYHofel&id=100069341554079
+END:VEVENT
+END:VCALENDAR

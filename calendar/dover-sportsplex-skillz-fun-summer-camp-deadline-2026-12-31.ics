@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:dover-sportsplex-skillz-fun-summer-camp-deadline-2026-12-31@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:2027 camp interest form savings deadline (Dover Sportsplex Skillz + Fun Summer Camp)
+LOCATION:Dover Sportsplex\, Dover
+DESCRIPTION:\nDetails: https://www.doversportsplex.com/skillz-fun-summer-camp\nhttps://letherhoop.com/calendar
+URL:https://www.doversportsplex.com/skillz-fun-summer-camp
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:a1-basketball-fitness-camp-2026-12-28@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Winter Break Basketball Camp at CHHRC (A1 Basketball & Fitness)
+LOCATION:Cherry Hill Health & Racquet Club\, Cherry Hill
+DESCRIPTION:9:00 AM-12:00 PM half-day\; 9:00 AM-3:00 PM full-day\nDetails: https://chhrc.com/sports/kids-basketball/\nhttps://letherhoop.com/calendar
+URL:https://chhrc.com/sports/kids-basketball/
+END:VEVENT
+END:VCALENDAR

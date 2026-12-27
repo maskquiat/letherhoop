@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lebanon-township-athletic-association-ltaa-basketball-season-2027-01-08@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270110
+SUMMARY:Divisions 3-4 (Grades 4-8) Week 1 Games (Lebanon Township Athletic Association (LTAA) Basketball)
+LOCATION:Lebanon Township / Califon / Tewksbury gyms
+DESCRIPTION:\nDetails: https://www.ltaanj.org/bball\nhttps://letherhoop.com/calendar
+URL:https://www.ltaanj.org/bball
+END:VEVENT
+END:VCALENDAR

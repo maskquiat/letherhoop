@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nick-aldiero-basketball-camp-2026-12-28@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:Winter Break Camp Toms River (Nick Aldiero Basketball)
+LOCATION:St. Barbara's Greek Orthodox Church\, Toms River
+DESCRIPTION:9:00 AM-12:00 PM\nDetails: https://coachaldiero.samcart.com/products/winter-camp-2026\nhttps://letherhoop.com/calendar
+URL:https://coachaldiero.samcart.com/products/winter-camp-2026
+END:VEVENT
+END:VCALENDAR

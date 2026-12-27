@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:south-river-recreation-basketball-clinic-2027-01-19@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270224
+SUMMARY:SR Rec Basketball Fundamentals (South River Recreation Basketball)
+LOCATION:South River Middle School Gym
+DESCRIPTION:Tuesdays 6:30-7:30 PM\nDetails: https://www.facebook.com/permalink.php?story_fbid=pfbid0CUX594Djxc6Q9Bs3rGJo7tGK9iuyj5XjBx32t72NE1jSuMYqWZZuiHL4QZsnje3Al&id=100068559949357\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0CUX594Djxc6Q9Bs3rGJo7tGK9iuyj5XjBx32t72NE1jSuMYqWZZuiHL4QZsnje3Al&id=100068559949357
+END:VEVENT
+END:VCALENDAR

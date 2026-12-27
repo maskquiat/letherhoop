@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nj-magic-nj-morris-magic-basketball-tryout-2027-02-26@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:NJ Magic Spring 2027 Tryouts (girls grades 3-high school) (NJ Magic / NJ Morris Magic Basketball)
+LOCATION:Fairleigh Dickinson University Ferguson Recreation Center\, Madison
+DESCRIPTION:\nDetails: https://njmagicbasketball.com\nhttps://letherhoop.com/calendar
+URL:https://njmagicbasketball.com
+END:VEVENT
+END:VCALENDAR

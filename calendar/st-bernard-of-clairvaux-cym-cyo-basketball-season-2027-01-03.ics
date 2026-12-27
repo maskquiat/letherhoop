@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:st-bernard-of-clairvaux-cym-cyo-basketball-season-2027-01-03@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:High school CYO games begin (Sundays) (St. Bernard of Clairvaux CYM/CYO Basketball)
+LOCATION:St. Bernard of Clairvaux\, Bridgewater
+DESCRIPTION:\nDetails: https://www.stbernardbridgewater.org/youth-basketball\nhttps://letherhoop.com/calendar
+URL:https://www.stbernardbridgewater.org/youth-basketball
+END:VEVENT
+END:VCALENDAR

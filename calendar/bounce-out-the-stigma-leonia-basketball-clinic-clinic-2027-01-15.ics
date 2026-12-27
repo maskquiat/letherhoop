@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:bounce-out-the-stigma-leonia-basketball-clinic-clinic-2027-01-15@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270220
+SUMMARY:Special-needs basketball clinic (Bounce Out the Stigma Leonia Basketball Clinic)
+LOCATION:Leonia Recreation Center
+DESCRIPTION:\nDetails: https://bounceoutthestigma.org/leonia-basketball-clinic/\nhttps://letherhoop.com/calendar
+URL:https://bounceoutthestigma.org/leonia-basketball-clinic/
+END:VEVENT
+END:VCALENDAR

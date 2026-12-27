@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hackensack-recreation-youth-basketball-hyb-lady-comets-deadline-2027-01-08@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Youth basketball registration deadline ages 7-8 division (Hackensack Recreation Youth Basketball / HYB Lady Comets)
+LOCATION:Hackensack
+DESCRIPTION:\nDetails: https://hackensack.recdesk.com/Community/Program/Detail?programId=288\nhttps://letherhoop.com/calendar
+URL:https://hackensack.recdesk.com/Community/Program/Detail?programId=288
+END:VEVENT
+END:VCALENDAR

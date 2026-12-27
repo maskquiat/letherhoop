@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:gtr-hoops-blairstown-minihoops-season-2027-01-03@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270222
+SUMMARY:Blairstown Minihoops Sunday mornings (GTR Hoops Blairstown Minihoops)
+LOCATION:Blairstown
+DESCRIPTION:Sunday mornings\nDetails: https://www.facebook.com/groups/1026835944185953/permalink/3203332696536256/\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/groups/1026835944185953/permalink/3203332696536256/
+END:VEVENT
+END:VCALENDAR

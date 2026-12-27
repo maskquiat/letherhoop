@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:gloucester-county-basketball-league-gcbl-season-2027-01-02@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270401
+SUMMARY:2027 GCBL season (Gloucester County Basketball League (GCBL))
+LOCATION:Gloucester County
+DESCRIPTION:\nDetails: https://www.gcblsouthjersey.com/\nhttps://letherhoop.com/calendar
+URL:https://www.gcblsouthjersey.com/
+END:VEVENT
+END:VCALENDAR

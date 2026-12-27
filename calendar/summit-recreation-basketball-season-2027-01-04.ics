@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:summit-recreation-basketball-season-2027-01-04@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270308
+SUMMARY:In-town Recreation Basketball League regular season (Summit Recreation Basketball)
+LOCATION:Summit
+DESCRIPTION:\nDetails: https://summitcommunityprograms.com/398/Recreation-Basketball\nhttps://letherhoop.com/calendar
+URL:https://summitcommunityprograms.com/398/Recreation-Basketball
+END:VEVENT
+END:VCALENDAR

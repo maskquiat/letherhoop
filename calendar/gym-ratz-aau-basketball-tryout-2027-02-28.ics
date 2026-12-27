@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:gym-ratz-aau-basketball-tryout-2027-02-28@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Gym Ratz and Jr Panthers final tryouts (Gym Ratz AAU Basketball)
+LOCATION:Down Town Sports Club Mahwah
+DESCRIPTION:8:30-10:00 AM\nDetails: https://www.downtownsportsclub.com/basketball/gym-ratz-aau-basketball/\nhttps://letherhoop.com/calendar
+URL:https://www.downtownsportsclub.com/basketball/gym-ratz-aau-basketball/
+END:VEVENT
+END:VCALENDAR

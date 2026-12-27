@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:the-basketball-factory-clinic-2027-03-02@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270414
+SUMMARY:High School Spring Circuit Tuesdays (The Basketball Factory)
+LOCATION:Sparta
+DESCRIPTION:8:00-9:30 PM\nDetails: https://thebasketballfactoryinc.com/programs/hs-spring-circuit\nhttps://letherhoop.com/calendar
+URL:https://thebasketballfactoryinc.com/programs/hs-spring-circuit
+END:VEVENT
+END:VCALENDAR

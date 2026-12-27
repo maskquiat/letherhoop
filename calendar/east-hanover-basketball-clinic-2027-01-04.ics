@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:east-hanover-basketball-clinic-2027-01-04@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:East Hanover Recreation Basketball Clinic K-2 begins (East Hanover Basketball)
+LOCATION:Central School Gym\, East Hanover
+DESCRIPTION:Monday evenings\nDetails: https://www.facebook.com/EastHanoverRec/posts/pfbid028pY5rsLvKqNeMtvkyEdbE2cwKzSbMN4MKZNutVi5Dzx142ipS1DPT6s1pCRbsisal\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/EastHanoverRec/posts/pfbid028pY5rsLvKqNeMtvkyEdbE2cwKzSbMN4MKZNutVi5Dzx142ipS1DPT6s1pCRbsisal
+END:VEVENT
+END:VCALENDAR

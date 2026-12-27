@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:new-jersey-panthers-tryout-2027-01-31@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:High school Early Look Mahwah (New Jersey Panthers)
+LOCATION:Down Town Sports Club Mahwah
+DESCRIPTION:3:00-5:00 PM\nDetails: https://newjerseypanthers.com/girls/tryouts/high-school-tryouts/\nhttps://letherhoop.com/calendar
+URL:https://newjerseypanthers.com/girls/tryouts/high-school-tryouts/
+END:VEVENT
+END:VCALENDAR

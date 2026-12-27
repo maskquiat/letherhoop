@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:next-basket-wins-camp-2026-12-28@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:Winter Break Full-Week Camp (Next Basket Wins)
+LOCATION:Hoboken - Hoboken Catholic Academy
+DESCRIPTION:9:00 AM-4:00 PM\nDetails: https://www.activekids.com/hoboken-nj/basketball/basketball-camps/winter-break-full-week-camp-2026\nhttps://letherhoop.com/calendar
+URL:https://www.activekids.com/hoboken-nj/basketball/basketball-camps/winter-break-full-week-camp-2026
+END:VEVENT
+END:VCALENDAR

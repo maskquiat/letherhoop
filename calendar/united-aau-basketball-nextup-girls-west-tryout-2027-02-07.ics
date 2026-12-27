@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:united-aau-basketball-nextup-girls-west-tryout-2027-02-07@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270222
+SUMMARY:NextUP Girls Grades 4-6 Tryouts (United AAU Basketball - NextUP Girls (West))
+LOCATION:North Hunterdon High School\, Annandale
+DESCRIPTION:10:30am-12:00pm\nDetails: https://unitednjbasketball.com/tryout/\nhttps://letherhoop.com/calendar
+URL:https://unitednjbasketball.com/tryout/
+END:VEVENT
+END:VCALENDAR

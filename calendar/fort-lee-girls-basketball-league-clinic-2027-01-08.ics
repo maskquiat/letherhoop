@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:fort-lee-girls-basketball-league-clinic-2027-01-08@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Girls K-2 Friday clinic starts (Fort Lee Girls Basketball League)
+LOCATION:Intermediate School Fort Lee
+DESCRIPTION:Fridays 7:00-8:00 PM\nDetails: https://leagues.bluesombrero.com/Default.aspx?tabid=1304964\nhttps://letherhoop.com/calendar
+URL:https://leagues.bluesombrero.com/Default.aspx?tabid=1304964
+END:VEVENT
+END:VCALENDAR

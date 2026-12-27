@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:brigantine-basketball-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270228
+SUMMARY:Brigantine CER Basketball Training (Saturdays Jan 9-Feb 27) (Brigantine Basketball)
+LOCATION:Brigantine CER\, Brigantine
+DESCRIPTION:Ages 7-8 9-10am\; ages 3-4 10-11am\; ages 5-6 11am-12pm\nDetails: https://www.facebook.com/permalink.php?story_fbid=pfbid02gSWpMef1pnQoJ8qxBzDj9F5afY7BfHxvUbGjXXs2WU76w1St7NcmRA4piG3Uk3wfl&id=100064357554701\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02gSWpMef1pnQoJ8qxBzDj9F5afY7BfHxvUbGjXXs2WU76w1St7NcmRA4piG3Uk3wfl&id=100064357554701
+END:VEVENT
+END:VCALENDAR

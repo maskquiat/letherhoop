@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:flemington-raritan-youth-basketball-fryb-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270228
+SUMMARY:Girls Grades 1-3 Rec Sessions (Flemington Raritan Youth Basketball (FRYB))
+LOCATION:Robert Hunter School\, Flemington
+DESCRIPTION:11:30am-12:30pm Saturdays\nDetails: https://leagues.bluesombrero.com/Default.aspx?tabid=1327585\nhttps://letherhoop.com/calendar
+URL:https://leagues.bluesombrero.com/Default.aspx?tabid=1327585
+END:VEVENT
+END:VCALENDAR
