@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:south-brunswick-pal-travel-basketball-sbpal-clinic-2027-01-13@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270225
+SUMMARY:Jr Hoops introduction to basketball (South Brunswick PAL Travel Basketball (SBPAL))
+LOCATION:Crossroads South Middle School\, South Brunswick
+DESCRIPTION:Wednesdays 6:30-7:45 PM\nDetails: https://www.sbpalsports.org/basketball/\nhttps://letherhoop.com/calendar
+URL:https://www.sbpalsports.org/basketball/
+END:VEVENT
+END:VCALENDAR

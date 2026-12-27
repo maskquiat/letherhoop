@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hoops-on-king-camp-2027-07-05@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+SUMMARY:Gray Bee Prospect Camp (Hoops on King)
+LOCATION:St. Benedict's Preparatory School\, Newark
+DESCRIPTION:\nDetails: https://basketballtrainer.com/newark-nj-basketball-training-hoops-on-king/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/newark-nj-basketball-training-hoops-on-king/
+END:VEVENT
+END:VCALENDAR

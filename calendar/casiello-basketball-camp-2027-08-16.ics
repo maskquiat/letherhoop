@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:casiello-basketball-camp-2027-08-16@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270820
+SUMMARY:Casiello Summer Basketball Camp - Ocean City (Casiello Basketball)
+LOCATION:Ocean City
+DESCRIPTION:5:00-7:00 PM\nDetails: https://casiellobasketball.com/oceancity\nhttps://letherhoop.com/calendar
+URL:https://casiellobasketball.com/oceancity
+END:VEVENT
+END:VCALENDAR

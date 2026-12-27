@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:sub-zero-basketball-club-tryout-2027-03-06@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Spring AAU Girls Tryouts (Sub Zero Basketball Club)
+LOCATION:TBD (practices mostly Wayne PAL)
+DESCRIPTION:Girls grades 3-6 11:30 AM-1:00 PM\; grades 7-8 2:30-4:00 PM\; HS 4:00-5:30 PM\nDetails: https://www.subzerobasketballnj.com/spring-aau-information\nhttps://letherhoop.com/calendar
+URL:https://www.subzerobasketballnj.com/spring-aau-information
+END:VEVENT
+END:VCALENDAR

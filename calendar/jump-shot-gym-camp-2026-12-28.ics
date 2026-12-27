@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jump-shot-gym-camp-2026-12-28@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Schools Out Shooting & Skills Camp (Jump Shot Gym)
+LOCATION:Jump Shot Gym\, Hillsborough
+DESCRIPTION:9:00 AM-12:00 PM\nDetails: https://www.localgymsandfitness.com/US/Hillsborough/162541370286729/Jump-Shot-Gym\nhttps://letherhoop.com/calendar
+URL:https://www.localgymsandfitness.com/US/Hillsborough/162541370286729/Jump-Shot-Gym
+END:VEVENT
+END:VCALENDAR

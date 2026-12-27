@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hillsborough-recreation-girls-cross-town-winter-basketball-season-2027-01-08@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270228
+SUMMARY:Girls Cross-Town Winter Basketball season (Hillsborough Recreation Girls Cross-Town Winter Basketball)
+LOCATION:Hillsborough and surrounding towns
+DESCRIPTION:\nDetails: https://hillsboroughnj.gov/news-announcements/2315-winter-recreation-basketball-is-growing\nhttps://letherhoop.com/calendar
+URL:https://hillsboroughnj.gov/news-announcements/2315-winter-recreation-basketball-is-growing
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:red-bank-parks-and-recreation-winter-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:In-house league games begin (Red Bank Parks and Recreation Winter Basketball)
+LOCATION:Salvation Army\, Red Bank
+DESCRIPTION:Saturdays\nDetails: https://www.facebook.com/TAPintoRedBank/posts/pfbid02SUpwKdSG8r95aVcWJFzrmPA4c3HpvN7pRZeGbCkVzq5fWdqQeosr1a1uHfBJEVHpl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/TAPintoRedBank/posts/pfbid02SUpwKdSG8r95aVcWJFzrmPA4c3HpvN7pRZeGbCkVzq5fWdqQeosr1a1uHfBJEVHpl
+END:VEVENT
+END:VCALENDAR

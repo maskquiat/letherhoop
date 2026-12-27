@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:tri-town-basketball-recreation-league-season-2027-02-19@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Rec league season ends (Tri-Town Basketball Recreation League)
+LOCATION:Brielle\; Manasquan\; Spring Lake Heights
+DESCRIPTION:\nDetails: https://www.instagram.com/p/Dfp-manKEF8/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/Dfp-manKEF8/
+END:VEVENT
+END:VCALENDAR

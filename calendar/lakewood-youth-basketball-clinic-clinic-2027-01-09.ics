@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lakewood-youth-basketball-clinic-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270124
+SUMMARY:Youth Basketball Clinic (Lakewood Youth Basketball Clinic)
+LOCATION:Lakewood High School
+DESCRIPTION:\nDetails: https://www.facebook.com/permalink.php?story_fbid=pfbid02NdcTKLy6uBWrq6cKD7dXnJPAg6BgVsmJXf751H7mvpGbmqbHBY3nfJoTgNtqY6UQl&id=100075061055140\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02NdcTKLy6uBWrq6cKD7dXnJPAg6BgVsmJXf751H7mvpGbmqbHBY3nfJoTgNtqY6UQl&id=100075061055140
+END:VEVENT
+END:VCALENDAR

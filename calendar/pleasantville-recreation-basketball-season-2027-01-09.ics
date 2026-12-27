@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:pleasantville-recreation-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270314
+SUMMARY:Saturday Mornings Developmental Basketball League Co-Ed (Pleasantville Recreation Basketball)
+LOCATION:Pleasantville Recreation Center\, Pleasantville
+DESCRIPTION:\nDetails: https://www.instagram.com/p/Dg0cS81xYD7/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/Dg0cS81xYD7/
+END:VEVENT
+END:VCALENDAR

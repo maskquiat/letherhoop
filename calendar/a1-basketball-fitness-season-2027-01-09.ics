@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:a1-basketball-fitness-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270321
+SUMMARY:K-2 Development & Play League (A1 Basketball & Fitness)
+LOCATION:Cherry Hill Health & Racquet Club\, Cherry Hill
+DESCRIPTION:Saturdays\nDetails: https://chhrc.com/sports/kids-basketball/\nhttps://letherhoop.com/calendar
+URL:https://chhrc.com/sports/kids-basketball/
+END:VEVENT
+END:VCALENDAR

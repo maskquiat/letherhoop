@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:highland-park-recreation-youth-basketball-clinic-2027-01-10@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270301
+SUMMARY:Youth Basketball Clinics (K-2) (Highland Park Recreation Youth Basketball)
+LOCATION:Highland Park Middle School Gym
+DESCRIPTION:Sundays 12:30 PM (K-1)\, 1:30 PM (grade 2)\nDetails: https://highlandparknj.myrec.com/info/facilities/details.aspx?ActivityID=145103\nhttps://letherhoop.com/calendar
+URL:https://highlandparknj.myrec.com/info/facilities/details.aspx?ActivityID=145103
+END:VEVENT
+END:VCALENDAR

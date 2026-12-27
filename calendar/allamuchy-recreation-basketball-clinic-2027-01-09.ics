@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:allamuchy-recreation-basketball-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270307
+SUMMARY:1st-2nd grade clinic Saturdays (Allamuchy Recreation Basketball)
+LOCATION:Allamuchy
+DESCRIPTION:8:30-9:30 AM\nDetails: https://www.facebook.com/allamuchypto/posts/pfbid022da5rAgdj77f5vNkW8r6UugyhzYSW42PpeRQGf3C3u1HoWuZVxCD9mbHajcmrCNol\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/allamuchypto/posts/pfbid022da5rAgdj77f5vNkW8r6UugyhzYSW42PpeRQGf3C3u1HoWuZVxCD9mbHajcmrCNol
+END:VEVENT
+END:VCALENDAR

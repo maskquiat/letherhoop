@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:buckets-by-the-boardwalk-tournaments-season-2027-05-22@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:Battle On The Boardwalk youth tournament (girls and boys divisions) (Buckets By The Boardwalk Tournaments)
+LOCATION:Wildwoods Convention Center\, Wildwood
+DESCRIPTION:\nDetails: https://www.bucketsbytheboardwalk.com/faq\nhttps://letherhoop.com/calendar
+URL:https://www.bucketsbytheboardwalk.com/faq
+END:VEVENT
+END:VCALENDAR

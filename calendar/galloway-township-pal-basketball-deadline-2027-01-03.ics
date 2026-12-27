@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:galloway-township-pal-basketball-deadline-2027-01-03@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Girls Rec Basketball registration closes (grades 3-4\, 5-6\, 7-8) (Galloway Township PAL Basketball)
+LOCATION:Galloway
+DESCRIPTION:Registration closes 11:59 PM\nDetails: https://www.gallowaypal.org/Default.aspx?tabid=1347962\nhttps://letherhoop.com/calendar
+URL:https://www.gallowaypal.org/Default.aspx?tabid=1347962
+END:VEVENT
+END:VCALENDAR

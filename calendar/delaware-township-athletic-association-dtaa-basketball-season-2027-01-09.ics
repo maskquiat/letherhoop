@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:delaware-township-athletic-association-dtaa-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grades 3-8 Competition Teams Games Begin (Delaware Township Athletic Association (DTAA) Basketball)
+LOCATION:Delaware Township School gym
+DESCRIPTION:Saturdays\nDetails: https://www.dtaasports.com/basketball/registration/\nhttps://letherhoop.com/calendar
+URL:https://www.dtaasports.com/basketball/registration/
+END:VEVENT
+END:VCALENDAR

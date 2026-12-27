@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hoops-on-king-clinic-2027-04-06-3@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270528
+SUMMARY:Middle School Academy (Hoops on King)
+LOCATION:Newark - The Hive at St. Benedict's Prep
+DESCRIPTION:Tue/Thu 6:00-7:30 PM\nDetails: https://hoopsonking.com/\nhttps://letherhoop.com/calendar
+URL:https://hoopsonking.com/
+END:VEVENT
+END:VCALENDAR

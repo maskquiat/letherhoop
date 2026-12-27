@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:point-pleasant-beach-recreation-basketball-season-2027-03-13@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Rec basketball season ends (Point Pleasant Beach Recreation Basketball)
+LOCATION:Point Pleasant Beach
+DESCRIPTION:\nDetails: https://pointpleasantbeachnj.myrec.com/info/activities/program_details.aspx?ProgramID=29911\nhttps://letherhoop.com/calendar
+URL:https://pointpleasantbeachnj.myrec.com/info/activities/program_details.aspx?ProgramID=29911
+END:VEVENT
+END:VCALENDAR

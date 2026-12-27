@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lab-development-tryout-2027-01-29-2@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Spring 2027 AAU tryouts grades 8-11 (LAB Development)
+LOCATION:Bloomfield College Gymnasium\, Bloomfield
+DESCRIPTION:6:30-7:30 PM\nDetails: https://www.instagram.com/p/Dg7pwYex4pL/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/Dg7pwYex4pL/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:roseland-recreation-winter-youth-basketball-clinic-2027-01-05@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:1st-2nd Grade Basketball Clinic & League begins (Roseland Recreation Winter Youth Basketball)
+LOCATION:Noecker School Sierchio Gymnasium\, Roseland
+DESCRIPTION:\nDetails: http://www.roselandnj.org/m/NewsFlash/Home/Detail/309\nhttps://letherhoop.com/calendar
+URL:http://www.roselandnj.org/m/NewsFlash/Home/Detail/309
+END:VEVENT
+END:VCALENDAR

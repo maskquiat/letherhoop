@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hamilton-pal-girls-basketball-season-2027-01-08@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270327
+SUMMARY:Girls Basketball games phase (K-4 divisions) (Hamilton PAL Girls Basketball)
+LOCATION:Crockett\, Hamilton
+DESCRIPTION:Friday nights\nDetails: https://www.hamiltonnjpal.org/Default.aspx?tabid=2741553\nhttps://letherhoop.com/calendar
+URL:https://www.hamiltonnjpal.org/Default.aspx?tabid=2741553
+END:VEVENT
+END:VCALENDAR

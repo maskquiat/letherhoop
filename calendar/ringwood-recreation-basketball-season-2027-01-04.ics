@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:ringwood-recreation-basketball-season-2027-01-04@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Ringwood Recreation Basketball season starts (Ringwood Recreation Basketball)
+LOCATION:Ringwood
+DESCRIPTION:\nDetails: http://www.ringwoodnj.net/filestorage/5670/5686/Basketball_2026-2027.pdf\nhttps://letherhoop.com/calendar
+URL:http://www.ringwoodnj.net/filestorage/5670/5686/Basketball_2026-2027.pdf
+END:VEVENT
+END:VCALENDAR

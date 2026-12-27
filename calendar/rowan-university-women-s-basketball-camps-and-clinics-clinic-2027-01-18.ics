@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:rowan-university-women-s-basketball-camps-and-clinics-clinic-2027-01-18@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Rowan Women's Basketball MLK Day Clinic (Rowan University Women's Basketball Camps and Clinics)
+LOCATION:Rowan University\, Glassboro
+DESCRIPTION:\nDetails: https://hometeamrecruiting.com/colleges/rowan-university\nhttps://letherhoop.com/calendar
+URL:https://hometeamrecruiting.com/colleges/rowan-university
+END:VEVENT
+END:VCALENDAR

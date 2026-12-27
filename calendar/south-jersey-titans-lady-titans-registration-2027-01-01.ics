@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:south-jersey-titans-lady-titans-registration-2027-01-01@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Lady Titans spring tryout registration opens (tryouts begin February 2027) (South Jersey Titans (Lady Titans))
+LOCATION:Burlington/Camden counties
+DESCRIPTION:\nDetails: https://www.instagram.com/reel/DhQmOGnsNhY/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/reel/DhQmOGnsNhY/
+END:VEVENT
+END:VCALENDAR

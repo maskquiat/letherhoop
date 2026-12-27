@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:woodstown-youth-basketball-association-wyba-clinic-2027-01-03@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270315
+SUMMARY:WYBA 2027 Clinic Sessions (grades 1-3) (Woodstown Youth Basketball Association (WYBA))
+LOCATION:Mary Shoemaker School\, Woodstown
+DESCRIPTION:Saturday mornings\nDetails: https://leagues.bluesombrero.com/Default.aspx?tabid=1905047\nhttps://letherhoop.com/calendar
+URL:https://leagues.bluesombrero.com/Default.aspx?tabid=1905047
+END:VEVENT
+END:VCALENDAR

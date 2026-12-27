@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nj-magic-nj-morris-magic-basketball-camp-2027-08-02@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270807
+SUMMARY:NJ Magic 2027 All Girls Summer Camp Week 1 (NJ Magic / NJ Morris Magic Basketball)
+LOCATION:Fairleigh Dickinson University Ferguson Recreation Center\, Madison
+DESCRIPTION:\nDetails: https://njmagicbasketball.com/magic-all-girls-camp-2027/\nhttps://letherhoop.com/calendar
+URL:https://njmagicbasketball.com/magic-all-girls-camp-2027/
+END:VEVENT
+END:VCALENDAR

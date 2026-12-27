@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nj-magic-nj-morris-magic-basketball-registration-2027-01-15@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Spring 2027 Skill Clinic online registration starts (NJ Magic / NJ Morris Magic Basketball)
+LOCATION:Ridgedale Middle School\, Florham Park
+DESCRIPTION:\nDetails: https://njmagicbasketball.com\nhttps://letherhoop.com/calendar
+URL:https://njmagicbasketball.com
+END:VEVENT
+END:VCALENDAR

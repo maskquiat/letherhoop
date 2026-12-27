@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hunterdon-hoops-clinic-2027-02-05@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270327
+SUMMARY:2027 Winter Grassroots Program (Hunterdon Hoops)
+LOCATION:HealthQuest\, Flemington
+DESCRIPTION:6:00-7:00pm Fridays\nDetails: https://hunterdonhoops.com/grassroots/\nhttps://letherhoop.com/calendar
+URL:https://hunterdonhoops.com/grassroots/
+END:VEVENT
+END:VCALENDAR

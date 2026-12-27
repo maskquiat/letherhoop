@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hoop-lab-wayne-clinic-2026-12-29@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261231
+SUMMARY:Wayne PAL x Hoop Lab Basketball Clinics (Hoop Lab - Wayne)
+LOCATION:Hoop Lab Wayne (inside Sportime Wayne)\, Wayne
+DESCRIPTION:Dec 29 grades K-5 sessions 1:30-4:20 PM\; Dec 30 grades 6-8 sessions 1:30-3:20 PM (50-min grade bands)\nDetails: https://www.hooplaboratory.com/wayne-pal\nhttps://letherhoop.com/calendar
+URL:https://www.hooplaboratory.com/wayne-pal
+END:VEVENT
+END:VCALENDAR

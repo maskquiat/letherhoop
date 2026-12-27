@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:united-nj-east-united-aau-basketball-tryout-2027-02-06-2@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270221
+SUMMARY:East girls grades 7-8 tryouts (United NJ East (United AAU Basketball))
+LOCATION:Bayonne High School\, Bayonne
+DESCRIPTION:3:30-5:00 PM\nDetails: https://unitednjbasketball.com/tryout/\nhttps://letherhoop.com/calendar
+URL:https://unitednjbasketball.com/tryout/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:south-brunswick-parks-recreation-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270307
+SUMMARY:Youth Basketball 2026-2027 games (Saturdays) (South Brunswick Parks & Recreation Youth Basketball)
+LOCATION:South Brunswick
+DESCRIPTION:\nDetails: https://southbrunswicknj.gov/recreation/youth-basketball-season/\nhttps://letherhoop.com/calendar
+URL:https://southbrunswicknj.gov/recreation/youth-basketball-season/
+END:VEVENT
+END:VCALENDAR

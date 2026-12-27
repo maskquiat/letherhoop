@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:casiello-basketball-camp-2027-08-16-2@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270820
+SUMMARY:Casiello Summer Basketball Camp - Court House (Casiello Basketball)
+LOCATION:Court House
+DESCRIPTION:\nDetails: https://casiellobasketball.com/summer-camps?cmty_campaign=323d50aa-f290-438f-91f8-07b6bdca1e07\nhttps://letherhoop.com/calendar
+URL:https://casiellobasketball.com/summer-camps?cmty_campaign=323d50aa-f290-438f-91f8-07b6bdca1e07
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:fundamental-hoops-training-clinic-2027-01-18@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:MLK Day Travel Players Shooting Workout - girls session (Fundamental Hoops Training)
+LOCATION:Marlton Fieldhouse\, Marlton
+DESCRIPTION:11:30 AM\nDetails: https://fundamentalhoopstraining.sportngin.com/register/form/552033060\nhttps://letherhoop.com/calendar
+URL:https://fundamentalhoopstraining.sportngin.com/register/form/552033060
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:new-jersey-panthers-tryout-2027-02-07@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Early Look Open Gym Tryout - 15U/16U/17U (New Jersey Panthers)
+LOCATION:Pingry School\, Basking Ridge
+DESCRIPTION:6:00-8:00 PM\nDetails: https://newjerseypanthers.com/girls/tryouts/high-school-tryouts/\nhttps://letherhoop.com/calendar
+URL:https://newjerseypanthers.com/girls/tryouts/high-school-tryouts/
+END:VEVENT
+END:VCALENDAR

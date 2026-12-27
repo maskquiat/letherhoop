@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:i9-sports-union-county-basketball-deadline-2027-02-19@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:2027 Winter Basketball League registration deadline (i9 Sports Union County Basketball)
+LOCATION:Cranford Recreation Center
+DESCRIPTION:\nDetails: https://www.i9sports.com/programs/cranford-cranford-recreation-center-basketball-league-march-2027/208154\nhttps://letherhoop.com/calendar
+URL:https://www.i9sports.com/programs/cranford-cranford-recreation-center-basketball-league-march-2027/208154
+END:VEVENT
+END:VCALENDAR

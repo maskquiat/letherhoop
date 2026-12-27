@@ -5,7 +5,7 @@ Writes the site data files in place and a SQL file that mirrors the same changes
 """
 import csv, json, re, sys, os, datetime
 sys.path.insert(0, os.path.dirname(__file__))
-from geocode import geo, city, county as county_pts
+from geocode import geo, city, county as county_pts, geo_state
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
@@ -26,7 +26,17 @@ for r, cs in {
     "Southern Tier": "broome,tioga,chemung,steuben,schuyler,tompkins,delaware",
 }.items():
     for c in cs.split(","):
-        REGION[c] = r
+        REGION[("NY", c)] = r
+for r, cs in {
+    "North Jersey": "bergen,passaic,sussex,warren",
+    "Essex & Hudson": "essex,hudson",
+    "Morris & Union": "morris,union",
+    "Central Jersey": "middlesex,somerset,hunterdon,mercer",
+    "Jersey Shore": "monmouth,ocean",
+    "South Jersey": "burlington,camden,gloucester,salem,cumberland,atlantic,cape may",
+}.items():
+    for c in cs.split(","):
+        REGION[("NJ", c)] = r
 
 CATS = ["AAU / travel club", "Town travel", "Rec league", "CYO", "Training", "Camp or clinic", "Other"]
 LEVELS = ["Elementary", "Middle school", "High school"]
@@ -115,7 +125,14 @@ def socials(r):
     return out
 
 
-def locate(town, cty):
+def state_of(r):
+    s = (r.get("state") or "NY").strip().upper()
+    return s if s in ("NY", "NJ", "CT", "PA") else "NY"
+
+
+def locate(town, cty, state="NY"):
+    if state != "NY":
+        return geo_state(town, cty, state)
     g, lvl, name = geo({"area": town})
     if g:
         return g, lvl
@@ -146,7 +163,7 @@ def locations(r):
             l0["venue"] = "; ".join(([l0["venue"]] if l0["venue"] else []) + left)
     seen, out = set(), []
     for l in locs:
-        g, lvl = locate(l["town"], r["county"])
+        g, lvl = locate(l["town"], r["county"], state_of(r))
         if g:
             if (g, l["venue"]) in seen:
                 continue
@@ -160,9 +177,26 @@ def locations(r):
 
 def region_of(r):
     for c in counties(r["county"]):
-        if c in REGION:
-            return REGION[c]
+        if (state_of(r), c) in REGION:
+            return REGION[(state_of(r), c)]
     return "Location not confirmed"
+
+
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+
+
+def last_label(v):
+    """'2026-08' -> 'Aug 2026'; a future month (an upcoming date) becomes this month."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})(?:-\d{2})?", (v or "").strip())
+    if not m:
+        return v
+    y, mo = int(m.group(1)), int(m.group(2))
+    if not 1 <= mo <= 12:
+        return v  # a season such as 2026-27
+    t = datetime.date.today()
+    if (y, mo) > (t.year, t.month):
+        y, mo = t.year, t.month
+    return f"{MONTHS[mo - 1]} {y}"
 
 
 def to_program(r, slug):
@@ -173,13 +207,13 @@ def to_program(r, slug):
     cty = counties(r["county"])
     area = (home.get("town") or r["towns"]) + (f" ({cty[0].title()})" if len(cty) == 1 else "")
     p = {
-        "name": r["program_name"].strip(), "region": region_of(r), "area": area,
+        "name": r["program_name"].strip(), "state": state_of(r), "region": region_of(r), "area": area,
         "type": cat, "cat": cat, "girls": r["girls_offering"] or "Not confirmed",
         "girlsOnly": r["girls_offering"] == "Girls-only",
         "ages": r["ages_or_grades"] or "Not listed",
         "levels": levels_from(r["ages_or_grades"], r["levels"]),
         "status": r["status"] if r["status"] in ("Active", "Likely active", "Inactive") else "Unverified",
-        "last": r["last_seen_running"], "evidence": r["what_they_do"],
+        "last": last_label(r["last_seen_running"]), "evidence": r["what_they_do"],
         "source": url(r["proof_link"]), "slug": slug, "locations": locs,
         "notes": r["notes"], "addedBy": SOURCE, "added": TODAY,
     }
@@ -239,6 +273,9 @@ def main(pcsv, dcsv, out_sql):
         end = d["end_date"] or d["start_date"]
         if end < TODAY:
             continue
+        same = (d["program_name"], d["date_type"], d["start_date"], d["title"].strip().lower())
+        if any((e["program"], e["kind"], e["start"], e["title"].lower()) == same for e in E):
+            continue  # Muse sometimes lists the same date twice
         title, _, extra = d["title"].partition(" — ")
         base = re.sub(r"[^a-z0-9]+", "-", f'{by_name.get(d["program_name"], {}).get("slug", d["program_name"])}-{d["date_type"]}-{d["start_date"]}'.lower())[:80]
         i, eid = 2, base
@@ -275,7 +312,7 @@ def q(v):
 def write_sql(added, updated, events, path):
     out = []
     for p in added + updated:
-        cols = dict(slug=p["slug"], name=p["name"], region=p["region"], area=p["area"], type_text=p["type"],
+        cols = dict(slug=p["slug"], name=p["name"], state=p.get("state", "NY"), region=p["region"], area=p["area"], type_text=p["type"],
                     category=p["cat"], girls_offering=p["girls"], girls_only=p["girlsOnly"], ages_text=p["ages"],
                     levels=p["levels"], website=p.get("website"), public_email=p.get("email"), phone=p.get("phone"),
                     status=p["status"], status_text=p["statusText"], last_confirmed_label=p.get("last"),

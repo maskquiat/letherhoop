@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-princeton-day-school-camp-2027-07-19@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270724
+SUMMARY:Girls Complete Skills (Nike Basketball Camp at Princeton Day School)
+LOCATION:Princeton Day School\, Princeton
+DESCRIPTION:Mon-Thu 9am-3pm\, Fri 9am-12pm\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-princeton-day-school\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-princeton-day-school
+END:VEVENT
+END:VCALENDAR

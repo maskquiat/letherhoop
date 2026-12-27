@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hyaa-basketball-season-2027-01-18@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Rec basketball games begin (HYAA Basketball)
+LOCATION:Holmdel
+DESCRIPTION:\nDetails: https://www.facebook.com/hyaanj/posts/pfbid02vB6mVfvknYUue7cxXghHeqe2NVSG26NhxLeqGdd7iDsFbVQ9XqxXSnawte5z5yy4l\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/hyaanj/posts/pfbid02vB6mVfvknYUue7cxXghHeqe2NVSG26NhxLeqGdd7iDsFbVQ9XqxXSnawte5z5yy4l
+END:VEVENT
+END:VCALENDAR

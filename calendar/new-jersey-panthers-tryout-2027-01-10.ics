@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:new-jersey-panthers-tryout-2027-01-10@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Jr New Balance P32 Early Look open gym evaluation (New Jersey Panthers)
+LOCATION:Down Town Sports Club\, Mahwah
+DESCRIPTION:9:00-11:00 AM\nDetails: https://newjerseypanthers.com/girls/tryouts/middle-school-tryouts/\nhttps://letherhoop.com/calendar
+URL:https://newjerseypanthers.com/girls/tryouts/middle-school-tryouts/
+END:VEVENT
+END:VCALENDAR

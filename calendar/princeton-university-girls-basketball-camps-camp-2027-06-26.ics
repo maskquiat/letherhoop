@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:princeton-university-girls-basketball-camps-camp-2027-06-26@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Girls Basketball Tiger Tune Up Camp 2 (Princeton University Girls Basketball Camps)
+LOCATION:Jadwin Gymnasium\, Princeton
+DESCRIPTION:8:30am-5:00pm\nDetails: https://www.princetonsportscamps.com/camps/girlsbasketball.htm\nhttps://letherhoop.com/calendar
+URL:https://www.princetonsportscamps.com/camps/girlsbasketball.htm
+END:VEVENT
+END:VCALENDAR

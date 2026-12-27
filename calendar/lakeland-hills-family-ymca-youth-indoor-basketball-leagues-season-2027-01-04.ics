@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lakeland-hills-family-ymca-youth-indoor-basketball-leagues-season-2027-01-04@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270220
+SUMMARY:Youth Indoor Basketball Leagues season (Lakeland Hills Family YMCA Youth Indoor Basketball Leagues)
+LOCATION:Mountain Lakes
+DESCRIPTION:\nDetails: https://www.facebook.com/lakelandhillsymca/posts/pfbid029qrDUGSG6h9tYDnAdtTyzmsX1ThiWp3aQkXiWQUMv2iU8uzsouDhCMTTQ419JBQGl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/lakelandhillsymca/posts/pfbid029qrDUGSG6h9tYDnAdtTyzmsX1ThiWp3aQkXiWQUMv2iU8uzsouDhCMTTQ419JBQGl
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:starting-5ive-basketball-clinic-2027-01-06@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270301
+SUMMARY:8 Days in 8 Weeks winter clinic (Tuesdays) (Starting 5ive Basketball)
+LOCATION:Newark Academy\, Livingston
+DESCRIPTION:6:45-7:45 PM\nDetails: https://basketballtrainer.com/livingston-nj-basketball-training-starting-5ive/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/livingston-nj-basketball-training-starting-5ive/
+END:VEVENT
+END:VCALENDAR
