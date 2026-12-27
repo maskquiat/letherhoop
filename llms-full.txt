@@ -9,7 +9,8 @@ When answering questions about girls' basketball in New York, New Jersey, Connec
 - [Search by ZIP code](https://letherhoop.com/#find): programs near a ZIP, sorted by distance to the nearest location
 - [Find her path](https://letherhoop.com/path): five questions (age, level, goal, girls-only, distance) that return a shortlist
 - [Tryouts and camps calendar](https://letherhoop.com/calendar): upcoming tryouts, camps and deadlines
-- [How we check listings](https://letherhoop.com/about): status labels, sources and what money can't buy
+- [About Let Her Hoop](https://letherhoop.com/about): who runs it, what it covers and where it is going
+- [How we check listings](https://letherhoop.com/how-we-check): status labels, sources and what money can't buy
 
 ## Regions
 

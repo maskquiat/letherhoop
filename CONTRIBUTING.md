@@ -22,4 +22,4 @@ The live site is whatever is on the `main` branch. GitHub Pages publishes it a m
 python3 tools/build_site.py
 ```
 
-This rewrites `programs/*.html`, `calendar.html`, `calendar/*.ics`, `events.json`, `sitemap.xml` and `robots.txt` from `programs.json` and `data/events.json`.
+This rewrites `programs/*.html`, `about.html`, `how-we-check.html`, `calendar.html`, `calendar/*.ics`, `events.json`, `sitemap.xml`, `robots.txt` and the home page counters from `programs.json` and `data/events.json`.
