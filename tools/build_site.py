@@ -39,7 +39,8 @@ STATUS_NOTE = {
 REGION_ORDER = ['Mid-Hudson', 'Westchester', 'Rockland', 'NYC', 'Long Island', 'Capital Region', 'Central NY',
                 'Southern Tier', 'Rochester / Finger Lakes', 'Western NY', 'North Country',
                 'North Jersey', 'Essex & Hudson', 'Morris & Union', 'Central Jersey', 'Jersey Shore', 'South Jersey',
-                'Fairfield County', 'New Haven County', 'Hartford County', 'Litchfield County', 'Eastern CT', 'Statewide',
+                'Fairfield County', 'New Haven County', 'Hartford County', 'Litchfield County', 'Eastern CT',
+                'Philadelphia', 'Philly Suburbs', 'Lehigh Valley', 'Northeast PA & Poconos', 'Central PA', 'North Central PA', 'Pittsburgh & Western PA', 'Erie & Northwest PA', 'Statewide',
                 'Location not confirmed']
 
 
@@ -198,11 +199,13 @@ FOOT = """<footer class="foot band"><div class="wrap">
 REGION_ORDER = ["NYC", "Long Island", "Westchester", "Rockland", "Mid-Hudson", "Capital Region", "North Country",
                 "Central NY", "Rochester / Finger Lakes", "Western NY", "Southern Tier",
                 "North Jersey", "Essex & Hudson", "Morris & Union", "Central Jersey", "Jersey Shore", "South Jersey",
-                "Fairfield County", "New Haven County", "Hartford County", "Litchfield County", "Eastern CT"]
+                "Fairfield County", "New Haven County", "Hartford County", "Litchfield County", "Eastern CT",
+                "Philadelphia", "Philly Suburbs", "Lehigh Valley", "Northeast PA & Poconos", "Central PA", "North Central PA", "Pittsburgh & Western PA", "Erie & Northwest PA"]
 STATE_NAME = {"NY": "New York", "NJ": "New Jersey", "CT": "Connecticut", "PA": "Pennsylvania"}
 REGION_STATE = {"North Jersey": "NJ", "Essex & Hudson": "NJ", "Morris & Union": "NJ", "Central Jersey": "NJ",
                 "Jersey Shore": "NJ", "South Jersey": "NJ", "Fairfield County": "CT", "New Haven County": "CT",
-                "Hartford County": "CT", "Litchfield County": "CT", "Eastern CT": "CT"}
+                "Hartford County": "CT", "Litchfield County": "CT", "Eastern CT": "CT",
+                "Philadelphia": "PA", "Philly Suburbs": "PA", "Lehigh Valley": "PA", "Northeast PA & Poconos": "PA", "Central PA": "PA", "North Central PA": "PA", "Pittsburgh & Western PA": "PA", "Erie & Northwest PA": "PA"}
 COVER = "New York"  # set in main() from the states that have listings
 
 
@@ -240,6 +243,14 @@ REGION_NOTE = {
     "Hartford County": "Hartford, West Hartford, New Britain, Manchester and nearby towns",
     "Litchfield County": "Torrington, New Milford, Litchfield and the Northwest Corner",
     "Eastern CT": "New London, Middlesex, Tolland and Windham counties",
+    "Philadelphia": "the city of Philadelphia",
+    "Philly Suburbs": "Bucks, Montgomery, Delaware and Chester counties",
+    "Lehigh Valley": "Allentown, Bethlehem, Easton and Lehigh and Northampton counties",
+    "Northeast PA & Poconos": "Scranton, Wilkes-Barre, Hazleton, the Poconos and nearby counties",
+    "Central PA": "Harrisburg, Lancaster, York, Reading, Lebanon and Chambersburg",
+    "North Central PA": "State College, Altoona, Williamsport and the Northern Tier",
+    "Pittsburgh & Western PA": "Pittsburgh, Greensburg, Washington, Johnstown and nearby counties",
+    "Erie & Northwest PA": "Erie, Meadville, Oil City and nearby counties",
 }
 CAT_ORDER = ["AAU / travel club", "Town travel", "CYO", "Rec league", "Training", "Camp or clinic", "Other"]
 CAT_PLURAL = {"AAU / travel club": "AAU and travel clubs", "Town travel": "Town travel teams", "CYO": "CYO leagues",

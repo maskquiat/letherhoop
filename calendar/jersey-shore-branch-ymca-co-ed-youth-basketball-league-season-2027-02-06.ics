@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jersey-shore-branch-ymca-co-ed-youth-basketball-league-season-2027-02-06@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270214
+SUMMARY:2026-27 optional playoffs (grades 3-6 divisions) (Jersey Shore Branch YMCA Co-ed Youth Basketball League)
+LOCATION:Jersey Shore Branch YMCA\, Jersey Shore
+DESCRIPTION:Saturdays\nDetails: https://rvrymca.org/sites/default/files/2026-10/26-27%20Youth%20Basketball%20Registrations.pdf\nhttps://letherhoop.com/calendar
+URL:https://rvrymca.org/sites/default/files/2026-10/26-27%20Youth%20Basketball%20Registrations.pdf
+END:VEVENT
+END:VCALENDAR

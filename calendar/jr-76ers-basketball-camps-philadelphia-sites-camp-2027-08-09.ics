@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jr-76ers-basketball-camps-philadelphia-sites-camp-2027-08-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270813
+SUMMARY:Jr. 76ers Basketball Camp - William Penn Charter School (Jr. 76ers Basketball Camps - Philadelphia Sites)
+LOCATION:William Penn Charter School\, Philadelphia
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://basketballtrainer.com/philadelphia-pa-basketball-camps/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/philadelphia-pa-basketball-camps/
+END:VEVENT
+END:VCALENDAR

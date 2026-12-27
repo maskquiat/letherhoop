@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mt-lebanon-recreation-department-basketball-clinic-2027-02-22@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270328
+SUMMARY:First-grade basketball clinic (Mt. Lebanon Recreation Department Basketball)
+LOCATION:Mt. Lebanon
+DESCRIPTION:\nDetails: https://lebobeat.com/keeping-lebo-in-the-game/\nhttps://letherhoop.com/calendar
+URL:https://lebobeat.com/keeping-lebo-in-the-game/
+END:VEVENT
+END:VCALENDAR

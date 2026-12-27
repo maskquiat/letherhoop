@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camp-scranton-camp-2027-06-15@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:Breakthrough Basketball Essential Skills Camp (Breakthrough Basketball Camp - Scranton)
+LOCATION:Riverfront Sports\, Scranton
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.breakthroughbasketball.com/camps/basketball-camp/scranton-pa\nhttps://letherhoop.com/calendar
+URL:https://www.breakthroughbasketball.com/camps/basketball-camp/scranton-pa
+END:VEVENT
+END:VCALENDAR

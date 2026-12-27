@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:ymca-of-reading-and-berks-county-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270214
+SUMMARY:Youth Basketball Saturday games (YMCA of Reading and Berks County Youth Basketball)
+LOCATION:Reading
+DESCRIPTION:Saturdays\nDetails: https://www.ymcarbc.org/programs/143/youth-basketball/\nhttps://letherhoop.com/calendar
+URL:https://www.ymcarbc.org/programs/143/youth-basketball/
+END:VEVENT
+END:VCALENDAR

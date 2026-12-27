@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:next-play-basketball-tryout-2027-01-24@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Spring 2027 Girls AAU Tryouts - 4th-6th grade (Next Play Basketball)
+LOCATION:La Salle College HS Wyndmoor
+DESCRIPTION:9:00-10:00 AM\nDetails: https://www.nextplaybasketball.com/\nhttps://letherhoop.com/calendar
+URL:https://www.nextplaybasketball.com/
+END:VEVENT
+END:VCALENDAR

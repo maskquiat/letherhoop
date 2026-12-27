@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:central-pa-lions-academy-central-pa-lions-aau-deadline-2027-02-07@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Winter tryouts registration packet due (Central PA Lions Academy (Central PA Lions AAU))
+LOCATION:Philipsburg-Osceola Middle School
+DESCRIPTION:\nDetails: https://www.tjcentralpalions.com/\nhttps://letherhoop.com/calendar
+URL:https://www.tjcentralpalions.com/
+END:VEVENT
+END:VCALENDAR

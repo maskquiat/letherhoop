@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:ligonier-valley-ymca-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Youth Basketball League games begin (Ligonier Valley YMCA Youth Basketball)
+LOCATION:Ligonier Valley YMCA\, Ligonier
+DESCRIPTION:Grades 1-3 9:15 AM\; grades 4-6 11:30 AM\nDetails: https://www.ligonierymca.org/programs.html\nhttps://letherhoop.com/calendar
+URL:https://www.ligonierymca.org/programs.html
+END:VEVENT
+END:VCALENDAR

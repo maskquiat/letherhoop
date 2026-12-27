@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:i9-sports-malvern-west-chester-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270221
+SUMMARY:i9 Winter 2027 Basketball League (Saturdays) (i9 Sports Malvern / West Chester Basketball)
+LOCATION:Malvern
+DESCRIPTION:\nDetails: https://www.i9sports.com/programs/malvern-west-chester-malvern-west-chester-basketball-league-january-2027/192045\nhttps://letherhoop.com/calendar
+URL:https://www.i9sports.com/programs/malvern-west-chester-malvern-west-chester-basketball-league-january-2027/192045
+END:VEVENT
+END:VCALENDAR

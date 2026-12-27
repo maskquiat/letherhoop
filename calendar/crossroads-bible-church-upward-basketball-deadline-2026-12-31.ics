@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:crossroads-bible-church-upward-basketball-deadline-2026-12-31@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Upward Basketball registration deadline (Crossroads Bible Church Upward Basketball)
+LOCATION:Crossroads Bible Church\, Bedford
+DESCRIPTION:\nDetails: https://www.facebook.com/crossroadsbiblebedford/posts/pfbid077qvM5SEXCQVy3uBCVWtjNfLoD9NN48hudMFtSoq5CapTft4dZxWEJHKhuaQ2okul\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/crossroadsbiblebedford/posts/pfbid077qvM5SEXCQVy3uBCVWtjNfLoD9NN48hudMFtSoq5CapTft4dZxWEJHKhuaQ2okul
+END:VEVENT
+END:VCALENDAR

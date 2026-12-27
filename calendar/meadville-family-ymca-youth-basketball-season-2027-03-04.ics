@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:meadville-family-ymca-youth-basketball-season-2027-03-04@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270411
+SUMMARY:3x3 Youth Basketball League (Meadville Family YMCA Youth Basketball)
+LOCATION:Meadville Family YMCA
+DESCRIPTION:\nDetails: https://www.meadvilleymca.org/programs/30000093/3x3-youth-basketball/#division_3000680\nhttps://letherhoop.com/calendar
+URL:https://www.meadvilleymca.org/programs/30000093/3x3-youth-basketball/#division_3000680
+END:VEVENT
+END:VCALENDAR

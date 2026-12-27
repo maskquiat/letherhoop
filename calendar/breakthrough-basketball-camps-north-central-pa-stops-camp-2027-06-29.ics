@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camps-north-central-pa-stops-camp-2027-06-29@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:Ball Handling and Scoring Skills Camp State College (Breakthrough Basketball Camps (North Central PA stops))
+LOCATION:C3 Sports\, State College
+DESCRIPTION:\nDetails: https://www.breakthroughbasketball.com/camps/basketball-camp/state-college-pa\nhttps://letherhoop.com/calendar
+URL:https://www.breakthroughbasketball.com/camps/basketball-camp/state-college-pa
+END:VEVENT
+END:VCALENDAR

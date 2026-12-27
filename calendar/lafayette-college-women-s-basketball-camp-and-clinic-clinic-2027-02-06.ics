@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lafayette-college-women-s-basketball-camp-and-clinic-clinic-2027-02-06@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:National Girls and Women in Sports Day clinic (multi-sport) (Lafayette College Women's Basketball Camp and Clinic)
+LOCATION:Kirby Sports Center\, Lafayette College\, Easton
+DESCRIPTION:11:00 AM clinic\; registration 10:30 AM\nDetails: https://today.lafayette.edu/2026/12/15/national-girls-women-in-sports-day-clinic/\nhttps://letherhoop.com/calendar
+URL:https://today.lafayette.edu/2026/12/15/national-girls-women-in-sports-day-clinic/
+END:VEVENT
+END:VCALENDAR

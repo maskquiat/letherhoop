@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:central-pa-lions-academy-central-pa-lions-aau-tryout-2027-02-14@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Winter Tryouts Grades 3-12 (Central PA Lions Academy (Central PA Lions AAU))
+LOCATION:Philipsburg-Osceola Middle School
+DESCRIPTION:\nDetails: https://www.tjcentralpalions.com/\nhttps://letherhoop.com/calendar
+URL:https://www.tjcentralpalions.com/
+END:VEVENT
+END:VCALENDAR

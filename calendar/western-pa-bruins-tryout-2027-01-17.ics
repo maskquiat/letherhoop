@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:western-pa-bruins-tryout-2027-01-17@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Grades 4-6 tryout (Western PA Bruins)
+LOCATION:Penn Hills High School
+DESCRIPTION:12:15-1:30 PM\nDetails: https://basketballtrainer.com/penn-hills-pa-basketball-team-western-pa-bruins/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/penn-hills-pa-basketball-team-western-pa-bruins/
+END:VEVENT
+END:VCALENDAR

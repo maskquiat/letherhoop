@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:cj2k-premier-streetball-league-season-2027-05-31@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:2027 High School Girls season starts (CJ2K Premier Streetball League)
+LOCATION:Brady's Run Park\, Beaver Falls
+DESCRIPTION:\nDetails: http://playyon.com/cj2kleague/events/2027-high-school-girls-cj2k-pr/\nhttps://letherhoop.com/calendar
+URL:http://playyon.com/cj2kleague/events/2027-high-school-girls-cj2k-pr/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hustle-hoops-warminster-team-hustle-season-2027-01-18@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270322
+SUMMARY:Elevate Winter Youth League girls divisions (Hustle Hoops Warminster / Team Hustle)
+LOCATION:Hustle Hoops Warminster
+DESCRIPTION:Fridays and Sundays\nDetails: https://hustlehoopsusa.com/leagues\nhttps://letherhoop.com/calendar
+URL:https://hustlehoopsusa.com/leagues
+END:VEVENT
+END:VCALENDAR

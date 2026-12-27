@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camp-erie-camp-2027-06-22@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Breakthrough Basketball Essential Skills Camp Erie (Breakthrough Basketball Camp - Erie)
+LOCATION:Our Lady of Peace School\, Erie
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.breakthroughbasketball.com/camps/basketball-camp/erie-pa\nhttps://letherhoop.com/calendar
+URL:https://www.breakthroughbasketball.com/camps/basketball-camp/erie-pa
+END:VEVENT
+END:VCALENDAR

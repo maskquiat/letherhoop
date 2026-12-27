@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:windber-youth-basketball-league-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270207
+SUMMARY:K-2 division season (Windber Youth Basketball League)
+LOCATION:Windber Elementary School / Windber Sports Complex\, Windber
+DESCRIPTION:Saturday mornings\nDetails: https://www.facebook.com/permalink.php?story_fbid=pfbid02d1R5MvUzaQoQvKjLcSxZEopVnbmhdGydqGcEhdAwSN4ZnALc5Qc93CuUgrH5zxuSl&id=100063658405427\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02d1R5MvUzaQoQvKjLcSxZEopVnbmhdGydqGcEhdAwSN4ZnALc5Qc93CuUgrH5zxuSl&id=100063658405427
+END:VEVENT
+END:VCALENDAR

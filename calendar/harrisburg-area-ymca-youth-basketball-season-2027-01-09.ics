@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:harrisburg-area-ymca-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270315
+SUMMARY:Jr NBA/Jr WNBA games begin (Harrisburg Area YMCA Youth Basketball)
+LOCATION:Camp Curtin YMCA\, Harrisburg
+DESCRIPTION:\nDetails: https://harrisburg.recliquecore.com/programs/45004/youth-basketball/www.ymcaharrisburg.org\nhttps://letherhoop.com/calendar
+URL:https://harrisburg.recliquecore.com/programs/45004/youth-basketball/www.ymcaharrisburg.org
+END:VEVENT
+END:VCALENDAR

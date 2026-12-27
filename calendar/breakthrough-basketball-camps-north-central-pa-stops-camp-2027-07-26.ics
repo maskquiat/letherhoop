@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camps-north-central-pa-stops-camp-2027-07-26@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270730
+SUMMARY:Ball Handling and Scoring Skills Camp (Breakthrough Basketball Camps (North Central PA stops))
+LOCATION:Mansfield
+DESCRIPTION:\nDetails: https://www.breakthroughbasketball.com/camps/pennsylvania/mansfield\nhttps://letherhoop.com/calendar
+URL:https://www.breakthroughbasketball.com/camps/pennsylvania/mansfield
+END:VEVENT
+END:VCALENDAR

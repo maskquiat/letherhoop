@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:bucks-county-knights-tryout-2027-02-23@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Spring 2027 tryouts 11U-15U (Bucks County Knights)
+LOCATION:Location announced after sign-up
+DESCRIPTION:6:00-9:00 PM by age group\nDetails: https://buckscountyknights.com/tryouts\nhttps://letherhoop.com/calendar
+URL:https://buckscountyknights.com/tryouts
+END:VEVENT
+END:VCALENDAR

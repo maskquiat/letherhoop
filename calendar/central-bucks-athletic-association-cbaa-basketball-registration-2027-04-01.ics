@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:central-bucks-athletic-association-cbaa-basketball-registration-2027-04-01@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Summer outdoor league registration opens (Central Bucks Athletic Association (CBAA) Basketball)
+LOCATION:CBAA Herbst Sportsplex / Hanusey Park
+DESCRIPTION:\nDetails: https://www.cbaasports.org/basketball-registration\nhttps://letherhoop.com/calendar
+URL:https://www.cbaasports.org/basketball-registration
+END:VEVENT
+END:VCALENDAR

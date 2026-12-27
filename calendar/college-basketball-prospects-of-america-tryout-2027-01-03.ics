@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:college-basketball-prospects-of-america-tryout-2027-01-03@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270111
+SUMMARY:2027 team tryouts (College Basketball Prospects of America)
+LOCATION:Rize Sports Leetsdale
+DESCRIPTION:Girls 4th-6th 1:30-3:00 PM\; Girls 8th-11th 3:15-4:45 PM\nDetails: https://basketballtrainer.com/pittsburgh-pa-basketball-team-college-basketball-prospects-of-america/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/pittsburgh-pa-basketball-team-college-basketball-prospects-of-america/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nether-swarthmore-hoops-league-season-2027-02-06@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:2026-27 season championship weekend (Nether Swarthmore Hoops League)
+LOCATION:Swarthmore / Wallingford gyms
+DESCRIPTION:\nDetails: https://www.swarthmorerecreation.org/nshoops/\nhttps://letherhoop.com/calendar
+URL:https://www.swarthmorerecreation.org/nshoops/
+END:VEVENT
+END:VCALENDAR

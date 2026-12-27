@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lawrence-county-ymca-youth-basketball-jr-cavs-season-2027-01-19@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270307
+SUMMARY:Jr. Cavs Basketball season (Lawrence County YMCA Youth Basketball (Jr. Cavs))
+LOCATION:Preston-Chambers Y-Zone\, New Castle
+DESCRIPTION:Tue practices 5-8 PM\; Sat morning games\nDetails: https://www.findglocal.com/US/New-Castle/114633033714309/Lawrence-County-YMCA\nhttps://letherhoop.com/calendar
+URL:https://www.findglocal.com/US/New-Castle/114633033714309/Lawrence-County-YMCA
+END:VEVENT
+END:VCALENDAR

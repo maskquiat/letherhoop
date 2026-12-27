@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:ebensburg-ypcc-winter-basketball-league-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:2027 Winter League begins (3rd grade and up\, incl. girls divisions) (Ebensburg YPCC Winter Basketball League)
+LOCATION:Young People's Community Center\, Ebensburg
+DESCRIPTION:\nDetails: https://www.facebook.com/EbensburgYPCC/posts/pfbid03G3cZfpvCTLDeMimeA2hupwT7DygFYBwK8JCSyxWpHpjDccgdvbzQXsaX6xtXcA5l\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/EbensburgYPCC/posts/pfbid03G3cZfpvCTLDeMimeA2hupwT7DygFYBwK8JCSyxWpHpjDccgdvbzQXsaX6xtXcA5l
+END:VEVENT
+END:VCALENDAR

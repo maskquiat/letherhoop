@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:chaos-aau-basketball-tryout-2026-12-27@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:5th & 6th grade girls tryout (Chaos AAU Basketball)
+LOCATION:Hough Building Pittsburgh
+DESCRIPTION:11:00 AM-12:00 PM\nDetails: https://www.facebook.com/ChaosAAUBasketball/posts/pfbid02SJUQHDwNHN4SG9VAJqkpSxCxcUMweyTN5nDhGab75oLcScgPun413XX3j5967uX2l\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/ChaosAAUBasketball/posts/pfbid02SJUQHDwNHN4SG9VAJqkpSxCxcUMweyTN5nDhGab75oLcScgPun413XX3j5967uX2l
+END:VEVENT
+END:VCALENDAR

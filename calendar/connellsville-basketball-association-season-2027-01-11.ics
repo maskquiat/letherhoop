@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:connellsville-basketball-association-season-2027-01-11@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:2026-27 season games begin (Connellsville Basketball Association)
+LOCATION:Connellsville
+DESCRIPTION:\nDetails: https://www.dailycourier.com/sports/sports-notices/article_f1a0c7dd-cd5a-4b38-ab58-9e3fdab85d02.html\nhttps://letherhoop.com/calendar
+URL:https://www.dailycourier.com/sports/sports-notices/article_f1a0c7dd-cd5a-4b38-ab58-9e3fdab85d02.html
+END:VEVENT
+END:VCALENDAR

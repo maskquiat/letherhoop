@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:springfield-township-parks-recreation-rec-basketball-montgom-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:2026-27 rec basketball games (Springfield Township Parks & Recreation Rec Basketball (Montgomery County))
+LOCATION:Springfield Township Middle School
+DESCRIPTION:Saturdays\nDetails: http://www.springfieldmontco.org/media/9011/rec-basketball-faq-2026-2027.pdf\nhttps://letherhoop.com/calendar
+URL:http://www.springfieldmontco.org/media/9011/rec-basketball-faq-2026-2027.pdf
+END:VEVENT
+END:VCALENDAR

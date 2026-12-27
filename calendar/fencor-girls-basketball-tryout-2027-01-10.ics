@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:fencor-girls-basketball-tryout-2027-01-10@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270125
+SUMMARY:2027 tryouts grades 3-8 (Fencor Girls Basketball)
+LOCATION:Hustle Hoops Warminster
+DESCRIPTION:Sunday mornings Warminster / evenings Germantown Academy\nDetails: http://fencor.org/tryouts-registration/\nhttps://letherhoop.com/calendar
+URL:http://fencor.org/tryouts-registration/
+END:VEVENT
+END:VCALENDAR

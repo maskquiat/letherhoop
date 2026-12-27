@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:l-a-b-aau-basketball-tryout-2027-01-02@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Spring AAU tryouts girls and boys (L.A.B. AAU Basketball)
+LOCATION:Bethlehem Catholic High School\, Bethlehem
+DESCRIPTION:6:00-7:15 PM grades 3-7\; 7:15-8:30 PM grades 8-11\nDetails: https://www.facebook.com/l.a.b.aaubasketball/posts/pfbid02J2PRDEgWXcBbdGNvEHBroEiFtdqGSVRwV6xiuvdfnCJEmGV1qvuLqZj6f6TbCTCPl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/l.a.b.aaubasketball/posts/pfbid02J2PRDEgWXcBbdGNvEHBroEiFtdqGSVRwV6xiuvdfnCJEmGV1qvuLqZj6f6TbCTCPl
+END:VEVENT
+END:VCALENDAR

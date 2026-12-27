@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lewisburg-youth-basketball-league-lybl-season-2027-01-10@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Sunday games begin (girls divisions grades 3-4 and 5-6) (Lewisburg Youth Basketball League (LYBL))
+LOCATION:Donald H. Eichorn Middle School\, Lewisburg
+DESCRIPTION:Sundays\nDetails: https://sites.google.com/site/lewisburgbasketball\nhttps://letherhoop.com/calendar
+URL:https://sites.google.com/site/lewisburgbasketball
+END:VEVENT
+END:VCALENDAR
