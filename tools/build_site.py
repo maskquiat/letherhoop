@@ -298,6 +298,15 @@ def event_ld(ev, p):
            "location": {"@type": "Place", "name": ev.get("where") or (p or {}).get("area") or STATE_NAME[st(p or {})],
                         "address": {"@type": "PostalAddress", "addressLocality": ev.get("where") or (p or {}).get("area", ""),
                                     "addressRegion": st(p or {}), "addressCountry": "US"}}}
+    where = ev.get("where") or (p or {}).get("area", "")
+    bits = [f"{ev['title']} from {ev['program']}"]
+    if where:
+        bits.append(f"in {where}")
+    if ev.get("ages"):
+        bits.append(f"for {ev['ages']}")
+    out["description"] = " ".join(bits) + ". Listed on Let Her Hoop; confirm details with the program before you go."
+    out["image"] = f"{SITE}/hero-court.jpg"
+    out["performer"] = {"@type": "SportsOrganization", "name": ev["program"]}
     if ev.get("ages"):
         out["audience"] = {"@type": "PeopleAudience", "audienceType": ev["ages"]}
     if ev.get("source"):
