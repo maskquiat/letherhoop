@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:calvary-chapel-of-philadelphia-church-league-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270307
+SUMMARY:2026-27 Church League Basketball games (Calvary Chapel of Philadelphia Church League Basketball)
+LOCATION:Calvary Chapel of Philadelphia
+DESCRIPTION:Saturdays\nDetails: http://kids.ccphilly.org/wp-content/uploads/2026-2027-Church-League-Basketball-Schedule-Final.pdf\nhttps://letherhoop.com/calendar
+URL:http://kids.ccphilly.org/wp-content/uploads/2026-2027-Church-League-Basketball-Schedule-Final.pdf
+END:VEVENT
+END:VCALENDAR

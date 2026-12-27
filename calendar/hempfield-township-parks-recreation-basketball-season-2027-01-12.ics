@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hempfield-township-parks-recreation-basketball-season-2027-01-12@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:2026-2027 Recreational Basketball - Girls Grades 3-5 (Hempfield Township Parks & Recreation Basketball)
+LOCATION:Hempfield Township Athletic Complex\, Greensburg
+DESCRIPTION:5:30-8:30 PM\nDetails: https://secure.rec1.com/pa/hempfield-township/leagues\nhttps://letherhoop.com/calendar
+URL:https://secure.rec1.com/pa/hempfield-township/leagues
+END:VEVENT
+END:VCALENDAR

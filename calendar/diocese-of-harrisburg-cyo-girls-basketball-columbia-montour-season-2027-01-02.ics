@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:diocese-of-harrisburg-cyo-girls-basketball-columbia-montour-season-2027-01-02@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:CYO high school season begins (Diocese of Harrisburg CYO Girls Basketball (Columbia/Montour/Northumberland/Snyder/Union parishes))
+LOCATION:Parish/school gyms
+DESCRIPTION:\nDetails: https://cdn-app.teamlinkt.com/media/association_data/38668/site_data/images/library/documents/2026-2027_Diocese_CYO_Calendar_of_Events.pdf\nhttps://letherhoop.com/calendar
+URL:https://cdn-app.teamlinkt.com/media/association_data/38668/site_data/images/library/documents/2026-2027_Diocese_CYO_Calendar_of_Events.pdf
+END:VEVENT
+END:VCALENDAR

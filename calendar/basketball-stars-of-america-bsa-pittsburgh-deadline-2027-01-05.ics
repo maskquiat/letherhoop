@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:basketball-stars-of-america-bsa-pittsburgh-deadline-2027-01-05@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Early registration discount deadline (Basketball Stars of America (BSA Pittsburgh))
+LOCATION:Pittsburgh area
+DESCRIPTION:\nDetails: https://basketballstarsofamerica.com/aau-tryouts-house-programs\nhttps://letherhoop.com/calendar
+URL:https://basketballstarsofamerica.com/aau-tryouts-house-programs
+END:VEVENT
+END:VCALENDAR

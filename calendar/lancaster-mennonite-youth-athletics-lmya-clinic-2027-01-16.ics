@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lancaster-mennonite-youth-athletics-lmya-clinic-2027-01-16@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270207
+SUMMARY:Winter Basketball Clinic (Lancaster Mennonite Youth Athletics (LMYA))
+LOCATION:Lancaster
+DESCRIPTION:Saturdays 8:00-10:00 AM\nDetails: https://lancastermennonitesports.sportngin.com/register/form/671338013\nhttps://letherhoop.com/calendar
+URL:https://lancastermennonitesports.sportngin.com/register/form/671338013
+END:VEVENT
+END:VCALENDAR

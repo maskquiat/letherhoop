@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jr-76ers-basketball-camps-philadelphia-sites-camp-2027-06-14@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:Jr. 76ers Basketball Camp - Friends Select School (Jr. 76ers Basketball Camps - Philadelphia Sites)
+LOCATION:Friends Select School\, Philadelphia
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://basketballtrainer.com/philadelphia-pa-basketball-camps/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/philadelphia-pa-basketball-camps/
+END:VEVENT
+END:VCALENDAR

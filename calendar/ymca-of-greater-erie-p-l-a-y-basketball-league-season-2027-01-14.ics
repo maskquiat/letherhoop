@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:ymca-of-greater-erie-p-l-a-y-basketball-league-season-2027-01-14@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270314
+SUMMARY:Winter 2027 P.L.A.Y. League season (YMCA of Greater Erie P.L.A.Y. Basketball League)
+LOCATION:Glenwood Park YMCA and Eastside Family YMCA\, Erie
+DESCRIPTION:\nDetails: https://www.ymcaerie.org/programs/225/basketball/\nhttps://letherhoop.com/calendar
+URL:https://www.ymcaerie.org/programs/225/basketball/
+END:VEVENT
+END:VCALENDAR

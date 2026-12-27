@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mccloskey-basketball-camps-at-alvernia-university-camp-2027-07-12@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270716
+SUMMARY:Individual Basketball Camp (McCloskey Basketball Camps at Alvernia University)
+LOCATION:Alvernia University\, Reading
+DESCRIPTION:\nDetails: https://www.mccloskeycamps.com/\nhttps://letherhoop.com/calendar
+URL:https://www.mccloskeycamps.com/
+END:VEVENT
+END:VCALENDAR

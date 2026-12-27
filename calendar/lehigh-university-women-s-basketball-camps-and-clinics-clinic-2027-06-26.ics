@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lehigh-university-women-s-basketball-camps-and-clinics-clinic-2027-06-26@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Elite Clinic (Lehigh University Women's Basketball Camps and Clinics)
+LOCATION:Lehigh University\, Bethlehem
+DESCRIPTION:\nDetails: https://lehighsports.com/sports/2013/6/4/GEN_0604134731\nhttps://letherhoop.com/calendar
+URL:https://lehighsports.com/sports/2013/6/4/GEN_0604134731
+END:VEVENT
+END:VCALENDAR

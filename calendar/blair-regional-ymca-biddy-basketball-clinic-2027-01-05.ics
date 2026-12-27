@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:blair-regional-ymca-biddy-basketball-clinic-2027-01-05@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270217
+SUMMARY:Biddy Basketball 2027 (Blair Regional YMCA Biddy Basketball)
+LOCATION:Blair Regional YMCA\, Hollidaysburg
+DESCRIPTION:Tuesdays 5:00-6:00 PM\nDetails: https://blairregionalymca.org/programs/biddy-sports/\nhttps://letherhoop.com/calendar
+URL:https://blairregionalymca.org/programs/biddy-sports/
+END:VEVENT
+END:VCALENDAR

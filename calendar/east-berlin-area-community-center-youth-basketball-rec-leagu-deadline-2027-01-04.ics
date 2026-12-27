@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:east-berlin-area-community-center-youth-basketball-rec-leagu-deadline-2027-01-04@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:2027 youth basketball registration deadline (East Berlin Area Community Center Youth Basketball Rec League)
+LOCATION:East Berlin Area Community Center\, East Berlin
+DESCRIPTION:\nDetails: https://www.facebook.com/EBACC.org/posts/pfbid02AvSmXqGDMnegZ7DdbkcXvFFE9P15iXWy8rZMCH4LMfi6o7aVsJ7FXfY4UNNhTn9ul\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/EBACC.org/posts/pfbid02AvSmXqGDMnegZ7DdbkcXvFFE9P15iXWy8rZMCH4LMfi6o7aVsJ7FXfY4UNNhTn9ul
+END:VEVENT
+END:VCALENDAR

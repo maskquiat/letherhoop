@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:fcca-jr-cavs-youth-basketball-leagues-season-2027-01-16@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Jr. Cavs weekend games begin (FCCA Jr. Cavs Youth Basketball Leagues)
+LOCATION:FCCA\, Meadville
+DESCRIPTION:\nDetails: https://www.facebook.com/mark.mcginty1/posts/pfbid0YKwZWAK8RPvunSwtRP76UPM6HWNGVtthznxpDzc3yTob93YioXocpYHohMPtfKprl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/mark.mcginty1/posts/pfbid0YKwZWAK8RPvunSwtRP76UPM6HWNGVtthznxpDzc3yTob93YioXocpYHohMPtfKprl
+END:VEVENT
+END:VCALENDAR

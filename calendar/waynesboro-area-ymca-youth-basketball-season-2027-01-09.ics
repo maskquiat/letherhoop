@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:waynesboro-area-ymca-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270321
+SUMMARY:2026/2027 youth basketball league games (Waynesboro Area YMCA Youth Basketball)
+LOCATION:Waynesboro Area YMCA\, Waynesboro
+DESCRIPTION:Saturdays\nDetails: https://www.waynesboroymca.org/basketball/\nhttps://letherhoop.com/calendar
+URL:https://www.waynesboroymca.org/basketball/
+END:VEVENT
+END:VCALENDAR

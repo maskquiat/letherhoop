@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camp-at-pitt-johnstown-camp-2027-07-20@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270723
+SUMMARY:Breakthrough Basketball Camp - Johnstown (Breakthrough Basketball Camp at Pitt-Johnstown)
+LOCATION:University of Pittsburgh at Johnstown\, Johnstown
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.breakthroughbasketball.com/camps/basketball-camp/johnstown-pa\nhttps://letherhoop.com/calendar
+URL:https://www.breakthroughbasketball.com/camps/basketball-camp/johnstown-pa
+END:VEVENT
+END:VCALENDAR

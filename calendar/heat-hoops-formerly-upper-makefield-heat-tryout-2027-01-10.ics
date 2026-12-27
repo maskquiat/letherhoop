@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:heat-hoops-formerly-upper-makefield-heat-tryout-2027-01-10@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270315
+SUMMARY:2027 spring/summer tryouts by grade (HEAT Hoops (formerly Upper Makefield HEAT))
+LOCATION:Goodnoe Elementary\, Newtown
+DESCRIPTION:Sundays by grade\nDetails: https://www.heatumaau.com/tryout-dates\nhttps://letherhoop.com/calendar
+URL:https://www.heatumaau.com/tryout-dates
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:perkasie-knights-basketball-club-tryout-2027-02-06@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270221
+SUMMARY:Spring 2027 tryouts grades 9-11 (Perkasie Knights Basketball Club)
+LOCATION:Pennridge High School
+DESCRIPTION:\nDetails: https://basketballtrainer.com/montgomery-bucks-county-pa-basketball-teams/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/montgomery-bucks-county-pa-basketball-teams/
+END:VEVENT
+END:VCALENDAR

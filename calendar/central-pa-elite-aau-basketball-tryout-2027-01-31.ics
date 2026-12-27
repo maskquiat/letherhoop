@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:central-pa-elite-aau-basketball-tryout-2027-01-31@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:2027 Nike Girls Team Tryouts (Central PA Elite AAU Basketball)
+LOCATION:Milton Hershey Spartan Center\, Hershey
+DESCRIPTION:10:30-11:45 AM\nDetails: https://www.instagram.com/p/DgVobMwyJuf/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DgVobMwyJuf/
+END:VEVENT
+END:VCALENDAR

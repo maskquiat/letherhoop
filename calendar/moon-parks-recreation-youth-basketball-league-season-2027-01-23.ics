@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:moon-parks-recreation-youth-basketball-league-season-2027-01-23@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270314
+SUMMARY:Youth basketball league games (Moon Parks & Recreation Youth Basketball League)
+LOCATION:Moon Township
+DESCRIPTION:\nDetails: https://www.facebook.com/moonparksrec/posts/pfbid02N4C9Jrjs93ZLkyVGnV4zxD8zuLcMfAwNNEyFXgTnjBmw17WSfyoZNqmiPuBt6Zzfl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/moonparksrec/posts/pfbid02N4C9Jrjs93ZLkyVGnV4zxD8zuLcMfAwNNEyFXgTnjBmw17WSfyoZNqmiPuBt6Zzfl
+END:VEVENT
+END:VCALENDAR

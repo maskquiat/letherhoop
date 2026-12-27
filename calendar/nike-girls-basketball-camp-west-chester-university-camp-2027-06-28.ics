@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-girls-basketball-camp-west-chester-university-camp-2027-06-28@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:Nike Girls Basketball Camp WCU Session I (day camp) (Nike Girls Basketball Camp - West Chester University)
+LOCATION:Hollinger Fieldhouse\, West Chester University
+DESCRIPTION:\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camps-west-chester-university\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camps-west-chester-university
+END:VEVENT
+END:VCALENDAR

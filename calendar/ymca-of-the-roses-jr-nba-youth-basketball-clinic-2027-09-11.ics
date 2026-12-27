@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:ymca-of-the-roses-jr-nba-youth-basketball-clinic-2027-09-11@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20271024
+SUMMARY:Basketball Skills Clinic (YMCA of the Roses Jr NBA Youth Basketball)
+LOCATION:Dover Branch\, Dover
+DESCRIPTION:Saturdays 9:00-10:00 AM\nDetails: https://www.rosesymca.org/programs/22531534/?locations=3149\nhttps://letherhoop.com/calendar
+URL:https://www.rosesymca.org/programs/22531534/?locations=3149
+END:VEVENT
+END:VCALENDAR

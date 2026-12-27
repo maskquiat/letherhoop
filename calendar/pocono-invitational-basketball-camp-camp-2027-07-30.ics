@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:pocono-invitational-basketball-camp-camp-2027-07-30@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+SUMMARY:Girls Shooting Camp (Pocono Invitational Basketball Camp)
+LOCATION:Stroudsburg
+DESCRIPTION:\nDetails: https://www.instagram.com/p/DgFzbcuoIU_/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DgFzbcuoIU_/
+END:VEVENT
+END:VCALENDAR

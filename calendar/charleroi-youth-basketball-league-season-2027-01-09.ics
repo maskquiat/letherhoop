@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:charleroi-youth-basketball-league-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:2026-27 season first games (Charleroi Youth Basketball League)
+LOCATION:Charleroi area
+DESCRIPTION:\nDetails: https://www.facebook.com/CharleroiYouthBasketball/posts/pfbid06HSF3T1fe5kuCN7V9q9mWxD7DC6sEs9FWbHaCjdZeHC6dPDcJUftiiSeCGL3Fsrzl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/CharleroiYouthBasketball/posts/pfbid06HSF3T1fe5kuCN7V9q9mWxD7DC6sEs9FWbHaCjdZeHC6dPDcJUftiiSeCGL3Fsrzl
+END:VEVENT
+END:VCALENDAR

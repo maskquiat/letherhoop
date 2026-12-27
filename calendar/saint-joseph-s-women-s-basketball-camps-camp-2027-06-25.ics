@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:saint-joseph-s-women-s-basketball-camps-camp-2027-06-25@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Saint Joseph's Women's Basketball HS Elite Camp (Saint Joseph's Women's Basketball Camps)
+LOCATION:Hagan Arena\, Saint Josephs University
+DESCRIPTION:Evening\nDetails: https://www.pathley.ai/state-camps/basketball-camps-in-pennsylvania\nhttps://letherhoop.com/calendar
+URL:https://www.pathley.ai/state-camps/basketball-camps-in-pennsylvania
+END:VEVENT
+END:VCALENDAR

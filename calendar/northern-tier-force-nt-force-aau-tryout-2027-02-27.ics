@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:northern-tier-force-nt-force-aau-tryout-2027-02-27@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:2027 AAU Tryouts Grades 9-12 (Northern Tier Force (NT Force) AAU)
+LOCATION:Athens
+DESCRIPTION:\nDetails: https://athensyouthbasketball.com/ntforce/\nhttps://letherhoop.com/calendar
+URL:https://athensyouthbasketball.com/ntforce/
+END:VEVENT
+END:VCALENDAR

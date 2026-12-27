@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mvp-hoops-league-east-hills-recreation-season-2027-01-02@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Winter 2027 5th/6th grade season begins (MVP Hoops League (East Hills Recreation))
+LOCATION:East Hills Recreation\, Johnstown
+DESCRIPTION:\nDetails: https://mvphoopsleague.com/wp-content/uploads/2026/12/Winter-2027-MVP-Schedule.pdf\nhttps://letherhoop.com/calendar
+URL:https://mvphoopsleague.com/wp-content/uploads/2026/12/Winter-2027-MVP-Schedule.pdf
+END:VEVENT
+END:VCALENDAR

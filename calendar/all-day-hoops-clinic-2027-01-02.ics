@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:all-day-hoops-clinic-2027-01-02@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Kids Court (All Day Hoops)
+LOCATION:Altoona
+DESCRIPTION:Saturday mornings\; K-1 9:00-10:00 AM\, Grades 2-3 10:15-11:15 AM\nDetails: https://www.alldayhoops.com/kidscourt\nhttps://letherhoop.com/calendar
+URL:https://www.alldayhoops.com/kidscourt
+END:VEVENT
+END:VCALENDAR

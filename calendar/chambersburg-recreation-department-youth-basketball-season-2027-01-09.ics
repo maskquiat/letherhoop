@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:chambersburg-recreation-department-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grades 6-9 co-ed league games begin (Chambersburg Recreation Department Youth Basketball)
+LOCATION:Chambersburg Recreation Center
+DESCRIPTION:Saturdays\nDetails: \nhttps://letherhoop.com/calendar
+URL:
+END:VEVENT
+END:VCALENDAR

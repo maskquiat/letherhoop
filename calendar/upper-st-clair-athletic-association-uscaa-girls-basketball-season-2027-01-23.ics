@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:upper-st-clair-athletic-association-uscaa-girls-basketball-season-2027-01-23@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270314
+SUMMARY:Coed rec basketball (Upper St. Clair Athletic Association (USCAA) Girls Basketball)
+LOCATION:Upper St. Clair Rec Center
+DESCRIPTION:Sat 5:30-6:30 PM\nDetails: https://www.uscaasports.org/girls-basketball\nhttps://letherhoop.com/calendar
+URL:https://www.uscaasports.org/girls-basketball
+END:VEVENT
+END:VCALENDAR

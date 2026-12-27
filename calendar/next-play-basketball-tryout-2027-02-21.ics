@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:next-play-basketball-tryout-2027-02-21@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:HS Girls AAU Tryout (Next Play Basketball)
+LOCATION:SCH Vare Fieldhouse Philadelphia
+DESCRIPTION:4:00-5:00 PM\nDetails: https://www.nextplaybasketball.com/\nhttps://letherhoop.com/calendar
+URL:https://www.nextplaybasketball.com/
+END:VEVENT
+END:VCALENDAR

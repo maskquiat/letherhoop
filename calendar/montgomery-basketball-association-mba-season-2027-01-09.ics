@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:montgomery-basketball-association-mba-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:MBA Rec 2026-27 games begin (Montgomery Basketball Association (MBA))
+LOCATION:Montgomeryville / North Wales / Lansdale gyms
+DESCRIPTION:\nDetails: https://sites.google.com/view/mba-basketballpa/rec-basketball\nhttps://letherhoop.com/calendar
+URL:https://sites.google.com/view/mba-basketballpa/rec-basketball
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:ymca-of-the-roses-jr-nba-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270228
+SUMMARY:Jr NBA Youth Basketball games begin (YMCA of the Roses Jr NBA Youth Basketball)
+LOCATION:Lancaster
+DESCRIPTION:\nDetails: https://www.rosesymca.org/programs/22531534/?locations=3149\nhttps://letherhoop.com/calendar
+URL:https://www.rosesymca.org/programs/22531534/?locations=3149
+END:VEVENT
+END:VCALENDAR

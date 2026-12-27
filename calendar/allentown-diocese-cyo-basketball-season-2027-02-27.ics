@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:allentown-diocese-cyo-basketball-season-2027-02-27@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Diocesan CYO Playoffs (Allentown Diocese CYO Basketball)
+LOCATION:Lehigh Valley
+DESCRIPTION:\nDetails: https://allprosoftware.net/allentowndiocesecyo/default.htm\nhttps://letherhoop.com/calendar
+URL:https://allprosoftware.net/allentowndiocesecyo/default.htm
+END:VEVENT
+END:VCALENDAR

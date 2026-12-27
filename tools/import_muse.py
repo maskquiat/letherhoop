@@ -43,6 +43,18 @@ for r, cs in {
 }.items():
     for c in cs.split(","):
         REGION[("CT", c)] = r
+for r, cs in {
+    "Philadelphia": "philadelphia",
+    "Philly Suburbs": "bucks,montgomery,delaware,chester",
+    "Lehigh Valley": "lehigh,northampton",
+    "Northeast PA & Poconos": "monroe,pike,wayne,lackawanna,luzerne,carbon,schuylkill,susquehanna,wyoming",
+    "Central PA": "dauphin,cumberland,perry,lebanon,lancaster,york,adams,franklin,fulton,juniata,mifflin,berks",
+    "North Central PA": "centre,clearfield,clinton,lycoming,tioga,potter,cameron,elk,mckean,union,snyder,northumberland,montour,columbia,sullivan,bradford,blair,huntingdon,jefferson",
+    "Pittsburgh & Western PA": "allegheny,beaver,butler,washington,westmoreland,fayette,greene,armstrong,indiana,lawrence,cambria,somerset,bedford",
+    "Erie & Northwest PA": "erie,crawford,mercer,venango,warren,clarion,forest",
+}.items():
+    for c in cs.split(","):
+        REGION[("PA", c)] = r
 
 CATS = ["AAU / travel club", "Town travel", "Rec league", "CYO", "Training", "Camp or clinic", "Other"]
 LEVELS = ["Elementary", "Middle school", "High school"]

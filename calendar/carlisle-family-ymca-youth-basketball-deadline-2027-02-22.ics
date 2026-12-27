@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:carlisle-family-ymca-youth-basketball-deadline-2027-02-22@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Middle and High School Basketball registration ends (Carlisle Family YMCA Youth Basketball)
+LOCATION:Carlisle
+DESCRIPTION:\nDetails: https://carlislefamilyymca.org/programs/youth/youth-sports/basketball/high-school-basketball/\nhttps://letherhoop.com/calendar
+URL:https://carlislefamilyymca.org/programs/youth/youth-sports/basketball/high-school-basketball/
+END:VEVENT
+END:VCALENDAR

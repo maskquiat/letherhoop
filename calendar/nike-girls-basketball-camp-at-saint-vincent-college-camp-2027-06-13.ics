@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-girls-basketball-camp-at-saint-vincent-college-camp-2027-06-13@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270618
+SUMMARY:Nike Girls Basketball Camp at Saint Vincent College (Nike Girls Basketball Camp at Saint Vincent College)
+LOCATION:Saint Vincent College\, Latrobe
+DESCRIPTION:\nDetails: https://www.ussportscamps.com/basketball/nike/nike-girls-basketball-camp-saint-vincent-college\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-girls-basketball-camp-saint-vincent-college
+END:VEVENT
+END:VCALENDAR

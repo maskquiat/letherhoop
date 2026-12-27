@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:pa-blue-thunder-basketball-club-registration-2027-01-08@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:AAU Elite grades 4-5 required signup meeting (PA Blue Thunder Basketball Club)
+LOCATION:S&T Bank Arena\, Indiana
+DESCRIPTION:6:00 PM\nDetails: https://www.facebook.com/PABLUETHUNDER/posts/pfbid0EjoxAGySMp3E6EHPPyRGu138efzxdA9H8wtfBVJDydWQyS7PVDHjsDP3xSwxZqJBl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/PABLUETHUNDER/posts/pfbid0EjoxAGySMp3E6EHPPyRGu138efzxdA9H8wtfBVJDydWQyS7PVDHjsDP3xSwxZqJBl
+END:VEVENT
+END:VCALENDAR

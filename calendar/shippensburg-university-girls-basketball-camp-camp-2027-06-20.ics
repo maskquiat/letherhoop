@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:shippensburg-university-girls-basketball-camp-camp-2027-06-20@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270624
+SUMMARY:Girls Basketball Camp (Shippensburg University Girls Basketball Camp)
+LOCATION:Shippensburg University\, Shippensburg
+DESCRIPTION:\nDetails: https://www.ship.edu/summercamps/\nhttps://letherhoop.com/calendar
+URL:https://www.ship.edu/summercamps/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:chestnut-hill-youth-sports-club-chysc-basketball-season-2027-01-08@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270308
+SUMMARY:2027 Intramural Basketball season (Chestnut Hill Youth Sports Club (CHYSC) Basketball)
+LOCATION:Water Tower Recreation Center\; Norwood-Fontbonne Academy\, Philadelphia
+DESCRIPTION:\nDetails: https://www.chysc.org/chyscbasketball\nhttps://letherhoop.com/calendar
+URL:https://www.chysc.org/chyscbasketball
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mid-penn-motion-aau-tryout-2027-02-13@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:2027 Girls AAU Tryouts (Mid Penn Motion AAU)
+LOCATION:Trinity High School\, Camp Hill
+DESCRIPTION:9:15 AM-2:15 PM by grade\nDetails: https://midpennmotion.org/current-programs\nhttps://letherhoop.com/calendar
+URL:https://midpennmotion.org/current-programs
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:greensburg-ymca-elementary-basketball-season-2027-01-05@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Elementary Basketball begins (Greensburg YMCA Elementary Basketball)
+LOCATION:Greensburg YMCA\, Greensburg
+DESCRIPTION:\nDetails: https://www.facebook.com/gbgymca/posts/pfbid0DdNhzzm76zJL4hnoSLcsLxF62w3qGqtp8rRgcU6Aqc44feCcC4fSfxdCPgNEMiMxl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/gbgymca/posts/pfbid0DdNhzzm76zJL4hnoSLcsLxF62w3qGqtp8rRgcU6Aqc44feCcC4fSfxdCPgNEMiMxl
+END:VEVENT
+END:VCALENDAR

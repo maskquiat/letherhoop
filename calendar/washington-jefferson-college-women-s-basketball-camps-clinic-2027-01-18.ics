@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:washington-jefferson-college-women-s-basketball-camps-clinic-2027-01-18@letherhoop.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:W&J Women's Basketball Skills Clinic (Washington & Jefferson College Women's Basketball Camps)
+LOCATION:Washington & Jefferson College\, Washington
+DESCRIPTION:9:00 AM-12:00 PM\nDetails: https://www.facebook.com/TrinityGirlsYouthBball/posts/pfbid0YvtbjxPQrfSstr4T52iTod5FMywrvYU7oASfNhGGS4L3STMz79rQ9LmEEPA5VLDfl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/TrinityGirlsYouthBball/posts/pfbid0YvtbjxPQrfSstr4T52iTod5FMywrvYU7oASfNhGGS4L3STMz79rQ9LmEEPA5VLDfl
+END:VEVENT
+END:VCALENDAR
