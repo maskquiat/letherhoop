@@ -18137,5 +18137,92 @@
 "lat": 42.3771,
 "lng": -76.9022,
 "geo": "town"
+},
+{
+"name": "Twin Athletics",
+"region": "Mid-Hudson",
+"area": "Newburgh (Orange)",
+"type": "AAU teams, skills clinics and summer camps",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K to grade 11 (girls' AAU teams grades 2-10)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Dec 2026",
+"evidence": "Girls' and boys' AAU teams, holiday skills clinics with girls-only sessions for grades 5-8, and full-day summer clinics in Newburgh, Cold Spring and Poughkeepsie.",
+"source": "https://my.cheddarup.com/c/twin-athletics/items",
+"slug": "twin-athletics",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "Mount Saint Mary College",
+"roles": [
+"Clinics",
+"Summer camps"
+],
+"home": true,
+"lat": 41.5034,
+"lng": -74.0104,
+"geo": "town"
+},
+{
+"town": "Cold Spring",
+"venue": "Haldane School",
+"roles": [
+"Summer camps"
+],
+"lat": 41.4201,
+"lng": -73.9546,
+"geo": "town"
+},
+{
+"town": "Poughkeepsie",
+"venue": "Oakwood Friends School",
+"roles": [
+"Summer camps"
+],
+"lat": 41.7004,
+"lng": -73.921,
+"geo": "town"
+}
+],
+"lat": 41.5034,
+"lng": -74.0104,
+"geo": "town",
+"website": "https://twinathleticsny.com",
+"alsoCats": [
+"Camp or clinic"
+],
+"offerings": [
+{
+"name": "Girls' AAU teams",
+"detail": "Spring AAU teams for girls in grades 2-4, 5-6, 7-8 and 9-10, plus a middle school girls' winter team."
+},
+{
+"name": "Holiday skills clinics",
+"detail": "One-day clinics on school holidays, with a girls-only session for grades 5-8 and co-ed sessions for younger players."
+},
+{
+"name": "Summer clinics",
+"detail": "Full-week clinics, 9:00 AM-3:00 PM, at Haldane in Cold Spring, Mount Saint Mary College in Newburgh and Oakwood Friends in Poughkeepsie."
+}
+],
+"learnMore": "https://my.cheddarup.com/c/twin-athletics/items",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/twin_athletics/"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61575042136040"
+}
+]
 }
 ]

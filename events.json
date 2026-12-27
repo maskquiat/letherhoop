@@ -90,6 +90,24 @@
 "label": "Camp"
 },
 {
+"program": "Twin Athletics",
+"source": "https://my.cheddarup.com/c/twin-athletics/items",
+"checked": "2026-12-26",
+"where": "Newburgh",
+"id": "twin-athletics-clinic-2026-12-28",
+"kind": "clinic",
+"title": "Girls' holiday skills clinic",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"time": "",
+"ages": "Grades 5-8",
+"girlsOnly": true,
+"slug": "twin-athletics",
+"region": "Mid-Hudson",
+"range": "Dec 28, 2026",
+"label": "Clinic"
+},
+{
 "id": "brooklyn-usa-basketball-camp-2026-12-28",
 "program": "Brooklyn USA Basketball",
 "kind": "camp",
@@ -891,6 +909,24 @@
 "label": "Season"
 },
 {
+"program": "Twin Athletics",
+"source": "https://my.cheddarup.com/c/twin-athletics/items",
+"checked": "2026-12-26",
+"where": "Newburgh",
+"id": "twin-athletics-spring-aau-tryouts-2027",
+"kind": "tryout",
+"title": "Spring AAU tryouts (attend at least one of Jan 10, 17 or 24)",
+"start": "2027-01-10",
+"end": "2027-01-24",
+"time": "",
+"ages": "Girls grades 2-10",
+"girlsOnly": true,
+"slug": "twin-athletics",
+"region": "Mid-Hudson",
+"range": "Jan 10 – Jan 24, 2027",
+"label": "Tryout"
+},
+{
 "id": "i9-sports-greenburgh-white-plains-woodlands-season-2027-01-10",
 "program": "i9 Sports Greenburgh/White Plains (Woodlands)",
 "kind": "season",
@@ -1022,6 +1058,24 @@
 "label": "Clinic"
 },
 {
+"program": "Twin Athletics",
+"source": "https://my.cheddarup.com/c/twin-athletics/items",
+"checked": "2026-12-26",
+"where": "Newburgh",
+"id": "twin-athletics-clinic-2027-01-18",
+"kind": "clinic",
+"title": "MLK Day girls' skills clinic",
+"start": "2027-01-18",
+"end": "2027-01-18",
+"time": "",
+"ages": "Grades 5-8",
+"girlsOnly": true,
+"slug": "twin-athletics",
+"region": "Mid-Hudson",
+"range": "Jan 18, 2027",
+"label": "Clinic"
+},
+{
 "id": "mba-elite-basketball-tryout-2027-01-24",
 "program": "MBA Elite Basketball",
 "kind": "tryout",
@@ -1130,6 +1184,24 @@
 "region": "Southern Tier",
 "range": "Feb 13 – Feb 14, 2027",
 "label": "Season"
+},
+{
+"program": "Twin Athletics",
+"source": "https://my.cheddarup.com/c/twin-athletics/items",
+"checked": "2026-12-26",
+"where": "Newburgh",
+"id": "twin-athletics-clinic-2027-02-15",
+"kind": "clinic",
+"title": "Presidents' Day girls' skills clinic",
+"start": "2027-02-15",
+"end": "2027-02-15",
+"time": "",
+"ages": "Grades 5-8",
+"girlsOnly": true,
+"slug": "twin-athletics",
+"region": "Mid-Hudson",
+"range": "Feb 15, 2027",
+"label": "Clinic"
 },
 {
 "id": "hoops-101-clinics-mini-camps-camp-2027-02-15",

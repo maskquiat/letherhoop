@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:twin-athletics-clinic-2027-01-18@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:MLK Day girls' skills clinic (Twin Athletics)
+LOCATION:Newburgh
+DESCRIPTION:\nDetails: https://my.cheddarup.com/c/twin-athletics/items\nhttps://letherhoop.com/calendar
+URL:https://my.cheddarup.com/c/twin-athletics/items
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:twin-athletics-spring-aau-tryouts-2027@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270125
+SUMMARY:Spring AAU tryouts (attend at least one of Jan 10\, 17 or 24) (Twin Athletics)
+LOCATION:Newburgh
+DESCRIPTION:\nDetails: https://my.cheddarup.com/c/twin-athletics/items\nhttps://letherhoop.com/calendar
+URL:https://my.cheddarup.com/c/twin-athletics/items
+END:VEVENT
+END:VCALENDAR
