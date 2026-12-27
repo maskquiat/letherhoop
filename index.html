@@ -81,7 +81,7 @@ nav a:hover{color:var(--orange)}
     <p>Training and development, travel teams, AAU, CYO, rec leagues and camps across New York, New Jersey and Connecticut, each with the date we last confirmed it was running. Free for families.</p>
     <p class="pathcta"><a href="path.html">Not sure where to start? <b>Find her path</b> in 5 quick questions →</a></p>
     <form id="heroSearch"><input id="heroQ" type="search" placeholder="ZIP, town or program" aria-label="Search programs by ZIP code, town or name"><button class="btn">Search</button></form>
-    <div class="stats"><div><b id="sTotal">0</b><span>programs listed</span></div><div><b id="sActive">0</b><span>confirmed active</span></div><div><b id="sRegions">0</b><span>regions</span></div></div>
+    <div class="stats"><div><b id="sTotal">0</b><span>programs listed</span></div><div><b id="sActive">0</b><span>confirmed active</span></div><div><b id="sStates">0</b><span>states</span></div><div><b id="sRegions">0</b><span>regions</span></div></div>
   </div></div>
 </section>
 
@@ -144,6 +144,7 @@ fieldset legend{font-weight:700;padding:0 6px}
     <label>Near ZIP code<input id="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="e.g. 12550" autocomplete="postal-code"></label>
     <label>Within<select id="radius"><option value="10">10 miles</option><option value="20">20 miles</option><option value="30" selected>30 miles</option><option value="50">50 miles</option><option value="">Any distance</option></select></label>
     <label>Search<input id="q" type="search" placeholder="Name, town or county"></label>
+    <label>State<select id="state"><option value="">All states</option></select></label>
     <label>Region<select id="region"><option value="">All regions</option></select></label>
     <label>Type<select id="cat"><option value="">All types</option></select></label>
     <label>Level<select id="level"><option value="">Any age</option><option>Elementary</option><option>Middle school</option><option>High school</option></select></label>
@@ -194,6 +195,7 @@ label.inline input{width:20px;min-height:20px}
     <p>One email when programs near you post tryouts, registration or camps. No spam, unsubscribe anytime.</p>
     <form id="alertForm">
       <label>Parent or guardian email<input id="aEmail" type="email" required autocomplete="email"></label>
+      <label>State<select id="aState"><option value="">Any state</option></select></label>
       <label>Region<select id="aRegion" required><option value="">Choose a region</option></select></label>
       <label>Player's level<select id="aLevel"><option>Elementary</option><option>Middle school</option><option>High school</option></select></label>
       <label class="inline"><input type="checkbox" id="aNews" checked> Also send me the weekly Let Her Hoop newsletter</label>
@@ -273,6 +275,16 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const regionOrder = ['Mid-Hudson','Westchester','Rockland','NYC','Long Island','Capital Region','Central NY','Southern Tier','Rochester / Finger Lakes','Western NY','North Country','North Jersey','Essex & Hudson','Morris & Union','Central Jersey','Jersey Shore','South Jersey','Fairfield County','New Haven County','Hartford County','Litchfield County','Eastern CT','Statewide','Location not confirmed'];
 let all = [];
 
+const STATES = {NY:'New York', NJ:'New Jersey', CT:'Connecticut', PA:'Pennsylvania'};
+const stateOf = p => p.state || 'NY';
+let regionState = {};
+function regionsFor(st, list){ return list.filter(r => !st || regionState[r] === st); }
+function refillRegions(sel, st, list, firstLabel){
+  const keep = sel.value;
+  sel.innerHTML = `<option value="">${esc(firstLabel)}</option>`;
+  fillSelect(sel, regionsFor(st, list));
+  if ([...sel.options].some(o => o.value === keep)) sel.value = keep;
+}
 function fillSelect(sel, values){ sel.insertAdjacentHTML('beforeend', values.map(v => `<option>${esc(v)}</option>`).join('')); }
 
 let zips = null, here = null, view = 'list', map = null, layer = null;
@@ -284,13 +296,14 @@ async function setZip(){
   render();
 }
 function render(){
+  const st = $('state').value;
   const q = $('q').value.trim().toLowerCase(), r = $('region').value, c = $('cat').value, l = $('level').value, s = $('status').value, g = $('girlsOnly').checked;
   const near = Array.isArray(here), rad = Number($('radius').value) || Infinity;
   for (const p of all) { p.dist = null; p.nearLoc = null;
     if (near) for (const l of p.locations || []) if (l.lat != null) { const d = miles(here, [l.lat, l.lng]); if (p.dist === null || d < p.dist) { p.dist = d; p.nearLoc = l; } } }
   const rows = all.filter(p => (!near || (p.dist !== null && p.dist <= rad)) &&
     (!q || [p.name,p.area,p.region,p.type].join(' ').toLowerCase().includes(q)) &&
-    (!r || p.region === r) && (!c || p.cat === c || (p.alsoCats||[]).includes(c)) && (!l || p.levels.includes(l)) && (!g || p.girlsOnly) &&
+    (!st || stateOf(p) === st) && (!r || p.region === r) && (!c || p.cat === c || (p.alsoCats||[]).includes(c)) && (!l || p.levels.includes(l)) && (!g || p.girlsOnly) &&
     (s === 'all' || (s === 'Active' ? p.status === 'Active' : p.status !== 'Inactive')));
   const rank = {Active:0,'Likely active':1,Unverified:2,Inactive:3};
   rows.sort((a,b) => (near ? a.dist - b.dist : 0) || rank[a.status]-rank[b.status] || regionOrder.indexOf(a.region)-regionOrder.indexOf(b.region) || a.name.localeCompare(b.name));
@@ -347,18 +360,27 @@ fetch('programs.json').then(r => r.json()).then(data => {
   $('sTotal').textContent = all.length;
   $('sActive').textContent = all.filter(p => p.status === 'Active').length;
   const regions = regionOrder.filter(x => all.some(p => p.region === x));
+  for (const p of all) if (!['Statewide','Location not confirmed'].includes(p.region)) regionState[p.region] = stateOf(p);
+  const states = Object.keys(STATES).filter(c => all.some(p => stateOf(p) === c));
+  $('sStates').textContent = states.length;
   $('sRegions').textContent = regions.filter(x => !['Statewide','Location not confirmed'].includes(x)).length;
+  for (const sel of [$('state'), $('aState')]) sel.insertAdjacentHTML('beforeend', states.map(c => `<option value="${c}">${esc(STATES[c])}</option>`).join(''));
+  const alertRegions = regions.filter(x => x !== 'Location not confirmed');
   fillSelect($('region'), regions);
-  fillSelect($('aRegion'), regions.filter(x => x !== 'Location not confirmed'));
+  fillSelect($('aRegion'), alertRegions);
+  $('state').addEventListener('input', () => { refillRegions($('region'), $('state').value, regions, 'All regions'); render(); });
+  $('aState').addEventListener('input', () => refillRegions($('aRegion'), $('aState').value, alertRegions, 'Choose a region'));
   fillSelect($('cat'), [...new Set(all.map(p => p.cat))].sort());
-  try { const saved = JSON.parse(localStorage.getItem('lhh-filters') || '{}'); for (const k in saved) if ($(k)) $(k)[k === 'girlsOnly' ? 'checked' : 'value'] = saved[k]; } catch {}
+  try { const saved = JSON.parse(localStorage.getItem('lhh-filters') || '{}');
+    if (saved.state && states.includes(saved.state)) { $('state').value = saved.state; refillRegions($('region'), saved.state, regions, 'All regions'); }
+    for (const k in saved) if ($(k) && k !== 'state') $(k)[k === 'girlsOnly' ? 'checked' : 'value'] = saved[k]; } catch {}
   if ($('zip').value) setZip(); else render();
   dispatchEvent(new Event('lhh:data'));
 }).catch(() => { $('list').innerHTML = '<div class="empty">Programs could not load. Please refresh.</div>'; });
 
-for (const id of ['zip','radius','q','region','cat','level','status','girlsOnly']) $(id).addEventListener('input', () => {
+for (const id of ['zip','radius','q','state','region','cat','level','status','girlsOnly']) $(id).addEventListener('input', () => {
   if (id === 'zip' || id === 'radius') { setZip(); if (id === 'zip' && /^\d{5}$/.test($('zip').value)) LHH.track('search', null, 'zip'); } else render();
-  try { localStorage.setItem('lhh-filters', JSON.stringify({zip:$('zip').value,radius:$('radius').value,region:$('region').value,cat:$('cat').value,level:$('level').value,status:$('status').value,girlsOnly:$('girlsOnly').checked})); } catch {}
+  try { localStorage.setItem('lhh-filters', JSON.stringify({zip:$('zip').value,radius:$('radius').value,state:$('state').value,region:$('region').value,cat:$('cat').value,level:$('level').value,status:$('status').value,girlsOnly:$('girlsOnly').checked})); } catch {}
 });
 
 $('heroSearch').addEventListener('submit', e => { e.preventDefault(); const v = $('heroQ').value.trim();

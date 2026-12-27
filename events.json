@@ -14,6 +14,7 @@
 "checked": "2026-12-19",
 "slug": "orange-county-heat-basketball-training",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Nov 21, 2026 – Feb 14, 2027",
 "label": "Season"
 },
@@ -32,6 +33,7 @@
 "checked": "2026-12-19",
 "slug": "i9-sports-rockland-girls-winter-basketball-league",
 "region": "Rockland",
+"state": "NY",
 "range": "Dec 6, 2026 – Jan 31, 2027",
 "label": "Season"
 },
@@ -50,6 +52,7 @@
 "checked": "2026-12-21",
 "slug": "pinnacle-hoops-development-competitive-basketball-league",
 "region": "Southern Tier",
+"state": "NY",
 "range": "Dec 26 – Dec 27, 2026",
 "label": "Season"
 },
@@ -68,6 +71,7 @@
 "checked": "2026-12-21",
 "slug": "greater-rochester-area-basketball-grab",
 "region": "Rochester / Finger Lakes",
+"state": "NY",
 "range": "Dec 26 – Dec 31, 2026",
 "label": "Season"
 },
@@ -86,6 +90,7 @@
 "checked": "2026-12-21",
 "slug": "z360-hoopz",
 "region": "Central NY",
+"state": "NY",
 "range": "Dec 27, 2026",
 "label": "Camp"
 },
@@ -104,6 +109,7 @@
 "girlsOnly": true,
 "slug": "twin-athletics",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Dec 28, 2026",
 "label": "Clinic"
 },
@@ -123,6 +129,7 @@
 "note": "9am-3pm indoor camp; venue not stated on page - call 718-751-6931",
 "slug": "brooklyn-usa-basketball",
 "region": "NYC",
+"state": "NY",
 "range": "Dec 28 – Dec 30, 2026",
 "label": "Camp"
 },
@@ -142,6 +149,7 @@
 "note": "9 AM-noon, $225",
 "slug": "hoops-101-clinics-mini-camps",
 "region": "Long Island",
+"state": "NY",
 "range": "Dec 28 – Dec 30, 2026",
 "label": "Camp"
 },
@@ -160,6 +168,7 @@
 "checked": "2026-12-21",
 "slug": "pinnacle-hoops-development-competitive-basketball-league",
 "region": "Southern Tier",
+"state": "NY",
 "range": "Dec 28 – Dec 30, 2026",
 "label": "Clinic"
 },
@@ -178,6 +187,7 @@
 "checked": "2026-12-26",
 "slug": "a1-basketball-fitness",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Dec 28 – Dec 30, 2026",
 "label": "Camp"
 },
@@ -196,6 +206,7 @@
 "checked": "2026-12-26",
 "slug": "jump-shot-gym",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Dec 28 – Dec 30, 2026",
 "label": "Camp"
 },
@@ -214,6 +225,7 @@
 "checked": "2026-12-26",
 "slug": "madison-hoop-dreams",
 "region": "New Haven County",
+"state": "CT",
 "range": "Dec 28 – Dec 30, 2026",
 "label": "Camp"
 },
@@ -232,6 +244,7 @@
 "checked": "2026-12-26",
 "slug": "revolution-basketball-training",
 "region": "Hartford County",
+"state": "CT",
 "range": "Dec 28 – Dec 30, 2026",
 "label": "Camp"
 },
@@ -251,6 +264,7 @@
 "note": "Second winter-break week; first week Dec 21-24 2026 also listed",
 "slug": "fastbreak-sports-team-hustle-girls-basketball",
 "region": "NYC",
+"state": "NY",
 "range": "Dec 28 – Dec 31, 2026",
 "label": "Camp"
 },
@@ -269,6 +283,7 @@
 "checked": "2026-12-21",
 "slug": "buckets-performance-center-tflo-basketball",
 "region": "Capital Region",
+"state": "NY",
 "range": "Dec 28 – Dec 31, 2026",
 "label": "Camp"
 },
@@ -287,6 +302,7 @@
 "checked": "2026-12-26",
 "slug": "nick-aldiero-basketball",
 "region": "Jersey Shore",
+"state": "NJ",
 "range": "Dec 28 – Dec 31, 2026",
 "label": "Camp"
 },
@@ -306,6 +322,7 @@
 "note": "Boys and girls 9am-12pm daily",
 "slug": "hope-is-coming-basketball",
 "region": "Rockland",
+"state": "NY",
 "range": "Dec 28, 2026 – Jan 1, 2027",
 "label": "Camp"
 },
@@ -324,6 +341,7 @@
 "checked": "2026-12-26",
 "slug": "next-basket-wins",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Dec 28, 2026 – Jan 1, 2027",
 "label": "Camp"
 },
@@ -343,6 +361,7 @@
 "note": "Clinic 8:30-11:30am both days; girls tournament Dec 29",
 "slug": "shane-the-dribble-machine-holiday-classic-skills-clinic",
 "region": "Westchester",
+"state": "NY",
 "range": "Dec 29 – Dec 30, 2026",
 "label": "Clinic"
 },
@@ -361,6 +380,7 @@
 "checked": "2026-12-26",
 "slug": "hoop-lab-wayne",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Dec 29 – Dec 30, 2026",
 "label": "Clinic"
 },
@@ -380,6 +400,7 @@
 "note": "Boys ages 12-15 same day; $20 fee, $10 returning",
 "slug": "silvabacks-basketball",
 "region": "Long Island",
+"state": "NY",
 "range": "Dec 31, 2026",
 "label": "Tryout"
 },
@@ -399,6 +420,7 @@
 "note": "Waitlist only, no assurance of placement",
 "slug": "wantagh-seaford-pal-basketball",
 "region": "Long Island",
+"state": "NY",
 "range": "Dec 31, 2026",
 "label": "Deadline"
 },
@@ -417,6 +439,7 @@
 "checked": "2026-12-26",
 "slug": "dover-sportsplex-skillz-fun-summer-camp",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Dec 31, 2026",
 "label": "Deadline"
 },
@@ -436,6 +459,7 @@
 "openEnded": true,
 "slug": "jersey-city-recreation-basketball",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Dec 31, 2026",
 "label": "Deadline"
 },
@@ -455,6 +479,7 @@
 "openEnded": true,
 "slug": "south-jersey-titans-lady-titans",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 1, 2027",
 "label": "Registration"
 },
@@ -474,6 +499,7 @@
 "openEnded": true,
 "slug": "seneca-falls-recreation-youth-basketball",
 "region": "Rochester / Finger Lakes",
+"state": "NY",
 "range": "Jan 2, 2027",
 "label": "Season"
 },
@@ -493,6 +519,7 @@
 "openEnded": true,
 "slug": "jamestown-area-ymca-youth-basketball-league-tom-buttafaro-youth-basket",
 "region": "Western NY",
+"state": "NY",
 "range": "Jan 2, 2027",
 "label": "Season"
 },
@@ -511,6 +538,7 @@
 "checked": "2026-12-26",
 "slug": "herb-henry-youth-basketball-league",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 2, 2027",
 "label": "Registration"
 },
@@ -530,6 +558,7 @@
 "openEnded": true,
 "slug": "vernon-parks-recreation-recreation-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 2, 2027",
 "label": "Season"
 },
@@ -548,6 +577,7 @@
 "checked": "2026-12-21",
 "slug": "norwich-girls-aau-basketball",
 "region": "Central NY",
+"state": "NY",
 "range": "Jan 2 – Jan 3, 2027",
 "label": "Tryout"
 },
@@ -566,6 +596,7 @@
 "checked": "2026-12-21",
 "slug": "saratoga-springs-recreation-youth-basketball",
 "region": "Capital Region",
+"state": "NY",
 "range": "Jan 2 – Feb 8, 2027",
 "label": "Season"
 },
@@ -584,6 +615,7 @@
 "checked": "2026-12-26",
 "slug": "fairfield-parks-recreation-youth-basketball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 2 – Feb 13, 2027",
 "label": "Season"
 },
@@ -603,6 +635,7 @@
 "note": "League begins Jan 2 2027 with draft; games through Mar 27 2027 per program post",
 "slug": "impact-youth-league-nyc",
 "region": "NYC",
+"state": "NY",
 "range": "Jan 2 – Mar 27, 2027",
 "label": "Season"
 },
@@ -621,6 +654,7 @@
 "checked": "2026-12-26",
 "slug": "gloucester-county-basketball-league-gcbl",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 2 – Mar 31, 2027",
 "label": "Season"
 },
@@ -639,6 +673,7 @@
 "checked": "2026-12-20",
 "slug": "brooklyn-basketball",
 "region": "NYC",
+"state": "NY",
 "range": "Jan 3, 2027",
 "label": "Clinic"
 },
@@ -657,6 +692,7 @@
 "ages": "Ages 10-16",
 "slug": "hoopers-academy",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jan 3, 2027",
 "label": "Registration"
 },
@@ -676,6 +712,7 @@
 "note": "Regular registration listed through Jan 3 2027; some divisions close earlier",
 "slug": "queens-marksmen-dac-sports",
 "region": "NYC",
+"state": "NY",
 "range": "Jan 3, 2027",
 "label": "Deadline"
 },
@@ -696,6 +733,7 @@
 "openEnded": true,
 "slug": "lewis-jcc-jcc-rockland-elevate-basketball-academy",
 "region": "Rockland",
+"state": "NY",
 "range": "Jan 3, 2027",
 "label": "Clinic"
 },
@@ -714,6 +752,7 @@
 "checked": "2026-12-21",
 "slug": "westside-basketball-club",
 "region": "Rochester / Finger Lakes",
+"state": "NY",
 "range": "Jan 3, 2027",
 "label": "Tryout"
 },
@@ -733,6 +772,7 @@
 "openEnded": true,
 "slug": "galloway-township-pal-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 3, 2027",
 "label": "Deadline"
 },
@@ -751,6 +791,7 @@
 "checked": "2026-12-26",
 "slug": "new-jersey-panthers",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 3, 2027",
 "label": "Tryout"
 },
@@ -770,6 +811,7 @@
 "openEnded": true,
 "slug": "st-bernard-of-clairvaux-cym-cyo-basketball",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 3, 2027",
 "label": "Season"
 },
@@ -789,6 +831,7 @@
 "note": "6 consecutive Sundays, girls 10-11 AM, $215",
 "slug": "li-splash-basketball",
 "region": "Long Island",
+"state": "NY",
 "range": "Jan 3 – Feb 7, 2027",
 "label": "Clinic"
 },
@@ -807,6 +850,7 @@
 "checked": "2026-12-20",
 "slug": "hoopers-academy",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jan 3 – Feb 21, 2027",
 "label": "Season"
 },
@@ -825,6 +869,7 @@
 "checked": "2026-12-26",
 "slug": "gtr-hoops-blairstown-minihoops",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 3 – Feb 21, 2027",
 "label": "Season"
 },
@@ -844,6 +889,7 @@
 "note": "Girls and boys Sundays K-1 1:30-2:30pm 2nd 2:30-3:30pm",
 "slug": "sacred-heart-cyo-basketball-suffern",
 "region": "Rockland",
+"state": "NY",
 "range": "Jan 3 – Feb 28, 2027",
 "label": "Clinic"
 },
@@ -862,6 +908,7 @@
 "checked": "2026-12-26",
 "slug": "east-hartford-parks-and-recreation-youth-basketball",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 3 – Feb 28, 2027",
 "label": "Clinic"
 },
@@ -880,6 +927,7 @@
 "checked": "2026-12-26",
 "slug": "enfield-recreation-youth-basketball",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 3 – Feb 28, 2027",
 "label": "Season"
 },
@@ -898,6 +946,7 @@
 "checked": "2026-12-21",
 "slug": "campbell-savona-youth-basketball",
 "region": "Southern Tier",
+"state": "NY",
 "range": "Jan 3 – Mar 7, 2027",
 "label": "Season"
 },
@@ -916,6 +965,7 @@
 "checked": "2026-12-26",
 "slug": "woodstown-youth-basketball-association-wyba",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 3 – Mar 14, 2027",
 "label": "Clinic"
 },
@@ -934,6 +984,7 @@
 "checked": "2026-12-26",
 "slug": "mandell-jcc-youth-basketball-girls-maccabi",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 3 – Mar 28, 2027",
 "label": "Season"
 },
@@ -953,6 +1004,7 @@
 "openEnded": true,
 "slug": "east-hanover-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jan 4, 2027",
 "label": "Clinic"
 },
@@ -972,6 +1024,7 @@
 "openEnded": true,
 "slug": "north-bergen-recreation-basketball",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jan 4, 2027",
 "label": "Deadline"
 },
@@ -991,6 +1044,7 @@
 "openEnded": true,
 "slug": "north-bergen-recreation-basketball",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jan 4, 2027",
 "label": "Season"
 },
@@ -1010,6 +1064,7 @@
 "openEnded": true,
 "slug": "ringwood-recreation-basketball",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 4, 2027",
 "label": "Season"
 },
@@ -1029,6 +1084,7 @@
 "openEnded": true,
 "slug": "windsor-instructional-basketball-league-wibl",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 4, 2027",
 "label": "Season"
 },
@@ -1047,6 +1103,7 @@
 "checked": "2026-12-26",
 "slug": "madison-area-ymca-y-winners-girls-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jan 4 – Feb 7, 2027",
 "label": "Registration"
 },
@@ -1065,6 +1122,7 @@
 "checked": "2026-12-26",
 "slug": "lakeland-hills-family-ymca-youth-indoor-basketball-leagues",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jan 4 – Feb 19, 2027",
 "label": "Season"
 },
@@ -1083,6 +1141,7 @@
 "checked": "2026-12-26",
 "slug": "old-saybrook-parks-recreation-youth-basketball-league",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 4 – Feb 20, 2027",
 "label": "Season"
 },
@@ -1101,6 +1160,7 @@
 "checked": "2026-12-26",
 "slug": "greater-somerset-county-ymca-youth-sports-leagues",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 4 – Feb 28, 2027",
 "label": "Season"
 },
@@ -1119,6 +1179,7 @@
 "checked": "2026-12-21",
 "slug": "city-of-hudson-department-of-youth-youth-dept-basketball-league-ydbl",
 "region": "Capital Region",
+"state": "NY",
 "range": "Jan 4 – Mar 6, 2027",
 "label": "Season"
 },
@@ -1137,6 +1198,7 @@
 "checked": "2026-12-26",
 "slug": "westport-parks-recreation-youth-basketball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 4 – Mar 6, 2027",
 "label": "Season"
 },
@@ -1155,6 +1217,7 @@
 "checked": "2026-12-26",
 "slug": "summit-recreation-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jan 4 – Mar 7, 2027",
 "label": "Season"
 },
@@ -1173,6 +1236,7 @@
 "checked": "2026-12-26",
 "slug": "farmington-valley-ymca-youth-basketball-ymca-of-greater-hartford",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 4 – Mar 8, 2027",
 "label": "Season"
 },
@@ -1191,6 +1255,7 @@
 "checked": "2026-12-26",
 "slug": "kent-park-recreation-youth-basketball",
 "region": "Litchfield County",
+"state": "CT",
 "range": "Jan 4 – Mar 18, 2027",
 "label": "Season"
 },
@@ -1210,6 +1275,7 @@
 "note": "Boys and girls training; date from directory check 2026-11-15",
 "slug": "long-island-panthers-basketball-incl-lady-panthers",
 "region": "Long Island",
+"state": "NY",
 "range": "Jan 5, 2027",
 "label": "Deadline"
 },
@@ -1229,6 +1295,7 @@
 "openEnded": true,
 "slug": "roseland-recreation-winter-youth-basketball",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jan 5, 2027",
 "label": "Clinic"
 },
@@ -1247,6 +1314,7 @@
 "checked": "2026-12-21",
 "slug": "springville-youth-inc-girls-travel-basketball",
 "region": "Western NY",
+"state": "NY",
 "range": "Jan 5 – Jan 28, 2027",
 "label": "Clinic"
 },
@@ -1265,6 +1333,7 @@
 "checked": "2026-12-26",
 "slug": "greenwich-stars-basketball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 5 – Feb 2, 2027",
 "label": "Clinic"
 },
@@ -1283,6 +1352,7 @@
 "checked": "2026-12-26",
 "slug": "high-rise-basketball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 5 – Mar 9, 2027",
 "label": "Clinic"
 },
@@ -1302,6 +1372,7 @@
 "note": "League gender breakdown not stated in source excerpt",
 "slug": "rockland-county-ymca-girls-youth-basketball",
 "region": "Rockland",
+"state": "NY",
 "range": "Jan 5 – Mar 23, 2027",
 "label": "Season"
 },
@@ -1320,6 +1391,7 @@
 "checked": "2026-12-26",
 "slug": "stonington-community-center-como-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 6 – Jan 27, 2027",
 "label": "Clinic"
 },
@@ -1338,6 +1410,7 @@
 "checked": "2026-12-26",
 "slug": "greenwich-stars-basketball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 6 – Feb 3, 2027",
 "label": "Clinic"
 },
@@ -1356,6 +1429,7 @@
 "checked": "2026-12-26",
 "slug": "starting-5ive-basketball",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jan 6 – Feb 28, 2027",
 "label": "Clinic"
 },
@@ -1374,6 +1448,7 @@
 "checked": "2026-12-26",
 "slug": "weston-parks-and-recreation",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 6 – Mar 6, 2027",
 "label": "Season"
 },
@@ -1392,6 +1467,7 @@
 "checked": "2026-12-26",
 "slug": "triple-double-basketball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 6 – Mar 17, 2027",
 "label": "Clinic"
 },
@@ -1410,6 +1486,7 @@
 "checked": "2026-12-26",
 "slug": "greenwich-stars-basketball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 7 – Feb 4, 2027",
 "label": "Clinic"
 },
@@ -1429,6 +1506,7 @@
 "note": "Thursdays 5:30-7:00pm; age range not stated in source excerpt",
 "slug": "rockland-county-ymca-girls-youth-basketball",
 "region": "Rockland",
+"state": "NY",
 "range": "Jan 7 – Mar 11, 2027",
 "label": "Season"
 },
@@ -1449,6 +1527,7 @@
 "openEnded": true,
 "slug": "harrison-youth-basketball",
 "region": "Westchester",
+"state": "NY",
 "range": "Jan 8, 2027",
 "label": "Season"
 },
@@ -1467,6 +1546,7 @@
 "checked": "2026-12-21",
 "slug": "westside-basketball-club",
 "region": "Rochester / Finger Lakes",
+"state": "NY",
 "range": "Jan 8, 2027",
 "label": "Tryout"
 },
@@ -1486,6 +1566,7 @@
 "openEnded": true,
 "slug": "fort-lee-girls-basketball-league",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 8, 2027",
 "label": "Clinic"
 },
@@ -1505,6 +1586,7 @@
 "openEnded": true,
 "slug": "hackensack-recreation-youth-basketball-hyb-lady-comets",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 8, 2027",
 "label": "Deadline"
 },
@@ -1524,6 +1606,7 @@
 "openEnded": true,
 "slug": "new-canaan-ymca-y-ball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 8, 2027",
 "label": "Deadline"
 },
@@ -1542,6 +1625,7 @@
 "checked": "2026-12-26",
 "slug": "lebanon-township-athletic-association-ltaa-basketball",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 8 – Jan 9, 2027",
 "label": "Season"
 },
@@ -1560,6 +1644,7 @@
 "checked": "2026-12-21",
 "slug": "watertown-family-ymca-developmental-basketball-basketball-101",
 "region": "North Country",
+"state": "NY",
 "range": "Jan 8 – Feb 12, 2027",
 "label": "Season"
 },
@@ -1578,6 +1663,7 @@
 "checked": "2026-12-21",
 "slug": "watertown-family-ymca-developmental-basketball-basketball-101",
 "region": "North Country",
+"state": "NY",
 "range": "Jan 8 – Feb 13, 2027",
 "label": "Season"
 },
@@ -1596,6 +1682,7 @@
 "checked": "2026-12-26",
 "slug": "hillsborough-recreation-girls-cross-town-winter-basketball",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 8 – Feb 27, 2027",
 "label": "Season"
 },
@@ -1614,6 +1701,7 @@
 "checked": "2026-12-26",
 "slug": "hamilton-pal-girls-basketball",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 8 – Mar 26, 2027",
 "label": "Season"
 },
@@ -1634,6 +1722,7 @@
 "openEnded": true,
 "slug": "southampton-youth-services-sys-hoops",
 "region": "Long Island",
+"state": "NY",
 "range": "Jan 9, 2027",
 "label": "Season"
 },
@@ -1654,6 +1743,7 @@
 "openEnded": true,
 "slug": "town-of-new-castle-recreation-youth-basketball",
 "region": "Westchester",
+"state": "NY",
 "range": "Jan 9, 2027",
 "label": "Season"
 },
@@ -1674,6 +1764,7 @@
 "openEnded": true,
 "slug": "town-of-clarkstown-parks-recreation-youth-basketball",
 "region": "Rockland",
+"state": "NY",
 "range": "Jan 9, 2027",
 "label": "Season"
 },
@@ -1693,6 +1784,7 @@
 "openEnded": true,
 "slug": "delaware-township-athletic-association-dtaa-basketball",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 9, 2027",
 "label": "Season"
 },
@@ -1712,6 +1804,7 @@
 "openEnded": true,
 "slug": "red-bank-parks-and-recreation-winter-basketball",
 "region": "Jersey Shore",
+"state": "NJ",
 "range": "Jan 9, 2027",
 "label": "Season"
 },
@@ -1731,6 +1824,7 @@
 "openEnded": true,
 "slug": "sweat-girls-camp-strong-women-executing-athletic-talents",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 9, 2027",
 "label": "Camp"
 },
@@ -1750,6 +1844,7 @@
 "openEnded": true,
 "slug": "camp-ko-basketball-kingswood-oxford",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 9, 2027",
 "label": "Registration"
 },
@@ -1768,6 +1863,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 9, 2027",
 "label": "Tryout"
 },
@@ -1786,6 +1882,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 9, 2027",
 "label": "Tryout"
 },
@@ -1805,6 +1902,7 @@
 "openEnded": true,
 "slug": "ellington-parks-recreation-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 9, 2027",
 "label": "Season"
 },
@@ -1823,6 +1921,7 @@
 "checked": "2026-12-26",
 "slug": "lakewood-youth-basketball-clinic",
 "region": "Jersey Shore",
+"state": "NJ",
 "range": "Jan 9 – Jan 23, 2027",
 "label": "Clinic"
 },
@@ -1841,6 +1940,7 @@
 "checked": "2026-12-21",
 "slug": "hamburg-little-cagers",
 "region": "Western NY",
+"state": "NY",
 "range": "Jan 9 – Feb 6, 2027",
 "label": "Clinic"
 },
@@ -1859,6 +1959,7 @@
 "checked": "2026-12-26",
 "slug": "warren-morris-goshen-and-litchfield-k-5-basketball-skills-program",
 "region": "Litchfield County",
+"state": "CT",
 "range": "Jan 9 – Feb 12, 2027",
 "label": "Clinic"
 },
@@ -1877,6 +1978,7 @@
 "checked": "2026-12-21",
 "slug": "averill-park-youth-basketball",
 "region": "Capital Region",
+"state": "NY",
 "range": "Jan 9 – Feb 13, 2027",
 "label": "Clinic"
 },
@@ -1895,6 +1997,7 @@
 "checked": "2026-12-21",
 "slug": "westside-basketball-club",
 "region": "Rochester / Finger Lakes",
+"state": "NY",
 "range": "Jan 9 – Feb 13, 2027",
 "label": "Camp"
 },
@@ -1913,6 +2016,7 @@
 "checked": "2026-12-26",
 "slug": "bristol-parks-recreation-youth-and-community-services-youth-basketball",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 9 – Feb 13, 2027",
 "label": "Clinic"
 },
@@ -1931,6 +2035,7 @@
 "checked": "2026-12-26",
 "slug": "cromwell-recreation-youth-basketball-league",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 9 – Feb 13, 2027",
 "label": "Clinic"
 },
@@ -1949,6 +2054,7 @@
 "checked": "2026-12-26",
 "slug": "farmington-valley-ymca-youth-basketball-ymca-of-greater-hartford",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 9 – Feb 13, 2027",
 "label": "Season"
 },
@@ -1967,6 +2073,7 @@
 "checked": "2026-12-26",
 "slug": "future-stars-sports-academy-connecticut",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 9 – Feb 13, 2027",
 "label": "Clinic"
 },
@@ -1985,6 +2092,7 @@
 "checked": "2026-12-26",
 "slug": "meriden-ymca-youth-basketball-league",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 9 – Feb 13, 2027",
 "label": "Clinic"
 },
@@ -2003,6 +2111,7 @@
 "checked": "2026-12-26",
 "slug": "east-haddam-parks-recreation-youth-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 9 – Feb 20, 2027",
 "label": "Clinic"
 },
@@ -2021,6 +2130,7 @@
 "checked": "2026-12-26",
 "slug": "brigantine-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 9 – Feb 27, 2027",
 "label": "Clinic"
 },
@@ -2039,6 +2149,7 @@
 "checked": "2026-12-26",
 "slug": "flemington-raritan-youth-basketball-fryb",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 9 – Feb 27, 2027",
 "label": "Season"
 },
@@ -2057,6 +2168,7 @@
 "checked": "2026-12-26",
 "slug": "ocean-township-recreation-basketball",
 "region": "Jersey Shore",
+"state": "NJ",
 "range": "Jan 9 – Feb 27, 2027",
 "label": "Season"
 },
@@ -2075,6 +2187,7 @@
 "checked": "2026-12-26",
 "slug": "silverbacks-basketball-lady-silverbacks",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 9 – Feb 27, 2027",
 "label": "Season"
 },
@@ -2093,6 +2206,7 @@
 "checked": "2026-12-26",
 "slug": "cromwell-recreation-youth-basketball-league",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 9 – Feb 27, 2027",
 "label": "Season"
 },
@@ -2111,6 +2225,7 @@
 "checked": "2026-12-26",
 "slug": "east-granby-rec-basketball",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 9 – Feb 27, 2027",
 "label": "Season"
 },
@@ -2129,6 +2244,7 @@
 "checked": "2026-12-26",
 "slug": "granby-youth-recreational-basketball",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 9 – Feb 27, 2027",
 "label": "Season"
 },
@@ -2147,6 +2263,7 @@
 "checked": "2026-12-26",
 "slug": "miracle-league-of-southeastern-connecticut-basketball-westbrook-sessio",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 9 – Feb 27, 2027",
 "label": "Season"
 },
@@ -2165,6 +2282,7 @@
 "checked": "2026-12-26",
 "slug": "old-lyme-parks-recreation-winter-youth-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 9 – Feb 27, 2027",
 "label": "Season"
 },
@@ -2183,6 +2301,7 @@
 "checked": "2026-12-26",
 "slug": "tolland-recreation-youth-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 9 – Feb 27, 2027",
 "label": "Season"
 },
@@ -2201,6 +2320,7 @@
 "checked": "2026-12-21",
 "slug": "jamesville-dewitt-youth-athletic-association-jdyaa-basketball",
 "region": "Central NY",
+"state": "NY",
 "range": "Jan 9 – Mar 6, 2027",
 "label": "Season"
 },
@@ -2219,6 +2339,7 @@
 "checked": "2026-12-21",
 "slug": "vestal-youth-basketball-organization-vybo",
 "region": "Southern Tier",
+"state": "NY",
 "range": "Jan 9 – Mar 6, 2027",
 "label": "Season"
 },
@@ -2237,6 +2358,7 @@
 "checked": "2026-12-26",
 "slug": "allamuchy-recreation-basketball",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 9 – Mar 6, 2027",
 "label": "Clinic"
 },
@@ -2255,6 +2377,7 @@
 "checked": "2026-12-26",
 "slug": "galloway-township-pal-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 9 – Mar 6, 2027",
 "label": "Season"
 },
@@ -2273,6 +2396,7 @@
 "checked": "2026-12-26",
 "slug": "long-hill-township-recreation-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jan 9 – Mar 6, 2027",
 "label": "Season"
 },
@@ -2291,6 +2415,7 @@
 "checked": "2026-12-26",
 "slug": "south-brunswick-parks-recreation-youth-basketball",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 9 – Mar 6, 2027",
 "label": "Season"
 },
@@ -2309,6 +2434,7 @@
 "checked": "2026-12-26",
 "slug": "east-haddam-parks-recreation-youth-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jan 9 – Mar 6, 2027",
 "label": "Season"
 },
@@ -2327,6 +2453,7 @@
 "checked": "2026-12-26",
 "slug": "thomaston-recreation-youth-basketball",
 "region": "Litchfield County",
+"state": "CT",
 "range": "Jan 9 – Mar 6, 2027",
 "label": "Season"
 },
@@ -2346,6 +2473,7 @@
 "note": "Tentative: games Jan 9-Feb 6; playoffs Feb 27 and Mar 6; championships Mar 7. Season began December 2026",
 "slug": "lewisboro-parks-recreation-youth-basketball",
 "region": "Westchester",
+"state": "NY",
 "range": "Jan 9 – Mar 7, 2027",
 "label": "Season"
 },
@@ -2364,6 +2492,7 @@
 "checked": "2026-12-26",
 "slug": "pleasantville-recreation-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 9 – Mar 13, 2027",
 "label": "Season"
 },
@@ -2382,6 +2511,7 @@
 "checked": "2026-12-26",
 "slug": "thomaston-recreation-youth-basketball",
 "region": "Litchfield County",
+"state": "CT",
 "range": "Jan 9 – Mar 13, 2027",
 "label": "Season"
 },
@@ -2400,6 +2530,7 @@
 "checked": "2026-12-26",
 "slug": "a1-basketball-fitness",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 9 – Mar 20, 2027",
 "label": "Season"
 },
@@ -2418,6 +2549,7 @@
 "checked": "2026-12-20",
 "slug": "safe-haven-west-side-basketball-league",
 "region": "NYC",
+"state": "NY",
 "range": "Jan 9 – Mar 21, 2027",
 "label": "Season"
 },
@@ -2436,6 +2568,7 @@
 "checked": "2026-12-21",
 "slug": "delhi-youth-sports-booster-club-dysbc-youth-basketball-tournament",
 "region": "Southern Tier",
+"state": "NY",
 "range": "Jan 10, 2027",
 "label": "Season"
 },
@@ -2454,6 +2587,7 @@
 "checked": "2026-12-26",
 "slug": "new-jersey-panthers",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 10, 2027",
 "label": "Tryout"
 },
@@ -2473,6 +2607,7 @@
 "openEnded": true,
 "slug": "rise-as-one-aau-basketball",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 10, 2027",
 "label": "Clinic"
 },
@@ -2491,6 +2626,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 10, 2027",
 "label": "Tryout"
 },
@@ -2509,6 +2645,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 10, 2027",
 "label": "Tryout"
 },
@@ -2527,6 +2664,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 10, 2027",
 "label": "Tryout"
 },
@@ -2545,6 +2683,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-starters-ct-starters",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 10, 2027",
 "label": "Tryout"
 },
@@ -2564,6 +2703,7 @@
 "openEnded": true,
 "slug": "seymour-recreation-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 10, 2027",
 "label": "Season"
 },
@@ -2582,6 +2722,7 @@
 "girlsOnly": true,
 "slug": "twin-athletics",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jan 10 – Jan 24, 2027",
 "label": "Tryout"
 },
@@ -2600,6 +2741,7 @@
 "checked": "2026-12-26",
 "slug": "building-blocks-basketball",
 "region": "Jersey Shore",
+"state": "NJ",
 "range": "Jan 10 – Jan 31, 2027",
 "label": "Clinic"
 },
@@ -2618,6 +2760,7 @@
 "checked": "2026-12-26",
 "slug": "greenwich-stars-basketball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 10 – Feb 7, 2027",
 "label": "Clinic"
 },
@@ -2637,6 +2780,7 @@
 "note": "Sundays; registration deadline shown Dec 10 2026",
 "slug": "i9-sports-greenburgh-white-plains-woodlands",
 "region": "Westchester",
+"state": "NY",
 "range": "Jan 10 – Feb 14, 2027",
 "label": "Season"
 },
@@ -2655,6 +2799,7 @@
 "checked": "2026-12-26",
 "slug": "highland-park-recreation-youth-basketball",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 10 – Feb 28, 2027",
 "label": "Clinic"
 },
@@ -2673,6 +2818,7 @@
 "checked": "2026-12-21",
 "slug": "village-of-lewiston-recreation-red-brick-basketball-winter-house-leagu",
 "region": "Western NY",
+"state": "NY",
 "range": "Jan 10 – Mar 7, 2027",
 "label": "Season"
 },
@@ -2691,6 +2837,7 @@
 "checked": "2026-12-26",
 "slug": "triple-double-basketball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 10 – Mar 21, 2027",
 "label": "Clinic"
 },
@@ -2710,6 +2857,7 @@
 "openEnded": true,
 "slug": "eatontown-recreation-winter-basketball-league",
 "region": "Jersey Shore",
+"state": "NJ",
 "range": "Jan 11, 2027",
 "label": "Season"
 },
@@ -2728,6 +2876,7 @@
 "checked": "2026-12-26",
 "slug": "stamford-parks-recreation-basketball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 12 – Mar 2, 2027",
 "label": "Clinic"
 },
@@ -2746,6 +2895,7 @@
 "checked": "2026-12-26",
 "slug": "new-canaan-ymca-y-ball",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 12 – Mar 20, 2027",
 "label": "Season"
 },
@@ -2764,6 +2914,7 @@
 "checked": "2026-12-26",
 "slug": "south-brunswick-pal-travel-basketball-sbpal",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 13 – Feb 24, 2027",
 "label": "Clinic"
 },
@@ -2782,6 +2933,7 @@
 "checked": "2026-12-26",
 "slug": "nj-magic-nj-morris-magic-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jan 15, 2027",
 "label": "Registration"
 },
@@ -2800,6 +2952,7 @@
 "checked": "2026-12-26",
 "slug": "bounce-out-the-stigma-leonia-basketball-clinic",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 15 – Feb 19, 2027",
 "label": "Clinic"
 },
@@ -2819,6 +2972,7 @@
 "openEnded": true,
 "slug": "empire-sports-of-the-southern-tier-kids-basketball-league",
 "region": "Southern Tier",
+"state": "NY",
 "range": "Jan 16, 2027",
 "label": "Season"
 },
@@ -2837,6 +2991,7 @@
 "checked": "2026-12-26",
 "slug": "legacy-elite-basketball-nj",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 16, 2027",
 "label": "Registration"
 },
@@ -2855,6 +3010,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 16, 2027",
 "label": "Tryout"
 },
@@ -2873,6 +3029,7 @@
 "checked": "2026-12-26",
 "slug": "pitman-recreation-young-gunners-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 16 – Feb 13, 2027",
 "label": "Season"
 },
@@ -2892,6 +3049,7 @@
 "openEnded": true,
 "slug": "mba-elite-basketball",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jan 17, 2027",
 "label": "Tryout"
 },
@@ -2911,6 +3069,7 @@
 "openEnded": true,
 "slug": "youth-hoop-basketball-training",
 "region": "Capital Region",
+"state": "NY",
 "range": "Jan 17, 2027",
 "label": "Season"
 },
@@ -2929,6 +3088,7 @@
 "checked": "2026-12-20",
 "slug": "brooklyn-basketball",
 "region": "NYC",
+"state": "NY",
 "range": "Jan 18, 2027",
 "label": "Deadline"
 },
@@ -2948,6 +3108,7 @@
 "note": "9 AM-noon, $75",
 "slug": "hoops-101-clinics-mini-camps",
 "region": "Long Island",
+"state": "NY",
 "range": "Jan 18, 2027",
 "label": "Clinic"
 },
@@ -2966,6 +3127,7 @@
 "girlsOnly": true,
 "slug": "twin-athletics",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jan 18, 2027",
 "label": "Clinic"
 },
@@ -2985,6 +3147,7 @@
 "openEnded": true,
 "slug": "fundamental-hoops-training",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 18, 2027",
 "label": "Clinic"
 },
@@ -3004,6 +3167,7 @@
 "openEnded": true,
 "slug": "hyaa-basketball",
 "region": "Jersey Shore",
+"state": "NJ",
 "range": "Jan 18, 2027",
 "label": "Season"
 },
@@ -3022,6 +3186,7 @@
 "checked": "2026-12-26",
 "slug": "rowan-university-womens-basketball-camps-and-clinics",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 18, 2027",
 "label": "Clinic"
 },
@@ -3040,6 +3205,7 @@
 "checked": "2026-12-26",
 "slug": "mandell-jcc-youth-basketball-girls-maccabi",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 18, 2027",
 "label": "Clinic"
 },
@@ -3059,6 +3225,7 @@
 "openEnded": true,
 "slug": "the-court-basketball-club",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 18, 2027",
 "label": "Tryout"
 },
@@ -3078,6 +3245,7 @@
 "openEnded": true,
 "slug": "the-court-basketball-club",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 18, 2027",
 "label": "Tryout"
 },
@@ -3097,6 +3265,7 @@
 "openEnded": true,
 "slug": "the-court-basketball-club",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 18, 2027",
 "label": "Tryout"
 },
@@ -3115,6 +3284,7 @@
 "checked": "2026-12-26",
 "slug": "woodstown-youth-basketball-association-wyba",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 19, 2027",
 "label": "Deadline"
 },
@@ -3133,6 +3303,7 @@
 "checked": "2026-12-26",
 "slug": "south-river-recreation-basketball",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jan 19 – Feb 23, 2027",
 "label": "Clinic"
 },
@@ -3152,6 +3323,7 @@
 "openEnded": true,
 "slug": "ct-aces-aau-basketball",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jan 22, 2027",
 "label": "Tryout"
 },
@@ -3170,6 +3342,7 @@
 "checked": "2026-12-26",
 "slug": "easton-park-recreation",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 23 – Mar 13, 2027",
 "label": "Clinic"
 },
@@ -3189,6 +3362,7 @@
 "openEnded": true,
 "slug": "mba-elite-basketball",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jan 24, 2027",
 "label": "Tryout"
 },
@@ -3207,6 +3381,7 @@
 "checked": "2026-12-26",
 "slug": "new-jersey-panthers",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 24, 2027",
 "label": "Tryout"
 },
@@ -3225,6 +3400,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 24, 2027",
 "label": "Tryout"
 },
@@ -3243,6 +3419,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Jan 24, 2027",
 "label": "Tryout"
 },
@@ -3261,6 +3438,7 @@
 "checked": "2026-12-20",
 "slug": "south-orange-family-ymca-girls-basketball",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jan 25, 2027",
 "label": "Registration"
 },
@@ -3279,6 +3457,7 @@
 "checked": "2026-12-26",
 "slug": "future-stars-sports-academy-connecticut",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 25 – Mar 8, 2027",
 "label": "Clinic"
 },
@@ -3297,6 +3476,7 @@
 "checked": "2026-12-26",
 "slug": "madison-area-ymca-y-winners-girls-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jan 25 – Mar 29, 2027",
 "label": "Season"
 },
@@ -3315,6 +3495,7 @@
 "checked": "2026-12-26",
 "slug": "future-stars-sports-academy-connecticut",
 "region": "Fairfield County",
+"state": "CT",
 "range": "Jan 27 – Mar 10, 2027",
 "label": "Clinic"
 },
@@ -3333,6 +3514,7 @@
 "checked": "2026-12-26",
 "slug": "lab-development",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jan 29, 2027",
 "label": "Tryout"
 },
@@ -3351,6 +3533,7 @@
 "checked": "2026-12-26",
 "slug": "lab-development",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jan 29, 2027",
 "label": "Tryout"
 },
@@ -3370,6 +3553,7 @@
 "openEnded": true,
 "slug": "roselle-park-recreation-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jan 29, 2027",
 "label": "Deadline"
 },
@@ -3388,6 +3572,7 @@
 "checked": "2026-12-20",
 "slug": "brooklyn-basketball",
 "region": "NYC",
+"state": "NY",
 "range": "Jan 31, 2027",
 "label": "Clinic"
 },
@@ -3406,6 +3591,7 @@
 "checked": "2026-12-26",
 "slug": "gym-ratz-aau-basketball",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 31, 2027",
 "label": "Tryout"
 },
@@ -3424,6 +3610,7 @@
 "checked": "2026-12-26",
 "slug": "new-jersey-panthers",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jan 31, 2027",
 "label": "Tryout"
 },
@@ -3442,6 +3629,7 @@
 "checked": "2026-12-26",
 "slug": "legacy-elite-basketball-nj",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jan 31 – Mar 14, 2027",
 "label": "Clinic"
 },
@@ -3461,6 +3649,7 @@
 "openEnded": true,
 "slug": "undrafted-elite-basketball",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Feb 1, 2027",
 "label": "Tryout"
 },
@@ -3479,6 +3668,7 @@
 "checked": "2026-12-26",
 "slug": "stonington-community-center-como-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Feb 3 – Feb 24, 2027",
 "label": "Clinic"
 },
@@ -3497,6 +3687,7 @@
 "checked": "2026-12-26",
 "slug": "hunterdon-hoops",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Feb 5 – Mar 26, 2027",
 "label": "Clinic"
 },
@@ -3515,6 +3706,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Feb 6, 2027",
 "label": "Tryout"
 },
@@ -3533,6 +3725,7 @@
 "checked": "2026-12-26",
 "slug": "southern-connecticut-state-university-girls-and-women-in-sports-day",
 "region": "New Haven County",
+"state": "CT",
 "range": "Feb 6, 2027",
 "label": "Clinic"
 },
@@ -3551,6 +3744,7 @@
 "checked": "2026-12-26",
 "slug": "united-nj-east-united-aau-basketball",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Feb 6 – Feb 20, 2027",
 "label": "Tryout"
 },
@@ -3569,6 +3763,7 @@
 "checked": "2026-12-26",
 "slug": "united-nj-east-united-aau-basketball",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Feb 6 – Feb 20, 2027",
 "label": "Tryout"
 },
@@ -3587,6 +3782,7 @@
 "checked": "2026-12-26",
 "slug": "new-jersey-panthers",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Feb 7, 2027",
 "label": "Tryout"
 },
@@ -3605,6 +3801,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Feb 7, 2027",
 "label": "Tryout"
 },
@@ -3623,6 +3820,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Feb 7, 2027",
 "label": "Tryout"
 },
@@ -3641,6 +3839,7 @@
 "checked": "2026-12-26",
 "slug": "united-aau-basketball-nextup-girls-west",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Feb 7 – Feb 21, 2027",
 "label": "Tryout"
 },
@@ -3659,6 +3858,7 @@
 "checked": "2026-12-26",
 "slug": "united-aau-basketball-nextup-girls-west",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Feb 7 – Feb 21, 2027",
 "label": "Tryout"
 },
@@ -3677,6 +3877,7 @@
 "checked": "2026-12-26",
 "slug": "new-milford-parks-and-recreation-basketball-clinic-for-kids",
 "region": "Litchfield County",
+"state": "CT",
 "range": "Feb 8 – Apr 5, 2027",
 "label": "Clinic"
 },
@@ -3695,6 +3896,7 @@
 "checked": "2026-12-20",
 "slug": "south-orange-family-ymca-girls-basketball",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Feb 8 – Apr 11, 2027",
 "label": "Season"
 },
@@ -3713,6 +3915,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Feb 13, 2027",
 "label": "Tryout"
 },
@@ -3731,6 +3934,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Feb 13, 2027",
 "label": "Tryout"
 },
@@ -3749,6 +3953,7 @@
 "checked": "2026-12-21",
 "slug": "pinnacle-hoops-development-competitive-basketball-league",
 "region": "Southern Tier",
+"state": "NY",
 "range": "Feb 13 – Feb 14, 2027",
 "label": "Season"
 },
@@ -3767,6 +3972,7 @@
 "girlsOnly": true,
 "slug": "twin-athletics",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Feb 15, 2027",
 "label": "Clinic"
 },
@@ -3786,6 +3992,7 @@
 "note": "9 AM-noon, $300",
 "slug": "hoops-101-clinics-mini-camps",
 "region": "Long Island",
+"state": "NY",
 "range": "Feb 15 – Feb 18, 2027",
 "label": "Camp"
 },
@@ -3804,6 +4011,7 @@
 "checked": "2026-12-20",
 "slug": "brooklyn-basketball",
 "region": "NYC",
+"state": "NY",
 "range": "Feb 15 – Feb 19, 2027",
 "label": "Camp"
 },
@@ -3823,6 +4031,7 @@
 "openEnded": true,
 "slug": "jersey-basketball-league-jbl",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Feb 16, 2027",
 "label": "Season"
 },
@@ -3841,6 +4050,7 @@
 "checked": "2026-12-26",
 "slug": "long-valley-basketball-association",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Feb 16 – Mar 14, 2027",
 "label": "Season"
 },
@@ -3859,6 +4069,7 @@
 "checked": "2026-12-21",
 "slug": "fulton-youth-basketball",
 "region": "Central NY",
+"state": "NY",
 "range": "Feb 18 – Feb 20, 2027",
 "label": "Season"
 },
@@ -3878,6 +4089,7 @@
 "openEnded": true,
 "slug": "i9-sports-union-county-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Feb 19, 2027",
 "label": "Deadline"
 },
@@ -3897,6 +4109,7 @@
 "openEnded": true,
 "slug": "tri-town-basketball-recreation-league",
 "region": "Jersey Shore",
+"state": "NJ",
 "range": "Feb 19, 2027",
 "label": "Season"
 },
@@ -3915,6 +4128,7 @@
 "checked": "2026-12-26",
 "slug": "meriden-ymca-youth-basketball-league",
 "region": "New Haven County",
+"state": "CT",
 "range": "Feb 20 – Apr 25, 2027",
 "label": "Season"
 },
@@ -3933,6 +4147,7 @@
 "checked": "2026-12-26",
 "slug": "gym-ratz-aau-basketball",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Feb 21, 2027",
 "label": "Tryout"
 },
@@ -3951,6 +4166,7 @@
 "checked": "2026-12-26",
 "slug": "new-jersey-panthers",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Feb 21, 2027",
 "label": "Tryout"
 },
@@ -3969,6 +4185,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Feb 21, 2027",
 "label": "Tryout"
 },
@@ -3987,6 +4204,7 @@
 "checked": "2026-12-26",
 "slug": "connecticut-elite-basketball",
 "region": "New Haven County",
+"state": "CT",
 "range": "Feb 21, 2027",
 "label": "Tryout"
 },
@@ -4005,6 +4223,7 @@
 "checked": "2026-12-21",
 "slug": "jack-leasure-basketball",
 "region": "Rochester / Finger Lakes",
+"state": "NY",
 "range": "Feb 23 – Mar 19, 2027",
 "label": "Season"
 },
@@ -4023,6 +4242,7 @@
 "checked": "2026-12-26",
 "slug": "rise-as-one-aau-basketball",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Feb 25, 2027",
 "label": "Tryout"
 },
@@ -4041,6 +4261,7 @@
 "checked": "2026-12-26",
 "slug": "nj-magic-nj-morris-magic-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Feb 26, 2027",
 "label": "Tryout"
 },
@@ -4061,6 +4282,7 @@
 "openEnded": true,
 "slug": "basketball-academy-of-long-island-bali",
 "region": "Long Island",
+"state": "NY",
 "range": "Feb 28, 2027",
 "label": "Clinic"
 },
@@ -4080,6 +4302,7 @@
 "note": "Early tuition $785/week through this date",
 "slug": "danielle-atkinson-girls-basketball-camp-at-hofstra-university",
 "region": "Long Island",
+"state": "NY",
 "range": "Feb 28, 2027",
 "label": "Deadline"
 },
@@ -4098,6 +4321,7 @@
 "checked": "2026-12-26",
 "slug": "gym-ratz-aau-basketball",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Feb 28, 2027",
 "label": "Tryout"
 },
@@ -4116,6 +4340,7 @@
 "checked": "2026-12-26",
 "slug": "new-jersey-panthers",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Feb 28, 2027",
 "label": "Tryout"
 },
@@ -4135,6 +4360,7 @@
 "note": "2nd/3rd grade playoffs Feb 28; 4th-9th playoffs Feb 28 and Mar 7 2027; season itself began Nov 2 2026",
 "slug": "brooklyn-girls-league",
 "region": "NYC",
+"state": "NY",
 "range": "Feb 28 – Mar 7, 2027",
 "label": "Season"
 },
@@ -4153,6 +4379,7 @@
 "checked": "2026-12-26",
 "slug": "the-basketball-factory",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Mar 2 – Apr 13, 2027",
 "label": "Clinic"
 },
@@ -4171,6 +4398,7 @@
 "checked": "2026-12-26",
 "slug": "new-jersey-panthers",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Mar 6, 2027",
 "label": "Tryout"
 },
@@ -4189,6 +4417,7 @@
 "checked": "2026-12-26",
 "slug": "sub-zero-basketball-club",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Mar 6 – Mar 7, 2027",
 "label": "Tryout"
 },
@@ -4207,6 +4436,7 @@
 "checked": "2026-12-26",
 "slug": "community-level-up-inc-community-basketball-league-cbl",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Mar 6 – May 22, 2027",
 "label": "Season"
 },
@@ -4225,6 +4455,7 @@
 "checked": "2026-12-26",
 "slug": "new-jersey-panthers",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Mar 7, 2027",
 "label": "Tryout"
 },
@@ -4243,6 +4474,7 @@
 "checked": "2026-12-26",
 "slug": "rise-as-one-aau-basketball",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Mar 7, 2027",
 "label": "Tryout"
 },
@@ -4263,6 +4495,7 @@
 "openEnded": true,
 "slug": "hope-is-coming-basketball",
 "region": "Rockland",
+"state": "NY",
 "range": "Mar 9, 2027",
 "label": "Season"
 },
@@ -4282,6 +4515,7 @@
 "openEnded": true,
 "slug": "point-pleasant-beach-recreation-basketball",
 "region": "Jersey Shore",
+"state": "NJ",
 "range": "Mar 13, 2027",
 "label": "Season"
 },
@@ -4300,6 +4534,7 @@
 "checked": "2026-12-26",
 "slug": "community-level-up-inc-community-basketball-league-cbl",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Mar 13, 2027",
 "label": "Tryout"
 },
@@ -4318,6 +4553,7 @@
 "checked": "2026-12-26",
 "slug": "nj-magic-nj-morris-magic-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Mar 15, 2027",
 "label": "Clinic"
 },
@@ -4336,6 +4572,7 @@
 "checked": "2026-12-26",
 "slug": "stonington-community-center-como-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Mar 15 – Apr 24, 2027",
 "label": "Season"
 },
@@ -4354,6 +4591,7 @@
 "checked": "2026-12-26",
 "slug": "i9-sports-union-county-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Mar 20 – May 1, 2027",
 "label": "Season"
 },
@@ -4372,6 +4610,7 @@
 "checked": "2026-12-26",
 "slug": "stonington-community-center-como-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Apr 5 – May 28, 2027",
 "label": "Clinic"
 },
@@ -4390,6 +4629,7 @@
 "checked": "2026-12-26",
 "slug": "hoops-on-king",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Apr 6 – May 27, 2027",
 "label": "Clinic"
 },
@@ -4408,6 +4648,7 @@
 "checked": "2026-12-26",
 "slug": "hoops-on-king",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Apr 6 – May 27, 2027",
 "label": "Clinic"
 },
@@ -4426,6 +4667,7 @@
 "checked": "2026-12-26",
 "slug": "hoops-on-king",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Apr 6 – May 27, 2027",
 "label": "Clinic"
 },
@@ -4444,6 +4686,7 @@
 "checked": "2026-12-20",
 "slug": "safe-haven-west-side-basketball-league",
 "region": "NYC",
+"state": "NY",
 "range": "Apr 11 – Jun 13, 2027",
 "label": "Season"
 },
@@ -4462,6 +4705,7 @@
 "checked": "2026-12-26",
 "slug": "stonington-community-center-como-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Apr 12 – Apr 16, 2027",
 "label": "Camp"
 },
@@ -4481,6 +4725,7 @@
 "openEnded": true,
 "slug": "i9-sports-union-county-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Apr 16, 2027",
 "label": "Deadline"
 },
@@ -4501,6 +4746,7 @@
 "openEnded": true,
 "slug": "basketball-academy-of-long-island-bali",
 "region": "Long Island",
+"state": "NY",
 "range": "Apr 25, 2027",
 "label": "Clinic"
 },
@@ -4519,6 +4765,7 @@
 "checked": "2026-12-20",
 "slug": "safe-haven-west-side-basketball-league",
 "region": "NYC",
+"state": "NY",
 "range": "Apr 27 – Apr 29, 2027",
 "label": "Camp"
 },
@@ -4537,6 +4784,7 @@
 "checked": "2026-12-26",
 "slug": "i9-sports-union-county-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "May 15 – Jun 26, 2027",
 "label": "Season"
 },
@@ -4555,6 +4803,7 @@
 "checked": "2026-12-26",
 "slug": "buckets-by-the-boardwalk-tournaments",
 "region": "South Jersey",
+"state": "NJ",
 "range": "May 22 – May 23, 2027",
 "label": "Season"
 },
@@ -4573,6 +4822,7 @@
 "checked": "2026-12-26",
 "slug": "buckets-by-the-boardwalk-tournaments",
 "region": "South Jersey",
+"state": "NJ",
 "range": "May 29 – May 30, 2027",
 "label": "Season"
 },
@@ -4591,6 +4841,7 @@
 "checked": "2026-12-26",
 "slug": "buckets-by-the-boardwalk-tournaments",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jun 5 – Jun 6, 2027",
 "label": "Season"
 },
@@ -4609,6 +4860,7 @@
 "checked": "2026-12-26",
 "slug": "buckets-by-the-boardwalk-tournaments",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jun 12 – Jun 13, 2027",
 "label": "Season"
 },
@@ -4627,6 +4879,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jun 21 – Jun 24, 2027",
 "label": "Camp"
 },
@@ -4645,6 +4898,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jun 21 – Jun 24, 2027",
 "label": "Camp"
 },
@@ -4663,6 +4917,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jun 21 – Jun 24, 2027",
 "label": "Camp"
 },
@@ -4681,6 +4936,7 @@
 "checked": "2026-12-26",
 "slug": "meg-culmo-basketball-camp",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jun 21 – Jun 25, 2027",
 "label": "Camp"
 },
@@ -4699,6 +4955,7 @@
 "checked": "2026-12-26",
 "slug": "south-mountain-ymca-youth-basketball",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jun 21 – Aug 20, 2027",
 "label": "Camp"
 },
@@ -4717,6 +4974,7 @@
 "checked": "2026-12-26",
 "slug": "princeton-university-girls-basketball-camps",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jun 25, 2027",
 "label": "Camp"
 },
@@ -4735,6 +4993,7 @@
 "checked": "2026-12-26",
 "slug": "princeton-university-girls-basketball-camps",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jun 26, 2027",
 "label": "Camp"
 },
@@ -4753,6 +5012,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jun 28 – Jul 1, 2027",
 "label": "Camp"
 },
@@ -4771,6 +5031,7 @@
 "checked": "2026-12-26",
 "slug": "golden-eagles-basketball-camp",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jun 28 – Jul 1, 2027",
 "label": "Camp"
 },
@@ -4789,6 +5050,7 @@
 "checked": "2026-12-26",
 "slug": "princeton-university-girls-basketball-camps",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jun 28 – Jul 1, 2027",
 "label": "Camp"
 },
@@ -4807,6 +5069,7 @@
 "ages": "Ages 10-16",
 "slug": "hoopers-academy",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jun 28 – Jul 2, 2027",
 "label": "Camp"
 },
@@ -4825,6 +5088,7 @@
 "checked": "2026-12-21",
 "slug": "danielle-atkinson-girls-basketball-camp-at-hofstra-university",
 "region": "Long Island",
+"state": "NY",
 "range": "Jun 28 – Jul 2, 2027",
 "label": "Camp"
 },
@@ -4843,6 +5107,7 @@
 "checked": "2026-12-26",
 "slug": "hoops-on-king",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jun 28 – Jul 2, 2027",
 "label": "Camp"
 },
@@ -4861,6 +5126,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jul 5 – Jul 8, 2027",
 "label": "Camp"
 },
@@ -4879,6 +5145,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jul 5 – Jul 8, 2027",
 "label": "Camp"
 },
@@ -4897,6 +5164,7 @@
 "checked": "2026-12-26",
 "slug": "golden-eagles-basketball-camp",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jul 5 – Jul 8, 2027",
 "label": "Camp"
 },
@@ -4915,6 +5183,7 @@
 "checked": "2026-12-26",
 "slug": "nike-basketball-camp-at-kean-jersey-city-formerly-njcu",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jul 5 – Jul 8, 2027",
 "label": "Camp"
 },
@@ -4933,6 +5202,7 @@
 "ages": "Ages 10-16",
 "slug": "hoopers-academy",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jul 5 – Jul 9, 2027",
 "label": "Camp"
 },
@@ -4952,6 +5222,7 @@
 "note": "Verify girls-only designation for 2027 Jul 5-9 week; other weeks Jun 21-Aug 20 co-ed",
 "slug": "future-stars-basketball-camp-at-suny-purchase-college",
 "region": "Westchester",
+"state": "NY",
 "range": "Jul 5 – Jul 9, 2027",
 "label": "Camp"
 },
@@ -4970,6 +5241,7 @@
 "checked": "2026-12-26",
 "slug": "hoops-on-king",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jul 5 – Jul 9, 2027",
 "label": "Camp"
 },
@@ -4988,6 +5260,7 @@
 "checked": "2026-12-26",
 "slug": "sussex-county-ymca-youth-basketball",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Jul 5 – Jul 9, 2027",
 "label": "Camp"
 },
@@ -5006,6 +5279,7 @@
 "checked": "2026-12-20",
 "slug": "brooklyn-basketball",
 "region": "NYC",
+"state": "NY",
 "range": "Jul 5 – Sep 3, 2027",
 "label": "Camp"
 },
@@ -5024,6 +5298,7 @@
 "checked": "2026-12-21",
 "slug": "suny-potsdam-summer-basketball-camp-nike-basketball-camps",
 "region": "North Country",
+"state": "NY",
 "range": "Jul 12 – Jul 15, 2027",
 "label": "Camp"
 },
@@ -5042,6 +5317,7 @@
 "checked": "2026-12-26",
 "slug": "golden-eagles-basketball-camp",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jul 12 – Jul 15, 2027",
 "label": "Camp"
 },
@@ -5060,6 +5336,7 @@
 "checked": "2026-12-26",
 "slug": "nike-basketball-camp-at-kean-jersey-city-formerly-njcu",
 "region": "Essex & Hudson",
+"state": "NJ",
 "range": "Jul 12 – Jul 15, 2027",
 "label": "Camp"
 },
@@ -5078,6 +5355,7 @@
 "checked": "2026-12-26",
 "slug": "nike-basketball-camp-at-the-hotchkiss-school",
 "region": "Litchfield County",
+"state": "CT",
 "range": "Jul 12 – Jul 15, 2027",
 "label": "Camp"
 },
@@ -5096,6 +5374,7 @@
 "ages": "Ages 10-16",
 "slug": "hoopers-academy",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jul 12 – Jul 16, 2027",
 "label": "Camp"
 },
@@ -5114,6 +5393,7 @@
 "checked": "2026-12-21",
 "slug": "danielle-atkinson-girls-basketball-camp-at-hofstra-university",
 "region": "Long Island",
+"state": "NY",
 "range": "Jul 12 – Jul 16, 2027",
 "label": "Camp"
 },
@@ -5132,6 +5412,7 @@
 "checked": "2026-12-26",
 "slug": "meg-culmo-basketball-camp",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jul 12 – Jul 16, 2027",
 "label": "Camp"
 },
@@ -5150,6 +5431,7 @@
 "checked": "2026-12-26",
 "slug": "the-hoop-academy-basketball-camp",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Jul 12 – Jul 16, 2027",
 "label": "Camp"
 },
@@ -5168,6 +5450,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jul 19 – Jul 22, 2027",
 "label": "Camp"
 },
@@ -5186,6 +5469,7 @@
 "checked": "2026-12-26",
 "slug": "golden-eagles-basketball-camp",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Jul 19 – Jul 22, 2027",
 "label": "Camp"
 },
@@ -5204,6 +5488,7 @@
 "ages": "Ages 10-16",
 "slug": "hoopers-academy",
 "region": "Mid-Hudson",
+"state": "NY",
 "range": "Jul 19 – Jul 23, 2027",
 "label": "Camp"
 },
@@ -5222,6 +5507,7 @@
 "checked": "2026-12-26",
 "slug": "nike-basketball-camp-at-princeton-day-school",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jul 19 – Jul 23, 2027",
 "label": "Camp"
 },
@@ -5240,6 +5526,7 @@
 "checked": "2026-12-26",
 "slug": "nike-girls-basketball-camp-at-the-ethel-walker-school",
 "region": "Hartford County",
+"state": "CT",
 "range": "Jul 25 – Jul 29, 2027",
 "label": "Camp"
 },
@@ -5258,6 +5545,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Jul 26 – Jul 29, 2027",
 "label": "Camp"
 },
@@ -5276,6 +5564,7 @@
 "checked": "2026-12-26",
 "slug": "princeton-university-girls-basketball-camps",
 "region": "Central Jersey",
+"state": "NJ",
 "range": "Jul 31 – Aug 1, 2027",
 "label": "Camp"
 },
@@ -5294,6 +5583,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Aug 2 – Aug 5, 2027",
 "label": "Camp"
 },
@@ -5312,6 +5602,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Aug 2 – Aug 5, 2027",
 "label": "Camp"
 },
@@ -5330,6 +5621,7 @@
 "checked": "2026-12-26",
 "slug": "nike-girls-basketball-camp-at-post-university",
 "region": "New Haven County",
+"state": "CT",
 "range": "Aug 2 – Aug 5, 2027",
 "label": "Camp"
 },
@@ -5348,6 +5640,7 @@
 "checked": "2026-12-26",
 "slug": "nj-magic-nj-morris-magic-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Aug 2 – Aug 6, 2027",
 "label": "Camp"
 },
@@ -5366,6 +5659,7 @@
 "checked": "2026-12-26",
 "slug": "nike-basketball-camp-at-trinity-college",
 "region": "Hartford County",
+"state": "CT",
 "range": "Aug 2 – Aug 6, 2027",
 "label": "Camp"
 },
@@ -5384,6 +5678,7 @@
 "checked": "2026-12-26",
 "slug": "willington-parks-recreation-youth-basketball",
 "region": "Eastern CT",
+"state": "CT",
 "range": "Aug 2 – Aug 6, 2027",
 "label": "Camp"
 },
@@ -5402,6 +5697,7 @@
 "checked": "2026-12-26",
 "slug": "breakthrough-basketball-camp-harwinton",
 "region": "Litchfield County",
+"state": "CT",
 "range": "Aug 3 – Aug 5, 2027",
 "label": "Camp"
 },
@@ -5420,6 +5716,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Aug 9 – Aug 12, 2027",
 "label": "Camp"
 },
@@ -5438,6 +5735,7 @@
 "checked": "2026-12-26",
 "slug": "nj-magic-nj-morris-magic-basketball",
 "region": "Morris & Union",
+"state": "NJ",
 "range": "Aug 9 – Aug 13, 2027",
 "label": "Camp"
 },
@@ -5456,6 +5754,7 @@
 "checked": "2026-12-26",
 "slug": "sussex-county-ymca-youth-basketball",
 "region": "North Jersey",
+"state": "NJ",
 "range": "Aug 9 – Aug 13, 2027",
 "label": "Camp"
 },
@@ -5474,6 +5773,7 @@
 "checked": "2026-12-26",
 "slug": "nike-basketball-camp-at-trinity-college",
 "region": "Hartford County",
+"state": "CT",
 "range": "Aug 9 – Aug 13, 2027",
 "label": "Camp"
 },
@@ -5492,6 +5792,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Aug 16 – Aug 19, 2027",
 "label": "Camp"
 },
@@ -5510,6 +5811,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Aug 16 – Aug 19, 2027",
 "label": "Camp"
 },
@@ -5528,6 +5830,7 @@
 "checked": "2026-12-26",
 "slug": "casiello-basketball",
 "region": "South Jersey",
+"state": "NJ",
 "range": "Aug 23 – Aug 26, 2027",
 "label": "Camp"
 }

@@ -626,11 +626,15 @@ def calendar_page(events, programs_by_name):
     desc = "Girls' basketball tryouts, registration deadlines, camps and clinics across " + COVER + ", with the date each one was checked."
     cards = "\n".join(ev_card(x, pre, programs_by_name) for x in up)
     opts = "".join(f"<option>{e(r)}</option>" for r in regions)
+    states = [c for c in ["NY", "NJ", "CT", "PA"] if any(region_state(r) == c for r in regions)]
+    state_opts = "".join(f'<option value="{c}">{STATE_NAME[c]}</option>' for c in states)
+    rs = json.dumps({r: region_state(r) for r in regions})
     return head("Girls' basketball tryouts, camps & deadlines in " + COVER + " | Let Her Hoop", desc, f"{SITE}/calendar", pre) + f"""<main>
 <section class="band phead"><div class="wrap">
   <h1>Tryouts, camps and deadlines</h1>
   <p class="lead">Every date links to the program's own page, and shows when we last checked it. Dates change, so confirm before you go.</p>
   <div class="filters">
+    <label>State<select id="fState"><option value="">All states</option>{state_opts}</select></label>
     <label>Region<select id="fRegion"><option value="">All regions</option>{opts}</select></label>
     <label>What<select id="fKind"><option value="">Everything</option><option value="tryout">Tryouts</option><option value="registration deadline">Registration and deadlines</option><option value="camp clinic">Camps and clinics</option><option value="season">Seasons in progress</option></select></label>
     <label class="check"><input type="checkbox" id="fGirls"> Girls-only</label>
@@ -651,15 +655,18 @@ def calendar_page(events, programs_by_name):
 {WHEN_JS}
 <script>{{
 const $=i=>document.getElementById(i),pool=[...document.querySelectorAll('#pool .ev')];
-const G=[['now','Happening now'],['soon','In the next 30 days'],['later','Later']];
-function draw(){{const r=$('fRegion').value,k=$('fKind').value,g=$('fGirls').checked;
- const show=pool.filter(x=>x.dataset.state!=='past'&&(!r||x.dataset.region===r)&&(!k||k.split(' ').includes(x.dataset.kind))&&(!g||x.dataset.girls==='1'));
+const G=[['now','Happening now'],['soon','In the next 30 days'],['later','Later']],RS={rs},RL=Object.keys(RS);
+function regs(){{const st=$('fState').value,keep=$('fRegion').value,sel=$('fRegion');sel.innerHTML='<option value="">All regions</option>';
+ RL.filter(r=>!st||RS[r]===st).forEach(r=>{{const o=document.createElement('option');o.textContent=r;sel.append(o)}});
+ if([...sel.options].some(o=>o.value===keep))sel.value=keep}}
+function draw(){{const st=$('fState').value,r=$('fRegion').value,k=$('fKind').value,g=$('fGirls').checked;
+ const show=pool.filter(x=>x.dataset.state!=='past'&&(!st||RS[x.dataset.region]===st)&&(!r||x.dataset.region===r)&&(!k||k.split(' ').includes(x.dataset.kind))&&(!g||x.dataset.girls==='1'));
  $('groups').replaceChildren(...G.map(([s,h])=>{{const items=show.filter(x=>x.dataset.state===s);if(!items.length)return '';
   const sec=document.createElement('section');sec.className='group';sec.innerHTML=`<h2>${{h}} <span>${{items.length}}</span></h2>`;items.forEach(x=>{{x.hidden=false;sec.append(x)}});return sec}}).filter(Boolean));
  if(!show.length)$('groups').innerHTML='<div class="empty">Nothing matches yet. Try another filter, or check back: spring AAU tryouts usually post in January and February.</div>';
- try{{localStorage.setItem('lhh-cal',JSON.stringify({{r,k,g}}))}}catch{{}}}}
-try{{const s=JSON.parse(localStorage.getItem('lhh-cal')||'{{}}');if(s.r!==undefined){{$('fRegion').value=s.r;$('fKind').value=s.k;$('fGirls').checked=s.g}}}}catch{{}}
-['fRegion','fKind','fGirls'].forEach(i=>$(i).addEventListener('input',draw));draw();
+ try{{localStorage.setItem('lhh-cal',JSON.stringify({{st,r,k,g}}))}}catch{{}}}}
+try{{const s=JSON.parse(localStorage.getItem('lhh-cal')||'{{}}');if(s.r!==undefined){{if(s.st&&RS&&Object.values(RS).includes(s.st)){{$('fState').value=s.st;regs()}}$('fRegion').value=s.r;$('fKind').value=s.k;$('fGirls').checked=s.g}}}}catch{{}}
+$('fState').addEventListener('input',()=>{{regs();draw()}});['fRegion','fKind','fGirls'].forEach(i=>$(i).addEventListener('input',draw));draw();
 }}</script>
 """ + foot(pre)
 
@@ -775,7 +782,7 @@ def main():
     (ROOT / "calendar.html").write_text(calendar_page(events, by_name))
     (ROOT / "path.html").write_text(path_page())
 
-    up = sorted([dict(x, slug=by_name[x["program"]]["slug"], region=by_name[x["program"]]["region"],
+    up = sorted([dict(x, slug=by_name[x["program"]]["slug"], region=by_name[x["program"]]["region"], state=st(by_name[x["program"]]),
                       range=date_range(x), label=KIND.get(x["kind"], ("Date", ""))[0])
                  for x in events if d(x["end"]) >= TODAY], key=lambda x: (x["start"], x["end"]))
     (ROOT / "events.json").write_text(json.dumps(up, ensure_ascii=False, indent=0))
