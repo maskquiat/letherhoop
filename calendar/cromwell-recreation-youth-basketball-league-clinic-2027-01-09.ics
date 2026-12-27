@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:cromwell-recreation-youth-basketball-league-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270214
+SUMMARY:Skyhawks grade 1-2 girls basketball clinic (Cromwell Recreation Youth Basketball League)
+LOCATION:Woodside Intermediate Gym\, Cromwell
+DESCRIPTION:Saturdays 12:30-1:30pm\nDetails: https://cromwellct.myrec.com/info/activities/program_details.aspx?ProgramID=31169\nhttps://letherhoop.com/calendar
+URL:https://cromwellct.myrec.com/info/activities/program_details.aspx?ProgramID=31169
+END:VEVENT
+END:VCALENDAR

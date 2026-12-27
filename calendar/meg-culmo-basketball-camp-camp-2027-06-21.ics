@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:meg-culmo-basketball-camp-camp-2027-06-21@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:Girls basketball camp session 1 (Meg Culmo Basketball Camp)
+LOCATION:University of Saint Joseph West Hartford
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.megculmobasketballcamp.com/\nhttps://letherhoop.com/calendar
+URL:https://www.megculmobasketballcamp.com/
+END:VEVENT
+END:VCALENDAR

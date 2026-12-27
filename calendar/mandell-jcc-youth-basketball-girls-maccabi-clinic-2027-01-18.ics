@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mandell-jcc-youth-basketball-girls-maccabi-clinic-2027-01-18@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:MLK Jr. Day Basketball Skills and Conditioning Clinic (Mandell JCC Youth Basketball (Girls Maccabi))
+LOCATION:Mandell JCC\, West Hartford
+DESCRIPTION:9:00-11:00am\nDetails: https://www.mandelljcc.org/index.php?src=gendocs&ref=Basketball+and+Sports+Classes+-+Program+Guide&category=Temporary\nhttps://letherhoop.com/calendar
+URL:https://www.mandelljcc.org/index.php?src=gendocs&ref=Basketball+and+Sports+Classes+-+Program+Guide&category=Temporary
+END:VEVENT
+END:VCALENDAR

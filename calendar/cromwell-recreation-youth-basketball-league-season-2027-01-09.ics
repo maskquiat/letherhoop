@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:cromwell-recreation-youth-basketball-league-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270228
+SUMMARY:Girls divisions grades 3-4 and 5-6 season (Cromwell Recreation Youth Basketball League)
+LOCATION:Cromwell
+DESCRIPTION:\nDetails: https://cromwellct.myrec.com/info/activities/program_details.aspx?ProgramID=31169\nhttps://letherhoop.com/calendar
+URL:https://cromwellct.myrec.com/info/activities/program_details.aspx?ProgramID=31169
+END:VEVENT
+END:VCALENDAR

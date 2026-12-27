@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camp-harwinton-camp-2027-08-03@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270806
+SUMMARY:Breakthrough Basketball Essential Skills Basketball Camp (Breakthrough Basketball Camp - Harwinton)
+LOCATION:Courtside Sports Center\, Harwinton
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.breakthroughbasketball.com/camps/basketball-camp/harwinton-ct\nhttps://letherhoop.com/calendar
+URL:https://www.breakthroughbasketball.com/camps/basketball-camp/harwinton-ct
+END:VEVENT
+END:VCALENDAR

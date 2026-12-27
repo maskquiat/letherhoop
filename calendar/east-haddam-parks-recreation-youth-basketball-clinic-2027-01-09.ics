@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:east-haddam-parks-recreation-youth-basketball-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270221
+SUMMARY:K-2 basketball clinic (East Haddam Parks & Recreation Youth Basketball)
+LOCATION:East Haddam
+DESCRIPTION:Saturdays\nDetails: https://www.instagram.com/p/De10z-dkZCv/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/De10z-dkZCv/
+END:VEVENT
+END:VCALENDAR

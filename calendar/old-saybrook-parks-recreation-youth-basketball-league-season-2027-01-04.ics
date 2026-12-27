@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:old-saybrook-parks-recreation-youth-basketball-league-season-2027-01-04@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270221
+SUMMARY:Youth basketball league season (practices from Jan 4\, games from Jan 9) (Old Saybrook Parks & Recreation Youth Basketball League)
+LOCATION:Old Saybrook
+DESCRIPTION:\nDetails: https://www.facebook.com/OldSaybrookParksRecreation/posts/pfbid0SsE9aqYbutp1YHG92q1PawT1vPUSP7WgpvcfoUZE6YCxh2zbftu7tGaGS96C3fpgl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/OldSaybrookParksRecreation/posts/pfbid0SsE9aqYbutp1YHG92q1PawT1vPUSP7WgpvcfoUZE6YCxh2zbftu7tGaGS96C3fpgl
+END:VEVENT
+END:VCALENDAR

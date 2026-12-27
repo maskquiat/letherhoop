@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:future-stars-sports-academy-connecticut-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270214
+SUMMARY:Winter 2027 Future Stars Basketball Clinic (Saturdays\, Monroe) (Future Stars Sports Academy (Connecticut))
+LOCATION:InSports Center and St. Joseph High School\, Trumbull (Monroe rec registration)
+DESCRIPTION:8:45-10:00 AM and 10:15-11:30 AM\nDetails: https://monroect.myrec.com/info/calendar/list.aspx\nhttps://letherhoop.com/calendar
+URL:https://monroect.myrec.com/info/calendar/list.aspx
+END:VEVENT
+END:VCALENDAR

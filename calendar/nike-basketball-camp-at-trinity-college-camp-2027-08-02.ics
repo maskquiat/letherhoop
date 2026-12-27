@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-trinity-college-camp-2027-08-02@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270807
+SUMMARY:Nike Basketball Camp session 1 (Nike Basketball Camp at Trinity College)
+LOCATION:Trinity College Hartford
+DESCRIPTION:Mon-Thu 9:00 AM-4:00 PM\; Fri 9:00 AM-2:00 PM\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-trinity-college\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-trinity-college
+END:VEVENT
+END:VCALENDAR

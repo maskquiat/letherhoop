@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:east-granby-rec-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270228
+SUMMARY:East Granby Rec Basketball Saturday games (East Granby Rec Basketball)
+LOCATION:East Granby
+DESCRIPTION:\nDetails: https://eastgranbyct.myrec.com/info/activities/program_details.aspx?ProgramID=30158\nhttps://letherhoop.com/calendar
+URL:https://eastgranbyct.myrec.com/info/activities/program_details.aspx?ProgramID=30158
+END:VEVENT
+END:VCALENDAR

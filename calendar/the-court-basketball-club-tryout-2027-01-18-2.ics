@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:the-court-basketball-club-tryout-2027-01-18-2@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Spring 2027 AAU tryouts girls grades 5-6 (THE COURT Basketball Club)
+LOCATION:Mabelle B. Avery Middle School Somers
+DESCRIPTION:10:15-11:30 AM\nDetails: https://thecourtbasketball.com/springaau/\nhttps://letherhoop.com/calendar
+URL:https://thecourtbasketball.com/springaau/
+END:VEVENT
+END:VCALENDAR

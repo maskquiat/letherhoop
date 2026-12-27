@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:warren-morris-goshen-and-litchfield-k-5-basketball-skills-pr-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270213
+SUMMARY:K-5 Basketball Skills 2027 (6 weeks) (Warren Morris Goshen and Litchfield K-5 Basketball Skills Program)
+LOCATION:Lakeview High School
+DESCRIPTION:Saturday mornings by grade group\nDetails: https://goshenct.myrec.com/info/activities/program_details.aspx?ProgramID=30077\nhttps://letherhoop.com/calendar
+URL:https://goshenct.myrec.com/info/activities/program_details.aspx?ProgramID=30077
+END:VEVENT
+END:VCALENDAR

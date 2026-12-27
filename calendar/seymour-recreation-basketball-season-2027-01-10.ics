@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:seymour-recreation-basketball-season-2027-01-10@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Girls Rec League games start (Seymour Recreation Basketball)
+LOCATION:Seymour Community Center
+DESCRIPTION:\nDetails: https://seymourct.myrec.com/info/activities/program_details.aspx?ProgramID=31156\nhttps://letherhoop.com/calendar
+URL:https://seymourct.myrec.com/info/activities/program_details.aspx?ProgramID=31156
+END:VEVENT
+END:VCALENDAR

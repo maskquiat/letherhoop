@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:easton-park-recreation-clinic-2027-01-23@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270314
+SUMMARY:Winter Rec Basketball Saturdays K-2 (Easton Park & Recreation)
+LOCATION:Samuel Staples Elementary Large Gym\, Easton
+DESCRIPTION:Sat 9:00-10:00 AM kindergarten\; 10:15-11:15 AM grades 1-2\nDetails: https://eastonct.myrec.com/forms/6201_fallwinter_2627.pdf\nhttps://letherhoop.com/calendar
+URL:https://eastonct.myrec.com/forms/6201_fallwinter_2627.pdf
+END:VEVENT
+END:VCALENDAR

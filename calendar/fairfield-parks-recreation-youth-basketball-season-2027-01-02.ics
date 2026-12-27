@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:fairfield-parks-recreation-youth-basketball-season-2027-01-02@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270214
+SUMMARY:Youth Recreational Basketball games (Fairfield Parks & Recreation Youth Basketball)
+LOCATION:Various gyms\, Fairfield
+DESCRIPTION:Saturdays 9:00 AM-4:00 PM\nDetails: https://www.ffldcommunity.com/athletics___sports/youth_basketball_league.php\nhttps://letherhoop.com/calendar
+URL:https://www.ffldcommunity.com/athletics___sports/youth_basketball_league.php
+END:VEVENT
+END:VCALENDAR

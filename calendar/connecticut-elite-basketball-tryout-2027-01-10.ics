@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:connecticut-elite-basketball-tryout-2027-01-10@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Spring 2027 AAU player evaluations - girls (Newtown) (Connecticut Elite Basketball)
+LOCATION:Newtown High School\, Newtown
+DESCRIPTION:12:00-1:00 PM grades 4-6\; 1:00-2:00 PM grades 7-8\nDetails: https://www.ctelitebasketball.com/team-selections\nhttps://letherhoop.com/calendar
+URL:https://www.ctelitebasketball.com/team-selections
+END:VEVENT
+END:VCALENDAR

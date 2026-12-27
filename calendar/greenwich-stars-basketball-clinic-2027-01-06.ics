@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:greenwich-stars-basketball-clinic-2027-01-06@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270204
+SUMMARY:Girls Academy Clinic (Wednesdays) (Greenwich Stars Basketball)
+LOCATION:Bendheim Western Greenwich Civic Center\, Greenwich
+DESCRIPTION:4:30 PM\nDetails: https://www.greenwichstars.com/register/winter-1-clinics-and-leagues/\nhttps://letherhoop.com/calendar
+URL:https://www.greenwichstars.com/register/winter-1-clinics-and-leagues/
+END:VEVENT
+END:VCALENDAR

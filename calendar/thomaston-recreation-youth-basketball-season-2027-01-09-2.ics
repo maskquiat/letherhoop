@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:thomaston-recreation-youth-basketball-season-2027-01-09-2@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270314
+SUMMARY:Winter 2027 Instructional Youth Basketball Grades 3-4 (Thomaston Recreation Youth Basketball)
+LOCATION:Thomaston Center School Gym\, Thomaston
+DESCRIPTION:Saturday afternoons\nDetails: https://www.facebook.com/ThomastonRec/posts/pfbid0AUtAAAQCbrYAccqX4nLgsrSHHFGSbPYjqfzeSApEJiEBszCfTA4Z4Lb1X6eAujsfl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/ThomastonRec/posts/pfbid0AUtAAAQCbrYAccqX4nLgsrSHHFGSbPYjqfzeSApEJiEBszCfTA4Z4Lb1X6eAujsfl
+END:VEVENT
+END:VCALENDAR

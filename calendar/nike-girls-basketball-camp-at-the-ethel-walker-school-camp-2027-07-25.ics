@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-girls-basketball-camp-at-the-ethel-walker-school-camp-2027-07-25@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270730
+SUMMARY:Nike Girls Basketball Camp (Nike Girls Basketball Camp at The Ethel Walker School)
+LOCATION:The Ethel Walker School Simsbury
+DESCRIPTION:\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-ethel-walker-school\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-ethel-walker-school
+END:VEVENT
+END:VCALENDAR

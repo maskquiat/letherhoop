@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:bristol-parks-recreation-youth-and-community-services-youth-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270214
+SUMMARY:Basketball Skills (ages 6-8) and Co-Ed 3-on-3 (ages 9-12) winter sessions (Bristol Parks\, Recreation\, Youth and Community Services Youth Basketball)
+LOCATION:Chippens Hill Middle School Gymnasium\, Bristol
+DESCRIPTION:\nDetails: https://bristolct.myrec.com/info/activities/program_details.aspx?ProgramID=29633\nhttps://letherhoop.com/calendar
+URL:https://bristolct.myrec.com/info/activities/program_details.aspx?ProgramID=29633
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:madison-hoop-dreams-camp-2026-12-28@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Holiday HoopFest 3-Day Basketball Camp (Madison Hoop Dreams)
+LOCATION:Brown School Gymnasium\, Madison
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.madison.k12.ct.us/district/communication/enotify/backpack/board-post-page/~board/all-backpack-notices/post/madison-hoop-dreams-holiday-hoopfest\nhttps://letherhoop.com/calendar
+URL:https://www.madison.k12.ct.us/district/communication/enotify/backpack/board-post-page/~board/all-backpack-notices/post/madison-hoop-dreams-holiday-hoopfest
+END:VEVENT
+END:VCALENDAR

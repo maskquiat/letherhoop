@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:camp-ko-basketball-kingswood-oxford-registration-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Camp KO summer 2027 registration opens (basketball weeks TBA) (Camp KO Basketball (Kingswood Oxford))
+LOCATION:Kingswood Oxford School West Hartford
+DESCRIPTION:\nDetails: https://www.kingswoodoxford.org/camp-ko/camp-ko-summer/\nhttps://letherhoop.com/calendar
+URL:https://www.kingswoodoxford.org/camp-ko/camp-ko-summer/
+END:VEVENT
+END:VCALENDAR

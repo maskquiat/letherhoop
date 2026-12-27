@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:stamford-parks-recreation-basketball-clinic-2027-01-12@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270303
+SUMMARY:Peanut Basketball grades K-1 (Stamford Parks & Recreation Basketball)
+LOCATION:Recreation Star Center Stamford
+DESCRIPTION:Tuesdays 4:15-5:15 PM\nDetails: https://www.instagram.com/p/DgySKwLAfNR/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DgySKwLAfNR/
+END:VEVENT
+END:VCALENDAR

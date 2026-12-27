@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:east-hartford-parks-and-recreation-youth-basketball-clinic-2027-01-03@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270301
+SUMMARY:Beginner Instructional Basketball Program (Sundays) (East Hartford Parks and Recreation Youth Basketball)
+LOCATION:East Hartford Community Center
+DESCRIPTION:12:00-1:45 PM for girls (Kindergarten 12:00-12:45 PM\; Grade 1 1:00-1:45 PM)\nDetails: https://www.easthartfordct.gov/parks-recreation/pages/youth-basketball-2026-2027\nhttps://letherhoop.com/calendar
+URL:https://www.easthartfordct.gov/parks-recreation/pages/youth-basketball-2026-2027
+END:VEVENT
+END:VCALENDAR

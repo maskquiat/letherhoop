@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:miracle-league-of-southeastern-connecticut-basketball-westbr-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270228
+SUMMARY:Adaptive basketball Saturday mornings (Miracle League of Southeastern Connecticut Basketball - Westbrook Session)
+LOCATION:Valley Shore YMCA\, Westbrook
+DESCRIPTION:Saturdays 10:00-10:50am\nDetails: https://miracleleaguesect.org/winter/\nhttps://letherhoop.com/calendar
+URL:https://miracleleaguesect.org/winter/
+END:VEVENT
+END:VCALENDAR

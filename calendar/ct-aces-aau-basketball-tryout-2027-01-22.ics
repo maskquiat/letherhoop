@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:ct-aces-aau-basketball-tryout-2027-01-22@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Spring 2027 girls AAU tryouts (CT ACES AAU Basketball)
+LOCATION:PWAC East Hartford
+DESCRIPTION:6:45-8:00 PM\nDetails: https://www.facebook.com/CTAcesAAU/posts/pfbid0367k3C3kuc4VZoBxBGzCLbtnBD2VEKei3mEzLo4TssRDK1Srw6og3rNTMQVwbeBt4l\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/CTAcesAAU/posts/pfbid0367k3C3kuc4VZoBxBGzCLbtnBD2VEKei3mEzLo4TssRDK1Srw6og3rNTMQVwbeBt4l
+END:VEVENT
+END:VCALENDAR

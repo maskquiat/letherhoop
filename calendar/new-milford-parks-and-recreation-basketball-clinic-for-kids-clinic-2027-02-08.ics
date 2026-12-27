@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:new-milford-parks-and-recreation-basketball-clinic-for-kids-clinic-2027-02-08@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270406
+SUMMARY:Basketball Clinic for Kids (Mondays) (New Milford Parks and Recreation Basketball Clinic for Kids)
+LOCATION:John Pettibone Community Center Gymnasium\, New Milford
+DESCRIPTION:6:15 PM - 8:15 PM\nDetails: https://newmilfordct.myrec.com/info/activities/program_details.aspx?ProgramID=29989\nhttps://letherhoop.com/calendar
+URL:https://newmilfordct.myrec.com/info/activities/program_details.aspx?ProgramID=29989
+END:VEVENT
+END:VCALENDAR

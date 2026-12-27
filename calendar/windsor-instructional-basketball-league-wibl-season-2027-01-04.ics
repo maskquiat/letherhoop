@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:windsor-instructional-basketball-league-wibl-season-2027-01-04@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:WIBL 2026-27 season (Windsor Instructional Basketball League (WIBL))
+LOCATION:LP Wilson Community Center\, Windsor
+DESCRIPTION:\nDetails: https://www.facebook.com/windsorctrec/posts/pfbid02wmvBZVxosJyRst15kERRz7GutfamM6gJFrTAaxZtSQspke6gEDFdMzrt61kvVmg7l\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/windsorctrec/posts/pfbid02wmvBZVxosJyRst15kERRz7GutfamM6gJFrTAaxZtSQspke6gEDFdMzrt61kvVmg7l
+END:VEVENT
+END:VCALENDAR

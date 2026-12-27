@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-girls-basketball-camp-at-post-university-camp-2027-08-02@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270806
+SUMMARY:Nike Girls Basketball Camp at Post University (Nike Girls Basketball Camp at Post University)
+LOCATION:Post University Drubner Center\, Waterbury
+DESCRIPTION:9:00 AM-4:00 PM\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-post-university\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-post-university
+END:VEVENT
+END:VCALENDAR

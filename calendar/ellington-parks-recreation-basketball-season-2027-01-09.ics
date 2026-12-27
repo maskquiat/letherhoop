@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:ellington-parks-recreation-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Recreational basketball games begin (Ellington Parks & Recreation Basketball)
+LOCATION:Ellington Public Schools
+DESCRIPTION:\nDetails: https://parkrec.ellington-ct.gov/fs/resource-manager/view/9451a465-6c2f-4aef-9207-2cfb97b2885c\nhttps://letherhoop.com/calendar
+URL:https://parkrec.ellington-ct.gov/fs/resource-manager/view/9451a465-6c2f-4aef-9207-2cfb97b2885c
+END:VEVENT
+END:VCALENDAR

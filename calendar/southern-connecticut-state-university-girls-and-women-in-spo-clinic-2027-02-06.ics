@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:southern-connecticut-state-university-girls-and-women-in-spo-clinic-2027-02-06@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Girls and Women in Sports Day clinic stations (Southern Connecticut State University Girls and Women in Sports Day)
+LOCATION:James Moore Field House\, New Haven
+DESCRIPTION:9:00-11:30 AM\nDetails: https://scsuowls.com/news/2026/12/9/general-scsu-athletics-recreation-to-host-national-girls-women-in-sports-day-on-saturday-feb-6.aspx\nhttps://letherhoop.com/calendar
+URL:https://scsuowls.com/news/2026/12/9/general-scsu-athletics-recreation-to-host-national-girls-women-in-sports-day-on-saturday-feb-6.aspx
+END:VEVENT
+END:VCALENDAR

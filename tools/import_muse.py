@@ -37,6 +37,12 @@ for r, cs in {
 }.items():
     for c in cs.split(","):
         REGION[("NJ", c)] = r
+for r, cs in {
+    "Fairfield County": "fairfield", "New Haven County": "new haven", "Hartford County": "hartford",
+    "Litchfield County": "litchfield", "Eastern CT": "new london,windham,tolland,middlesex",
+}.items():
+    for c in cs.split(","):
+        REGION[("CT", c)] = r
 
 CATS = ["AAU / travel club", "Town travel", "Rec league", "CYO", "Training", "Camp or clinic", "Other"]
 LEVELS = ["Elementary", "Middle school", "High school"]
