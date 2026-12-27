@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:willington-parks-recreation-youth-basketball-camp-2027-08-02@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270807
+SUMMARY:Sports camp featuring soccer and basketball with Vale Sports Club (Willington Parks & Recreation Youth Basketball)
+LOCATION:Hall Memorial School\, Willington
+DESCRIPTION:\nDetails: https://www.globgov.com/US/Willington/130985023624993/Willington-Parks-%26-Recreation\nhttps://letherhoop.com/calendar
+URL:https://www.globgov.com/US/Willington/130985023624993/Willington-Parks-%26-Recreation
+END:VEVENT
+END:VCALENDAR

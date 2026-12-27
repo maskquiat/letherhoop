@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:meriden-ymca-youth-basketball-league-season-2027-02-20@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270426
+SUMMARY:Winter Basketball League (Meriden YMCA Youth Basketball League)
+LOCATION:Meriden YMCA
+DESCRIPTION:Saturdays ages 4-9\; Sundays ages 10-15\nDetails: https://www.meridenymca.org/programs/sports/basketball-youth/\nhttps://letherhoop.com/calendar
+URL:https://www.meridenymca.org/programs/sports/basketball-youth/
+END:VEVENT
+END:VCALENDAR

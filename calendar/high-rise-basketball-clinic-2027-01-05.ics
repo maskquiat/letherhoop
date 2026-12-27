@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:high-rise-basketball-clinic-2027-01-05@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270310
+SUMMARY:Pure Shooter Lab girls sessions (Tuesdays) (High Rise Basketball)
+LOCATION:High Rise HQ\, Stamford
+DESCRIPTION:5:40-6:40 PM grades 5-6\; 6:50-7:50 PM grades 7-8\nDetails: https://highrisebasketball.com/club/pureshooterlab\nhttps://letherhoop.com/calendar
+URL:https://highrisebasketball.com/club/pureshooterlab
+END:VEVENT
+END:VCALENDAR

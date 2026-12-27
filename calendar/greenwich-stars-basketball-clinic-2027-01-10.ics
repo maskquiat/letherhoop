@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:greenwich-stars-basketball-clinic-2027-01-10@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270208
+SUMMARY:Girls Academy All Around Clinic (Sundays) (Greenwich Stars Basketball)
+LOCATION:Boys and Girls Club\, Greenwich
+DESCRIPTION:10:00 AM\nDetails: https://www.greenwichstars.com/register/winter-1-clinics-and-leagues/\nhttps://letherhoop.com/calendar
+URL:https://www.greenwichstars.com/register/winter-1-clinics-and-leagues/
+END:VEVENT
+END:VCALENDAR

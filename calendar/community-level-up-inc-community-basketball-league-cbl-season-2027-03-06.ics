@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:community-level-up-inc-community-basketball-league-cbl-season-2027-03-06@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270523
+SUMMARY:2027 Girls 3rd-5th Grade Basketball League CBL (Community Level Up Inc. - Community Basketball League (CBL))
+LOCATION:The Williams School\, New London
+DESCRIPTION:Saturdays 11:00am-1:00pm games (games start March 20)\nDetails: https://playpass.com/CommunityLevelUp/2027-girls-3rd-5th-grade-basketball-league-cbl-sponsored-by-wondr-nation-AnX1d3K\nhttps://letherhoop.com/calendar
+URL:https://playpass.com/CommunityLevelUp/2027-girls-3rd-5th-grade-basketball-league-cbl-sponsored-by-wondr-nation-AnX1d3K
+END:VEVENT
+END:VCALENDAR

@@ -38,7 +38,8 @@ STATUS_NOTE = {
 }
 REGION_ORDER = ['Mid-Hudson', 'Westchester', 'Rockland', 'NYC', 'Long Island', 'Capital Region', 'Central NY',
                 'Southern Tier', 'Rochester / Finger Lakes', 'Western NY', 'North Country',
-                'North Jersey', 'Essex & Hudson', 'Morris & Union', 'Central Jersey', 'Jersey Shore', 'South Jersey', 'Statewide',
+                'North Jersey', 'Essex & Hudson', 'Morris & Union', 'Central Jersey', 'Jersey Shore', 'South Jersey',
+                'Fairfield County', 'New Haven County', 'Hartford County', 'Litchfield County', 'Eastern CT', 'Statewide',
                 'Location not confirmed']
 
 
@@ -196,10 +197,12 @@ FOOT = """<footer class="foot band"><div class="wrap">
 
 REGION_ORDER = ["NYC", "Long Island", "Westchester", "Rockland", "Mid-Hudson", "Capital Region", "North Country",
                 "Central NY", "Rochester / Finger Lakes", "Western NY", "Southern Tier",
-                "North Jersey", "Essex & Hudson", "Morris & Union", "Central Jersey", "Jersey Shore", "South Jersey"]
+                "North Jersey", "Essex & Hudson", "Morris & Union", "Central Jersey", "Jersey Shore", "South Jersey",
+                "Fairfield County", "New Haven County", "Hartford County", "Litchfield County", "Eastern CT"]
 STATE_NAME = {"NY": "New York", "NJ": "New Jersey", "CT": "Connecticut", "PA": "Pennsylvania"}
 REGION_STATE = {"North Jersey": "NJ", "Essex & Hudson": "NJ", "Morris & Union": "NJ", "Central Jersey": "NJ",
-                "Jersey Shore": "NJ", "South Jersey": "NJ"}
+                "Jersey Shore": "NJ", "South Jersey": "NJ", "Fairfield County": "CT", "New Haven County": "CT",
+                "Hartford County": "CT", "Litchfield County": "CT", "Eastern CT": "CT"}
 COVER = "New York"  # set in main() from the states that have listings
 
 
@@ -232,6 +235,11 @@ REGION_NOTE = {
     "Central Jersey": "Middlesex, Somerset, Hunterdon and Mercer counties",
     "Jersey Shore": "Monmouth and Ocean counties",
     "South Jersey": "Burlington, Camden, Gloucester, Salem, Cumberland, Atlantic and Cape May counties",
+    "Fairfield County": "Stamford, Greenwich, Norwalk, Bridgeport, Danbury and nearby towns",
+    "New Haven County": "New Haven, Milford, Waterbury, Meriden and nearby towns",
+    "Hartford County": "Hartford, West Hartford, New Britain, Manchester and nearby towns",
+    "Litchfield County": "Torrington, New Milford, Litchfield and the Northwest Corner",
+    "Eastern CT": "New London, Middlesex, Tolland and Windham counties",
 }
 CAT_ORDER = ["AAU / travel club", "Town travel", "CYO", "Rec league", "Training", "Camp or clinic", "Other"]
 CAT_PLURAL = {"AAU / travel club": "AAU and travel clubs", "Town travel": "Town travel teams", "CYO": "CYO leagues",

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:stonington-community-center-como-basketball-camp-2027-04-12@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270417
+SUMMARY:April Vacation Basketball Camp (Stonington Community Center (COMO) Basketball)
+LOCATION:Stonington Community Center\, Stonington
+DESCRIPTION:Monday-Friday 9:00am-3:00pm\nDetails: https://www.thecomo.org/play/youth-athletics/basketball/\nhttps://letherhoop.com/calendar
+URL:https://www.thecomo.org/play/youth-athletics/basketball/
+END:VEVENT
+END:VCALENDAR

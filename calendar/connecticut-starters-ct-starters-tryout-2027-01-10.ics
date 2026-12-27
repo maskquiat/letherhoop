@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:connecticut-starters-ct-starters-tryout-2027-01-10@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:2027 spring/summer girls tryout grade 7 (Connecticut Starters (CT Starters))
+LOCATION:Kingswood Oxford School\, West Hartford
+DESCRIPTION:5:00-6:00 PM\nDetails: https://www.ctstarters.com/2027-tryouts\nhttps://letherhoop.com/calendar
+URL:https://www.ctstarters.com/2027-tryouts
+END:VEVENT
+END:VCALENDAR

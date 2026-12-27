@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:revolution-basketball-training-camp-2026-12-28@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Holiday Hoop Camp (Revolution Basketball Training)
+LOCATION:Manchester and Milford
+DESCRIPTION:9:00 AM-12:00 PM\nDetails: https://revolutionbasketballtraining.com/camps-and-clinics/basketball-training-camp-manchester/\nhttps://letherhoop.com/calendar
+URL:https://revolutionbasketballtraining.com/camps-and-clinics/basketball-training-camp-manchester/
+END:VEVENT
+END:VCALENDAR

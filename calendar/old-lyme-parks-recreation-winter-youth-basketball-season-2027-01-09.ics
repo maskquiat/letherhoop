@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:old-lyme-parks-recreation-winter-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270228
+SUMMARY:Winter Youth Basketball (boys' and girls' teams) (Old Lyme Parks & Recreation Winter Youth Basketball)
+LOCATION:Old Lyme
+DESCRIPTION:\nDetails: https://www.facebook.com/Oldlymeparksandrec/posts/pfbid02NtfG5XMuKDUs5y64e6Sa3swmF2mRWLB1bqPKBLi96Bqa5hLzZEvYqpaSHuXKvfPnl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/Oldlymeparksandrec/posts/pfbid02NtfG5XMuKDUs5y64e6Sa3swmF2mRWLB1bqPKBLi96Bqa5hLzZEvYqpaSHuXKvfPnl
+END:VEVENT
+END:VCALENDAR

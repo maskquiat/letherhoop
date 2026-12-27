@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:tolland-recreation-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270228
+SUMMARY:Grades 3-8 recreation season games (Tolland Recreation Youth Basketball)
+LOCATION:Tolland
+DESCRIPTION:Saturdays\nDetails: https://tollandct.myrec.com/info/activities/program_details.aspx?ProgramID=29885\nhttps://letherhoop.com/calendar
+URL:https://tollandct.myrec.com/info/activities/program_details.aspx?ProgramID=29885
+END:VEVENT
+END:VCALENDAR

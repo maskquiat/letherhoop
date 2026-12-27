@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:thomaston-recreation-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270307
+SUMMARY:Winter 2027 Instructional Youth Basketball Grades K-2 (Thomaston Recreation Youth Basketball)
+LOCATION:Black Rock School\, Thomaston
+DESCRIPTION:Saturday mornings\nDetails: https://www.facebook.com/ThomastonRec/posts/pfbid0AUtAAAQCbrYAccqX4nLgsrSHHFGSbPYjqfzeSApEJiEBszCfTA4Z4Lb1X6eAujsfl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/ThomastonRec/posts/pfbid0AUtAAAQCbrYAccqX4nLgsrSHHFGSbPYjqfzeSApEJiEBszCfTA4Z4Lb1X6eAujsfl
+END:VEVENT
+END:VCALENDAR

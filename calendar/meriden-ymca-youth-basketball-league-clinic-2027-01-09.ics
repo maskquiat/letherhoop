@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:meriden-ymca-youth-basketball-league-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270214
+SUMMARY:Winter Basketball Training (Meriden YMCA Youth Basketball League)
+LOCATION:Meriden YMCA
+DESCRIPTION:Saturdays\; age-group times 9:00am-12:45pm\nDetails: https://www.meridenymca.org/programs/sports/basketball-youth/\nhttps://letherhoop.com/calendar
+URL:https://www.meridenymca.org/programs/sports/basketball-youth/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:westport-parks-recreation-youth-basketball-season-2027-01-04@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270307
+SUMMARY:Girls grades 9-12 youth basketball season (Westport Parks & Recreation Youth Basketball)
+LOCATION:Westport
+DESCRIPTION:\nDetails: https://www.westportct.gov/government/departments-a-z/parks-and-recreation/programs-and-activities/youth-5-18-yrs/youth-basketball-grade-2-12\nhttps://letherhoop.com/calendar
+URL:https://www.westportct.gov/government/departments-a-z/parks-and-recreation/programs-and-activities/youth-5-18-yrs/youth-basketball-grade-2-12
+END:VEVENT
+END:VCALENDAR

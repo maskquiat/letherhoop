@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:vernon-parks-recreation-recreation-basketball-season-2027-01-02@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:First recreation games (tentative) (Vernon Parks & Recreation Recreation Basketball)
+LOCATION:Vernon
+DESCRIPTION:Saturdays\nDetails: https://vernonct.myrec.com/info/activities/program_details.aspx?ProgramID=29996\nhttps://letherhoop.com/calendar
+URL:https://vernonct.myrec.com/info/activities/program_details.aspx?ProgramID=29996
+END:VEVENT
+END:VCALENDAR

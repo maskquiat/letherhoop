@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:triple-double-basketball-clinic-2027-01-06@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270318
+SUMMARY:Winter 2027 K-1 Co-ed Basketball (Wednesdays) (Triple Double Basketball)
+LOCATION:Westport Weston Family YMCA\, Westport
+DESCRIPTION:4:15-5:10 PM\nDetails: https://westporty.org/programs/sports-rec/triple-double-basketball/\nhttps://letherhoop.com/calendar
+URL:https://westporty.org/programs/sports-rec/triple-double-basketball/
+END:VEVENT
+END:VCALENDAR

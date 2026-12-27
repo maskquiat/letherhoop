@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:connecticut-elite-basketball-tryout-2027-01-24-2@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Spring 2027 AAU evaluations - New Haven County girls grades 7-8 (Connecticut Elite Basketball)
+LOCATION:West Shore Recreation Center\, Milford
+DESCRIPTION:7:00-8:00 PM\nDetails: https://www.ctelitebasketball.com/team-selections\nhttps://letherhoop.com/calendar
+URL:https://www.ctelitebasketball.com/team-selections
+END:VEVENT
+END:VCALENDAR

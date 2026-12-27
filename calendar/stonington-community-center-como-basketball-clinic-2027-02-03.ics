@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:stonington-community-center-como-basketball-clinic-2027-02-03@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270225
+SUMMARY:Girls All-Stars Basketball (February session) (Stonington Community Center (COMO) Basketball)
+LOCATION:Stonington Community Center\, Stonington
+DESCRIPTION:Wednesdays 5:00-6:00pm\nDetails: https://www.thecomo.org/play/youth-athletics/basketball/\nhttps://letherhoop.com/calendar
+URL:https://www.thecomo.org/play/youth-athletics/basketball/
+END:VEVENT
+END:VCALENDAR

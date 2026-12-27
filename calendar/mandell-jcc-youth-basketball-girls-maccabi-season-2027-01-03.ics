@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mandell-jcc-youth-basketball-girls-maccabi-season-2027-01-03@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270329
+SUMMARY:Girls Maccabi Basketball Grades 2-3 (Mandell JCC Youth Basketball (Girls Maccabi))
+LOCATION:Mandell JCC\, West Hartford
+DESCRIPTION:Sun 4:00-5:00pm\nDetails: https://www.mandelljcc.org/index.php?src=gendocs&ref=Basketball+and+Sports+Classes+-+Program+Guide&category=Temporary\nhttps://letherhoop.com/calendar
+URL:https://www.mandelljcc.org/index.php?src=gendocs&ref=Basketball+and+Sports+Classes+-+Program+Guide&category=Temporary
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:future-stars-sports-academy-connecticut-clinic-2027-01-25@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270309
+SUMMARY:Easton winter basketball Mondays (Future Stars Sports Academy (Connecticut))
+LOCATION:Samuel Staples Elementary Big Gym\, Easton
+DESCRIPTION:3:50-5:00 PM\nDetails: https://eastonct.myrec.com/forms/6201_fallwinter_2627.pdf\nhttps://letherhoop.com/calendar
+URL:https://eastonct.myrec.com/forms/6201_fallwinter_2627.pdf
+END:VEVENT
+END:VCALENDAR

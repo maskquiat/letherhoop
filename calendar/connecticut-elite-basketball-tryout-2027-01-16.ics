@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:connecticut-elite-basketball-tryout-2027-01-16@letherhoop.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Spring 2027 AAU player evaluations - girls (Connecticut Elite Basketball)
+LOCATION:Christian Heritage School\, Trumbull
+DESCRIPTION:2:00-3:00 PM grades 4-6\; 3:00-4:00 PM grades 7-8\nDetails: https://www.ctelitebasketball.com/team-selections\nhttps://letherhoop.com/calendar
+URL:https://www.ctelitebasketball.com/team-selections
+END:VEVENT
+END:VCALENDAR
