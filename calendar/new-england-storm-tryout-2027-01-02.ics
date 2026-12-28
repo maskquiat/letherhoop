@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:new-england-storm-tryout-2027-01-02@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:2027 Spring AAU Tryouts (MA) (New England Storm)
+LOCATION:Danvers Indoor Sports\, Danvers
+DESCRIPTION:Girls grades 3-6 5:30-6:40 PM\; grade 7 girls 6:40-7:50 PM\; grade 8 girls 7:50-9:00 PM\nDetails: https://new-england-storm.com/index.php/seasonsteams/spring/ne-storm-boys-spring/\nhttps://letherhoop.com/calendar
+URL:https://new-england-storm.com/index.php/seasonsteams/spring/ne-storm-boys-spring/
+END:VEVENT
+END:VCALENDAR

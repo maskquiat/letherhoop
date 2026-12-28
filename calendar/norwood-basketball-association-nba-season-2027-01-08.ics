@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:norwood-basketball-association-nba-season-2027-01-08@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Winter 3v3 League start (Norwood Basketball Association (NBA))
+LOCATION:Coakley Middle School\, Norwood
+DESCRIPTION:6:15 PM - 8:00 PM\nDetails: https://norwoodbasketball.com/\nhttps://letherhoop.com/calendar
+URL:https://norwoodbasketball.com/
+END:VEVENT
+END:VCALENDAR

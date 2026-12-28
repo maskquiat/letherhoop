@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hardwood-hustle-camp-2027-02-16@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:February Break Clinic (Hardwood Hustle)
+LOCATION:Hardwood Hustle\, Middleton
+DESCRIPTION:9:00 AM-1:00 PM\nDetails: https://hardwood-hustle.com/camps-and-clinics/\nhttps://letherhoop.com/calendar
+URL:https://hardwood-hustle.com/camps-and-clinics/
+END:VEVENT
+END:VCALENDAR

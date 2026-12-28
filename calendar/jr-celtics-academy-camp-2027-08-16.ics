@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jr-celtics-academy-camp-2027-08-16@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270821
+SUMMARY:JCA Summer Camp - BC High All-Girls Session (Jr. Celtics Academy)
+LOCATION:Boston College High School\, Boston
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://bostonceltics.leagueapps.com/camps/5254479-jca-summer-camp---bc-high---all-girls-session\nhttps://letherhoop.com/calendar
+URL:https://bostonceltics.leagueapps.com/camps/5254479-jca-summer-camp---bc-high---all-girls-session
+END:VEVENT
+END:VCALENDAR

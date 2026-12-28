@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hardwood-hustle-clinic-2026-12-28@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Elite Guard Clinic (girls grades 6-8) (Hardwood Hustle)
+LOCATION:Hardwood Hustle HQ\, Middleton
+DESCRIPTION:11:30 AM-1:30 PM (morning\; afternoon sessions added)\nDetails: https://www.instagram.com/p/DhOQLS_pWQK/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DhOQLS_pWQK/
+END:VEVENT
+END:VCALENDAR

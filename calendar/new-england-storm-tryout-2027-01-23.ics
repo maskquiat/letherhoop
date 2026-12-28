@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:new-england-storm-tryout-2027-01-23@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:2027 Spring AAU Tryouts - Makeup and High School Girls (New England Storm)
+LOCATION:Danvers Indoor Sports\, Danvers
+DESCRIPTION:Grades 4-8 boys and girls makeup and high school girls 5:30-6:40 PM\nDetails: https://new-england-storm.com/index.php/seasonsteams/spring/ne-storm-boys-spring/\nhttps://letherhoop.com/calendar
+URL:https://new-england-storm.com/index.php/seasonsteams/spring/ne-storm-boys-spring/
+END:VEVENT
+END:VCALENDAR

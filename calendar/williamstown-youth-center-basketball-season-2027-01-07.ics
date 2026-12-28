@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:williamstown-youth-center-basketball-season-2027-01-07@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Girls grades 3-7 weekly session resumes after holiday break (Williamstown Youth Center Basketball)
+LOCATION:Williamstown Elementary School\, Williamstown
+DESCRIPTION:6:00-7:00 PM\nDetails: https://williamstownyouthcenter.org/basketball\nhttps://letherhoop.com/calendar
+URL:https://williamstownyouthcenter.org/basketball
+END:VEVENT
+END:VCALENDAR

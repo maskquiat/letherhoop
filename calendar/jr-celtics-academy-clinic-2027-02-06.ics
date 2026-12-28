@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jr-celtics-academy-clinic-2027-02-06@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:JCA All-Girls Workshop - Boston (Jr. Celtics Academy)
+LOCATION:Auerbach Center\, Boston
+DESCRIPTION:\nDetails: https://bostonceltics.leagueapps.com/events/5157814-jca-all-girls-workshop---boston-ma-26\nhttps://letherhoop.com/calendar
+URL:https://bostonceltics.leagueapps.com/events/5157814-jca-all-girls-workshop---boston-ma-26
+END:VEVENT
+END:VCALENDAR

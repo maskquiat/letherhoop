@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:central-flight-basketball-tryout-2027-01-10-2@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Spring 2027 Girls Tryouts Grades 9-12 (Central Flight Basketball)
+LOCATION:270 Shrewsbury St\, Holden
+DESCRIPTION:4:00-5:00 PM\nDetails: https://www.centralflightbasketball.com/\nhttps://letherhoop.com/calendar
+URL:https://www.centralflightbasketball.com/
+END:VEVENT
+END:VCALENDAR

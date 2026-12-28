@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-girls-basketball-camp-at-newton-country-day-school-camp-2027-07-19@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270724
+SUMMARY:Complete Skills (Nike Girls Basketball Camp at Newton Country Day School)
+LOCATION:Newton Country Day School\, Newton
+DESCRIPTION:8:30 AM-2:00 PM\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-newton-country-day-school\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-newton-country-day-school
+END:VEVENT
+END:VCALENDAR

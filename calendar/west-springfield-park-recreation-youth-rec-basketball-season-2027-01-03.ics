@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:west-springfield-park-recreation-youth-rec-basketball-season-2027-01-03@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Instructional basketball begins (kindergarten and grades 1-2) (West Springfield Park & Recreation Youth Rec Basketball)
+LOCATION:West Springfield
+DESCRIPTION:Sunday afternoons\nDetails: https://www.townofwestspringfield.org/Community-Resources/Park-Recreation-Department/Youth-Programs/Youth-Rec-Basketball\nhttps://letherhoop.com/calendar
+URL:https://www.townofwestspringfield.org/Community-Resources/Park-Recreation-Department/Youth-Programs/Youth-Rec-Basketball
+END:VEVENT
+END:VCALENDAR

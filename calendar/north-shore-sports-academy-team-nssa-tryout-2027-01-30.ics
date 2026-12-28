@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:north-shore-sports-academy-team-nssa-tryout-2027-01-30@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Spring 2027 AAU Tryouts - Girls Grades 4-8 (North Shore Sports Academy (Team NSSA))
+LOCATION:Stoneham Middle School\, Stoneham
+DESCRIPTION:Girls grades 4-8 6:00-7:15 PM\nDetails: https://www.instagram.com/p/DhT1vr-ROTL/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DhT1vr-ROTL/
+END:VEVENT
+END:VCALENDAR

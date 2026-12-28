@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:westborough-recreation-youth-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270207
+SUMMARY:1st/2nd Grade Girls Basketball (Westborough Recreation Youth Basketball)
+LOCATION:Armstrong Elementary School\, Westborough
+DESCRIPTION:Saturdays 9:00-10:15 AM\nDetails: https://westboroma.myrec.com/info/activities/program_details.aspx?ProgramID=29864\nhttps://letherhoop.com/calendar
+URL:https://westboroma.myrec.com/info/activities/program_details.aspx?ProgramID=29864
+END:VEVENT
+END:VCALENDAR

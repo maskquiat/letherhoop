@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:umass-boston-women-s-basketball-clinics-clinic-2026-12-28@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Winter Break Basketball Clinic (UMass Boston Women's Basketball Clinics)
+LOCATION:Clark Athletic Center\, Boston
+DESCRIPTION:Drop-off 8:30-9:00 AM\; pick-up 2:00-3:00 PM\nDetails: https://beaconsathletics.com/news/2026/12/22/womens-basketball-set-to-host-winter-break-clinic-december-28-30.aspx\nhttps://letherhoop.com/calendar
+URL:https://beaconsathletics.com/news/2026/12/22/womens-basketball-set-to-host-winter-break-clinic-december-28-30.aspx
+END:VEVENT
+END:VCALENDAR

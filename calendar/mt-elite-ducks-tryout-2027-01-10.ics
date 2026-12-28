@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mt-elite-ducks-tryout-2027-01-10@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Spring 2027 Girls Tryouts (MT Elite Ducks)
+LOCATION:Thayer Sports Center\, Braintree
+DESCRIPTION:Grades 3-5 2:30-3:45 PM\; grade 7 4:00-5:30 PM\; grades 6 and 8 5:30-7:00 PM\nDetails: https://www.mteliteducks.net/page/tryouts\nhttps://letherhoop.com/calendar
+URL:https://www.mteliteducks.net/page/tryouts
+END:VEVENT
+END:VCALENDAR

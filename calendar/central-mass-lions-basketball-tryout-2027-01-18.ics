@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:central-mass-lions-basketball-tryout-2027-01-18@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Spring 2027 tryouts (open to girls) (Central Mass Lions Basketball)
+LOCATION:Game On\, Fitchburg
+DESCRIPTION:6:30-8:00 PM\nDetails: https://basketballtrainer.com/worcester-ma-basketball-teams/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/worcester-ma-basketball-teams/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:team-white-mamba-camp-2026-12-29@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270101
+SUMMARY:Holiday Vacation Basketball Camp (Team White Mamba)
+LOCATION:The Pit\, 24 Industrial Road\, Walpole
+DESCRIPTION:10:00 AM - 2:00 PM\nDetails: https://www.teamwhitemamba.com/products/holiday-vacation-basketball-camp?pr_prod_strat=e5_desc&pr_rec_id=5d454a674&pr_rec_pid=7492431872080&pr_ref_pid=7470468857936&pr_request_id=6de4c0dd-2678-4f95-8e21-453f7aab6b19-1798193254&pr_seq=uniform\nhttps://letherhoop.com/calendar
+URL:https://www.teamwhitemamba.com/products/holiday-vacation-basketball-camp?pr_prod_strat=e5_desc&pr_rec_id=5d454a674&pr_rec_pid=7492431872080&pr_ref_pid=7470468857936&pr_request_id=6de4c0dd-2678-4f95-8e21-453f7aab6b19-1798193254&pr_seq=uniform
+END:VEVENT
+END:VCALENDAR

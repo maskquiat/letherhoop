@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:behn-basketball-camp-camp-2027-07-16@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:Co-ed Weekend Overnight (Behn Basketball Camp)
+LOCATION:Babson College\, Wellesley
+DESCRIPTION:\nDetails: https://www.behncamp.com/basketball/camps/curry-college-overnight-boys-girls-weekend/\nhttps://letherhoop.com/calendar
+URL:https://www.behncamp.com/basketball/camps/curry-college-overnight-boys-girls-weekend/
+END:VEVENT
+END:VCALENDAR

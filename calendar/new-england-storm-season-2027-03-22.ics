@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:new-england-storm-season-2027-03-22@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270614
+SUMMARY:Spring AAU Season (New England Storm)
+LOCATION:Danvers\, North Reading\, Methuen and Andover practice gyms
+DESCRIPTION:Practices 2 nights/week\; 6 tournaments\nDetails: https://new-england-storm.com/index.php/seasonsteams/spring/ne-storm-boys-spring/\nhttps://letherhoop.com/calendar
+URL:https://new-england-storm.com/index.php/seasonsteams/spring/ne-storm-boys-spring/
+END:VEVENT
+END:VCALENDAR

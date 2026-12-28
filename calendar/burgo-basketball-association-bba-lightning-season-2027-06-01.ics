@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:burgo-basketball-association-bba-lightning-season-2027-06-01@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270801
+SUMMARY:BBA Summer League - Instructional (co-ed Pre-K-2) (Burgo Basketball Association (BBA Lightning))
+LOCATION:South Dartmouth
+DESCRIPTION:\nDetails: https://mykidcamp.com/camps/ma/fall-river/sports/basketball\nhttps://letherhoop.com/calendar
+URL:https://mykidcamp.com/camps/ma/fall-river/sports/basketball
+END:VEVENT
+END:VCALENDAR

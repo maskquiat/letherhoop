@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jr-celtics-academy-summer-camp-phillips-academy-andover-deadline-2027-01-21@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Early bird registration ends (Jr. Celtics Academy Summer Camp - Phillips Academy Andover)
+LOCATION:Phillips Academy\, Andover
+DESCRIPTION:\nDetails: https://bostonceltics.leagueapps.com/camps/5227271-jca-summer-camp---phillips-academy-andover---session-1\nhttps://letherhoop.com/calendar
+URL:https://bostonceltics.leagueapps.com/camps/5227271-jca-summer-camp---phillips-academy-andover---session-1
+END:VEVENT
+END:VCALENDAR

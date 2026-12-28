@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:westborough-recreation-youth-basketball-registration-2027-01-04@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270302
+SUMMARY:Middle School Girls Interest-Only Sign-Up (historically low enrollment) (Westborough Recreation Youth Basketball)
+LOCATION:Westborough
+DESCRIPTION:\nDetails: https://westboroma.myrec.com/info/activities/program_details.aspx?ProgramID=29864\nhttps://letherhoop.com/calendar
+URL:https://westboroma.myrec.com/info/activities/program_details.aspx?ProgramID=29864
+END:VEVENT
+END:VCALENDAR

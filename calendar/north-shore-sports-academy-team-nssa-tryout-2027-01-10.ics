@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:north-shore-sports-academy-team-nssa-tryout-2027-01-10@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Spring 2027 AAU Tryouts - All Girls (North Shore Sports Academy (Team NSSA))
+LOCATION:Shore Country Day School\, Beverly
+DESCRIPTION:All girls 5:30-6:45 PM\nDetails: https://www.instagram.com/p/DhT1vr-ROTL/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DhT1vr-ROTL/
+END:VEVENT
+END:VCALENDAR

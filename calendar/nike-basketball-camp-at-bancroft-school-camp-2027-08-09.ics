@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-bancroft-school-camp-2027-08-09@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270814
+SUMMARY:Complete Skills (Nike Basketball Camp at Bancroft School)
+LOCATION:Bancroft School\, Worcester
+DESCRIPTION:\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-bancroft-school\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-bancroft-school
+END:VEVENT
+END:VCALENDAR

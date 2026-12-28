@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:chatham-recreation-beaches-youth-basketball-clinic-2026-12-29@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261231
+SUMMARY:Beast 'Em Basketball Clinic (boys and girls) (Chatham Recreation & Beaches Youth Basketball)
+LOCATION:Chatham Community Center\, Chatham
+DESCRIPTION:12:30-4:00 PM\nDetails: https://www.facebook.com/permalink.php?story_fbid=pfbid0Gihe3f9rCpZExJrn5S6AxKPg42hNVwWwVpxd5uPyzd8WaCuiF2y62BpDSu5uvQBwl&id=100009910962679\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0Gihe3f9rCpZExJrn5S6AxKPg42hNVwWwVpxd5uPyzd8WaCuiF2y62BpDSu5uvQBwl&id=100009910962679
+END:VEVENT
+END:VCALENDAR

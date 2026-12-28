@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hardwood-hustle-clinic-2027-02-04@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270226
+SUMMARY:Ball Handling Academy (Thursdays Feb 4\, 11\, 18 and 25) (Hardwood Hustle)
+LOCATION:Hardwood Hustle\, Middleton
+DESCRIPTION:K-2 4:30-5:30 PM\; grades 3-5 5:30-6:30 PM\; grades 6-8 6:30-7:30 PM\; grades 9-12 7:30-8:30 PM\nDetails: https://hardwood-hustle.com/camps-and-clinics/\nhttps://letherhoop.com/calendar
+URL:https://hardwood-hustle.com/camps-and-clinics/
+END:VEVENT
+END:VCALENDAR

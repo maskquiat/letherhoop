@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:framingham-parks-recreation-basketball-clinics-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270214
+SUMMARY:Anthony Co-ed Basketball Clinic Saturdays (Framingham Parks & Recreation Basketball Clinics)
+LOCATION:Stapleton School\, Framingham
+DESCRIPTION:9:30-11:00 AM\nDetails: https://framinghamma.myrec.com/forms/5993_2026_fall__winter_programs.pdf\nhttps://letherhoop.com/calendar
+URL:https://framinghamma.myrec.com/forms/5993_2026_fall__winter_programs.pdf
+END:VEVENT
+END:VCALENDAR

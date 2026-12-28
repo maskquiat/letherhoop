@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:worcester-academy-summer-basketball-clinic-camp-2027-06-14@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+SUMMARY:Summer Basketball Clinic (Worcester Academy Summer Basketball Clinic)
+LOCATION:Capozzoli Athletic Center\, Worcester
+DESCRIPTION:\nDetails: https://www.worcesteracademycamps.com/worcester-academy-basketball-clinic/\nhttps://letherhoop.com/calendar
+URL:https://www.worcesteracademycamps.com/worcester-academy-basketball-clinic/
+END:VEVENT
+END:VCALENDAR

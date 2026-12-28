@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:behn-basketball-camp-camp-2027-08-02@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270807
+SUMMARY:Co-ed Day Camp (Behn Basketball Camp)
+LOCATION:Babson College\, Wellesley
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.behncamp.com/basketball/camps/wellesley-basketball-camp-day-ma\nhttps://letherhoop.com/calendar
+URL:https://www.behncamp.com/basketball/camps/wellesley-basketball-camp-day-ma
+END:VEVENT
+END:VCALENDAR

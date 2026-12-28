@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mcw-starz-dana-barros-basketball-club-season-2027-03-22@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270728
+SUMMARY:Girls National MCW Starz AAU Spring Season 2027 (MCW Starz / Dana Barros Basketball Club)
+LOCATION:Stoughton
+DESCRIPTION:\nDetails: https://www.active.com/stoughton-ma/basketball/basketball-camps/girls-national-mcw-starz-aau-spring-season-2027\nhttps://letherhoop.com/calendar
+URL:https://www.active.com/stoughton-ma/basketball/basketball-camps/girls-national-mcw-starz-aau-spring-season-2027
+END:VEVENT
+END:VCALENDAR

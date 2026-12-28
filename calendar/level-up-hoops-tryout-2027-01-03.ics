@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:level-up-hoops-tryout-2027-01-03@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Spring 2027 Club Tryouts Round 2 (Level Up Hoops)
+LOCATION:Starland Sportsplex\, Hanover
+DESCRIPTION:\nDetails: https://starlandsports.com/sportsplex/basketball\nhttps://letherhoop.com/calendar
+URL:https://starlandsports.com/sportsplex/basketball
+END:VEVENT
+END:VCALENDAR

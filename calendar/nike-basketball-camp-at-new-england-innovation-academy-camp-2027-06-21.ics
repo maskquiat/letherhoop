@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-new-england-innovation-academy-camp-2027-06-21@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:Co-ed day camp (Nike Basketball Camp at New England Innovation Academy)
+LOCATION:New England Innovation Academy\, Marlborough
+DESCRIPTION:Mon-Thu 9:00 AM-3:00 PM\; Fri 9:00 AM-2:00 PM\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-ne-innovation-academy\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-ne-innovation-academy
+END:VEVENT
+END:VCALENDAR

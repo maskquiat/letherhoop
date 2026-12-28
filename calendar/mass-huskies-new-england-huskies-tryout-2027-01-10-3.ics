@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mass-huskies-new-england-huskies-tryout-2027-01-10-3@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Spring 2027 make-up tryouts grades 8-11 (Mass Huskies (New England Huskies))
+LOCATION:Dana Hall\, Wellesley
+DESCRIPTION:8:00-9:00 PM\nDetails: https://www.instagram.com/p/DhduKl8AlK4/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DhduKl8AlK4/
+END:VEVENT
+END:VCALENDAR

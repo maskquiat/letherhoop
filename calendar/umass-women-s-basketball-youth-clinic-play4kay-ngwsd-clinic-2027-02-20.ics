@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:umass-women-s-basketball-youth-clinic-play4kay-ngwsd-clinic-2027-02-20@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Play4Kay / NGWSD postgame youth clinic (after 1:00 PM game vs Toledo) (UMass Women's Basketball Youth Clinic (Play4Kay / NGWSD))
+LOCATION:Mullins Center\, Amherst
+DESCRIPTION:Postgame\, after 1:00 PM game\nDetails: https://umassathletics.com/sports/womens-basketball/schedule\nhttps://letherhoop.com/calendar
+URL:https://umassathletics.com/sports/womens-basketball/schedule
+END:VEVENT
+END:VCALENDAR

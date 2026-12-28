@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-st-mark-s-school-camp-2027-06-28@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270703
+SUMMARY:Complete Skills (Nike Basketball Camp at St. Mark's School)
+LOCATION:St. Mark's School\, Southborough
+DESCRIPTION:8:30 AM-2:30 PM (Fri to 1:30 PM)\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-st-marks-school\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-st-marks-school
+END:VEVENT
+END:VCALENDAR

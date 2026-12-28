@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:pgc-basketball-camps-springfield-college-registration-2027-02-01@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:2027 summer camp registration opens (PGC Basketball Camps (Springfield College))
+LOCATION:Springfield College\, Springfield
+DESCRIPTION:\nDetails: https://pgcbasketball.com/camps/playmaker-college-s/massachusetts-springfield-springfield-college-4/\nhttps://letherhoop.com/calendar
+URL:https://pgcbasketball.com/camps/playmaker-college-s/massachusetts-springfield-springfield-college-4/
+END:VEVENT
+END:VCALENDAR

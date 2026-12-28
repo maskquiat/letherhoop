@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:rebels-basketball-club-tryout-2027-01-24@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Spring 2027 girls tryouts (Rebels Basketball Club)
+LOCATION:
+DESCRIPTION:2 PM grades 3-5\; 3 PM grades 6-8\; 4 PM grades 9-12\nDetails: https://app.teamlinkt.com/register/go/rebelsbasketballclub/207025\nhttps://letherhoop.com/calendar
+URL:https://app.teamlinkt.com/register/go/rebelsbasketballclub/207025
+END:VEVENT
+END:VCALENDAR

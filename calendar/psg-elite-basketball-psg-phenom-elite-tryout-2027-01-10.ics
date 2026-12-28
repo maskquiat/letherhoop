@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:psg-elite-basketball-psg-phenom-elite-tryout-2027-01-10@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Spring 2027 Final Tryout - Girls (PSG Elite Basketball (PSG Phenom Elite))
+LOCATION:Lowell Catholic High School\, Lowell
+DESCRIPTION:Girls grades 3-11 6:15-7:30 PM\nDetails: https://www.instagram.com/p/DhBE0mFMUSJ/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DhBE0mFMUSJ/
+END:VEVENT
+END:VCALENDAR

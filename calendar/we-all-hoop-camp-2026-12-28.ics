@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:we-all-hoop-camp-2026-12-28@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:Winter Vacation Camp (co-ed) (We All Hoop)
+LOCATION:Milford Youth Center\, Milford
+DESCRIPTION:8:00-11:30 AM\nDetails: https://weallhoop.com/programs\nhttps://letherhoop.com/calendar
+URL:https://weallhoop.com/programs
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:high-hoops-basketball-hurricanes-tryout-2027-01-18@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Spring 2027 Girls Tryouts (High Hoops Basketball (Hurricanes))
+LOCATION:Hopkinton Middle School Brown Gym\, Hopkinton
+DESCRIPTION:11:00-11:55 AM\nDetails: https://www.highhoopsma.com/uxbridge/\nhttps://letherhoop.com/calendar
+URL:https://www.highhoopsma.com/uxbridge/
+END:VEVENT
+END:VCALENDAR

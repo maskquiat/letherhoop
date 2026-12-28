@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:arlington-basketball-club-arl-flight-season-2027-03-22@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270522
+SUMMARY:ARL Flight Spring 2027 AAU season (Arlington Basketball Club (ARL Flight))
+LOCATION:Arlington
+DESCRIPTION:\nDetails: https://www.arlingtonbasketballclub.com/copy-of-programs\nhttps://letherhoop.com/calendar
+URL:https://www.arlingtonbasketballclub.com/copy-of-programs
+END:VEVENT
+END:VCALENDAR

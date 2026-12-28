@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-framingham-state-university-camp-2027-07-26@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270731
+SUMMARY:Co-ed day camp Team Concept (Nike Basketball Camp at Framingham State University)
+LOCATION:Framingham State University\, Framingham
+DESCRIPTION:Mon-Thu 9:00 AM-3:00 PM\; Fri 9:00 AM-2:00 PM\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-framingham-state-university?x-craft-live-preview=2be1eb756c2f4f18d944bbab97fea70e28c611e93fc20e0bc3b830ab6a4d0678sjovhgvftm\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-framingham-state-university?x-craft-live-preview=2be1eb756c2f4f18d944bbab97fea70e28c611e93fc20e0bc3b830ab6a4d0678sjovhgvftm
+END:VEVENT
+END:VCALENDAR

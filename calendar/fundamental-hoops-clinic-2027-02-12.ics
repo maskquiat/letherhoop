@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:fundamental-hoops-clinic-2027-02-12@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270216
+SUMMARY:Ryan Bourque Invitational (town teams\, boys and girls) (Fundamental Hoops)
+LOCATION:Danvers / St. John's Prep / North Reading / Andover gyms
+DESCRIPTION:\nDetails: https://fundamentalhoops.sportngin.com/register/form/640381819\nhttps://letherhoop.com/calendar
+URL:https://fundamentalhoops.sportngin.com/register/form/640381819
+END:VEVENT
+END:VCALENDAR

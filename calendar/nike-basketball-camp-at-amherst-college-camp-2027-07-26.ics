@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-amherst-college-camp-2027-07-26@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270730
+SUMMARY:Coed Complete Skills III (Day/Half Day Camp) (Nike Basketball Camp at Amherst College)
+LOCATION:Amherst College\, Amherst
+DESCRIPTION:Mon-Thu 9AM-12PM half day\; 9AM-3PM full day\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-at-amherst-college\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-at-amherst-college
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:south-shore-wildcats-tryout-2027-01-06@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:2027 Spring Girls Tryouts (South Shore Wildcats)
+LOCATION:1203 Commercial St\, Weymouth
+DESCRIPTION:6-7 PM\nDetails: https://wildcatsbasketball.leagueapps.com/events/5261348-2027-spring-girls-tryouts?ngmp_2023_iframe_transition=1\nhttps://letherhoop.com/calendar
+URL:https://wildcatsbasketball.leagueapps.com/events/5261348-2027-spring-girls-tryouts?ngmp_2023_iframe_transition=1
+END:VEVENT
+END:VCALENDAR

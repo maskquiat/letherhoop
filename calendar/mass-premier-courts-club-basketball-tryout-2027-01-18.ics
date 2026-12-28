@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:mass-premier-courts-club-basketball-tryout-2027-01-18@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Spring 2027 Girls Club Tryouts (Mass Premier Courts Club Basketball)
+LOCATION:Mass Premier Courts\, Foxborough
+DESCRIPTION:\nDetails: https://www.instagram.com/p/Dg-SnmfynLX/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/Dg-SnmfynLX/
+END:VEVENT
+END:VCALENDAR

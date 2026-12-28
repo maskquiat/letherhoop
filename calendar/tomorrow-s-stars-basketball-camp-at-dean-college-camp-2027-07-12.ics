@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:tomorrow-s-stars-basketball-camp-at-dean-college-camp-2027-07-12@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270716
+SUMMARY:Girls Week - Tomorrow Stars Camp (Tomorrow's Stars Basketball Camp at Dean College)
+LOCATION:Dean College\, Franklin
+DESCRIPTION:9 AM-3 PM\nDetails: https://nickstrongathletics.com/tomorrows-stars/\nhttps://letherhoop.com/calendar
+URL:https://nickstrongathletics.com/tomorrows-stars/
+END:VEVENT
+END:VCALENDAR

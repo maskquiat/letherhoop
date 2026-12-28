@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakout-basketball-academy-tryout-2027-01-03@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Spring 2027 Tryouts - Girls Grades 3-5 (Breakout Basketball Academy)
+LOCATION:Breakout Basketball Academy\, Marshfield
+DESCRIPTION:Girls grades 3-4 1:10-2:10 PM\; girls grade 5 3:50-4:50 PM\nDetails: https://breakoutbasketball.net/springtryouts\nhttps://letherhoop.com/calendar
+URL:https://breakoutbasketball.net/springtryouts
+END:VEVENT
+END:VCALENDAR

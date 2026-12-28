@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:behn-basketball-camp-clinic-2027-02-16@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:February Vacation Basketball Clinic (Behn Basketball Camp)
+LOCATION:Babson College\, Wellesley
+DESCRIPTION:9:00 AM-12:00 PM\nDetails: https://www.behncamp.com/basketball/camps/february-vacation-basketball-clinic-behn-basketball-camp-babson-college/\nhttps://letherhoop.com/calendar
+URL:https://www.behncamp.com/basketball/camps/february-vacation-basketball-clinic-behn-basketball-camp-babson-college/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jr-celtics-academy-clinic-2027-03-14@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:JCA All-Girls Workshop - Women's History Month Edition (Jr. Celtics Academy)
+LOCATION:Auerbach Center\, Boston
+DESCRIPTION:\nDetails: https://bostonceltics.leagueapps.com/events/5157856-jca-all-girls-workshop---boston-ma---womens-history-month-edition-314\nhttps://letherhoop.com/calendar
+URL:https://bostonceltics.leagueapps.com/events/5157856-jca-all-girls-workshop---boston-ma---womens-history-month-edition-314
+END:VEVENT
+END:VCALENDAR

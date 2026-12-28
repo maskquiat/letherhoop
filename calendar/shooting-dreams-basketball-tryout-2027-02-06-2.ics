@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:shooting-dreams-basketball-tryout-2027-02-06-2@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Spring 2027 Girls Tryouts Grades 7+ (Shooting Dreams Basketball)
+LOCATION:Quabbin High School\, Barre
+DESCRIPTION:11:00 AM-12:00 PM\nDetails: https://www.instagram.com/p/DhETHN6C6GM/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DhETHN6C6GM/
+END:VEVENT
+END:VCALENDAR
