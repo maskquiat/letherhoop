@@ -249,7 +249,7 @@ label.inline input{width:20px;min-height:20px}
   <h2>For programs: get found by the families looking for you.</h2>
   <p style="max-width:46em">Basic listings are free, forever. Verification is never for sale. Paid plans add visibility, and are always labeled as featured.</p>
   <div class="tiers">
-    <div class="tier"><h3>Free listing</h3><div class="price">$0</div><ul><li>Name, location, ages and contact</li><li>Claim it and update it yourself</li><li>Verified status and last-confirmed date</li></ul></div>
+    <div class="tier"><h3>Free listing</h3><div class="price">$0</div><ul><li>Name, location, ages and contact</li><li>Claim it and send us updates anytime</li><li>Verified status and last-confirmed date</li></ul></div>
     <div class="tier"><h3>Tryout boost</h3><div class="price">$99 <small>per season</small></div><ul><li>Top of your county during tryouts</li><li>Included in tryout alert emails</li><li>Register-now button</li></ul></div>
     <div class="tier hi"><h3>Featured</h3><div class="price">$300 <small>per year</small></div><ul><li>Top placement all year</li><li>Photos, coach bios and a video</li><li>Every tryout and camp in alerts</li><li>Views and inquiry stats</li></ul></div>
     <div class="tier"><h3>County sponsor</h3><div class="price">$600+ <small>per year</small></div><ul><li>One sponsor per county and category</li><li>Newsletter feature</li><li>Everything in Featured</li></ul></div>
@@ -405,7 +405,7 @@ function setMode(kind, p){
   $('sKind').value = kind; $('sSlug').value = p?.slug || ''; if (p) $('sName').value = p.name;
   $('sTownWrap').hidden = kind !== 'new_program';
   $('sTitle').textContent = kind === 'claim' ? `Claim ${p ? p.name : 'your listing'}` : kind === 'update' ? `Update ${p ? p.name : 'a listing'}` : "Know a program we're missing?";
-  $('sLead').textContent = kind === 'claim' ? 'Tell us who you are. We confirm every claim before handing over the listing, and it stays free.' : kind === 'update' ? 'Tell us what changed and where you saw it. A person checks every update.' : "Lots of great programs only live on Instagram or Facebook. Tell us and we'll verify it.";
+  $('sLead').textContent = kind === 'claim' ? 'Tell us who you are. We\'ll check with the program, then make you the contact for this listing. Send us changes anytime and we\'ll review and post them. It\'s free.' : kind === 'update' ? 'Tell us what changed and where you saw it. A person checks every update.' : "Lots of great programs only live on Instagram or Facebook. Tell us and we'll verify it.";
   $('sBtn').textContent = kind === 'new_program' ? 'Send suggestion' : kind === 'claim' ? 'Send claim' : 'Send update';
   if (kind === 'claim') $('sRole').value = 'I run this program';
   $('locReplaces').innerHTML = '<option value="add">An additional location</option>' + (p?.locations || []).map((l, i) =>
