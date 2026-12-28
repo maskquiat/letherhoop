@@ -205,7 +205,7 @@ label.inline input{width:20px;min-height:20px}
     </form>
   </div>
   <div class="panel" id="suggest">
-    <h2 id="sTitle">Know a program we're missing?</h2>
+    <h2 id="sTitle" tabindex="-1" style="outline:none">Know a program we're missing?</h2>
     <p id="sLead">Lots of great programs only live on Instagram or Facebook. Tell us and we'll verify it.</p>
     <form id="suggestForm">
       <input type="hidden" id="sSlug"><input type="hidden" id="sKind" value="new_program">
@@ -389,7 +389,7 @@ $('heroSearch').addEventListener('submit', e => { e.preventDefault(); const v = 
 
 $('list').addEventListener('click', e => {
   const slug = e.target.closest('[data-fix]')?.dataset.fix;
-  if (slug) { setMode('update', all.find(p => p.slug === slug)); $('suggest').scrollIntoView({behavior:'smooth'}); $('sDetails').focus(); }
+  if (slug) { setMode('update', all.find(p => p.slug === slug)); $('suggest').scrollIntoView({behavior:'smooth'}); $('sTitle').focus({preventScroll:true}); }
 });
 
 fetch('events.json').then(r => r.json()).then(evs => {
@@ -421,7 +421,7 @@ function locationChange(){
 }
 // Program pages link here as #claim=<slug> or #update=<slug>; older ?claim= and ?update= links still work.
 { const h = location.hash.slice(1), qs = new URLSearchParams(/^(claim|update)=/.test(h) ? h : location.search), name = qs.get('update') || qs.get('claim');
-  if (name) addEventListener('lhh:data', () => { const p = all.find(x => x.name === name || x.slug === name); setMode(qs.get('claim') ? 'claim' : 'update', p); if (!p) $('sName').value = name; $('suggest').scrollIntoView(); $('sDetails').focus(); }, {once:true}); }
+  if (name) addEventListener('lhh:data', () => { const p = all.find(x => x.name === name || x.slug === name); setMode(qs.get('claim') ? 'claim' : 'update', p); if (!p) $('sName').value = name; $('suggest').scrollIntoView(); $('sTitle').focus({preventScroll:true}); }, {once:true}); }
 
 { const b = document.querySelector('.menu'), n = $('nav'); b.addEventListener('click', () => b.setAttribute('aria-expanded', n.classList.toggle('open'))); n.addEventListener('click', e => { if (e.target.closest('a')) { n.classList.remove('open'); b.setAttribute('aria-expanded', false); } }); }
 
