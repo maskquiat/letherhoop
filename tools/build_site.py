@@ -182,9 +182,9 @@ def head(title, desc, canonical, pre, extra=""):
 {extra}</head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="logo" href="{pre}index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4.5 17A11.5 3.6 0 0 1 27.5 17" fill="none" stroke="#ff6a2b" stroke-width="2.6" stroke-linecap="round"/><path d="M16 2.5 24 11h-4.6v18.5h-6.8V11H8z" fill="#ff3d8b"/><path d="M4.5 17A11.5 3.6 0 0 0 27.5 17" fill="none" stroke="#ff6a2b" stroke-width="2.6" stroke-linecap="round"/></svg>Let Her Hoop</a>
+  <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4.5 17A11.5 3.6 0 0 1 27.5 17" fill="none" stroke="#ff6a2b" stroke-width="2.6" stroke-linecap="round"/><path d="M16 2.5 24 11h-4.6v18.5h-6.8V11H8z" fill="#ff3d8b"/><path d="M4.5 17A11.5 3.6 0 0 0 27.5 17" fill="none" stroke="#ff6a2b" stroke-width="2.6" stroke-linecap="round"/></svg>Let Her Hoop</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav"><a href="{pre}path.html">Find her path</a><a href="{pre}index.html#find">Find programs</a><a href="{pre}calendar.html">Tryouts &amp; camps</a><a href="{pre}index.html#alerts">Tryout alerts</a><a href="{pre}index.html#suggest">Suggest a program</a><a href="{pre}index.html#programs">For programs</a><a href="{pre}about.html">About</a></nav>
+  <nav id="nav"><a href="{pre}path">Find her path</a><a href="/#find">Find programs</a><a href="{pre}calendar">Tryouts &amp; camps</a><a href="/#alerts">Tryout alerts</a><a href="/#suggest">Suggest a program</a><a href="/#programs">For programs</a><a href="{pre}about">About</a></nav>
 </div></header>
 """
 
@@ -192,7 +192,7 @@ def head(title, desc, canonical, pre, extra=""):
 FOOT = """<footer class="foot band"><div class="wrap">
   <p><b>Let Her Hoop</b> · Girls' basketball programs across __COVER__, with the date we last confirmed each one.</p>
   <p>Powered by Hoopers Academy. Hoopers Academy gets no special placement. Paid listings are always labeled, and verification is never sold.</p>
-  <p class="regions">Browse by region: __REGION_LINKS__ · <a href="__PRE__about.html">About</a> · <a href="__PRE__how-we-check.html">How we check listings</a></p>
+  <p class="regions">Browse by region: __REGION_LINKS__ · <a href="__PRE__about">About</a> · <a href="__PRE__how-we-check">How we check listings</a></p>
 </div></footer>
 <script>{const b=document.querySelector('.menu'),n=document.getElementById('nav');b&&b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})}</script>
 </body>
@@ -284,7 +284,7 @@ def region_links(pre):
         rs = [r for r in ACTIVE_REGIONS if region_state(r) == code]
         if rs:
             out.append(f"<b>{STATE_NAME[code]}:</b> " + " · ".join(
-                f'<a href="{pre}girls-basketball/{region_slug(r)}.html">{e(r)}</a>' for r in rs))
+                f'<a href="{pre}girls-basketball/{region_slug(r)}">{e(r)}</a>' for r in rs))
     return " &nbsp;|&nbsp; ".join(out)
 
 
@@ -356,7 +356,7 @@ def program_line(x, pre):
     bits = [x.get("area") or x["region"], x.get("ages") if x.get("ages") not in (None, "", "Not listed") else None,
             "Girls-only" if x.get("girlsOnly") else x.get("girls")]
     st = f'{x["status"]}' + (f', last confirmed {x["last"]}' if x.get("last") else "")
-    return (f'<li><a href="{pre}programs/{x["slug"]}.html"><b>{e(x["name"])}</b></a> · '
+    return (f'<li><a href="{pre}programs/{x["slug"]}"><b>{e(x["name"])}</b></a> · '
             f'{e(" · ".join(b for b in bits if b))} <span class="soft">({e(st)})</span></li>')
 
 
@@ -404,15 +404,15 @@ def region_page(region, programs, events, by_name):
         f'<h2>{e(CAT_PLURAL[c])} <span class="soft">({len(v)})</span></h2><ul class="plist">' + "".join(program_line(x, pre) for x in v) + "</ul>"
         for c, v in cats.items() if v)
     upcoming = ("".join(ev_card(x, pre, by_name) for x in ups[:12]) +
-                (f'<p><a href="{pre}calendar.html">See all {len(ups)} dates on the calendar →</a></p>' if len(ups) > 12 else "")) if ups \
+                (f'<p><a href="{pre}calendar">See all {len(ups)} dates on the calendar →</a></p>' if len(ups) > 12 else "")) if ups \
         else '<p class="soft">No upcoming dates on file yet for this region.</p>'
     faq_html = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)
     out.append(f"""<main>
 <section class="band phead"><div class="wrap">
-  <p class="crumb"><a href="{pre}index.html#find">Programs</a> › {e(region)}</p>
+  <p class="crumb"><a href="/#find">Programs</a> › {e(region)}</p>
   <h1>Girls' basketball in {e(region)}</h1>
   <p class="lead">{e(desc)}</p>
-  <p><a class="btn" href="{pre}path.html">Find her path</a> <a class="btn ghost" href="{pre}index.html#find">Search by ZIP</a></p>
+  <p><a class="btn" href="{pre}path">Find her path</a> <a class="btn ghost" href="/#find">Search by ZIP</a></p>
 </div></section>
 <section class="band"><div class="wrap narrow">
   {sections}
@@ -428,7 +428,7 @@ def region_page(region, programs, events, by_name):
 
 
 def contact_line():
-    form = 'To add or correct a program, use the <a href="index.html#suggest">Suggest a program form</a>.'
+    form = 'To add or correct a program, use the <a href="/#suggest">Suggest a program form</a>.'
     if EMAIL:
         return f'{form} For anything else, email <a href="mailto:{EMAIL}">{EMAIL}</a>.'
     return f'{form} For anything else, reach us through <a href="https://hoopersacademy.org">Hoopers Academy</a>.'
@@ -474,15 +474,15 @@ def about_page(programs):
   <p>Finding a place for a girl to play often comes down to word of mouth, or to search results for teams that stopped running years ago. We wanted one place where families can see what's near them and when each program was last confirmed.</p>
   <h2>What you can do here</h2>
   <ul>
-    <li><a href="index.html#find">Search programs near you</a> by ZIP code, state, level and type.</li>
-    <li><a href="path.html">Find her path</a> with five quick questions if you're not sure where to start.</li>
-    <li><a href="calendar.html">See upcoming tryouts and camps</a> on the calendar.</li>
-    <li><a href="index.html#suggest">Tell us about a program</a> we've missed or need to correct.</li>
+    <li><a href="/#find">Search programs near you</a> by ZIP code, state, level and type.</li>
+    <li><a href="path">Find her path</a> with five quick questions if you're not sure where to start.</li>
+    <li><a href="calendar">See upcoming tryouts and camps</a> on the calendar.</li>
+    <li><a href="/#suggest">Tell us about a program</a> we've missed or need to correct.</li>
   </ul>
   <h2>Who runs it</h2>
   <p>Let Her Hoop is run by <a href="https://hoopersacademy.org">Hoopers Academy</a>, a girls' basketball training program in New York's Hudson Valley. Hoopers Academy is listed like every other program and gets no special placement.</p>
   <h2>How it stays free</h2>
-  <p>Families never pay. Programs can choose to pay for extra visibility, and those placements are always labeled. Status and "last confirmed" dates are never for sale. Read more about <a href="how-we-check.html">how we check listings</a>.</p>
+  <p>Families never pay. Programs can choose to pay for extra visibility, and those placements are always labeled. Status and "last confirmed" dates are never for sale. Read more about <a href="how-we-check">how we check listings</a>.</p>
   <h2>Common questions</h2>
   {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
   <h2>Contact</h2>
@@ -514,7 +514,7 @@ def check_page(programs):
     <li><b>Source.</b> A link to where we found it, so you can check it yourself.</li>
   </ul>
   <h2>Where listings come from</h2>
-  <p>We research program websites, league and tournament pages, town recreation departments, school and parish announcements, and programs' own social media. Families suggest programs and send corrections, and programs can claim their listing for free. We review what families and programs send us before it goes live. Not every listing from our own research has been checked by hand, so we show you its status and link to the source whenever we have one. If something looks off, please <a href="index.html#suggest">let us know</a>.</p>
+  <p>We research program websites, league and tournament pages, town recreation departments, school and parish announcements, and programs' own social media. Families suggest programs and send corrections, and programs can claim their listing for free. We review what families and programs send us before it goes live. Not every listing from our own research has been checked by hand, so we show you its status and link to the source whenever we have one. If something looks off, please <a href="/#suggest">let us know</a>.</p>
   <h2>What money can and can't buy</h2>
   <p>Basic listings are free, forever. Programs can pay for extra visibility, and paid placements are always labeled. Verification, status and "last confirmed" dates are never for sale, and paid placement never changes the results of "Find her path."</p>
   <h2>What we don't collect</h2>
@@ -605,7 +605,7 @@ def ev_card(ev, pre, programs_by_name, show_program=True):
     label, cls = KIND.get(ev["kind"], ("Date", "k-season"))
     a = d(ev["start"])
     p = programs_by_name.get(ev["program"])
-    plink = f'<a href="{pre}programs/{p["slug"]}.html">{e(ev["program"])}</a>' if p else e(ev["program"])
+    plink = f'<a href="{pre}programs/{p["slug"]}">{e(ev["program"])}</a>' if p else e(ev["program"])
     url = f"{SITE}/calendar"
     region = p["region"] if p else ""
     return f"""<article class="ev" data-start="{ev['start']}" data-end="{ev['end']}" data-kind="{e(ev['kind'])}" data-region="{e(region)}" data-girls="{1 if ev.get('girlsOnly') else 0}">
@@ -667,12 +667,13 @@ def program_page(p, programs, events, programs_by_name):
     facts = [("Type", p.get("type")), ("Girls", p.get("girls")), ("Grades / ages", p.get("ages")),
              ("Region", p.get("region"))]
     rows = "".join(f"<tr><th>{e(k)}</th><td>{e(v)}</td></tr>" for k, v in facts if v and v != "Not listed")
-    upd = f"{pre}index.html?update={urllib.parse.quote(p['name'])}#suggest"
-    claim = f"{pre}index.html?claim={urllib.parse.quote(p['name'])}#suggest"
+    # After the "#", so search engines don't treat every form link as its own page.
+    upd = f"/#update={p['slug']}"
+    claim = f"/#claim={p['slug']}"
     out = [head(f"{p['name']} · girls' basketball · {p['region']} | Let Her Hoop", desc, url, pre, extra)]
     out.append(f"""<main>
 <section class="band phead"><div class="wrap">
-  <p class="crumb"><a href="{pre}index.html#find">Programs</a> › {e(p['region'])}</p>
+  <p class="crumb"><a href="/#find">Programs</a> › {e(p['region'])}</p>
   <h1>{e(p['name'])}</h1>
   <p class="where">{e(place(next((l for l in p.get('locations') or [] if l.get('home')), {})) or p.get('area'))}{f" · +{len(p['locations'])-1} more location{'s' if len(p['locations'])>2 else ''}" if len(p.get('locations') or [])>1 else ''} · {e(p['region'])}</p>
   <div class="tags">{'<span class="tag g">Girls-only</span>' if p.get('girlsOnly') else ''}<span class="tag">{e(p.get('cat'))}</span>{''.join(f'<span class="tag">{e(c)}</span>' for c in p.get('alsoCats') or [])}{f'<span class="tag">{e(p["ages"])}</span>' if p.get('ages') and p['ages'] != 'Not listed' else ''}</div>
@@ -707,7 +708,7 @@ def program_page(p, programs, events, programs_by_name):
 """)
     if near:
         cards = "".join(
-            f'<a class="mini" href="{x["slug"]}.html"><b>{e(x["name"])}</b><span>{e(x.get("area"))}</span>'
+            f'<a class="mini" href="{x["slug"]}"><b>{e(x["name"])}</b><span>{e(x.get("area"))}</span>'
             f'<span class="st {"Likely" if x["status"] == "Likely active" else x["status"]}"><i></i>{e(x["status"])}'
             f'{" · Girls-only" if x.get("girlsOnly") else ""}</span></a>' for x in near)
         out.append(f'<section class="band alt"><div class="wrap"><h2>More programs in {e(p["region"])}</h2><div class="minis">{cards}</div></div></section>\n')
@@ -747,7 +748,7 @@ def calendar_page(events, programs_by_name):
   <div class="panel cta">
     <h3>Run a program? Put your tryout dates here, free.</h3>
     <p>Send us the date, the age groups and a link. We check it and add it within a few days.</p>
-    <a class="btn" href="index.html#suggest">Send your dates</a>
+    <a class="btn" href="/#suggest">Send your dates</a>
   </div>
 </div></section>
 </main>
@@ -836,13 +837,13 @@ async function go(){{
   }}
   res.sort((a,b)=>b.sc-a.sc||a.d-b.d);
   LHH.event('path_complete',{{grade:ans.grade,level:ans.exp,goal:ans.goal,girls:ans.girls,matches:res.length}});
-  const card=r=>`<article class="match"><div class="mtop"><h3><a href="programs/${{esc(r.p.slug)}}.html">${{esc(r.p.name)}}</a></h3><span class="dist">${{r.d<1?'Under 1':Math.round(r.d)}} mi</span></div>
+  const card=r=>`<article class="match"><div class="mtop"><h3><a href="programs/${{esc(r.p.slug)}}">${{esc(r.p.name)}}</a></h3><span class="dist">${{r.d<1?'Under 1':Math.round(r.d)}} mi</span></div>
     <p class="mwhere">${{esc([r.l.venue,r.l.town].filter(Boolean).join(', '))}}${{r.l.roles&&r.l.roles.length?' ('+esc(r.l.roles.join(', '))+')':''}} · ${{esc(r.p.statusText)}}</p>
     <ul>${{r.why.map(w=>'<li>'+w+'</li>').join('')}}</ul>
-    <p class="mlinks"><a href="programs/${{esc(r.p.slug)}}.html">See the program</a>${{r.p.website?`<a href="${{esc(LHH.utm(r.p.website,r.p.slug))}}" target="_blank" rel="noopener" data-slug="${{esc(r.p.slug)}}">Visit their site</a>`:''}}</p></article>`;
+    <p class="mlinks"><a href="programs/${{esc(r.p.slug)}}">See the program</a>${{r.p.website?`<a href="${{esc(LHH.utm(r.p.website,r.p.slug))}}" target="_blank" rel="noopener" data-slug="${{esc(r.p.slug)}}">Visit their site</a>`:''}}</p></article>`;
   const top=res.slice(0,6),rest=res.slice(6);
-  $('results').innerHTML=res.length?`<h2>Her best matches</h2><p class="soft">${{res.length}} program${{res.length===1?'':'s'}} within ${{rad}} miles of ${{esc(z)}} fit. The best fits are first; always confirm dates and costs with the program.</p>${{top.map(card).join('')}}${{rest.length?`<details><summary>Show ${{rest.length}} more</summary>${{rest.map(card).join('')}}</details>`:''}}<p class="soft">Missing a program? <a href="index.html#suggest">Tell us about it.</a></p><p><button type="button" class="btn ghost" id="again">Start over</button></p>`
-    :`<h2>No close matches yet</h2><p>Nothing within ${{rad}} miles fits all of her answers. Try a longer drive, or "Doesn't matter" for girls-only. Our directory is growing every week; <a href="index.html#alerts">get tryout alerts</a> and we'll email you when programs near you post dates.</p><p><button type="button" class="btn ghost" id="again">Start over</button></p>`;
+  $('results').innerHTML=res.length?`<h2>Her best matches</h2><p class="soft">${{res.length}} program${{res.length===1?'':'s'}} within ${{rad}} miles of ${{esc(z)}} fit. The best fits are first; always confirm dates and costs with the program.</p>${{top.map(card).join('')}}${{rest.length?`<details><summary>Show ${{rest.length}} more</summary>${{rest.map(card).join('')}}</details>`:''}}<p class="soft">Missing a program? <a href="/#suggest">Tell us about it.</a></p><p><button type="button" class="btn ghost" id="again">Start over</button></p>`
+    :`<h2>No close matches yet</h2><p>Nothing within ${{rad}} miles fits all of her answers. Try a longer drive, or "Doesn't matter" for girls-only. Our directory is growing every week; <a href="/#alerts">get tryout alerts</a> and we'll email you when programs near you post dates.</p><p><button type="button" class="btn ghost" id="again">Start over</button></p>`;
   $('pathForm').hidden=true;$('results').hidden=false;$('pbar').style.width='100%';$('results').scrollIntoView({{behavior:'smooth'}});
   $('again').addEventListener('click',()=>show(0));
   $('results').querySelectorAll('a[data-slug]').forEach(a=>a.addEventListener('click',()=>LHH.track('site_click',a.dataset.slug,a.hostname)));
@@ -894,7 +895,7 @@ def main():
         (ROOT / "girls-basketball" / f"{region_slug(r)}.html").write_text(region_page(r, programs, events, by_name))
     home = (ROOT / "index.html").read_text()
     home = re.sub(r'<span class="regions">.*?</span>',
-                  f'<span class="regions">Browse by region: {region_links("")} · <a href="about.html">About</a> · <a href="how-we-check.html">How we check listings</a></span>',
+                  f'<span class="regions">Browse by region: {region_links("")} · <a href="about">About</a> · <a href="how-we-check">How we check listings</a></span>',
                   home, count=1, flags=re.S)
     # Real numbers in the page itself, so visitors and search engines never see a zero.
     for key, val in site_counts(programs).items():
