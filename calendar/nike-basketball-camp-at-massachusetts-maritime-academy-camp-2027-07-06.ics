@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-massachusetts-maritime-academy-camp-2027-07-06@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270710
+SUMMARY:Co-ed Middle School Elite camp (Nike Basketball Camp at Massachusetts Maritime Academy)
+LOCATION:Massachusetts Maritime Academy\, Buzzards Bay (Bourne)
+DESCRIPTION:9:00 AM-4:00 PM (last day to 12:00 PM)\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-mass-maritime-academy\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-mass-maritime-academy
+END:VEVENT
+END:VCALENDAR

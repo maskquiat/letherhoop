@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:basketball-by-behn-behn-hurricanes-tryout-2027-01-29@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Spring 2027 Makeup Tryout (Basketball by Behn / Behn Hurricanes)
+LOCATION:Burrell School\, Foxborough
+DESCRIPTION:7-8 PM\nDetails: https://basketballbybehn.com/hurricanes-player-registration/\nhttps://letherhoop.com/calendar
+URL:https://basketballbybehn.com/hurricanes-player-registration/
+END:VEVENT
+END:VCALENDAR

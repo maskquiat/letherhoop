@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:no-excuse-produce-basketball-tryout-2027-02-06-2@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Spring 2027 Girls AAU Tryouts Grades 9-11 (No Excuse Produce Basketball)
+LOCATION:Immanuel Lutheran Church\, Holden
+DESCRIPTION:1:30-3:00 PM\nDetails: https://basketballtrainer.com/worcester-ma-basketball-teams/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/worcester-ma-basketball-teams/
+END:VEVENT
+END:VCALENDAR

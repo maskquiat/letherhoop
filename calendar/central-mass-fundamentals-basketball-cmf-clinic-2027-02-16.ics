@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:central-mass-fundamentals-basketball-cmf-clinic-2027-02-16@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:February Vacation Clinic (Central Mass Fundamentals Basketball (CMF))
+LOCATION:Oak Middle School\, Shrewsbury
+DESCRIPTION:9:00 AM-12:00 PM\nDetails: https://basketballtrainer.com/worcester-ma-basketball-camps/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/worcester-ma-basketball-camps/
+END:VEVENT
+END:VCALENDAR

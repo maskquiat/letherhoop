@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:behn-basketball-camp-at-the-governor-s-academy-camp-2027-07-06@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270710
+SUMMARY:Behn Basketball Camp - Governor's Academy (coed ages 8-16) (Behn Basketball Camp at The Governor's Academy)
+LOCATION:The Governor's Academy\, Byfield (Newbury)
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.behncamp.com/basketball/camps/byfield-basketball-camp-day-ma/\nhttps://letherhoop.com/calendar
+URL:https://www.behncamp.com/basketball/camps/byfield-basketball-camp-day-ma/
+END:VEVENT
+END:VCALENDAR

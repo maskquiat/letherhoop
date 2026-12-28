@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-winsor-school-asa-hoops-camp-2027-06-14@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+SUMMARY:Complete Skills I (Nike Basketball Camp at Winsor School (ASA Hoops))
+LOCATION:Winsor School\, Boston
+DESCRIPTION:8:30 AM-2:00 PM\; last day until 1:30 PM\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-winsor-school\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-winsor-school
+END:VEVENT
+END:VCALENDAR

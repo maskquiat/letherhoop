@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:tri-town-basketball-mattapoisett-marion-rochester-recreation-season-2027-01-07@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270212
+SUMMARY:Co-ed Grade 2 Basketball practice/games (Tri-Town Basketball (Mattapoisett / Marion / Rochester Recreation))
+LOCATION:Center School\, Mattapoisett
+DESCRIPTION:Thursdays 5:30-6:30 PM or 6:30-7:30 PM\nDetails: https://www.mattrec.net/basketball\nhttps://letherhoop.com/calendar
+URL:https://www.mattrec.net/basketball
+END:VEVENT
+END:VCALENDAR

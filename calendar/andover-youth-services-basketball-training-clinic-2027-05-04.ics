@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:andover-youth-services-basketball-training-clinic-2027-05-04@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270602
+SUMMARY:Basketball Training - Spring 1 (Andover Youth Services Basketball Training)
+LOCATION:Cormier Youth Center\, Andover
+DESCRIPTION:Tue 3:45-4:30 PM\nDetails: https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30882\nhttps://letherhoop.com/calendar
+URL:https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30882
+END:VEVENT
+END:VCALENDAR

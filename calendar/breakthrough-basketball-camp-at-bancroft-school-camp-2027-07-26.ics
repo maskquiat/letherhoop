@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camp-at-bancroft-school-camp-2027-07-26@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270729
+SUMMARY:Breakthrough Basketball Camp (Breakthrough Basketball Camp at Bancroft School)
+LOCATION:Bancroft School\, Worcester
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.BreakthroughBasketball.com/camps/basketball-camp/worcester-ma\nhttps://letherhoop.com/calendar
+URL:https://www.BreakthroughBasketball.com/camps/basketball-camp/worcester-ma
+END:VEVENT
+END:VCALENDAR

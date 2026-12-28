@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:falmouth-recreation-youth-basketball-season-2027-01-09-2@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Youth Basketball Girls Grades 5-8 Saturday sessions (also Jan 16\, 2027\; see rec site for full schedule) (Falmouth Recreation Youth Basketball)
+LOCATION:Falmouth
+DESCRIPTION:9:00-10:00 AM\nDetails: https://falmouthma.myrec.com/info/facilities/details.aspx?ActivityID=144458\nhttps://letherhoop.com/calendar
+URL:https://falmouthma.myrec.com/info/facilities/details.aspx?ActivityID=144458
+END:VEVENT
+END:VCALENDAR

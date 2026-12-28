@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:shoot-straight-cambridge-deadline-2026-12-30@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Registration forms due (Shoot Straight (Cambridge))
+LOCATION:War Memorial Recreation Center / CRLS Al Coccoluto Gym\, Cambridge
+DESCRIPTION:\nDetails: https://www.cambridgema.gov/departments/humanserviceprograms/news/2026/12/shootstraight2026\nhttps://letherhoop.com/calendar
+URL:https://www.cambridgema.gov/departments/humanserviceprograms/news/2026/12/shootstraight2026
+END:VEVENT
+END:VCALENDAR

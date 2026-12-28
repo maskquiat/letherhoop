@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:west-suburban-ymca-youth-basketball-season-2027-01-04@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270215
+SUMMARY:Winter session girls basketball / YBA league (West Suburban YMCA Youth Basketball)
+LOCATION:West Suburban YMCA\, Newton
+DESCRIPTION:\nDetails: https://wsymca.org/youth-basketball\nhttps://letherhoop.com/calendar
+URL:https://wsymca.org/youth-basketball
+END:VEVENT
+END:VCALENDAR

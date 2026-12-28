@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:behn-basketball-camp-camp-2027-06-28@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270703
+SUMMARY:Behn Basketball Camp Lexington co-ed (Behn Basketball Camp)
+LOCATION:Lexington High School\, Lexington
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.ussportscamps.com/basketball/nike/behn-basketball-camp-lexington\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/behn-basketball-camp-lexington
+END:VEVENT
+END:VCALENDAR

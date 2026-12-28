@@ -55,6 +55,17 @@ for r, cs in {
 }.items():
     for c in cs.split(","):
         REGION[("PA", c)] = r
+for r, cs in {
+    "Boston": "suffolk",
+    "North Shore & Merrimack Valley": "essex",
+    "Middlesex County": "middlesex",
+    "Metro South & South Shore": "norfolk,plymouth",
+    "Worcester County": "worcester",
+    "Southeast MA & Cape Cod": "bristol,barnstable,dukes,nantucket",
+    "Western MA": "hampden,hampshire,franklin,berkshire",
+}.items():
+    for c in cs.split(","):
+        REGION[("MA", c)] = r
 
 CATS = ["AAU / travel club", "Town travel", "Rec league", "CYO", "Training", "Camp or clinic", "Other"]
 LEVELS = ["Elementary", "Middle school", "High school"]
@@ -145,7 +156,7 @@ def socials(r):
 
 def state_of(r):
     s = (r.get("state") or "NY").strip().upper()
-    return s if s in ("NY", "NJ", "CT", "PA") else "NY"
+    return s if s in ("NY", "NJ", "CT", "PA", "MA") else "NY"
 
 
 def locate(town, cty, state="NY"):

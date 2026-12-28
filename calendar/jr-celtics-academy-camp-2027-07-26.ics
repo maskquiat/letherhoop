@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jr-celtics-academy-camp-2027-07-26@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270731
+SUMMARY:JCA Summer Camp - Brighton TRACK All-Girls Session (Jr. Celtics Academy)
+LOCATION:The TRACK at New Balance\, Brighton\, Boston
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://bostonceltics.leagueapps.com/camps/5254475-jca-summer-camp---brighton-ma---track-all-girls-session\nhttps://letherhoop.com/calendar
+URL:https://bostonceltics.leagueapps.com/camps/5254475-jca-summer-camp---brighton-ma---track-all-girls-session
+END:VEVENT
+END:VCALENDAR

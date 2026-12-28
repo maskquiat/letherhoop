@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:wellesley-college-national-girls-women-in-sports-day-clinic-clinic-2027-02-13@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:National Girls & Women in Sports Day clinic (Wellesley College National Girls & Women in Sports Day Clinic)
+LOCATION:Dorothy Towne Fieldhouse\, Wellesley College
+DESCRIPTION:10:30 AM-12:30 PM\nDetails: https://wellesleyblue.com/news/2026/12/7/general-wellesley-athletics-to-host-national-girls-women-in-sports-day-clinic-on-february-13-2027.aspx\nhttps://letherhoop.com/calendar
+URL:https://wellesleyblue.com/news/2026/12/7/general-wellesley-athletics-to-host-national-girls-women-in-sports-day-clinic-on-february-13-2027.aspx
+END:VEVENT
+END:VCALENDAR

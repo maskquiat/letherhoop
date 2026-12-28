@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:chelsea-recreation-future-all-stars-k-2-basketball-registration-2027-01-12@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Chelsea Recreation Spring 2027 registration opens (Chelsea Recreation Future All Stars K-2 Basketball)
+LOCATION:Williams Building\, 180 Walnut Street\, Chelsea
+DESCRIPTION:4:00 PM\nDetails: https://recreation.chelseama.gov/Document%20Center/Program%20Guide/Program%20Guide.pdf\nhttps://letherhoop.com/calendar
+URL:https://recreation.chelseama.gov/Document%20Center/Program%20Guide/Program%20Guide.pdf
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:leventhal-sidman-jcc-basketball-clinics-clinic-2027-01-18@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:MLK Day Basketball Skills Clinic grades 3-8 (Leventhal-Sidman JCC Basketball Clinics)
+LOCATION:Leventhal-Sidman JCC\, Newton
+DESCRIPTION:9:00 AM-12:00 PM\nDetails: https://www.bostonjcc.org/calendar/mlk-day-basketball-skills-clinic-grades-3-8/2027-01-18/\nhttps://letherhoop.com/calendar
+URL:https://www.bostonjcc.org/calendar/mlk-day-basketball-skills-clinic-grades-3-8/2027-01-18/
+END:VEVENT
+END:VCALENDAR

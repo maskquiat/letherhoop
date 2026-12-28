@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:behn-basketball-camp-mashpee-camp-2027-08-09@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270814
+SUMMARY:Co-ed Behn Basketball Camp (Behn Basketball Camp - Mashpee)
+LOCATION:Mashpee High School\, Mashpee
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.behncamp.com/basketball/camps/mashpee-behn-basketball-camp-coed\nhttps://letherhoop.com/calendar
+URL:https://www.behncamp.com/basketball/camps/mashpee-behn-basketball-camp-coed
+END:VEVENT
+END:VCALENDAR

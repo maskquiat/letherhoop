@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:asa-wildcats-a-step-ahead-asa-hoops-tryout-2027-01-09@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Spring 2027 Wildcats AAU tryouts (ASA Wildcats (A Step Ahead / ASA Hoops))
+LOCATION:Dearborn Academy\, Newton
+DESCRIPTION:3:30-6:30 PM\nDetails: https://asahoops.com/asa-wildcats-every-way-to-play-this-year/\nhttps://letherhoop.com/calendar
+URL:https://asahoops.com/asa-wildcats-every-way-to-play-this-year/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:pa-athletics-basketball-at-curry-college-clinic-2026-12-28@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Winter Break Clinic (PA Athletics Basketball at Curry College)
+LOCATION:Curry College (Miller Field House)\, Milton
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.pa-athletics.com/service-page/winter-clinic-curry-december-28-30\nhttps://letherhoop.com/calendar
+URL:https://www.pa-athletics.com/service-page/winter-clinic-curry-december-28-30
+END:VEVENT
+END:VCALENDAR

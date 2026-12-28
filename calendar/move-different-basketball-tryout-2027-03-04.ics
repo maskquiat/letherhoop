@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:move-different-basketball-tryout-2027-03-04@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Girls AAU tryouts (Move Different Basketball)
+LOCATION:St. Theresa School Gym\, Somerville
+DESCRIPTION:7:00-8:30 PM\nDetails: https://www.movedifferentbasketball.com/\nhttps://letherhoop.com/calendar
+URL:https://www.movedifferentbasketball.com/
+END:VEVENT
+END:VCALENDAR

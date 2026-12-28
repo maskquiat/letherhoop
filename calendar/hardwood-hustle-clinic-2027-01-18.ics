@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hardwood-hustle-clinic-2027-01-18@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:MLK Day Skills Clinic (Hardwood Hustle)
+LOCATION:Hardwood Hustle\, Middleton
+DESCRIPTION:K-2 9-10 AM\; grades 3-5 10-11 AM\; grades 6-8 11 AM-12 PM\; grades 9-12 12-1 PM\nDetails: https://hardwood-hustle.com/camps-and-clinics/\nhttps://letherhoop.com/calendar
+URL:https://hardwood-hustle.com/camps-and-clinics/
+END:VEVENT
+END:VCALENDAR

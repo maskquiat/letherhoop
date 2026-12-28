@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-shore-country-day-school-asa-hoops-camp-2027-07-12@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270717
+SUMMARY:Nike Basketball Camp Complete Skills (co-ed) (Nike Basketball Camp at Shore Country Day School (ASA Hoops))
+LOCATION:Shore Country Day School\, Beverly
+DESCRIPTION:9:00 AM-3:00 PM full day\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-shore-country-day-school\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-shore-country-day-school
+END:VEVENT
+END:VCALENDAR

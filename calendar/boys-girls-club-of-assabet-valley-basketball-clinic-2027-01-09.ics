@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:boys-girls-club-of-assabet-valley-basketball-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270131
+SUMMARY:Biddy Basketball Girls K-2 Saturdays (Boys & Girls Club of Assabet Valley Basketball)
+LOCATION:Fowler Middle School\, Maynard
+DESCRIPTION:8:00 AM\nDetails: https://www.bgcav.org/fall-programs\nhttps://letherhoop.com/calendar
+URL:https://www.bgcav.org/fall-programs
+END:VEVENT
+END:VCALENDAR

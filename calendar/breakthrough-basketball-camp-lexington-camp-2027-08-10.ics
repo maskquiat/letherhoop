@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camp-lexington-camp-2027-08-10@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270813
+SUMMARY:Attack & Counter Camp (Breakthrough Basketball Camp Lexington)
+LOCATION:Minuteman High School\, Lexington
+DESCRIPTION:\nDetails: https://www.breakthroughbasketball.com/camps/basketball-camp/lexington-ma\nhttps://letherhoop.com/calendar
+URL:https://www.breakthroughbasketball.com/camps/basketball-camp/lexington-ma
+END:VEVENT
+END:VCALENDAR

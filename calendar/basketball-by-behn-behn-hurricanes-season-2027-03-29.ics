@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:basketball-by-behn-behn-hurricanes-season-2027-03-29@letherhoop.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Spring 2027 Hurricanes Season Start (Basketball by Behn / Behn Hurricanes)
+LOCATION:Foxboro/Braintree hubs
+DESCRIPTION:\nDetails: https://basketballbybehn.com/hurricanes-player-registration/\nhttps://letherhoop.com/calendar
+URL:https://basketballbybehn.com/hurricanes-player-registration/
+END:VEVENT
+END:VCALENDAR
