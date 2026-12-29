@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:burlington-parks-recreation-waterfront-youth-basketball-leag-camp-2027-02-22@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270227
+SUMMARY:February Break Basketball Camp grades 1-6 (Burlington Parks\, Recreation & Waterfront Youth Basketball League)
+LOCATION:Hunt Middle School\, Burlington
+DESCRIPTION:\nDetails: https://www.instagram.com/p/DfPlIwlHOj5/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DfPlIwlHOj5/
+END:VEVENT
+END:VCALENDAR

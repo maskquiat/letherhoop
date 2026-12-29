@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:middlebury-college-national-girls-and-women-in-sports-day-cl-clinic-2027-01-24@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Free NGWSD Clinic for girls K-8 (Middlebury College National Girls and Women in Sports Day Clinic)
+LOCATION:Peterson Family Athletic Complex\, Middlebury College\, Middlebury
+DESCRIPTION:9:00 AM-12:00 PM\nDetails: https://www.womenssportsfoundation.org/get-involved/ngwsd/events/\nhttps://letherhoop.com/calendar
+URL:https://www.womenssportsfoundation.org/get-involved/ngwsd/events/
+END:VEVENT
+END:VCALENDAR

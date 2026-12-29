@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hartford-parks-recreation-youth-basketball-vt-deadline-2027-01-05@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Grades K-2 registration deadline (Hartford Parks & Recreation Youth Basketball (VT))
+LOCATION:Hartford
+DESCRIPTION:\nDetails: https://hartfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=30002#0_148037\nhttps://letherhoop.com/calendar
+URL:https://hartfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=30002#0_148037
+END:VEVENT
+END:VCALENDAR

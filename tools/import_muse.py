@@ -68,6 +68,8 @@ for r, cs in {
         REGION[("MA", c)] = r
 for c in "providence,kent,washington,bristol,newport".split(","):
     REGION[("RI", c)] = "Rhode Island"
+for c in "addison,bennington,caledonia,chittenden,essex,franklin,grand isle,lamoille,orange,orleans,rutland,washington,windham,windsor".split(","):
+    REGION[("VT", c)] = "Vermont"
 
 CATS = ["AAU / travel club", "Town travel", "Rec league", "CYO", "Training", "Camp or clinic", "Other"]
 LEVELS = ["Elementary", "Middle school", "High school"]
@@ -158,7 +160,7 @@ def socials(r):
 
 def state_of(r):
     s = (r.get("state") or "NY").strip().upper()
-    return s if s in ("NY", "NJ", "CT", "PA", "MA", "RI") else "NY"
+    return s if s in ("NY", "NJ", "CT", "PA", "MA", "RI", "VT") else "NY"
 
 
 def locate(town, cty, state="NY"):

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:woodstock-recreation-center-youth-basketball-vt-season-2027-01-16@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270221
+SUMMARY:Girls 1st and 2nd grade basketball (Woodstock Recreation Center Youth Basketball (VT))
+LOCATION:Woodstock High School
+DESCRIPTION:8:30 AM - 9:30 AM\nDetails: https://woodstockvt.myrec.com/info/activities/program_details.aspx?ProgramID=16631\nhttps://letherhoop.com/calendar
+URL:https://woodstockvt.myrec.com/info/activities/program_details.aspx?ProgramID=16631
+END:VEVENT
+END:VCALENDAR
