@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:vermont-hoopsters-vh-basketball-registration-2027-02-01@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Vermont Hoopsters Annual Tournament registration opens on SE Tourney Machine (tournament Apr 10-11 2027) (Vermont Hoopsters (VH Basketball))
+LOCATION:Lamoille-area gyms incl Lamoille Union\, VTSU Johnson\, Peoples Academy
+DESCRIPTION:\nDetails: https://vlhbasketball.weebly.com/vermont-hoopsters-tournament.html\nhttps://letherhoop.com/calendar
+URL:https://vlhbasketball.weebly.com/vermont-hoopsters-tournament.html
+END:VEVENT
+END:VCALENDAR

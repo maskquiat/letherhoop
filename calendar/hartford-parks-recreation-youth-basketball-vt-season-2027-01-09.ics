@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hartford-parks-recreation-youth-basketball-vt-season-2027-01-09@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270221
+SUMMARY:1st and 2nd grade basketball (Hartford Parks & Recreation Youth Basketball (VT))
+LOCATION:Ottauquechee School Gym\, Hartford
+DESCRIPTION:1st grade 10:00-10:45 AM\; 2nd grade 11:00 AM-12:00 PM (Saturdays)\nDetails: https://hartfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=30002#0_148037\nhttps://letherhoop.com/calendar
+URL:https://hartfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=30002#0_148037
+END:VEVENT
+END:VCALENDAR

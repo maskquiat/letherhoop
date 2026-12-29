@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camp-rutland-camp-2027-07-13@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270716
+SUMMARY:Ball Handling and Scoring Skills Camp (Breakthrough Basketball Camp - Rutland)
+LOCATION:Rutland Recreation Center\, Rutland
+DESCRIPTION:\nDetails: https://www.breakthroughbasketball.com/camps/basketball-camp/rutland-vt\nhttps://letherhoop.com/calendar
+URL:https://www.breakthroughbasketball.com/camps/basketball-camp/rutland-vt
+END:VEVENT
+END:VCALENDAR
