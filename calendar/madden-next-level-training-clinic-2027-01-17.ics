@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:madden-next-level-training-clinic-2027-01-17@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Girls Only Basketball Clinic (Madden Next Level Training)
+LOCATION:Wide World of Indoor Sports\, North Smithfield
+DESCRIPTION:Grades 2-5 11:30 AM-1:00 PM\; Grades 6-8 1:45-3:00 PM\nDetails: https://www.facebook.com/WideWorldofIndoorSports/posts/pfbid0tBENz3FYRCEecZuPfozQmHknncbtqPRKNoAXZ9yeWKgfmU8W11SxgbeoNwGs1Utcl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/WideWorldofIndoorSports/posts/pfbid0tBENz3FYRCEecZuPfozQmHknncbtqPRKNoAXZ9yeWKgfmU8W11SxgbeoNwGs1Utcl
+END:VEVENT
+END:VCALENDAR

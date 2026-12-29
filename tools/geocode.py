@@ -48,7 +48,7 @@ if __name__=='__main__':
 
 
 # ---- Any supported state (added for New Jersey, Dec 2026) ----
-STATE_NAMES = {'NY': 'New York', 'NJ': 'New Jersey', 'CT': 'Connecticut', 'PA': 'Pennsylvania', 'MA': 'Massachusetts'}
+STATE_NAMES = {'NY': 'New York', 'NJ': 'New Jersey', 'CT': 'Connecticut', 'PA': 'Pennsylvania', 'MA': 'Massachusetts', 'RI': 'Rhode Island'}
 _by_state = {}
 
 

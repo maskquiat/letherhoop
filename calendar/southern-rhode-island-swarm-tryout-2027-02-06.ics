@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:southern-rhode-island-swarm-tryout-2027-02-06@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Southern Rhode Island Swarm Spring 2027 Tryout #1 (Southern Rhode Island Swarm)
+LOCATION:East Greenwich High School\, East Greenwich
+DESCRIPTION:6:00-9:00 PM (one 1-hour session per athlete)\nDetails: https://newengland.swarm-basketball.com/site/register/register?EventID=22649\nhttps://letherhoop.com/calendar
+URL:https://newengland.swarm-basketball.com/site/register/register?EventID=22649
+END:VEVENT
+END:VCALENDAR

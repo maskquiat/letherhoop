@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:coventry-parks-and-recreation-basketball-season-2027-01-30@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270328
+SUMMARY:Instructional Basketball winter session (Saturdays\; no class Feb 20) (Coventry Parks and Recreation Basketball)
+LOCATION:Coventry Town Hall Annex Gym\, Coventry
+DESCRIPTION:Grade K 8:00-8:45 AM\; Grades 1-2 9:00-9:45 AM\nDetails: https://coventryri.myrec.com/info/activities/program_details.aspx?ProgramID=31103\nhttps://letherhoop.com/calendar
+URL:https://coventryri.myrec.com/info/activities/program_details.aspx?ProgramID=31103
+END:VEVENT
+END:VCALENDAR

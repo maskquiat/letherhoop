@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:best-hoops-premier-basketball-camp-b-e-s-t-academy-clinic-2027-04-24@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270620
+SUMMARY:B.E.S.T. Academy Spring Skills Sessions 2027 (Apr 24\, May 1\, 8\, 15\, 22\, 24\, 29\, Jun 5\, 12\, 19) (Best Hoops Premier Basketball Camp (B.E.S.T. Academy))
+LOCATION:Bishop Hendricken High School\, Warwick
+DESCRIPTION:\nDetails: https://www.besthoopspremierbasketball.com/2018-camps\nhttps://letherhoop.com/calendar
+URL:https://www.besthoopspremierbasketball.com/2018-camps
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:rhode-island-magic-clinic-2027-03-22-2@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270608
+SUMMARY:Movement Skills Sessions (10 Monday sessions\, open to non-Magic players) (Rhode Island Magic)
+LOCATION:West Warwick Civic Center\, West Warwick
+DESCRIPTION:Mondays 7:00-8:00 PM\; no sessions Apr 19 or May 31\nDetails: https://www.rhodeislandmagic.com/spring-skill-development-practices\nhttps://letherhoop.com/calendar
+URL:https://www.rhodeislandmagic.com/spring-skill-development-practices
+END:VEVENT
+END:VCALENDAR

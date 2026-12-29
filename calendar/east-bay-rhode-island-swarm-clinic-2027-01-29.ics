@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:east-bay-rhode-island-swarm-clinic-2027-01-29@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270306
+SUMMARY:2027 East Bay Friday Winter Skills (East Bay Rhode Island Swarm)
+LOCATION:Colt Andrews Elementary School\, Bristol
+DESCRIPTION:6:30 PM-8:30 PM\nDetails: https://newengland.swarm-basketball.com/site/register/register?EventID=23229\nhttps://letherhoop.com/calendar
+URL:https://newengland.swarm-basketball.com/site/register/register?EventID=23229
+END:VEVENT
+END:VCALENDAR
