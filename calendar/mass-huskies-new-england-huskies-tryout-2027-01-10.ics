@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Let Her Hoop//Calendar//EN
 BEGIN:VEVENT
 UID:mass-huskies-new-england-huskies-tryout-2027-01-10@letherhoop.com
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Spring 2027 make-up tryouts grades 3-5 (Mass Huskies (New England Huskies))
