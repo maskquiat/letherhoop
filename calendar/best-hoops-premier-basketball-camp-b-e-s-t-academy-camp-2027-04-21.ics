@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:best-hoops-premier-basketball-camp-b-e-s-t-academy-camp-2027-04-21@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:School Vacation Week Mini-Camp (Best Hoops Premier Basketball Camp (B.E.S.T. Academy))
+LOCATION:Bishop Hendricken High School\, Warwick
+DESCRIPTION:\nDetails: https://www.besthoopspremierbasketball.com/2018-camps\nhttps://letherhoop.com/calendar
+URL:https://www.besthoopspremierbasketball.com/2018-camps
+END:VEVENT
+END:VCALENDAR

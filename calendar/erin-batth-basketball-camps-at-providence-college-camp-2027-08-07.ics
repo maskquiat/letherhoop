@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:erin-batth-basketball-camps-at-providence-college-camp-2027-08-07@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Elite Camp (Erin Batth Basketball Camps at Providence College)
+LOCATION:Alumni Hall\, Providence College\, Providence
+DESCRIPTION:9:00 AM-2:00 PM\nDetails: https://rosterwindow.substack.com/p/d1-womens-basketball-prospect-camps-dec-18-2026-mar-2027\nhttps://letherhoop.com/calendar
+URL:https://rosterwindow.substack.com/p/d1-womens-basketball-prospect-camps-dec-18-2026-mar-2027
+END:VEVENT
+END:VCALENDAR

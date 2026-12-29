@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:southern-rhode-island-swarm-tryout-2027-02-14@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Southern Rhode Island Swarm Spring 2027 Tryout #2 (Southern Rhode Island Swarm)
+LOCATION:Cole Middle School\, East Greenwich
+DESCRIPTION:9:00 AM-12:00 PM (one 1-hour session per athlete)\nDetails: https://newengland.swarm-basketball.com/site/register/register?EventID=22649\nhttps://letherhoop.com/calendar
+URL:https://newengland.swarm-basketball.com/site/register/register?EventID=22649
+END:VEVENT
+END:VCALENDAR

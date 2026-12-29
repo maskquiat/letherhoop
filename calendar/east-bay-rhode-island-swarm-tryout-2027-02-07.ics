@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:east-bay-rhode-island-swarm-tryout-2027-02-07@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:East Bay Rhode Island Swarm Spring 2027 Tryouts (East Bay Rhode Island Swarm)
+LOCATION:Tiverton/Warren (specific location to be announced)
+DESCRIPTION:6:00 PM-9:00 PM\nDetails: https://newengland.swarm-basketball.com/site/register/register?EventID=22637\nhttps://letherhoop.com/calendar
+URL:https://newengland.swarm-basketball.com/site/register/register?EventID=22637
+END:VEVENT
+END:VCALENDAR

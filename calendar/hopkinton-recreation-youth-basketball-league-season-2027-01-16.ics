@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:hopkinton-recreation-youth-basketball-league-season-2027-01-16@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270315
+SUMMARY:2027 Youth Basketball League regular season (Hopkinton Recreation Youth Basketball League)
+LOCATION:Ashaway School and Chariho Campus\, Hopkinton
+DESCRIPTION:Weekends\nDetails: https://www.facebook.com/HopkintonRecDept/posts/pfbid02NTZi6hXqVLNnMvU65sN3XfmQY6PMM4c5so8wbhvmQeYiHtZEdzxZBSqRvQVxGUnxl\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/HopkintonRecDept/posts/pfbid02NTZi6hXqVLNnMvU65sN3XfmQY6PMM4c5so8wbhvmQeYiHtZEdzxZBSqRvQVxGUnxl
+END:VEVENT
+END:VCALENDAR

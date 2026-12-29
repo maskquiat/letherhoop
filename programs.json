@@ -52828,7 +52828,7 @@
 "name": "Ocean Community YMCA Youth Basketball League",
 "state": "CT",
 "region": "Eastern CT",
-"area": "Stonington (New London)",
+"area": "Groton (New London)",
 "type": "Rec league",
 "cat": "Rec league",
 "girls": "Co-ed",
@@ -52844,20 +52844,20 @@
 "slug": "ocean-community-ymca-youth-basketball-league",
 "locations": [
 {
-"town": "Stonington",
-"venue": "Westerly-Pawcatuck Branch (Pawcatuck)",
-"roles": [],
-"lat": 41.3664,
-"lng": -71.9155,
-"geo": "town",
-"home": true
-},
-{
 "town": "Groton",
 "venue": "Naik Family Branch (Mystic)",
 "roles": [],
 "lat": 41.3572,
 "lng": -72.0579,
+"geo": "town",
+"home": true
+},
+{
+"town": "Westerly",
+"venue": "Westerly-Pawcatuck Branch",
+"roles": [],
+"lat": 41.3691,
+"lng": -71.8126,
 "geo": "town"
 }
 ],
@@ -52872,8 +52872,8 @@
 "url": "https://www.instagram.com/oceancommunityymca"
 }
 ],
-"lat": 41.3664,
-"lng": -71.9155,
+"lat": 41.3572,
+"lng": -72.0579,
 "geo": "town"
 },
 {
@@ -53269,6 +53269,22 @@
 "roles": [],
 "lat": 41.3664,
 "lng": -71.9155,
+"geo": "town"
+},
+{
+"town": "Westerly",
+"venue": "Westerly High School",
+"roles": [],
+"lat": 41.3691,
+"lng": -71.8126,
+"geo": "town"
+},
+{
+"town": "Richmond",
+"venue": "Chariho Middle School and Chariho High School",
+"roles": [],
+"lat": 41.5041,
+"lng": -71.663,
 "geo": "town"
 }
 ],
@@ -108294,7 +108310,7 @@
 "area": "Boston (Suffolk)",
 "type": "AAU / travel club",
 "cat": "AAU / travel club",
-"girls": "Co-ed",
+"girls": "Girls teams",
 "girlsOnly": false,
 "ages": "Grades 5-11; ages 10-17 training",
 "levels": [
@@ -108316,6 +108332,14 @@
 "lng": -71.0707,
 "geo": "town",
 "home": true
+},
+{
+"town": "South Kingstown",
+"venue": "Luckii Elite Training Facility",
+"roles": [],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town"
 }
 ],
 "notes": "Boston venue given by DM on flyer, not publicly listed; spring interest open Dec 2026",
@@ -112941,6 +112965,4288 @@
 "website": "https://www.ymcaofcm.org/programs/basketball/",
 "lat": 42.2759,
 "lng": -71.8168,
+"geo": "town"
+},
+{
+"name": "Barrington Youth Basketball Association (BYBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Barrington (Bristol)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27",
+"evidence": "Recreational league (divisions 3/4, 5/6, 7/8) and competitive Metro West travel teams chosen by tryout, three tryout sessions for boys and girls grades 3-8; Barrington residents only",
+"source": "https://bybahoops.leagueapps.com/pages/program_guide?ngmp_2023_iframe_transition=1",
+"slug": "barrington-youth-basketball-association-byba",
+"locations": [
+{
+"town": "Barrington",
+"venue": "Barrington Middle School; Barrington High School",
+"roles": [],
+"lat": 41.7443,
+"lng": -71.3175,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 rec league Oct 19 2026-Feb 9 2027 and travel Sep 24 2026-Mar 23 2027 on LeagueApps (season starts before 2026-12-29, so no date rows). Girls travel grades 3-8 confirmed on association profile.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://bybahoops.leagueapps.com/leagues?ngmp_2023_iframe_transition=1",
+"email": "info@bybahoops.com",
+"lat": 41.7443,
+"lng": -71.3175,
+"geo": "town"
+},
+{
+"name": "Bayside Family YMCA Youth Basketball (Jr. Celtics / 3-on-3)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Barrington (Bristol)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 5+ (Jr. Celtics); grades 4-6 (3-on-3)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Jr. Celtics Leagues 12-week co-ed youth league and Friday-night 3-on-3 league grades 4-6 at Bayside Family YMCA",
+"source": "https://www.instagram.com/p/Dd7JtA-GtFJ/",
+"slug": "bayside-family-ymca-youth-basketball-jr-celtics-3-on-3",
+"locations": [
+{
+"town": "Barrington",
+"venue": "Bayside Family YMCA",
+"roles": [],
+"lat": 41.7443,
+"lng": -71.3175,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Jr. Celtics co-ed ages 5-15 per YMCA of Greater Providence post; season week of Nov 9 2026-Feb 13 2027 award ceremony; 3-on-3 Nov 13 2026-Feb 12 2027 Fri 6-7:30pm. Season starts before 2026-12-29, no date rows. 2026-27 season: Jr. Celtics from week of Nov 9 2026, award ceremony Feb 13 2027; 3-on-3 Nov 13 2026-Feb 12 2027. Jr. Celtics described as co-ed ages 5-15 in YMCA of Greater Providence post.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"phone": "401-245-2444",
+"lat": 41.7443,
+"lng": -71.3175,
+"geo": "town"
+},
+{
+"name": "Bristol Warren Youth Basketball Wolfpack",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Bristol (Bristol)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Travel grades 3-8; Littles rec kindergarten-grade 5",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "RIYBA/Metrowest RI travel teams (girls and boys grades 3-8, Dec-Mar) plus Wolfpack Littles rec league with Girls Instructional grades 1-2 and Girls Elementary grades 3-5; run by Boys & Girls Club of East Providence",
+"source": "https://www.facebook.com/epbgcathletics/posts/pfbid02N44tpdTbwkefwcyowDKCm1d3imH39KHj2VCxZFTxzUJUFQvm19ibaPrJrtz4rRnul",
+"slug": "bristol-warren-youth-basketball-wolfpack",
+"locations": [
+{
+"town": "Bristol",
+"venue": "",
+"roles": [],
+"lat": 41.6825,
+"lng": -71.2676,
+"geo": "town",
+"home": true
+},
+{
+"town": "Warren",
+"venue": "Kickemuit Middle School, 525 Child Street",
+"roles": [],
+"lat": 41.7256,
+"lng": -71.2702,
+"geo": "town"
+}
+],
+"notes": "Travel tryouts Oct 7 & 14 2026 at Kickemuit; 5th grade girls game listed Dec 13 2026. Littles 8-week league started Dec 5 (2026), Saturdays 12-4pm. Operator is based in East Providence but program is Bristol/Warren-based; county set to Bristol per slice rule (venue in Warren, Bristol County).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"email": "athletics@epbgc.org",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/epbgcathletics"
+}
+],
+"lat": 41.6825,
+"lng": -71.2676,
+"geo": "town"
+},
+{
+"name": "East Bay Rhode Island Swarm",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Bristol (Bristol)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "East Bay branch of Swarm New England; spring AAU tryouts and Friday winter skills program for boys and girls",
+"source": "https://newengland.swarm-basketball.com/site/register/register?EventID=22637",
+"slug": "east-bay-rhode-island-swarm",
+"locations": [
+{
+"town": "Bristol",
+"venue": "Colt Andrews Elementary School",
+"roles": [],
+"lat": 41.6825,
+"lng": -71.2676,
+"geo": "town",
+"home": true
+},
+{
+"town": "Tiverton",
+"venue": "Tiverton/Warren tryout location to be announced",
+"roles": [],
+"lat": 41.6338,
+"lng": -71.1808,
+"geo": "town"
+},
+{
+"town": "Warren",
+"venue": "",
+"roles": [],
+"lat": 41.7256,
+"lng": -71.2702,
+"geo": "town"
+},
+{
+"town": "Barrington",
+"venue": "",
+"roles": [],
+"lat": 41.7443,
+"lng": -71.3175,
+"geo": "town"
+}
+],
+"notes": "Swarm is Under Armour powered per its RI pages; no shoe-circuit (UAA/EYBL/3SSB) team designation shown for East Bay branch. Winter skills at Colt Andrews, Bristol Jan 29-Mar 5 2027.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic"
+],
+"website": "https://newengland.swarm-basketball.com/page/east-bay-ri",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/swarmnewengland"
+}
+],
+"lat": 41.6825,
+"lng": -71.2676,
+"geo": "town"
+},
+{
+"name": "Girls Basketball Camp of Rhode Island (Burns Elite Training)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Barrington (Bristol)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Girls overnight/full-day camp at St. Andrew's School led by college coaches; skill development, scrimmages, leadership and recruiting education",
+"source": "https://www.facebook.com/groups/784486224965952/permalink/26694622310192322/",
+"slug": "girls-basketball-camp-of-rhode-island-burns-elite-training",
+"locations": [
+{
+"town": "Barrington",
+"venue": "St. Andrew's School",
+"roles": [],
+"lat": 41.7443,
+"lng": -71.3175,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Second RI year Jun 28-Jul 2 2026 per May 2026 post. No 2027 dates found. Same venue/director as Nike Girls Camp St. Andrew's - possible rebrand/overlap, verify before loading both. Second year ran Jun 28-Jul 2 2026; no 2027 dates posted found. Organizers are college coaches from outside RI; camp base/venue is Barrington.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Training"
+],
+"email": "Burns_elitetraining@outlook.com",
+"phone": "781-844-2980",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/thebasketballcampof"
+}
+],
+"lat": 41.7443,
+"lng": -71.3175,
+"geo": "town"
+},
+{
+"name": "Mike Tully Basketball Camp at Roger Williams University",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Bristol (Bristol)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7-15; Grades 1-10",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Boys & girls day camp at Roger Williams University led by Hawks coaching staff; daily games, skill contests, teaching stations",
+"source": "https://register.ryzer.com/camp.cfm?id=322614",
+"slug": "mike-tully-basketball-camp-at-roger-williams-university",
+"locations": [
+{
+"town": "Bristol",
+"venue": "Roger Williams University",
+"roles": [],
+"lat": 41.6825,
+"lng": -71.2676,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Aggregator listing only: Jul 13-16 2026 ages 7-15; camp run at RWU since 2003 per listing. No 2027 dates or official camp page verified; also an Elite Prospect Camp Oct 4 2026 (girls eligibility not stated). Verify official page before loading. Ran Jul 13-16 2026; no 2027 dates posted found. No current Roger Williams women's basketball ID camp found (last found 2019).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://register.ryzer.com/camp.cfm?id=322614",
+"lat": 41.6825,
+"lng": -71.2676,
+"geo": "town"
+},
+{
+"name": "Our Lady of Mount Carmel School CAL Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Bristol (Bristol)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Not listed",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Mar 2025",
+"evidence": "Catholic Athletic League basketball offered as after-school athletics; Our Lady of Mount Carmel won Girls Junior D2 parish division in 2025 Diocesan tournament",
+"source": "https://thericatholic.com/stories/young-athletes-showcase-skills-and-sportsmanship-on-the-court,14790",
+"slug": "our-lady-of-mount-carmel-school-cal-basketball",
+"locations": [
+{
+"town": "Bristol",
+"venue": "Our Lady of Mount Carmel School",
+"roles": [],
+"lat": 41.6825,
+"lng": -71.2676,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Current school athletics page lists CAL Basketball without ages/gender detail; girls proof is 2025 tournament result.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://olmcri.org/activities-athletics",
+"email": "school@olmcri.org",
+"phone": "401-253-8455",
+"lat": 41.6825,
+"lng": -71.2676,
+"geo": "town"
+},
+{
+"name": "St. Elizabeth Church Basketball Program (CYO)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Bristol (Bristol)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Instructional grades 1-3; boys & girls grades 4-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Parish CYO basketball league revived 2026: instructional 1st-3rd grade and grades 4-8 boys and girls, winter/spring season",
+"source": "https://www.facebook.com/saitelizabethchurch.net/posts/pfbid0ZS1oGTbDgf5nuRbzTqobs9oUCkDjjSpiGrjmnPBnXYgLWeewjfkweqetenyXLgd4l",
+"slug": "st-elizabeth-church-basketball-program-cyo",
+"locations": [
+{
+"town": "Bristol",
+"venue": "St. Elizabeth Church Gymnasium, 577 Wood Street",
+"roles": [],
+"lat": 41.6825,
+"lng": -71.2676,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Registration open Sept-Oct 2026, season dates TBD on flyer; CYO Google form via parish Facebook. Flyer contact phones omitted (individuals).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"lat": 41.6825,
+"lng": -71.2676,
+"geo": "town"
+},
+{
+"name": "St. Luke School CAL Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Barrington (Bristol)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Junior and Grammar divisions",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Mar 2026",
+"evidence": "Catholic Athletic League (Diocese of Providence) school basketball; girls junior team placed second in CAL tournament reported Mar 2026; girls grammar team won CAL D1 school title in 2025",
+"source": "https://church-bulletin.org/bulletin/saint-luke-church-barrington-ri-02806/2026-03-22.pdf",
+"slug": "st-luke-school-cal-basketball",
+"locations": [
+{
+"town": "Barrington",
+"venue": "St. Luke School",
+"roles": [],
+"lat": 41.7443,
+"lng": -71.3175,
+"geo": "town",
+"home": true
+}
+],
+"notes": "CAL is Diocese of Providence league (formerly CYO). Eligibility likely school/parish based; confirm with school.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://church-bulletin.org/bulletin/saint-luke-church-barrington-ri-02806/2026-03-22.pdf",
+"phone": "401-246-0990",
+"lat": 41.7443,
+"lng": -71.3175,
+"geo": "town"
+},
+{
+"name": "Warren Parks & Recreation Basketball Summer League",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warren (Bristol)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Girls grades 5-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Aug 2026",
+"evidence": "Outdoor summer league at Jamiel Park Courts; girls grades 5-8 Mon/Wed, separate boys schedule",
+"source": "https://www.instagram.com/reel/DXxMlU_h_ji/",
+"slug": "warren-parks-recreation-basketball-summer-league",
+"locations": [
+{
+"town": "Warren",
+"venue": "Jamiel Park Courts",
+"roles": [],
+"lat": 41.7256,
+"lng": -71.2702,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Summer 2026: girls Jul 13-Aug 12 Mon/Wed, $50/player, register warrenri.myrec.com. No 2027 dates posted yet.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "http://WARRENRI.MYREC.COM/info/facilities/default.aspx",
+"email": "warrenrecreation@gmail.com",
+"phone": "(401) 824-4623",
+"lat": 41.7256,
+"lng": -71.2702,
+"geo": "town"
+},
+{
+"name": "1% Better with Coach Bay",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warwick (Kent)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Skills clinics for boys and girls (dribbling, shooting, passing, defense, finishing, competitive drills)",
+"source": "https://www.instagram.com/p/DhiVUiQigj7/",
+"slug": "1-better-with-coach-bay",
+"locations": [
+{
+"town": "Warwick",
+"venue": "Boys & Girls Club of Warwick, 42 Frederick St and 340 Oakland Beach Ave",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+},
+{
+"town": "North Kingstown",
+"venue": "North Kingstown (outdoor court)",
+"roles": [],
+"lat": 41.5897,
+"lng": -71.4563,
+"geo": "town"
+}
+],
+"notes": "Registration by contacting coach directly per flyers; some clinics registered via Higher Learning Basketball; Jan 2, 2027 flyer does not state ages, grades 3-8 from Apr 2026 clinic Mya Lambert Camp Jul 14-16 2026 in North Kingstown; Good Friday clinic Apr 3 2026 boys and girls grades 3-8 in Warwick via Higher Learning. Camp flyer did not state ages/grades or girls eligibility wording; girls confirmed via clinic. Verify 2027. Also: (one camp listing did not state girls; clinic listing confirms boys & girls) flyer photos show girls and boys playing and the camp is named for a girls player, but the flyer text found does not state ages/grades or gender eligibility, so ages are left blank. First annual camp July 14-16 2026, 9am-12pm. Registration address on flyer omitted as it may be residential; no website found.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/1percentbetterwithcoachbay"
+}
+],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "Best Hoops Premier Basketball Camp (B.E.S.T. Academy)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warwick (Kent)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7-18 summer camp; grades 1-8 mini-camp/clinics; grades 3-8 B.E.S.T. Academy",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Summer day camp weeks, school-vacation mini-camp, shooting/perimeter clinics and B.E.S.T. Academy skills sessions for boys and girls",
+"source": "https://www.besthoopspremierbasketball.com/2018-camps",
+"slug": "best-hoops-premier-basketball-camp-b-e-s-t-academy",
+"locations": [
+{
+"town": "Warwick",
+"venue": "Bishop Hendricken High School, 2615 Warwick Ave",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Camp day 9am-2pm per FAQ; B.E.S.T. sessions capped at first 15 registered",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://www.besthoopspremierbasketball.com",
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "Coventry Basketball Camp (Coventry High School)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Coventry (Kent)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Entering grades 1-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Aug 2026",
+"evidence": "Summer basketball camp for boys and girls of all skill levels run by the Coventry High School coach and girls basketball team; supports the high school team",
+"source": "https://www.instagram.com/p/Db_GXZyxz65/",
+"slug": "coventry-basketball-camp-coventry-high-school",
+"locations": [
+{
+"town": "Coventry",
+"venue": "Coventry High School",
+"roles": [],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town",
+"home": true
+}
+],
+"notes": "School-based camp outside school season Aug 17-20 2026; no program website or public contact found (announced on coach account)",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town"
+},
+{
+"name": "Coventry Hoopsters Basketball Camp",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Coventry (Kent)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7-13 (2025 weeks ages 7-10 and 10-13)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Annual summer basketball camp for boys and girls; 25th year in 2026 with two June-July weeks",
+"source": "",
+"slug": "coventry-hoopsters-basketball-camp",
+"locations": [
+{
+"town": "Coventry",
+"venue": "Feinstein Middle School (Coventry); Johnston Indoor Recreation Center in 2026 (relocated while Coventry gyms under construction)",
+"roles": [],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Boys and girls stated on 2025 camp flyer; 2026 camp moved to Johnston for that summer only per organizer post; organizer personal phone/email omitted",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town"
+},
+{
+"name": "Coventry Parks and Recreation Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Coventry (Kent)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades K-2 instructional; finished grades 3-11 summer league",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026",
+"evidence": "Town summer co-ed basketball league (boys and girls grades 3-11 in 2026) plus Saturday instructional basketball skills classes grades K-2 with no games",
+"source": "https://coventryri.myrec.com/info/activities/program_details.aspx?ProgramID=31291",
+"slug": "coventry-parks-and-recreation-basketball",
+"locations": [
+{
+"town": "Coventry",
+"venue": "Coventry Town Hall Annex Gym; Paine Field basketball court",
+"roles": [],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026 summer league divisions listed as co-ed by completed grade; Parks Instagram 2026-05-26 calls it Youth Basketball League boys and girls grades 3-11; instructional page says children grades K-2 (girls not separately stated for that class)",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://coventryri.myrec.com",
+"email": "parksandrecreation@coventryri.gov",
+"phone": "(401) 822-9107",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/coventryriparksandrec"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/coventryparksrecri"
+}
+],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town"
+},
+{
+"name": "Coventry Youth Basketball Association (Coventry Basketball)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Coventry (Kent)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-8 (Little Legends K-1; girls travel grades 3-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town rec league plus girls and boys travel teams; travel players must register for rec; 2026-2027 registration closed Sept 2026 with Oct 2026 travel tryouts",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UvFbUfErvkPWZWSpcBgAwsKJfMskyun8y9pqngvDWb7KJndhWwCetTTxndwbxyCcl&id=100064150866817",
+"slug": "coventry-youth-basketball-association-coventry-basketball",
+"locations": [
+{
+"town": "Coventry",
+"venue": "Alan Shawn Feinstein Middle School (ASFMS); Washington Oak Elementary",
+"roles": [],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls travel tryouts Oct 2026 grades 3/4-8 at ASFMS; travel schedule joint effort with RIYBA per CYBA operations doc; rec divisions detail beyond Little Legends not stated on pages read",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://www.coventrybasketball.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/covbball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100064150866817"
+}
+],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town"
+},
+{
+"name": "East Greenwich Basketball Association (EGBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "East Greenwich (Kent)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Kindergarten-12th grade house league; girls travel grades 3-8; girls EG3 summer rising K-5",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "House league for East Greenwich boys and girls, travel teams in RI Metrowest/RIYBA tournaments, MLK Jr. tournament, EG3 girls summer hoops and girls clinics",
+"source": "https://www.eghoops.com/aboutus",
+"slug": "east-greenwich-basketball-association-egba",
+"locations": [
+{
+"town": "East Greenwich",
+"venue": "East Greenwich High School; Cole Middle School; New England Institute of Technology outdoor courts",
+"roles": [],
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Oct 2026 travel tryouts listed girls grades 3-8 at Cole Middle School; EG3 girls summer Wednesdays June 10-July 15 2026 at NEIT outdoor courts per registration listing",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://www.eghoops.com",
+"email": "egbatravel02818@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/egbaballers"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/eghoops"
+}
+],
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town"
+},
+{
+"name": "East Greenwich Community Services & Parks Girls Summer Basketball League",
+"state": "RI",
+"region": "Rhode Island",
+"area": "East Greenwich (Kent)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 6-8",
+"levels": [
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jun 2026",
+"evidence": "Town Community Services girls summer basketball league Wednesdays 5:30-7:30 PM July 1-August 12 2026; town also listed summer basketball camp ages 6-12",
+"source": "https://www.instagram.com/p/DZLMc8LEz_f/",
+"slug": "east-greenwich-community-services-parks-girls-summer-basketball-league",
+"locations": [
+{
+"town": "East Greenwich",
+"venue": "Donnie Bowen Basketball Courts (Eldredge Field)",
+"roles": [],
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Flyer promoted via EGBA Instagram June 4 2026; verify against East Greenwich Youth Basketball summer league row for possible overlap",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.eastgreenwichri.gov/178/Community-Services-Parks",
+"phone": "401-886-8626",
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town"
+},
+{
+"name": "East Greenwich High School Sports Camps - Girls Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "East Greenwich (Kent)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Not listed",
+"levels": [],
+"status": "Likely active",
+"last": "Jun 2026",
+"evidence": "School-run summer sports camps including a girls basketball camp at East Greenwich High School / Donnie Bowen Courts in summer 2026",
+"source": "https://www.instagram.com/p/DYIvWhrE971/",
+"slug": "east-greenwich-high-school-sports-camps-girls-basketball",
+"locations": [
+{
+"town": "East Greenwich",
+"venue": "East Greenwich High School; Donnie Bowen Courts",
+"roles": [],
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town",
+"home": true
+}
+],
+"notes": "School-based camp outside season; ages/dates/prices were in flyer table not extractable so left blank; no 2027 dates found",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town"
+},
+{
+"name": "Higher Learning Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warwick (Kent)",
+"type": "Training",
+"cat": "Training",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-8 seen (Little Hoopsters K-2; summer league girls divisions grades 4-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Fall 2026",
+"evidence": "Youth basketball leagues with girls divisions, Little Hoopsters beginner league, camps/clinics and training; Warwick PAL summer camp partner",
+"source": "https://www.facebook.com/higherlearningbasketballri/posts/pfbid037CwyRFbK389hvcDrDAfuom8L8qZp15kJzFH2DwfEWqQcEAc3Fxi8vZemyfdWHTqKl",
+"slug": "higher-learning-basketball",
+"locations": [
+{
+"town": "Warwick",
+"venue": "Cornerstone Church Outdoor Courts; Boys & Girls Club of Warwick Oakland Beach; Kent County YMCA",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+},
+{
+"town": "North Kingstown",
+"venue": "North Kingstown High School",
+"roles": [],
+"lat": 41.5897,
+"lng": -71.4563,
+"geo": "town"
+},
+{
+"town": "Narragansett",
+"venue": "Narragansett (venue not stated in post found)",
+"roles": [],
+"lat": 41.4353,
+"lng": -71.4616,
+"geo": "town"
+},
+{
+"town": "South Kingstown",
+"venue": "Wakefield (South Kingstown)",
+"roles": [],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town"
+}
+],
+"notes": "Summer league teams are town-based across RI with Warwick girls team seen; leagues page said upcoming leagues still being worked on when checked 2026-12-29, no 2027 dates posted Organization is Warwick-based (Kent County) with Warwick PAL collaboration; this row covers only its Washington County camp sessions - North Kingstown February Vacation Camp listed Feb 15-19, 9am-12pm, boys and girls grades 2-8, but no year is shown on the page, so no date row was made. Summer 2026: NK July 13-17, Girls Elite Narragansett July 27-31, South Kingstown Aug 11-14.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic",
+"Rec league"
+],
+"website": "https://higherlearningbasketball.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/higherlearningbasketball_"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/higherlearningbasketballri"
+}
+],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "Hoop House RI",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warwick (Kent)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 3-8 clinics seen",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Basketball training facility: group training, 1-on-1 coaching, strength/agility, holiday clinics including an all-girls clinic",
+"source": "https://hoophouseri.gymmasteronline.com/portal/account/book/class/schedule?logo=0&companyid=2",
+"slug": "hoop-house-ri",
+"locations": [
+{
+"town": "Warwick",
+"venue": "Hoop House RI, 45 Maple St",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Opened Nov 2025 in Warwick; no future dated clinic found as of 2026-12-29; email from directory listing, verify",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.linktr.ee/hoophouseri",
+"email": "info@hoophouseri.com",
+"phone": "401-567-1985",
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "Jr. Celtics Academy Summer Camp - Bishop Hendricken (Warwick)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warwick (Kent)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7-14",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Boston Celtics youth academy summer camp week at Bishop Hendricken High School",
+"source": "https://bostonceltics.leagueapps.com/camps/5228785-jca-summer-camp---bishop-hendricken---warwick-ri",
+"slug": "jr-celtics-academy-summer-camp-bishop-hendricken-warwick",
+"locations": [
+{
+"town": "Warwick",
+"venue": "Bishop Hendricken High School, 2615 Warwick Ave",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Update only: already listed in MA file as Jr. Celtics Academy (Boston-based); Warwick week Aug 9-13, 2027, 9am-3pm, early bird through Jan 21, 2027; other August weeks claimed by a secondary guide were not verified on LeagueApps",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://bostonceltics.leagueapps.com/camps/5228785-jca-summer-camp---bishop-hendricken---warwick-ri",
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "Kent County YMCA Youth Basketball (Jr. Celtics League)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warwick (Kent)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Jr. Celtics youth basketball league for boys and girls, Saturday mornings",
+"source": "https://www.facebook.com/kentcountyymca/posts/pfbid02MWwCtdr2FMeAirZBuVoY5T6wPvCcHxSUhVk7QRLM24HoYPGU4ThFm865tchCd4K8l",
+"slug": "kent-county-ymca-youth-basketball-jr-celtics-league",
+"locations": [
+{
+"town": "Warwick",
+"venue": "Kent County YMCA, 900 Centerville Rd",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+}
+],
+"notes": "League clinic and award ceremony listed at Bayside YMCA; flyer dates Nov 14-Feb 6 with no year on flyer face but post context is 2026-27 season; season start before 2026-12-29 so no date row",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://ymcagreaterprovidence.org/locations/kent-county-ymca",
+"phone": "401-828-0130",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/kentcountyymca"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/kentcountyymca"
+}
+],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "Ocean State Kraken Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Coventry (Kent)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 7-12 (varies by season: 7th-8th spring 2025; 8th/9th/varsity spring 2026; 9th-10th fall 2026)",
+"levels": [
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Aug 2026",
+"evidence": "AAU club with girls and boys teams; twice-weekly practices and tournament play in spring and fall seasons",
+"source": "https://www.instagram.com/p/DbEKSFnpO7B/",
+"slug": "ocean-state-kraken-basketball",
+"locations": [
+{
+"town": "Coventry",
+"venue": "Gyms in Warwick and Coventry",
+"roles": [],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town",
+"home": true
+},
+{
+"town": "Warwick",
+"venue": "Boys & Girls Club Norwood Gym (Warwick) for tryouts",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+}
+],
+"notes": "Based in Coventry per Valid Sports and FloorBalance listings; own site practices in Warwick and Coventry and newest site season page is spring 2025 (girls 7th-8th) while social shows spring and fall 2026 girls tryouts",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.oceanstatekraken.com",
+"email": "Contact@OceanStateKraken.com",
+"phone": "401-524-3557",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/ocean_state_kraken"
+}
+],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town"
+},
+{
+"name": "Our Lady of Mercy School and Parish Basketball (East Greenwich)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "East Greenwich (Kent)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 3-8 (Junior 5-6 and Grammar 7-8 evidenced)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Parish and school CAL basketball program fielding school and parish teams",
+"source": "https://eastgreenwichnews.com/olm-girls-boys-hoops-make-deep-playoff-runs/",
+"slug": "our-lady-of-mercy-school-and-parish-basketball-east-greenwich",
+"locations": [
+{
+"town": "East Greenwich",
+"venue": "Our Lady of Mercy School; Cole Middle School (CAL games)",
+"roles": [],
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town",
+"home": true
+}
+],
+"notes": "For OLM school/parish families. Girls Grammar (7-8) and Junior (5-6) teams evidenced.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://olmschool.org/olm-basketball-awards/",
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town"
+},
+{
+"name": "RI Hurricanes",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Coventry (Kent)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 3-8 (girls 3rd-5th tryouts 2025; Girls 5th and Girls 8th teams seen 2026)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Sep 2026",
+"evidence": "AAU/travel basketball club with boys and girls teams playing Zero Gravity and other tournaments",
+"source": "https://www.instagram.com/p/DMI0-g7Roae/",
+"slug": "ri-hurricanes",
+"locations": [
+{
+"town": "Coventry",
+"venue": "Norwood Boys and Girls Club (Warwick) for 2025 tryouts",
+"roles": [],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Nonprofit registered in Greene RI (Coventry village) per IRS listings; Girls 5th team at Zero Gravity event Sep 2026 and Girls 8th at Vertical Hoops Jun 2026; no program website found and director contact on flyer omitted as personal Fall 2026 tryout flyer listed boys only — verify girls teams still running for 2027.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/rihurricanes"
+}
+],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town"
+},
+{
+"name": "St. Kevin Parish Basketball (Warwick)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warwick (Kent)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Girls Junior division evidenced",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Parish CAL basketball team (St. Kevin GJD2 in 2026-27 standings)",
+"source": "https://www.calsportsri.org/schedule?divisionid=746862",
+"slug": "st-kevin-parish-basketball-warwick",
+"locations": [
+{
+"town": "Warwick",
+"venue": "St. Kevin School/parish gym",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Register through parish/school. Only girls Junior D2 team evidenced in source opened; verify other grades with parish.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "Tim Welsh Basketball Camp",
+"state": "RI",
+"region": "Rhode Island",
+"area": "East Greenwich (Kent)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7 and up",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Nov 2026",
+"evidence": "Co-ed basketball camps/training sessions at East Greenwich High School covering shooting, ball handling, defense and recruiting",
+"source": "https://timwelshbasketball.com/product/session-4-training-for-tryouts/",
+"slug": "tim-welsh-basketball-camp",
+"locations": [
+{
+"town": "East Greenwich",
+"venue": "East Greenwich High School",
+"roles": [],
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town",
+"home": true
+},
+{
+"town": "North Kingstown",
+"venue": "Wickford Middle School, 250 Tower Hill Rd",
+"roles": [],
+"lat": 41.5897,
+"lng": -71.4563,
+"geo": "town"
+}
+],
+"notes": "Multiple 2026 East Greenwich sessions including Nov 6 2026 listing; also a North Kingstown session and base town not stated - verify base before loading; phone omitted because site showed two different numbers 2026 camp Jun 29-Jul 1 9am-12pm, ages 7-up co-ed at Wickford Middle School; other sessions in East Greenwich. Verify 2027 dates.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Training"
+],
+"website": "https://timwelshbasketball.com/",
+"email": "coachwelsh@timwelshbasketball.com",
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town"
+},
+{
+"name": "Warwick PAL Youth Basketball (Warwick PAL Warriors / Lady Warriors)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warwick (Kent)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-8 (travel grades 3-8; Little Warriors K-1; ABL grades 2-3)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Warwick-resident town travel in RI Metro West League with Lady Warriors girls A/B teams by grade, plus co-ed Little Warriors clinic and Advanced Basketball League (ABL)",
+"source": "https://www.warwickpal.org/basketball",
+"slug": "warwick-pal-youth-basketball-warwick-pal-warriors-lady-warriors",
+"locations": [
+{
+"town": "Warwick",
+"venue": "Warwick Veterans Memorial Middle School; Boys & Girls Club of Warwick Oakland Beach; Toll Gate High School; Bishop Hendricken High School; Kent County YMCA",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Warwick residents only for travel and Little Warriors/ABL; 2026-27 travel fee $450 per FAQ; ABL page also lists girls grades 2-4 in one place and grades 2-3 co-ed in another",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league",
+"Camp or clinic"
+],
+"website": "https://www.warwickyouthbasketballri.org",
+"email": "warwickyouthbasketballri@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/warwickyouthbasketball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/warwickyouthbasketball"
+}
+],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "West Warwick Basketball League",
+"state": "RI",
+"region": "Rhode Island",
+"area": "West Warwick (Kent)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Kindergarten-11th grade winter divisions; girls grades 2-10 recruited Dec 2026; travel grades 3-8",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Winter rec league with girls divisions, summer league with girls divisions, K-1 clinic/league, and West Warwick-resident travel tryouts for boys and girls",
+"source": "https://www.wwbball.com/",
+"slug": "west-warwick-basketball-league",
+"locations": [
+{
+"town": "West Warwick",
+"venue": "West Warwick Civic Center; Riverpoint Park courts; Wakefield Hills; Quinn School",
+"roles": [],
+"lat": 41.7004,
+"lng": -71.5183,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2027 K-1 registration open Nov 15 2026 update; K-1 division starts January as 6-week program with no exact start date stated so no date row; summer league open to other towns",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://www.wwbball.com/",
+"phone": "401-632-7240",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/w.w.b.l"
+}
+],
+"lat": 41.7004,
+"lng": -71.5183,
+"geo": "town"
+},
+{
+"name": "Breakthrough Basketball Camp - Tiverton (Longplex)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Tiverton (Newport)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Essential Skills summer camp for boys and girls: scoring moves, ball handling, playmaking",
+"source": "https://www.breakthroughbasketball.com/camps/basketball-camp/tiverton-ri",
+"slug": "breakthrough-basketball-camp-tiverton-longplex",
+"locations": [
+{
+"town": "Tiverton",
+"venue": "Longplex Family & Sports Center, 300 Industrial Way",
+"roles": [],
+"lat": 41.6338,
+"lng": -71.1808,
+"geo": "town",
+"home": true
+}
+],
+"notes": "National touring camp operator; Tiverton is the venue town. 2027 session Jul 13-15 posted.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.breakthroughbasketball.com/camps/basketball-camp/tiverton-ri",
+"lat": 41.6338,
+"lng": -71.1808,
+"geo": "town"
+},
+{
+"name": "Little Compton Girls Basketball League",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Little Compton (Newport)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 2-5",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"last": "Dec 2025",
+"evidence": "Saturday morning instructional sessions and mini games for girls",
+"source": "",
+"slug": "little-compton-girls-basketball-league",
+"locations": [
+{
+"town": "Little Compton",
+"venue": "Wilbur Gym (Wilbur & McMahon School)",
+"roles": [],
+"lat": 41.522,
+"lng": -71.1612,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Flyer posted 2025-11-12: Saturdays 9-11am starting in December, $15 incl. shirt. No 2026-27 posting found; verify it ran again before loading. Sign-up contact on flyer was a personal email, omitted.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"lat": 41.522,
+"lng": -71.1612,
+"geo": "town"
+},
+{
+"name": "Longplex Legends AAU Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Tiverton (Newport)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 5-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Spring AAU teams for boys and girls grades 5-8 plus free offseason skills clinics, open gyms, player evaluations and AAU open houses separated by grade/gender",
+"source": "https://longplex.com/aau/",
+"slug": "longplex-legends-aau-basketball",
+"locations": [
+{
+"town": "Tiverton",
+"venue": "Longplex Family & Sports Center, 300 Industrial Way",
+"roles": [],
+"lat": 41.6338,
+"lng": -71.1808,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Page lists girls grades 5-6 and 7-8 sessions Sat Dec 12 and Sat Jan 23 & Feb 13 with no year printed - no date rows per no-year rule; confirm years (weekdays suggest 2026-12-12 / 2027-01-23 / 2027-02-13) before loading dates. Tryout page lists Saturday Jan 23 and Feb 13 without a year; those are Saturdays in 2027 following the Dec 12 2026 session on same page. Venue street address in proof not copied.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic",
+"Training"
+],
+"website": "https://longplex.com/aau/",
+"email": "info@longplex.com",
+"phone": "401-816-6650",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/longplexlegends"
+}
+],
+"lat": 41.6338,
+"lng": -71.1808,
+"geo": "town"
+},
+{
+"name": "Newport Recreation Youth Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Newport (Newport)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 8 (rec league grades 1-8; beginner K-grade 1)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "City rec league Saturdays at Martin Recreation Center (The Hut) with co-ed grades 1-2 and girls grades 3-5 and 6-8 groupings in prior flyer, plus beginner instructional program and December clinics",
+"source": "https://mailchi.mp/5fd282ebae7d/heres-the-latest-from-city-hall-18012749",
+"slug": "newport-recreation-youth-basketball",
+"locations": [
+{
+"town": "Newport",
+"venue": "Martin Recreation Center (The Hut)",
+"roles": [],
+"lat": 41.4933,
+"lng": -71.3131,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27: rec league Jan 9-Mar 6 2027, instructional Jan 9-Feb 13 2027 Saturdays 8-8:45am; sign-ups closed Dec 15 per aggregator listing. Contact is published city recreation contact.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"email": "dvieira@newportri.gov",
+"phone": "401-845-5813",
+"lat": 41.4933,
+"lng": -71.3131,
+"geo": "town"
+},
+{
+"name": "Portsmouth Youth Basketball (PYB)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Portsmouth (Newport)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 2-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Mar 2025",
+"evidence": "Nonprofit town youth basketball for boys and girls grades 2-8; indoor league played at Longplex in Tiverton since COVID per town master plan, with rec travel teams (Portsmouth girls 4th at 2025 New England Travel Championships; Portsmouth 8th-grade rec travel coach listed by Her Game Matters)",
+"source": "https://www.portsmouthyouthbasketball.com/wp-content/uploads/2021/02/PYB-Proposed-Bylaws.pdf",
+"slug": "portsmouth-youth-basketball-pyb",
+"locations": [
+{
+"town": "Portsmouth",
+"venue": "Longplex Family & Sports Center, Tiverton (per 2023 town plan)",
+"roles": [],
+"lat": 41.5944,
+"lng": -71.252,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Bylaws state boys and girls grades 2-8; PYB game rules PDF dated Dec 2024 on same site. No current 2026-27 registration page found; verify season/venue before loading. Not Portsmouth NH travel program.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.portsmouthyouthbasketball.com",
+"lat": 41.5944,
+"lng": -71.252,
+"geo": "town"
+},
+{
+"name": "Salve Regina Women's Basketball Prospect Clinic",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Newport (Newport)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Ages 13-18",
+"levels": [
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Summer 2026",
+"evidence": "One-day prospect clinic run by Salve Regina women's basketball program at Rodgers Recreation Center, Newport",
+"source": "https://salveathletics.com/story.aspx?filename=hughes-announces-one-day-prospect-clinic-for-basketball&file_date=7%2F15%2F2024",
+"slug": "salve-regina-womens-basketball-prospect-clinic",
+"locations": [
+{
+"town": "Newport",
+"venue": "Rodgers Recreation Center, Salve Regina University",
+"roles": [],
+"lat": 41.4933,
+"lng": -71.3131,
+"geo": "town",
+"home": true
+}
+],
+"notes": "No upcoming dated 2027 clinic found on athletics site as of 2026-12-29; a prospect day in Newport was posted Aug 2026 on social media. Check salveathletics.com/camps for new dates.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://salveathletics.com/story.aspx?filename=hughes-announces-one-day-prospect-clinic-for-basketball&file_date=7%2F15%2F2024",
+"lat": 41.4933,
+"lng": -71.3131,
+"geo": "town"
+},
+{
+"name": "Tiverton Junior Basketball League (TJBL)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Tiverton (Newport)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-12; girls divisions grades 3-8 plus co-ed grades 1-2 and 9-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27",
+"evidence": "Recreational league with Girls Rookie (3-4), Girls Junior (5-6) and Girls Senior (7-8) divisions, co-ed instructional/developmental and senior co-ed; travel teams for selected players who also play rec",
+"source": "https://tiverton-junior-basketball.sportngin.com/register/form/549036710",
+"slug": "tiverton-junior-basketball-league-tjbl",
+"locations": [
+{
+"town": "Tiverton",
+"venue": "Pocasset Elementary School; Tiverton Middle School",
+"roles": [],
+"lat": 41.6338,
+"lng": -71.1808,
+"geo": "town",
+"home": true
+},
+{
+"town": "Little Compton",
+"venue": "",
+"roles": [],
+"lat": 41.522,
+"lng": -71.1612,
+"geo": "town"
+}
+],
+"notes": "2026-2027 registration page; accepts Tiverton, Little Compton and Westport MA residents; travel tryouts posted via Facebook group (girls travel grades 3-8 seen Sept 2026). Registration deadline Oct 18 (no year printed on page, in 2026-27 context) - no date row.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://tiverton-junior-basketball.sportngin.com/register/form/549036710",
+"lat": 41.6338,
+"lng": -71.1808,
+"geo": "town"
+},
+{
+"name": "Viking Hoops Basketball Camp",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Newport (Newport)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 6-15",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Summer basketball camp at Rogers High School, Newport; drills, stations and games, character/kindness focus",
+"source": "https://eu.ndinsider.com/story/sports/2021/08/02/viking-hoops-basketball-camp-newport-ri-celebrates-25-years-under-jim-psaras/5436439001/",
+"slug": "viking-hoops-basketball-camp",
+"locations": [
+{
+"town": "Newport",
+"venue": "Rogers High School",
+"roles": [],
+"lat": 41.4933,
+"lng": -71.3131,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Proof article: boys and girls ages 6-15 at Rogers gym. Aggregator lists 2026 weeks Jul 6-10 ages 6-11 and Jul 13-17 ages 12-15 in Newport; no 2027 dates found. Also co-hosts Juneteenth 3x3 with Butler Basketball (grades 5-12, Jun 19 2026).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.psaras.net/",
+"lat": 41.4933,
+"lng": -71.3131,
+"geo": "town"
+},
+{
+"name": "1on1 Basketball Rhode Island",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Smithfield (Providence)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Pre-K-12th grade; camps ages 5-15",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "2026",
+"evidence": "Rhode Island region camps, clinics, leagues, club teams, after-school programs and private lessons for boys and girls at school/rec gyms around RI",
+"source": "https://www.risummercampguide.com/camps",
+"slug": "1on1-basketball-rhode-island",
+"locations": [
+{
+"town": "Smithfield",
+"venue": "School and rec gyms around Rhode Island",
+"roles": [],
+"lat": 41.8964,
+"lng": -71.5207,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Smithfield mailing base (address omitted as possible home address); programs statewide, verify current northern RI sites/dates. 2026 RI summer camp guide lists boys and girls ages 5-15.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Camp or clinic",
+"Rec league"
+],
+"website": "https://www.1on1basketball.com",
+"phone": "401-639-0814",
+"lat": 41.8964,
+"lng": -71.5207,
+"geo": "town"
+},
+{
+"name": "Basketball Club Rhode Island (BCRI)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Cranston (Providence)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 4-12 (2024 tryout form)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "AAU club founded 2019 with girls program incl. top girls teams and 16U/17U Made Hoops teams; metro tryouts historically at Johnston Indoor Rec Center",
+"source": "https://www.bcriaau.com/directors/",
+"slug": "basketball-club-rhode-island-bcri",
+"locations": [
+{
+"town": "Cranston",
+"venue": "Bay View Academy, Riverside",
+"roles": [],
+"lat": 41.7699,
+"lng": -71.4701,
+"geo": "town",
+"home": true
+},
+{
+"town": "Johnston",
+"venue": "Johnston Indoor Recreation Center",
+"roles": [],
+"lat": 41.8274,
+"lng": -71.52,
+"geo": "town"
+},
+{
+"town": "East Providence",
+"venue": "",
+"roles": [],
+"lat": 41.8138,
+"lng": -71.3688,
+"geo": "town"
+},
+{
+"town": "Exeter",
+"venue": "Rhode Island Basketball Academy, 560 South County Trail",
+"roles": [],
+"lat": 41.574,
+"lng": -71.6076,
+"geo": "town"
+}
+],
+"notes": "Parent club registered in Cranston; Includes BC RI South / South County division (Exeter). Parent club Basketball Club Rhode Island LLC is registered in Cranston (Providence County) with main tryouts at Bay View Academy, Riverside; this row is only its BC RI South / BCRI South County division based at the Exeter academy - No shoe-circuit affiliation found; MADE Hoops is an independent circuit/media brand on flyers.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic"
+],
+"website": "https://www.bcriaau.com/directors/",
+"email": "bcriaau@gmail.com",
+"lat": 41.7699,
+"lng": -71.4701,
+"geo": "town"
+},
+{
+"name": "BNL Elite Girls AAU Program (Ball Never Lies)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "East Providence (Providence)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Spring 2027 grades not yet posted; historical girls teams 6th grade through varsity (2024)",
+"levels": [
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Girls AAU program (est. September 2024) returning to New England in Spring 2027; New England teams play Zero Gravity tournaments; fall and spring/summer seasons run 6-8 weeks or more",
+"source": "https://ballneverliesbnl.com/pages/bnl-elite",
+"slug": "bnl-elite-girls-aau-program-ball-never-lies",
+"locations": [
+{
+"town": "East Providence",
+"venue": "",
+"roles": [],
+"lat": 41.8138,
+"lng": -71.3688,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Missed by providence-metro/north fragments. Girls practice venue not stated (boys practice at Providence Country Day School, East Providence). Club site claims NXTPRO Puma Circuit teams, but evidence points to boys/national teams and no girls listing was found on the circuit site - do not label girls Puma/NXTPRO. TeamSnap registration form is titled both Spring 2027 and Spring 2026; no specific girls tryout date posted, so no date row.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://ballneverliesbnl.com/pages/bnl-elite",
+"email": "ballneverliesbnl@gmail.com",
+"lat": 41.8138,
+"lng": -71.3688,
+"geo": "town"
+},
+{
+"name": "Boys & Girls Club of East Providence Summer Blacktop Basketball League",
+"state": "RI",
+"region": "Rhode Island",
+"area": "East Providence (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-9+ (girls divisions); ages 4/5 Biddy Ballers",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "",
+"evidence": "Summer recreational league, teams play twice weekly, no mandatory practices; girls divisions Mon/Wed K-2 through 9+; SMART Girls Open Gym for girls grades 6-8",
+"source": "https://epbgc.org/mohawks/",
+"slug": "boys-girls-club-of-east-providence-summer-blacktop-basketball-league",
+"locations": [
+{
+"town": "East Providence",
+"venue": "Pierce Memorial Complex; Onna Moniz John Park; George S. Lima Park",
+"roles": [],
+"lat": 41.8138,
+"lng": -71.3688,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Page lists registration March 1-April 30, pre-season June 8-19, season June 22-August 1 with NO year, so omitted from dates file; verify current summer dates. Distinct from Bristol Warren Wolfpack run by this club, already listed elsewhere.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Training"
+],
+"website": "https://epbgc.org/mohawks/",
+"email": "athletics@epbgc.org",
+"lat": 41.8138,
+"lng": -71.3688,
+"geo": "town"
+},
+{
+"name": "Boys & Girls Clubs of Northern Rhode Island Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Woonsocket (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 4-14 / Pre-K-8th grade",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Sep 2026",
+"evidence": "Jr. NBA/WNBA youth leagues, skills & scrimmages clinics and camps at Woonsocket and Cumberland-Lincoln clubhouses; girls divisions incl. 4th/5th Girls and Middle School Girls",
+"source": "https://bgcnri.org/sports/basketball/",
+"slug": "boys-girls-clubs-of-northern-rhode-island-basketball",
+"locations": [
+{
+"town": "Woonsocket",
+"venue": "Boys & Girls Club Woonsocket",
+"roles": [],
+"lat": 41.9846,
+"lng": -71.5194,
+"geo": "town",
+"home": true
+},
+{
+"town": "Cumberland",
+"venue": "Cumberland-Lincoln Clubhouse",
+"roles": [],
+"lat": 41.9484,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"town": "Lincoln",
+"venue": "",
+"roles": [],
+"lat": 41.9089,
+"lng": -71.4348,
+"geo": "town"
+}
+],
+"notes": "Club page updated 2026-09-16; girls divisions from BGCNRI athletics policies (4th/5th Girls, Middle School Girls). Current league listing showed 0 programs meeting criteria when checked; verify current registration.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic",
+"Training"
+],
+"website": "https://bgcnri.org/sports/basketball/",
+"phone": "(401) 766-9242",
+"lat": 41.9846,
+"lng": -71.5194,
+"geo": "town"
+},
+{
+"name": "Breakthrough Basketball Camp - Lincoln (CCRI)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Lincoln (Providence)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 5-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Ball handling and scoring skills day camp for boys and girls separated by grade and gender",
+"source": "https://www.breakthroughbasketball.com/camps/basketball-camp/lincoln-ri",
+"slug": "breakthrough-basketball-camp-lincoln-ccri",
+"locations": [
+{
+"town": "Lincoln",
+"venue": "Community College of Rhode Island",
+"roles": [],
+"lat": 41.9089,
+"lng": -71.4348,
+"geo": "town",
+"home": true
+}
+],
+"notes": "National touring camp operator; Lincoln is venue town. 2027 camp Jul 6-8 grades 5-12.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.breakthroughbasketball.com/camps/basketball-camp/lincoln-ri",
+"phone": "866-846-7892",
+"lat": 41.9089,
+"lng": -71.4348,
+"geo": "town"
+},
+{
+"name": "Burrillville Youth Basketball Association (BYBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Burrillville (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 4-17 (girls divisions)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Mar 2026",
+"evidence": "Recreation divisions incl. coed Biddies/Youth, Girls ages 4-13 and Senior Girls 10-17, plus competitive travel teams by grade",
+"source": "https://www.byba.org/Default.aspx?tabid=1155033",
+"slug": "burrillville-youth-basketball-association-byba",
+"locations": [
+{
+"town": "Burrillville",
+"venue": "Burrillville High School dome and utility gyms",
+"roles": [],
+"lat": 41.9627,
+"lng": -71.7099,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Season typically early Nov-second week March; 7th grade girls travel team Feb-Mar 2026. Division ages overlap as published; verify current season.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.byba.org/Default.aspx?tabid=1155033",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/burrillvilleyouthbasketball"
+}
+],
+"lat": 41.9627,
+"lng": -71.7099,
+"geo": "town"
+},
+{
+"name": "Camp ERROL Athletics",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Providence (Providence)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Camp grades 3-9; individual/small-group training all ages",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Providence-based basketball training: individual sessions, small-group training (groups up to 4), training programs/camps and recruiting services",
+"source": "https://www.camperrol.com/training-programs",
+"slug": "camp-errol-athletics",
+"locations": [
+{
+"town": "Providence",
+"venue": "Juanita Sanchez High School, Providence (camp venue)",
+"roles": [],
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Missed by providence-metro/north fragments. Holiday Hoopin' vacation camp for boys and girls grades 3-9 ran Dec 21-24 and Dec 28-31, 2026 at Juanita Sanchez High School; second session started before the 2026-12-29 cutoff so no date row. Regular training venue not stated.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.camperrol.com/training-programs",
+"phone": "(401) 954-1324",
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town"
+},
+{
+"name": "Catholic Athletic League (CAL) - Diocese of Providence",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warwick (Providence)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-8 school/parish divisions evidenced; championships grades 5-10 historically",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Diocese of Providence Catholic school and parish league (successor to RI CYO, founded 1935; CAL formed 2002); winter basketball for boys and girls with Instructional, Junior and Grammar divisions, cooperative parish teams allowed",
+"source": "https://www.calsportsri.org/schedule?divisionid=746862",
+"slug": "catholic-athletic-league-cal-diocese-of-providence",
+"locations": [
+{
+"town": "Warwick",
+"venue": "Parish and Catholic school gyms across Rhode Island; parish/school gyms statewide",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+},
+{
+"town": "Coventry",
+"venue": "",
+"roles": [],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town"
+},
+{
+"town": "South Kingstown",
+"venue": "Monsignor Clarke Catholic Regional School, Wakefield (South Kingstown)",
+"roles": [],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town"
+}
+],
+"notes": "Register through Catholic school or parish, not the league. Division codes use G for girls (e.g. GJD2, GJI, GGD2). Kent girls teams evidenced at St. Kevin and St. Joseph (GJD2 standings), Our Lady of Mercy, Father Doyle, St. Joseph School and St. Peter School - see separate rows. Umbrella row. Washington County entry evidenced via Monsignor Clarke School (Wakefield), which serves St. Francis of Assisi Wakefield, St. Thomas More Narragansett and St. Mary Star of the Sea Narragansett and plays in CAL; that is a school team, so verify whether a standalone parish team is open to non-students before featuring. No current Washington County parish girls team (e.g. Westerly, North Kingstown parishes) was found in CAL schedules searched. CAL concluded its 2025-26 season Apr 2026 per Diocese; 2026-27 schedules revised Dec 9 2026.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.calsportsri.org/schedules",
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "City of Providence Recreation Department Youth Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Providence (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 8-12 (girls listings)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "City rec-center basketball; 2026-27 Joslin 10U Girls league (ages 9-10, grades 4-5) and John Rollins Girls' Basketball Skills & Drills (ages 8-12)",
+"source": "https://rec.providenceri.gov/program-list/",
+"slug": "city-of-providence-recreation-department-youth-basketball",
+"locations": [
+{
+"town": "Providence",
+"venue": "Joslin Recreation Center; John H. Rollins Recreation Center",
+"roles": [],
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Seasons listed 2026-11-09 to 2027-03-01 (Joslin girls) and 2026-10-26 to 2027-03-11 (Rollins girls skills); started before 2026-12-29 so no date rows. Prior winter reported Girls 10U/12U/14U teams; current list only confirms listings above.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://rec.providenceri.gov/program-list/",
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town"
+},
+{
+"name": "CLCF Sports Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Cranston (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 6-17",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Cranston youth basketball league (Cranston League for Cranston's Future); boys and girls basketball at CLCF gymnasium; travel registration runs through CLCF",
+"source": "https://clcfsports.org/about-clcf/",
+"slug": "clcf-sports-basketball",
+"locations": [
+{
+"town": "Cranston",
+"venue": "CLCF gymnasium; Pastore Youth Center",
+"roles": [],
+"lat": 41.7699,
+"lng": -71.4701,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Ages/season detail from secondary guide checked 2026-12-10 (late Oct-mid-Mar; Sat games); CLCF site confirms boys' and girls' basketball and public basketball email. Girls travel listed separately as Cranston Girls Travel Basketball.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://clcfsports.org/about-clcf/",
+"email": "basketball@clcfsports.com",
+"lat": 41.7699,
+"lng": -71.4701,
+"geo": "town"
+},
+{
+"name": "Cranston Girls Travel Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Cranston (Providence)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Girls town travel teams in partnership with CLCF, playing in Rhode Island Youth Basketball Association girls division",
+"source": "https://cgtb.org/season-info/",
+"slug": "cranston-girls-travel-basketball",
+"locations": [
+{
+"town": "Cranston",
+"venue": "Pastore Youth Center; Hope Highlands Middle School (tryouts)",
+"roles": [],
+"lat": 41.7699,
+"lng": -71.4701,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 tryouts were 2026-10-09 and 2026-10-16 (past, no date row); RIYBA season early Dec-mid-Mar; $350/player plus uniform per site.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://cgtb.org/",
+"email": "cranstongtb@gmail.com",
+"lat": 41.7699,
+"lng": -71.4701,
+"geo": "town"
+},
+{
+"name": "Cumberland Youth Basketball Association (CYBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Cumberland (Providence)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Sep 2026",
+"evidence": "Town travel basketball tryouts and teams for boys and girls grades 3-8",
+"source": "https://www.instagram.com/p/DdC74c2umag/",
+"slug": "cumberland-youth-basketball-association-cyba",
+"locations": [
+{
+"town": "Cumberland",
+"venue": "Cumberland High School Wellness Center",
+"roles": [],
+"lat": 41.9484,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 tryouts Sep 16-17 2026 incl. Girls Grades 3-5, 6-7 and 8. Public email is program director town email published on flyer.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"email": "mcrawley@cumberlandri.gov",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/cybaprogram"
+}
+],
+"lat": 41.9484,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "East Side Sports Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Providence (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 3-grade 8 (organization-wide)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "",
+"evidence": "Winter recreational basketball league for greater Providence children; teams balanced by age, gender and skill",
+"source": "https://eastsidesports.net/soccer/frequently-asked-questions/",
+"slug": "east-side-sports-basketball",
+"locations": [
+{
+"town": "Providence",
+"venue": "",
+"roles": [],
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town",
+"home": true
+}
+],
+"notes": "FAQ says basketball in winter, open to all children in greater Providence, his/her language supports girls joining; no current-season registration dates verified. Basketball registration via One-on-One Basketball site per FAQ.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://eastsidesports.net/",
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town"
+},
+{
+"name": "Erin Batth Basketball Camps at Providence College",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Providence (Providence)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 4-entering 9 (day camps)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Summer day camps and one-day elite camp run by Providence College women's basketball coach/staff at Alumni Hall/Mullaney Gymnasium and Ruane Friar Development Center; not owned/operated by Providence College",
+"source": "https://friars.com/news/2026/3/11/womens-basketball-erin-batth-basketball-camp-dates-released",
+"slug": "erin-batth-basketball-camps-at-providence-college",
+"locations": [
+{
+"town": "Providence",
+"venue": "Providence College Alumni Hall / Mullaney Gymnasium",
+"roles": [],
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town",
+"home": true
+}
+],
+"notes": "girls not confirmed — camp pages checked do not state whether open to girls only or girls and boys, though run by women's basketball staff; verify before loading as girls-only. 2027 dates from secondary guides checked Dec 2026; 2026 elite camp was entering grades 8-12, 2027 elite grades not listed.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"email": "erinbatthbasketballcamp@gmail.com",
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town"
+},
+{
+"name": "Farmhouse Sports Academy / Force OPs Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "East Providence (Providence)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 6-8 Mighty Force Ballers (coed, grades 1-2); other ages not stated",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "2026",
+"evidence": "East Providence training facility: basketball lessons, group training, memberships; Force OPs AAU program spring/fall seasons with coed Mighty Force Ballers in-house program",
+"source": "https://www.farmhousesportsacademy.com/copy-of-basketball",
+"slug": "farmhouse-sports-academy-force-ops-basketball",
+"locations": [
+{
+"town": "East Providence",
+"venue": "Farmhouse Sports Academy",
+"roles": [],
+"lat": 41.8138,
+"lng": -71.3688,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls-only training reported by secondary guide; girls AAU teams not confirmed, and Force OPs home-court site (East Providence vs Dartmouth MA) not stated - verify. Fall 2026 tryout was 2026-08-20 (past).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"AAU / travel club"
+],
+"website": "https://www.farmhousesportsacademy.com/copy-of-basketball",
+"lat": 41.8138,
+"lng": -71.3688,
+"geo": "town"
+},
+{
+"name": "Johnston Recreation Department Youth Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Johnston (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-7/8 (girls divisions)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town recreation youth basketball with girls divisions (1st-2nd, 3rd-4th, 5th-6th, 7th/7th-8th grade)",
+"source": "http://img1.wsimg.com/blobby/go/08eb0b44-c11a-49c3-be03-2310cc6926c6/downloads/37da0c91-23fb-4d21-915e-a783bb5ed20f/Youth%20Basketball%20Sponsor%20Form%202025-2026.pdf?ver=1791905118677",
+"slug": "johnston-recreation-department-youth-basketball",
+"locations": [
+{
+"town": "Johnston",
+"venue": "",
+"roles": [],
+"lat": 41.8274,
+"lng": -71.52,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 sponsor form: season mid-November through mid-March; top girls division text extraction unclear (7th vs 7th-8th), verify.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"phone": "401-272-3460",
+"lat": 41.8274,
+"lng": -71.52,
+"geo": "town"
+},
+{
+"name": "La Salle Academy Girls Basketball Clinic",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Providence (Providence)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Entering grades 5-11",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Summer 2026",
+"evidence": "School-based summer girls basketball clinic: skill development, offensive/defensive concepts, competitions and games",
+"source": "https://www.lasalle-academy.org/campus-life/summer-camps",
+"slug": "la-salle-academy-girls-basketball-clinic",
+"locations": [
+{
+"town": "Providence",
+"venue": "McLaughlin Athletic Center, La Salle Academy",
+"roles": [],
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026 clinic ran 2026-07-27 to 2026-07-30, 9 AM-1 PM; no 2027 dates posted when checked.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.lasalle-academy.org/campus-life/summer-camps",
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town"
+},
+{
+"name": "Lincoln Parks & Recreation Youth Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Lincoln (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-5th grade; middle school Colours League",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Town-run Biddy Basketball grades 2-3, Youth Hoop Basketball grades 4-5 with separate boys and girls divisions, Pre-K-2 instructional and middle school Colours League",
+"source": "https://sixdaysports.com/listing/2438",
+"slug": "lincoln-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Lincoln",
+"venue": "Lincoln Middle School",
+"roles": [],
+"lat": 41.9089,
+"lng": -71.4348,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Town youth programs page lists Biddy/Youth Hoop/Pre-K-2/Colours; separate girls divisions for Youth Hoop from listing citing town page checked 2026-11-24. Dec 2026 town meeting: grades 2-5 fast break games began Dec 12, Pre-K-2 instructional in January. Verify current division names.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.lincolnri.gov/180/Youth-Programs",
+"phone": "401-333-1100",
+"lat": 41.9089,
+"lng": -71.4348,
+"geo": "town"
+},
+{
+"name": "Lincoln Youth Basketball Association (LYBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Lincoln (Providence)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Volunteer nonprofit winter travel basketball for Lincoln boys and girls grades 3-8; also fall skills/3v2 programs",
+"source": "https://www.instagram.com/p/DhGuNJWs3Yr/",
+"slug": "lincoln-youth-basketball-association-lyba",
+"locations": [
+{
+"town": "Lincoln",
+"venue": "Lincoln Middle School; Lonsdale",
+"roles": [],
+"lat": 41.9089,
+"lng": -71.4348,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Winter travel tryouts week of Oct 13 2026 boys and girls grades 3-8; Dec 2026 home games incl. 4th-8th girls teams.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://lincolnyouthbasketball.org/",
+"email": "LincolnYouthBballAssociation@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/lincoln_youth_basketball"
+}
+],
+"lat": 41.9089,
+"lng": -71.4348,
+"geo": "town"
+},
+{
+"name": "Madden Next Level Training",
+"state": "RI",
+"region": "Rhode Island",
+"area": "North Smithfield (Providence)",
+"type": "Training",
+"cat": "Training",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 2-8 (girls clinic); grades 2-12 other clinics",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Youth basketball clinics at Wide World of Indoor Sports North Smithfield incl. girls-only clinic, holiday and MLK clinics",
+"source": "https://www.facebook.com/WideWorldofIndoorSports/posts/pfbid0tBENz3FYRCEecZuPfozQmHknncbtqPRKNoAXZ9yeWKgfmU8W11SxgbeoNwGs1Utcl",
+"slug": "madden-next-level-training",
+"locations": [
+{
+"town": "North Smithfield",
+"venue": "Wide World of Indoor Sports",
+"roles": [],
+"lat": 41.9724,
+"lng": -71.5508,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls-only clinic Jan 17 2027 grades 2-5 and 6-8; holiday clinic Dec 30 2026 boys and girls grades 2-8.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.wwois.com",
+"lat": 41.9724,
+"lng": -71.5508,
+"geo": "town"
+},
+{
+"name": "North Smithfield Hoops (NS Hoops)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "North Smithfield (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-8th grade winter; grades 1-8 plus high school summer",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Recreational winter and summer youth basketball for boys and girls; Burrillville/North Smithfield travel co-op girls team seen 2026",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid0uZEe9dtcCJ7sNzowntwdYxKkWkxVnge4P7ukWyS8h8pJDqAh55jQrmi7EnvZ6Eakl&id=61573533596629",
+"slug": "north-smithfield-hoops-ns-hoops",
+"locations": [
+{
+"town": "North Smithfield",
+"venue": "North Smithfield High School outdoor courts (summer)",
+"roles": [],
+"lat": 41.9724,
+"lng": -71.5508,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Winter league Oct 26 2026-Jan 30 2027 Pre-K-8 (start before 2026-12-29 so no date row); boys and girls Pre-K-8 in 2025 notice; 5th grade Burrillville/NS travel co-op girls Nov 30 2026.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://nsmithfield.recdesk.com/community/program",
+"email": "nshoopsri@gmail.com",
+"lat": 41.9724,
+"lng": -71.5508,
+"geo": "town"
+},
+{
+"name": "Northern Rhode Island Swarm",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Lincoln (Providence)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 3-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "All-girls club basketball branch serving Lincoln, Cumberland, Smithfield, North Smithfield, Woonsocket and surrounding communities; fall and spring tournament seasons",
+"source": "https://newengland.swarm-basketball.com/site/?ID=11818",
+"slug": "northern-rhode-island-swarm",
+"locations": [
+{
+"town": "Lincoln",
+"venue": "",
+"roles": [],
+"lat": 41.9089,
+"lng": -71.4348,
+"geo": "town",
+"home": true
+},
+{
+"town": "Cumberland",
+"venue": "",
+"roles": [],
+"lat": 41.9484,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"town": "Smithfield",
+"venue": "",
+"roles": [],
+"lat": 41.8964,
+"lng": -71.5207,
+"geo": "town"
+},
+{
+"town": "North Smithfield",
+"venue": "",
+"roles": [],
+"lat": 41.9724,
+"lng": -71.5508,
+"geo": "town"
+},
+{
+"town": "Woonsocket",
+"venue": "",
+"roles": [],
+"lat": 41.9846,
+"lng": -71.5194,
+"geo": "town"
+},
+{
+"town": "Johnston",
+"venue": "Johnston Recreation Center",
+"roles": [],
+"lat": 41.8274,
+"lng": -71.52,
+"geo": "town"
+}
+],
+"notes": "Based out of Johnston Rec Center (outside assigned towns) but explicitly Northern RI branch for listed towns - parent may dedupe vs Johnston coverage. Spring registration listing Mar 22-Jun 14 2027; listing also says Boys Girls despite page saying currently all-girls - verify.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://newengland.swarm-basketball.com/site/?ID=11818",
+"lat": 41.9089,
+"lng": -71.4348,
+"geo": "town"
+},
+{
+"name": "Ponaganset Basketball Association",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Foster (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Foster/Glocester recreational basketball boys and girls leagues K-8 with girls league divisions, competitive travel teams and summer hoops camp",
+"source": "https://www.ponagansetbasketball.com/",
+"slug": "ponaganset-basketball-association",
+"locations": [
+{
+"town": "Foster",
+"venue": "Ponaganset Middle School; Ponaganset High School Field House",
+"roles": [],
+"lat": 41.7815,
+"lng": -71.7187,
+"geo": "town",
+"home": true
+},
+{
+"town": "Glocester",
+"venue": "",
+"roles": [],
+"lat": 41.9155,
+"lng": -71.6795,
+"geo": "town"
+}
+],
+"notes": "Formerly Ponaganset Girls Basketball Association (renamed 2022); one program not two. 2026-27 registration on site; girls travel tryouts Oct 20 2026 grades 2-8; recruiting 4th/5th grade girls Nov 2026. Camp Aug 4-7 2026 grades 1-9 (past).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://www.ponagansetbasketball.com/",
+"email": "ponagansetbasketball@gmail.com",
+"lat": 41.7815,
+"lng": -71.7187,
+"geo": "town"
+},
+{
+"name": "Rhode Island College Summer Sports Camps - Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Providence (Providence)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7-15",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Summer 2026",
+"evidence": "College summer sports camp basketball weeks for boys and girls at RIC athletic facilities",
+"source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goanchormen.com/documents/2026/4/1/SummerCamp2026C.pdf",
+"slug": "rhode-island-college-summer-sports-camps-basketball",
+"locations": [
+{
+"town": "Providence",
+"venue": "Rhode Island College Murray Center; Recreation Center",
+"roles": [],
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026 brochure lists multiple June/July basketball weeks ages 7-15 boys & girls; no 2027 dates found yet.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"phone": "401-456-8007",
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town"
+},
+{
+"name": "Rhode Island Magic",
+"state": "RI",
+"region": "Rhode Island",
+"area": "North Providence (Providence)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 4-9 (spring 2027)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "AAU club with developmental, competitive and elite teams; six spring tournaments; practices at facilities throughout Rhode Island",
+"source": "https://www.rhodeislandmagic.com/spring-season-information",
+"slug": "rhode-island-magic",
+"locations": [
+{
+"town": "North Providence",
+"venue": "",
+"roles": [],
+"lat": 41.8547,
+"lng": -71.4735,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Spring 2027: boys grades 2-12, girls grades 4-9 (some club pages say girls 4-12; spring page used as most current). Practice locations finalized by March 1.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://www.rhodeislandmagic.com/spring-season-information",
+"email": "rhodeislandmagic@gmail.com",
+"lat": 41.8547,
+"lng": -71.4735,
+"geo": "town"
+},
+{
+"name": "Rhode Island Youth Basketball Association (RIYBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Warwick (Providence)",
+"type": "Other",
+"cat": "Other",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Statewide governing body of RI town travel basketball; over 30 associations; league games, holiday tournaments and state playoffs; not AAU",
+"source": "https://www.riyba.com/",
+"slug": "rhode-island-youth-basketball-association-riyba",
+"locations": [
+{
+"town": "Warwick",
+"venue": "Member-town gyms statewide",
+"roles": [],
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town",
+"home": true
+},
+{
+"town": "Coventry",
+"venue": "",
+"roles": [],
+"lat": 41.6914,
+"lng": -71.5768,
+"geo": "town"
+}
+],
+"notes": "Register through home-town association, not RIYBA directly. Residency rule: play for town organization. Full member list not published on homepage opened; Kent towns listed are those in this slice served by member town programs. League-level row. Washington County member towns evidenced in sources found: Westerly (Westerly Youth Basketball travel in RIYBA) and Narragansett (Narragansett Youth Basketball Association is an RIYBA member). Full current member-town list was not published on pages found - other Washington County town programs may also enter; verify town by town before loading. 2026-27 season first weekend of December to mid-March, 10 league games plus playoffs (per Cranston Girls Travel season page).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.riyba.com/",
+"lat": 41.722,
+"lng": -71.4154,
+"geo": "town"
+},
+{
+"name": "RI Breakers Girls Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Johnston (Providence)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 3-12 (2nd graders may try out for 3rd; spring instructional for grades 2-3)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Girls AAU club; spring practices April-June twice weekly, 4-5 weekend tournaments mostly RI/MA, older teams at overnight showcases",
+"source": "https://www.ribreakers.org/tryouts",
+"slug": "ri-breakers-girls-basketball",
+"locations": [
+{
+"town": "Johnston",
+"venue": "Johnston Indoor Recreation Center",
+"roles": [],
+"lat": 41.8274,
+"lng": -71.52,
+"geo": "town",
+"home": true
+},
+{
+"town": "Providence",
+"venue": "",
+"roles": [],
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town"
+}
+],
+"notes": "Tryout page heading says Girls Spring 2026 with Jan 24/Feb 6 dates but page images dated late Dec 2026; year ambiguous so no date rows - verify tryout year/dates with club.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://www.ribreakers.org/tryouts",
+"lat": 41.8274,
+"lng": -71.52,
+"geo": "town"
+},
+{
+"name": "RI Knights / Lady Knights Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Johnston (Providence)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Lady Knights grades 4-9",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "AAU program for boys and girls; Lady Knights girls teams new starting spring 2027",
+"source": "https://basketballtrainer.com/johnston-ri-basketball-team-ri-knights/",
+"slug": "ri-knights-lady-knights-basketball",
+"locations": [
+{
+"town": "Johnston",
+"venue": "Johnston Indoor Recreation Center",
+"roles": [],
+"lat": 41.8274,
+"lng": -71.52,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Official club page not located; details from secondary guide researched 2026-12-23 from club flyers (tryouts Jan 9 & 16 2027, Lady Knights 5-6 PM, $25). Verify registration link/contact before loading.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"lat": 41.8274,
+"lng": -71.52,
+"geo": "town"
+},
+{
+"name": "Scituate Youth Basketball (SYB)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Scituate (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-8 (kindergarten clinics; rec grades 1-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Winter recreational league boys and girls, kindergarten clinics and travel teams (travel requires rec participation)",
+"source": "https://www.findglocal.com/US/North-Scituate/1170119103074730/Scituate-Youth-Basketball---SYB",
+"slug": "scituate-youth-basketball-syb",
+"locations": [
+{
+"town": "Scituate",
+"venue": "Scituate High School",
+"roles": [],
+"lat": 41.8439,
+"lng": -71.6242,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Rhode Island Scituate (North Scituate), not Scituate MA. 2026-2027 rec rosters/schedules posted Oct 19 2026; evaluations incl. boys and girls divisions; girls divisions noted low registration. Corporate revocation notice dated 2026-11-13 seen in RI business portal - verify status/registration entity before loading.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://www.sybballri.com/Default.aspx?tabid=1874217",
+"phone": "401-741-1147",
+"lat": 41.8439,
+"lng": -71.6242,
+"geo": "town"
+},
+{
+"name": "Smithfield Youth Basketball Association (SYBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Smithfield (Providence)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-12th grade (girls Pre-K-9th in summer; girls divisions winter)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Winter recreational league with girls divisions, summer recreational basketball, travel teams and All Abilities division",
+"source": "https://smithfieldhoops.sportngin.com/register/form/939839673",
+"slug": "smithfield-youth-basketball-association-syba",
+"locations": [
+{
+"town": "Smithfield",
+"venue": "Gallagher Middle School; Old County School; Pleasant View Elementary School; Deerfield Park",
+"roles": [],
+"lat": 41.8964,
+"lng": -71.5207,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-2027 travel registration page live; winter rec girls PK/K, 1st-2nd instructional, 3rd-8th practices/games; girls registration open to non-Smithfield residents in 2025 notice. Website also smithfieldhoops.com.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://smithfieldhoops.sportngin.com/register/form/939839673",
+"email": "smithfieldhoopsri@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/smithfieldyouthbasketballri"
+}
+],
+"lat": 41.8964,
+"lng": -71.5207,
+"geo": "town"
+},
+{
+"name": "St. Cecilia School Basketball (Pawtucket)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Pawtucket (Providence)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "",
+"evidence": "Catholic Athletic League school basketball; boys and girls basketball grades 3-8, season December-March, weekend games",
+"source": "https://www.scsri.org/athletics",
+"slug": "st-cecilia-school-basketball-pawtucket",
+"locations": [
+{
+"town": "Pawtucket",
+"venue": "Pawtucket public school gym (practices); St. Cecilia School",
+"roles": [],
+"lat": 41.8772,
+"lng": -71.3733,
+"geo": "town",
+"home": true
+}
+],
+"notes": "School/parish CAL program; eligibility (school/parish families vs open) not stated on page. CAL league itself already listed in other RI fragments.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.scsri.org/athletics",
+"phone": "401-723-9463",
+"lat": 41.8772,
+"lng": -71.3733,
+"geo": "town"
+},
+{
+"name": "St. Teresa School Basketball (Pawtucket)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Pawtucket (Providence)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Middle school girls",
+"levels": [
+"Middle school"
+],
+"status": "Likely active",
+"last": "2025-26",
+"evidence": "Parish-run Catholic Athletic League basketball; Girls Middle School Basketball team",
+"source": "https://www.stspawtucket.org/student-life/",
+"slug": "st-teresa-school-basketball-pawtucket",
+"locations": [
+{
+"town": "Pawtucket",
+"venue": "St. Teresa School",
+"roles": [],
+"lat": 41.8772,
+"lng": -71.3733,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Page notes 2025-26 Girls' Middle School team tournament win; exact grade range and eligibility not stated. CAL league itself already listed elsewhere.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.stspawtucket.org/student-life/",
+"phone": "401-726-1414",
+"lat": 41.8772,
+"lng": -71.3733,
+"geo": "town"
+},
+{
+"name": "Worldwide Basketball Academy",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Pawtucket (Providence)",
+"type": "Training",
+"cat": "Training",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Camp: Middle School Girls ages 11-14; Junior Co-Ed ages 7-10; training all ages (starter groups 10U)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Private and small-group basketball training in Pawtucket, plus a summer basketball camp in Providence with separate middle-school girls and junior co-ed divisions",
+"source": "https://pci.jotform.com/form/261384724908061",
+"slug": "worldwide-basketball-academy",
+"locations": [
+{
+"town": "Pawtucket",
+"venue": "",
+"roles": [],
+"lat": 41.8772,
+"lng": -71.3733,
+"geo": "town",
+"home": true
+},
+{
+"town": "Providence",
+"venue": "",
+"roles": [],
+"lat": 41.8214,
+"lng": -71.422,
+"geo": "town"
+}
+],
+"notes": "Girls confirmed: Summer 2026 camp registration form shows Middle School Girls camp (ages 11-14, July 20-23, 2026) and Junior Co-Ed camp (ages 7-10, July 27-30, 2026) in Providence, 4:30-7:30 PM. No 2027 camp dates posted.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://worldwidebasketball.org/",
+"lat": 41.8772,
+"lng": -71.3733,
+"geo": "town"
+},
+{
+"name": "Bradford Trowt Basketball (Narragansett Parks & Recreation)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Narragansett (Washington)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "PreK-grade 8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Sep 2026",
+"evidence": "Town recreation basketball open to all boys and girls at any skill level; instructional groups and 3-on-3 league play",
+"source": "https://www.facebook.com/NarragansettParksAndRecreation/posts/pfbid028DNoFfdoJn6ozj7PpBDxM9fWEX4G1QCQgSnrTKeiBqZgcZPJGHTmKJ8hMqP4kRGGl",
+"slug": "bradford-trowt-basketball-narragansett-parks-recreation",
+"locations": [
+{
+"town": "Narragansett",
+"venue": "Narragansett Elementary School",
+"roles": [],
+"lat": 41.4353,
+"lng": -71.4616,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Flyer posted Sep 29 2026: starts Nov 6 thru Feb 27, PreK/K to 5th-8th grade groups; year not printed on flyer so no date row. Separate girls divisions not stated - coded Co-ed.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://narragansettrec.perfectmind.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/narragansettparksandrec"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/NarragansettParksAndRecreation"
+}
+],
+"lat": 41.4353,
+"lng": -71.4616,
+"geo": "town"
+},
+{
+"name": "Chariho Youth Basketball Association (CYBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Charlestown (Washington)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 3-7 (2026 tryouts); boys grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Chariho-area town travel basketball playing in RI Metrowest; Lady Chargers girls teams",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02E6edpJPVfqzmKtWorpk1MGjTbzzbiUzRb2iMiu8dGhHRaJCidJVEgHKzbuRJAmt8l&id=61594670560535",
+"slug": "chariho-youth-basketball-association-cyba",
+"locations": [
+{
+"town": "Charlestown",
+"venue": "Charlestown Elementary School",
+"roles": [],
+"lat": 41.4007,
+"lng": -71.6615,
+"geo": "town",
+"home": true
+},
+{
+"town": "Richmond",
+"venue": "",
+"roles": [],
+"lat": 41.5041,
+"lng": -71.663,
+"geo": "town"
+},
+{
+"town": "Hopkinton",
+"venue": "",
+"roles": [],
+"lat": 41.4751,
+"lng": -71.7726,
+"geo": "town"
+}
+],
+"notes": "Fall 2026 tryouts at Charlestown Elementary: girls grades 3-4 and 5-7 on Oct 28; RI Metrowest play kicked off Dec 7 2026. Earlier flyers showed girls up to grade 8 - confirm current grade span. Serves the three Chariho towns.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"email": "charihohoops@gmail.com",
+"lat": 41.4007,
+"lng": -71.6615,
+"geo": "town"
+},
+{
+"name": "Coach Mullen Camps (URI Women's Basketball)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "South Kingstown (Washington)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Rising kindergarten-grade 8; elite camp rising grades 9-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Summer 2026",
+"evidence": "University of Rhode Island women's basketball day camps in Kingston: girls camp session, boys and girls session, and elite camp",
+"source": "https://www.instagram.com/p/DainXJEOVZG/",
+"slug": "coach-mullen-camps-uri-womens-basketball",
+"locations": [
+{
+"town": "South Kingstown",
+"venue": "Mackal Field House, 75 Keaney Road, Kingston (South Kingstown); University of Rhode Island, Kingston",
+"roles": [],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026: Session 1 girls camp Jul 27-30, Session 2 boys and girls Aug 17-20, rising K-8 9:30am-3:30pm; elite camp Jun 14 rising 9-12. Verify 2027 dates - none found as of 2026-12-29. Also: No 2025, 2026 or 2027 URI women's camp found. Head coach Tammi Reiss left URI for Florida in March 2026 and Colleen Mullen became head coach; verify whether a Mullen-era girls camp is announced for summer 2027 before loading. Earlier Daynia LaForce camp (2017, ages 6-13) also at Mackal.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"email": "coachmullencamps@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/rhodywbb"
+}
+],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town"
+},
+{
+"name": "Exeter-West Greenwich Youth Basketball Association (EWG Youth Hoops)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Exeter (Washington)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 5-18; girls travel recruiting grades 3, 4, 6 and 7 in Oct 2026",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Recreational league for boys and girls in Exeter and West Greenwich, free kindergarten instructional program, girls division (grade 4+) and girls travel teams",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid0PxagRUzmw9Wq4nnjCXzmXjJTf9ngwfCSjN2UXxaaPNTvQPiCn57wnWANmntraFMrl&id=100054392175406",
+"slug": "exeter-west-greenwich-youth-basketball-association-ewg-youth-hoops",
+"locations": [
+{
+"town": "Exeter",
+"venue": "Metcalf School",
+"roles": [],
+"lat": 41.574,
+"lng": -71.6076,
+"geo": "town",
+"home": true
+},
+{
+"town": "West Greenwich",
+"venue": "EWG Junior High School and EWG High School",
+"roles": [],
+"lat": 41.64,
+"lng": -71.6435,
+"geo": "town"
+}
+],
+"notes": "Oct 19 2026 post recruited EWG girls travel players in grades 3, 4, 6 and 7, register by Oct 23 via ewghoops.com (year from post date). West Greenwich is in Kent County; Exeter is the Washington County town. Generic program email only; individual staff emails omitted.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.ewghoops.com/",
+"email": "EWGYouthHoops@gmail.com",
+"lat": 41.574,
+"lng": -71.6076,
+"geo": "town"
+},
+{
+"name": "HOF Details Basketball Camp (Hopkinton Rec)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Hopkinton (Washington)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Boys and girls grades 6-12",
+"levels": [
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Two-day summer basketball camp presented by Hopkinton Recreation at Chariho High School",
+"source": "https://www.instagram.com/p/DYRvjDkD173/",
+"slug": "hof-details-basketball-camp-hopkinton-rec",
+"locations": [
+{
+"town": "Hopkinton",
+"venue": "Chariho High School",
+"roles": [],
+"lat": 41.4751,
+"lng": -71.7726,
+"geo": "town",
+"home": true
+},
+{
+"town": "Richmond",
+"venue": "",
+"roles": [],
+"lat": 41.5041,
+"lng": -71.663,
+"geo": "town"
+}
+],
+"notes": "2026 camp Jul 11-12 2026, 9am-2pm, capacity 40; 2027 dates not announced as of 2026-12-29. Registration via Hopkinton Rec.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.hopkintonri.gov/recreation-department",
+"phone": "401-377-7795",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/HopkintonRecDept"
+}
+],
+"lat": 41.4751,
+"lng": -71.7726,
+"geo": "town"
+},
+{
+"name": "Hoops by the Sea (Narragansett Youth Sports)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Narragansett (Washington)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Summer 2026",
+"evidence": "South County Saturday summer recreational basketball league with girls divisions 3-4, 5-6 and 7-8",
+"source": "https://www.instagram.com/p/DcHrqGFCaiZ/",
+"slug": "hoops-by-the-sea-narragansett-youth-sports",
+"locations": [
+{
+"town": "Narragansett",
+"venue": "Domenic Christofaro Park; Boon Street Courts; Wilson Park Courts",
+"roles": [],
+"lat": 41.4353,
+"lng": -71.4616,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026 girls champions and 5/6 girls division posted Aug 2026; league page lists grades 3-8 boys and girls and girls division rules. Verify 2027 registration opening.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.leaguelineup.com/welcome.asp?url=hoopsbythesea",
+"email": "narragansettyouthsports@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/hoopsbythesea"
+}
+],
+"lat": 41.4353,
+"lng": -71.4616,
+"geo": "town"
+},
+{
+"name": "Hopkinton Recreation Youth Basketball League",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Hopkinton (Washington)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 4-17 (U6-U18 boys and girls; U14G girls ages 10-13 noted)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Town recreation youth basketball league with boys and girls divisions; also presents basketball camps",
+"source": "https://www.facebook.com/HopkintonRecDept/posts/pfbid02NTZi6hXqVLNnMvU65sN3XfmQY6PMM4c5so8wbhvmQeYiHtZEdzxZBSqRvQVxGUnxl",
+"slug": "hopkinton-recreation-youth-basketball-league",
+"locations": [
+{
+"town": "Hopkinton",
+"venue": "Ashaway School; Chariho Campus",
+"roles": [],
+"lat": 41.4751,
+"lng": -71.7726,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2027 league registration closed Dec 18 2026; regular season weekends Jan 16/17-Mar 13/14 2027 per flyer. Website URL as printed on flyer (page did not load in check).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.hopkintonri.gov/recreation-department",
+"phone": "401-377-7795",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/HopkintonRecDept"
+}
+],
+"lat": 41.4751,
+"lng": -71.7726,
+"geo": "town"
+},
+{
+"name": "Lady Bulldog Basketball Camp (Westerly)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Westerly (Washington)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Girls entering grades 2-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Jul 2026",
+"evidence": "Summer girls basketball camp run by Westerly High School Lady Bulldogs with individual/group instruction, games and contests",
+"source": "https://www.instagram.com/p/DX9jx2zSbup/",
+"slug": "lady-bulldog-basketball-camp-westerly",
+"locations": [
+{
+"town": "Westerly",
+"venue": "Westerly High School",
+"roles": [],
+"lat": 41.3691,
+"lng": -71.8126,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026 camp Jun 29-Jul 2 2026, 9am-12:30pm; 2027 dates not announced as of 2026-12-29. School-based camp outside season. Website as printed on flyer.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://westerlybulldogcamps.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/westerlyladybulldogbasketball"
+}
+],
+"lat": 41.3691,
+"lng": -71.8126,
+"geo": "town"
+},
+{
+"name": "Narragansett Lady Warriors Girls Basketball Clinic",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Narragansett (Washington)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Kindergarten-grade 5",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"last": "Jun 2026",
+"evidence": "Two-day girls fundamentals and confidence clinic at Narragansett High School gym, run by school coaches outside season",
+"source": "",
+"slug": "narragansett-lady-warriors-girls-basketball-clinic",
+"locations": [
+{
+"town": "Narragansett",
+"venue": "Narragansett High School Gym",
+"roles": [],
+"lat": 41.4353,
+"lng": -71.4616,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Jun 23-24 2026, 9am-12pm, girls K-5. School-based clinic outside season; verify 2027 repeat. Public school email from flyer.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"lat": 41.4353,
+"lng": -71.4616,
+"geo": "town"
+},
+{
+"name": "Narragansett Youth Basketball Association (NYBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Narragansett (Washington)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3/4-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Mar 2026",
+"evidence": "Nonprofit travel basketball for Narragansett boys and girls; RIYBA tournaments and developmental league",
+"source": "https://s3.amazonaws.com/my.llfiles.com/00208361/NYBA-FAQ.pdf",
+"slug": "narragansett-youth-basketball-association-nyba",
+"locations": [
+{
+"town": "Narragansett",
+"venue": "Narragansett Elementary School; Narragansett Pier School; Narragansett High School",
+"roles": [],
+"lat": 41.4353,
+"lng": -71.4616,
+"geo": "town",
+"home": true
+}
+],
+"notes": "FAQ says separate from Bradford-Trowt/rec, RIYBA member, members must play Bradford-Trowt. No current tryout dates or website found - verify 2026-27 girls teams before loading as active.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"lat": 41.4353,
+"lng": -71.4616,
+"geo": "town"
+},
+{
+"name": "North Kingstown Basketball Association (NKBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "North Kingstown (Washington)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Town travel basketball teams for boys and girls; RI Metrowest travel league play and tournaments; free girls skills clinic",
+"source": "https://www.instagram.com/p/DeHtUlfpoS6/",
+"slug": "north-kingstown-basketball-association-nkba",
+"locations": [
+{
+"town": "North Kingstown",
+"venue": "North Kingstown High School; Wickford Middle School; Davisville Middle School; Hamilton Elementary; Wilson Park Courts",
+"roles": [],
+"lat": 41.5897,
+"lng": -71.4563,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Travel tryouts Oct 19-22 2026, girls grades 3-8 at Wickford Middle School. Girls Take The Court free clinic Oct 3 2026 grades K-9. Travel players also enroll in NK rec.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/nk_youthbasketball"
+}
+],
+"lat": 41.5897,
+"lng": -71.4563,
+"geo": "town"
+},
+{
+"name": "North Kingstown Recreation Basketball (NK Rec Hoops)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "North Kingstown (Washington)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Girls kindergarten-grade 9",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town recreation basketball program, Saturday divisions by grade and gender; coed pre-season clinic",
+"source": "https://www.facebook.com/NorthKingstownRecreation/posts/pfbid0aPceAfwXQv1Ux7BaDVBCbpLnwWBraZvsnuXdm7bgimwpPx5xCHQvkn4AgytcGhZBl",
+"slug": "north-kingstown-recreation-basketball-nk-rec-hoops",
+"locations": [
+{
+"town": "North Kingstown",
+"venue": "North Kingstown High School; Davisville Middle School; Wickford Middle School",
+"roles": [],
+"lat": 41.5897,
+"lng": -71.4563,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls rec K-9, boys K-8; NK residents (Jamestown residents contact rec dept). Registration Sep 7-Oct 30 2026 for 2026-27.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://northkingstownri.gov/1156/Recreation-Department",
+"email": "jblais@northkingstownri.gov",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/NorthKingstownRecreation"
+}
+],
+"lat": 41.5897,
+"lng": -71.4563,
+"geo": "town"
+},
+{
+"name": "Rhode Island Basketball Academy (RIBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Exeter (Washington)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Girls-only camp grades 3-8 (summer 2026); other camps/classes by grade/ability",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Year-round basketball training facility in Exeter: winter development classes, skills/shooting classes, summer camps including a girls-only camp, gym/shooting-machine membership; hosts BCRI South AAU",
+"source": "https://www.instagram.com/p/DeRrJeGhdvP/",
+"slug": "rhode-island-basketball-academy-riba",
+"locations": [
+{
+"town": "Exeter",
+"venue": "Rhode Island Basketball Academy, 560 South County Trail",
+"roles": [],
+"lat": 41.574,
+"lng": -71.6076,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Winter Basketball Development Program Dec 1 2026-Mar 8 2027, classes Mon-Fri from 5:30 PM (Intro, Skills & Drills, Advanced Skills, Shooting, Skills & Open Run). Summer 2026 girls-only camp grades 3-8 was July 27-30. Exact ages for winter classes not stated in flyer text found.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.ribasketballacademy.com/",
+"phone": "401-688-2871",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/ri_basketballacademy"
+}
+],
+"lat": 41.574,
+"lng": -71.6076,
+"geo": "town"
+},
+{
+"name": "RI Warriors / RI Lady Warriors",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Exeter (Washington)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls division grades 4-10 (spring 2026 tryouts)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Nonprofit AAU organization based in Exeter / Southern Rhode Island with boys teams and a girls division (RI Lady Warriors); tournament play, all towns welcome to try out",
+"source": "https://www.instagram.com/p/DTWp5PGDGFj/",
+"slug": "ri-warriors-ri-lady-warriors",
+"locations": [
+{
+"town": "Exeter",
+"venue": "CCRI Warwick (2026 tryouts, outside county); Metcalf Elementary; CCRI Warwick",
+"roles": [],
+"lat": 41.574,
+"lng": -71.6076,
+"geo": "town",
+"home": true
+},
+{
+"town": "South Kingstown",
+"venue": "South Kingstown Rec Center and Metcalf Elementary (practice locations listed 2024); South Kingstown Recreation Center",
+"roles": [],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town"
+},
+{
+"town": "Westerly",
+"venue": "Westerly Middle School",
+"roles": [],
+"lat": 41.3691,
+"lng": -71.8126,
+"geo": "town"
+}
+],
+"notes": "Exeter-based (contact town Exeter; street address omitted as it appears residential). Spring 2026 tryout flyer: Girls Division 4th-10th, Boys 3rd-9th at CCRI Warwick. Girls 5th and 8th teams played Zero Gravity events Oct 2026. UA Rise acceptance is for a designated boys team (15U-17U) per club site - not a girls shoe-circuit team. Also: Fall 2026 tryouts Jun 24 2026 at Westerly Middle School, rising 3rd-6th and 7th-12th; active on social Dec 29 2026. Relationship to RI Warriors (Exeter-based) not verified - do not merge without proof. No website found. Also: Girls division grades 4-10 at Aug 2 2025 tryouts, SK Rec. A Dec 2026 third-party summary described fall 2026 site as boys teams only - verify girls teams for spring 2027 before loading. Mailing town Exeter; practices in South Kingstown. Westerly Middle School girls tryouts/season base also reported Dec 2026; relationship between Exeter RI Warriors and Westerly RI Lady Warriors not fully verified — confirm they are one program before loading.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.riwarriors.org/",
+"email": "info@riwarriors.org",
+"phone": "401-316-3630",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/riwarriors"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/riwarriors/"
+}
+],
+"lat": 41.574,
+"lng": -71.6076,
+"geo": "town"
+},
+{
+"name": "SOS Ballers",
+"state": "RI",
+"region": "Rhode Island",
+"area": "South Kingstown (Washington)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 4 through high school",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Fall 2026",
+"evidence": "Development-based AAU program: 2 practices and 2 skills sessions per week, 6+ tournaments, strength training available; girls teams alongside boys teams",
+"source": "https://www.instagram.com/p/DaoKlOSoETx/",
+"slug": "sos-ballers",
+"locations": [
+{
+"town": "South Kingstown",
+"venue": "South Kingstown Rec Center, Wakefield; South Kingstown Recreation Center",
+"roles": [],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town",
+"home": true
+},
+{
+"town": "Exeter",
+"venue": "Rhode Island Basketball Academy, Exeter (tryouts); Rhode Island Basketball Academy (Exeter)",
+"roles": [],
+"lat": 41.574,
+"lng": -71.6076,
+"geo": "town"
+}
+],
+"notes": "Spring 2026 girls tryouts grades 4-7 and 8-HS at Exeter academy; fall tryouts Aug 1 2026 at South Kingstown Rec Center for boys and girls grades 3-HS. Girls teams also listed in 2025 Jr. HoopHall 11th/Open Girls. Base town not stated on site; Washington County venues in Exeter and Wakefield. Also: Boys and girls tryouts Aug 1 2026 at South Kingstown Rec Center grades 3-high school; spring tryouts Feb 2026 at RI Basketball Academy Exeter.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://www.sosballers.com/",
+"phone": "401-659-6552",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/sos_ballers"
+}
+],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town"
+},
+{
+"name": "South Kingstown Parks & Recreation In-House Basketball",
+"state": "RI",
+"region": "Rhode Island",
+"area": "South Kingstown (Washington)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town in-house recreation basketball; kindergarten and 1st grade coed, 2nd-3rd grade girls division, 4th-8th grade schedules by grade",
+"source": "https://www.Quickscores.com/southkingstownri",
+"slug": "south-kingstown-parks-recreation-in-house-basketball",
+"locations": [
+{
+"town": "South Kingstown",
+"venue": "South Kingstown Recreation Center; Neighborhood Guild",
+"roles": [],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 page lists K coed, 1st coed, 2nd-3rd girls and 4th-8th schedules; Nov 2026 post promoted girls grades 6-8 spots Sat 2:45-3:45pm at SK Recreation Center. Older brochures listed grades to 12 - verify current high-school division.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.Quickscores.com/southkingstownri",
+"phone": "401-284-1975",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/southkingstownparksandrec"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/SouthKingstownParksAndRecreation"
+}
+],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town"
+},
+{
+"name": "South Kingstown Youth Basketball Association (SKYBA)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "South Kingstown (Washington)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Competitive town travel basketball for South Kingstown student-athletes; RIYBA governing league and RI Metrowest schedules",
+"source": "https://www.skybahoops.com/",
+"slug": "south-kingstown-youth-basketball-association-skyba",
+"locations": [
+{
+"town": "South Kingstown",
+"venue": "Broad Rock Middle School (BRMS)",
+"roles": [],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls tryouts grades 3-8 Oct 28 2026 at BRMS; 2nd grade skills/scrimmage also mentioned on site. Verify 2027-28 tryout dates.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.skybahoops.com/",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/skybahoops"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/SKYBAhoops"
+}
+],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town"
+},
+{
+"name": "Southern Rhode Island Swarm",
+"state": "RI",
+"region": "Rhode Island",
+"area": "South Kingstown (Washington)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Boys and girls grades 3-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Swarm New England branch with fall/spring teams based in Cranston and South County; girls teams and girls skills sessions at South Kingstown Rec Center / South Kingstown High School",
+"source": "https://newengland.swarm-basketball.com/site/register/register?EventID=22649",
+"slug": "southern-rhode-island-swarm",
+"locations": [
+{
+"town": "South Kingstown",
+"venue": "South Kingstown Rec Center; South Kingstown High School; South Kingstown Recreation Center; Cole Middle School",
+"roles": [],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town",
+"home": true
+},
+{
+"town": "East Greenwich",
+"venue": "East Greenwich High School and Cole Middle School (2027 tryouts, Kent County); East Greenwich High School",
+"roles": [],
+"lat": 41.6498,
+"lng": -71.474,
+"geo": "town"
+}
+],
+"notes": "Powered by Under Armour branding is a sponsorship/apparel line; no Girls UAA / UA Rise circuit membership found for this branch. Girls 5th teams (RI Swarm White, RI Swarm) played Zero Gravity Oct 24-25 2026; earlier RI Swarm teams listed from South Kingstown. Multi-county: also Cranston/East Greenwich - coordinate dedupe. Also: Spring 2027 tryouts Feb 6 at EGHS and Feb 14 at Cole MS, boys and girls grades 3-12; 2027 registration Mar 22-Jun 14 2027 lists South Kingstown Recreation Center. Part of Swarm New England.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://newengland.swarm-basketball.com/page/southern-ri",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/swarmnewengland"
+}
+],
+"lat": 41.4437,
+"lng": -71.5342,
+"geo": "town"
+},
+{
+"name": "Westerly Youth Basketball League (WYBL)",
+"state": "RI",
+"region": "Rhode Island",
+"area": "Westerly (Washington)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades PreK-9 (rec 2-9; travel girls 3-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town rec league plus competitive travel teams in RIYBA and RI Metrowest Youth Travel League; instructional PreK-2",
+"source": "https://westerlyyouthbasketball.squadfusion.com/",
+"slug": "westerly-youth-basketball-league-wybl",
+"locations": [
+{
+"town": "Westerly",
+"venue": "Westerly High School Federico Gymnasium; Dunn's Corners Elementary School",
+"roles": [],
+"lat": 41.3691,
+"lng": -71.8126,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27: instructional Sat 1-4pm from Dec 12; rec games tentative Nov 29 2026-Feb 7 2027; travel tryouts were Oct 28 2026. Town rec page links this as 2026-27 Westerly Youth Basketball.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://westerlyyouthbasketball.squadfusion.com/",
+"lat": 41.3691,
+"lng": -71.8126,
 "geo": "town"
 }
 ]

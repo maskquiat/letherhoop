@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:northern-rhode-island-swarm-season-2027-03-22@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270615
+SUMMARY:2027 Northern Rhode Island Spring Registration / season (Northern Rhode Island Swarm)
+LOCATION:Johnston Rec Center\, Johnston
+DESCRIPTION:\nDetails: https://newengland.swarm-basketball.com/site/?ID=11818\nhttps://letherhoop.com/calendar
+URL:https://newengland.swarm-basketball.com/site/?ID=11818
+END:VEVENT
+END:VCALENDAR

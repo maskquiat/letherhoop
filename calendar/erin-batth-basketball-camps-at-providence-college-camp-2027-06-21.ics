@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:erin-batth-basketball-camps-at-providence-college-camp-2027-06-21@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:Day Camp I (Erin Batth Basketball Camps at Providence College)
+LOCATION:Alumni Hall\, Providence College\, Providence
+DESCRIPTION:9:00 AM-4:00 PM\nDetails: https://basketballtrainer.com/providence-ri-basketball-camps/\nhttps://letherhoop.com/calendar
+URL:https://basketballtrainer.com/providence-ri-basketball-camps/
+END:VEVENT
+END:VCALENDAR

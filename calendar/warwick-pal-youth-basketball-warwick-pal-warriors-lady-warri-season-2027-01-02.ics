@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:warwick-pal-youth-basketball-warwick-pal-warriors-lady-warri-season-2027-01-02@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270207
+SUMMARY:Advanced Basketball League (ABL) remaining Saturday sessions (Jan 2\, 9\, 23\, 30 and Feb 6\; no Jan 16) (Warwick PAL Youth Basketball (Warwick PAL Warriors / Lady Warriors))
+LOCATION:Boys & Girls Club of Warwick\, Oakland Beach\, Warwick
+DESCRIPTION:7:10-8:30 PM\nDetails: https://www.warwickyouthbasketballri.org/little-warriors\nhttps://letherhoop.com/calendar
+URL:https://www.warwickyouthbasketballri.org/little-warriors
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camp-tiverton-longplex-camp-2027-07-13@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270716
+SUMMARY:Breakthrough Basketball Essential Skills Basketball Camp (Breakthrough Basketball Camp - Tiverton (Longplex))
+LOCATION:Longplex Family & Sports Center\, Tiverton
+DESCRIPTION:\nDetails: https://www.breakthroughbasketball.com/camps/basketball-camp/tiverton-ri\nhttps://letherhoop.com/calendar
+URL:https://www.breakthroughbasketball.com/camps/basketball-camp/tiverton-ri
+END:VEVENT
+END:VCALENDAR

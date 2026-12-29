@@ -44,7 +44,7 @@ REGION_ORDER = ['Mid-Hudson', 'Westchester', 'Rockland', 'NYC', 'Long Island', '
                 'North Jersey', 'Essex & Hudson', 'Morris & Union', 'Central Jersey', 'Jersey Shore', 'South Jersey',
                 'Fairfield County', 'New Haven County', 'Hartford County', 'Litchfield County', 'Eastern CT',
                 'Philadelphia', 'Philly Suburbs', 'Lehigh Valley', 'Northeast PA & Poconos', 'Central PA', 'North Central PA', 'Pittsburgh & Western PA', 'Erie & Northwest PA',
-                'Boston', 'North Shore & Merrimack Valley', 'Middlesex County', 'Metro South & South Shore', 'Worcester County', 'Southeast MA & Cape Cod', 'Western MA', 'Statewide',
+                'Boston', 'North Shore & Merrimack Valley', 'Middlesex County', 'Metro South & South Shore', 'Worcester County', 'Southeast MA & Cape Cod', 'Western MA', 'Rhode Island', 'Statewide',
                 'Location not confirmed']
 
 
@@ -206,13 +206,13 @@ REGION_ORDER = ["NYC", "Long Island", "Westchester", "Rockland", "Mid-Hudson", "
                 "North Jersey", "Essex & Hudson", "Morris & Union", "Central Jersey", "Jersey Shore", "South Jersey",
                 "Fairfield County", "New Haven County", "Hartford County", "Litchfield County", "Eastern CT",
                 "Philadelphia", "Philly Suburbs", "Lehigh Valley", "Northeast PA & Poconos", "Central PA", "North Central PA", "Pittsburgh & Western PA", "Erie & Northwest PA",
-                "Boston", "North Shore & Merrimack Valley", "Middlesex County", "Metro South & South Shore", "Worcester County", "Southeast MA & Cape Cod", "Western MA"]
-STATE_NAME = {"NY": "New York", "NJ": "New Jersey", "CT": "Connecticut", "PA": "Pennsylvania", "MA": "Massachusetts"}
+                "Boston", "North Shore & Merrimack Valley", "Middlesex County", "Metro South & South Shore", "Worcester County", "Southeast MA & Cape Cod", "Western MA", "Rhode Island"]
+STATE_NAME = {"NY": "New York", "NJ": "New Jersey", "CT": "Connecticut", "PA": "Pennsylvania", "MA": "Massachusetts", "RI": "Rhode Island"}
 REGION_STATE = {"North Jersey": "NJ", "Essex & Hudson": "NJ", "Morris & Union": "NJ", "Central Jersey": "NJ",
                 "Jersey Shore": "NJ", "South Jersey": "NJ", "Fairfield County": "CT", "New Haven County": "CT",
                 "Hartford County": "CT", "Litchfield County": "CT", "Eastern CT": "CT",
                 "Philadelphia": "PA", "Philly Suburbs": "PA", "Lehigh Valley": "PA", "Northeast PA & Poconos": "PA", "Central PA": "PA", "North Central PA": "PA", "Pittsburgh & Western PA": "PA", "Erie & Northwest PA": "PA",
-                "Boston": "MA", "North Shore & Merrimack Valley": "MA", "Middlesex County": "MA", "Metro South & South Shore": "MA", "Worcester County": "MA", "Southeast MA & Cape Cod": "MA", "Western MA": "MA"}
+                "Boston": "MA", "North Shore & Merrimack Valley": "MA", "Middlesex County": "MA", "Metro South & South Shore": "MA", "Worcester County": "MA", "Southeast MA & Cape Cod": "MA", "Western MA": "MA", "Rhode Island": "RI"}
 COVER = "New York"  # set in main() from the states that have listings
 
 
@@ -225,7 +225,7 @@ def region_state(r):
 
 
 def cover_list(states):
-    names = [STATE_NAME[x] for x in ["NY", "NJ", "CT", "PA", "MA"] if x in states]
+    names = [STATE_NAME[x] for x in ["NY", "NJ", "CT", "PA", "MA", "RI"] if x in states]
     return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
 REGION_NOTE = {
     "NYC": "the five boroughs: Manhattan, Brooklyn, Queens, the Bronx and Staten Island",
@@ -265,6 +265,7 @@ REGION_NOTE = {
     "Worcester County": "Worcester, Fitchburg, Leominster, Shrewsbury and central Massachusetts",
     "Southeast MA & Cape Cod": "Fall River, New Bedford, Taunton, Cape Cod, Martha's Vineyard and Nantucket",
     "Western MA": "Springfield, Holyoke, Northampton, Amherst, Greenfield and the Berkshires",
+    "Rhode Island": "Providence, Warwick, Cranston, Newport, South County and the East Bay",
 }
 CAT_ORDER = ["AAU / travel club", "Town travel", "CYO", "Rec league", "Training", "Camp or clinic", "Other"]
 CAT_PLURAL = {"AAU / travel club": "AAU and travel clubs", "Town travel": "Town travel teams", "CYO": "CYO leagues",
@@ -281,7 +282,7 @@ ACTIVE_REGIONS = list(REGION_ORDER)  # set in main() to the regions that have li
 
 def region_links(pre):
     out = []
-    for code in ["NY", "NJ", "CT", "PA", "MA"]:
+    for code in ["NY", "NJ", "CT", "PA", "MA", "RI"]:
         rs = [r for r in ACTIVE_REGIONS if region_state(r) == code]
         if rs:
             out.append(f"<b>{STATE_NAME[code]}:</b> " + " · ".join(
@@ -374,8 +375,10 @@ def region_page(region, programs, events, by_name):
     cats = {c: [p for p in live if p.get("cat") == c or c in (p.get("alsoCats") or [])] for c in CAT_ORDER}
     counts = ", ".join(f"{len(v)} {CAT_PLURAL[c].lower()}" for c, v in cats.items() if v)
     sc = region_state(region)
-    title = f"Girls' basketball in {region}, {sc}: AAU, travel, CYO, rec, training and camps | Let Her Hoop"
-    desc = (f"{len(live)} girls' basketball programs in {region}, {STATE_NAME[sc]} ({REGION_NOTE[region]}), including "
+    whole = region == STATE_NAME[sc]  # a small state kept as one region
+    full = region if whole else f"{region}, {STATE_NAME[sc]}"
+    title = f"Girls' basketball in {region if whole else region + ', ' + sc}: AAU, travel, CYO, rec, training and camps | Let Her Hoop"
+    desc = (f"{len(live)} girls' basketball programs in {full} ({REGION_NOTE[region]}), including "
             f"{len(girls_only)} girls-only programs, with tryout and camp dates and the date we last confirmed each one.")
     aau = [p["name"] for p in cats["AAU / travel club"]][:8]
     faq = [
@@ -392,9 +395,9 @@ def region_page(region, programs, events, by_name):
          "Every listing shows its status (Active, Likely active, Unverified or Inactive), the date it was last confirmed and the source it was found at. "
          "Programs can claim their listing for free, families can send updates, and verification is never sold."),
     ]
-    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Girls' basketball in {region}, {STATE_NAME[sc]}",
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Girls' basketball in {full}",
            "url": url, "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "dateModified": TODAY.isoformat(),
-           "about": {"@type": "AdministrativeArea", "name": f"{region}, {STATE_NAME[sc]}"},
+           "about": {"@type": "AdministrativeArea", "name": full},
            "mainEntity": {"@type": "ItemList", "numberOfItems": len(live), "itemListElement": [
                {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/programs/{p['slug']}", "name": p["name"]} for n, p in enumerate(live)]}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -727,7 +730,7 @@ def calendar_page(events, programs_by_name):
     desc = "Girls' basketball tryouts, registration deadlines, camps and clinics across " + COVER + ", with the date each one was checked."
     cards = "\n".join(ev_card(x, pre, programs_by_name) for x in up)
     opts = "".join(f"<option>{e(r)}</option>" for r in regions)
-    states = [c for c in ["NY", "NJ", "CT", "PA", "MA"] if any(region_state(r) == c for r in regions)]
+    states = [c for c in ["NY", "NJ", "CT", "PA", "MA", "RI"] if any(region_state(r) == c for r in regions)]
     state_opts = "".join(f'<option value="{c}">{STATE_NAME[c]}</option>' for c in states)
     rs = json.dumps({r: region_state(r) for r in regions})
     return head("Girls' basketball tryouts, camps & deadlines in " + COVER + " | Let Her Hoop", desc, f"{SITE}/calendar", pre) + f"""<main>

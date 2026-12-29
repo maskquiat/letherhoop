@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:southern-rhode-island-swarm-season-2027-03-22@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270615
+SUMMARY:2027 Southern Rhode Island Spring Registration / Season (Southern Rhode Island Swarm)
+LOCATION:South Kingstown Recreation Center\, South Kingstown
+DESCRIPTION:\nDetails: https://newengland.swarm-basketball.com/page/southern-ri\nhttps://letherhoop.com/calendar
+URL:https://newengland.swarm-basketball.com/page/southern-ri
+END:VEVENT
+END:VCALENDAR

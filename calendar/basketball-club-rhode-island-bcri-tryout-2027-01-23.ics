@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:basketball-club-rhode-island-bcri-tryout-2027-01-23@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:BC RI South Spring 2027 Tryouts - Girls (Basketball Club Rhode Island (BCRI))
+LOCATION:Rhode Island Basketball Academy\, Exeter
+DESCRIPTION:Girls: grades 3-5 3:00-4:00 PM\; grades 6-7 4:00-5:00 PM\; grades 8-9 5:00-6:00 PM\nDetails: https://www.instagram.com/p/Dg8t7qHNsWR/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/Dg8t7qHNsWR/
+END:VEVENT
+END:VCALENDAR

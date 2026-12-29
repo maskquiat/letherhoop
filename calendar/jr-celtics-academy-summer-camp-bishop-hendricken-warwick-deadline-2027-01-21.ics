@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jr-celtics-academy-summer-camp-bishop-hendricken-warwick-deadline-2027-01-21@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:JCA Summer Camp Warwick early bird registration ends (Jr. Celtics Academy Summer Camp - Bishop Hendricken (Warwick))
+LOCATION:Bishop Hendricken High School\, Warwick
+DESCRIPTION:\nDetails: https://bostonceltics.leagueapps.com/camps/5228785-jca-summer-camp---bishop-hendricken---warwick-ri\nhttps://letherhoop.com/calendar
+URL:https://bostonceltics.leagueapps.com/camps/5228785-jca-summer-camp---bishop-hendricken---warwick-ri
+END:VEVENT
+END:VCALENDAR
