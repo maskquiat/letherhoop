@@ -526,8 +526,6 @@ def check_page(programs):
   <p>Basic listings are free, forever. Programs can pay for extra visibility, and paid placements are always labeled. Verification, status and "last confirmed" dates are never for sale, and paid placement never changes the results of "Find her path."</p>
   <h2>What we don't collect</h2>
   <p>We never collect information about children. Tryout alerts ask only for a parent's email, region and level. Venues are public places only, never home addresses.</p>
-  <h2>Using our data</h2>
-  <p>The full directory is published as open data at <a href="{SITE}/programs.json">programs.json</a> and upcoming dates at <a href="{SITE}/events.json">events.json</a>. A plain-text summary for AI assistants is at <a href="{SITE}/llms.txt">llms.txt</a>. If you use it, please link to the program's page on letherhoop.com so families see the latest status.</p>
   <h2>Who runs it</h2>
   <p>Let Her Hoop is run by Hoopers Academy, a girls' basketball training program in the Hudson Valley. Hoopers Academy is listed like every other program and gets no special placement. {contact_line()}</p>
 </div></section>
@@ -557,9 +555,7 @@ def llms_files(programs, events, by_name):
             "## Regions\n\n" + "".join(
                 f"- [Girls' basketball in {r}]({SITE}/girls-basketball/{region_slug(r)}): {len(by_region[r])} programs, {REGION_NOTE[r]}\n"
                 for r in REGION_ORDER if by_region[r]) +
-            "\n## Open data\n\n"
-            f"- [programs.json]({SITE}/programs.json): every program with category, ages, girls offering, status, last confirmed date, locations and source\n"
-            f"- [events.json]({SITE}/events.json): upcoming dates with program, type, dates, ages and source\n"
+            "\n## Full list\n\n"
             f"- [llms-full.txt]({SITE}/llms-full.txt): every program and date in plain text\n\n"
             "## Optional\n\n"
             f"- [For programs]({SITE}/#programs): free listings, claiming a listing and paid visibility\n"
@@ -866,6 +862,8 @@ def main():
     used = set()
     for p in programs:
         p["slug"] = slugify(p["name"], used)
+    for p in programs:
+        p.pop("notes", None)  # research notes stay out of the public file
     (ROOT / "programs.json").write_text(json.dumps(programs, ensure_ascii=False, indent=0))
     global COVER, ACTIVE_REGIONS
     COVER = cover_list({st(p) for p in programs})

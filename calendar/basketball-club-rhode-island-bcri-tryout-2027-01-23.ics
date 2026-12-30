@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Let Her Hoop//Calendar//EN
 BEGIN:VEVENT
 UID:basketball-club-rhode-island-bcri-tryout-2027-01-23@letherhoop.com
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:BC RI South Spring 2027 Tryouts - Girls (Basketball Club Rhode Island (BCRI))
