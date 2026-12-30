@@ -327,7 +327,13 @@ def main(pcsv, dcsv, out_sql):
         if not d["end_date"]: ev["openEnded"] = True
         E.append(ev); newev.append(ev)
 
-    json.dump(P, open(f"{ROOT}/programs.json", "w"), indent=1, ensure_ascii=False)
+    # Research notes are internal: save them beside the SQL file (outside this repo), not in the public listings
+    with open(os.path.splitext(out_sql)[0] + "-notes.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["program_name", "state", "slug", "notes"])
+        w.writerows([p["name"], p.get("state") or "NY", p["slug"], p["notes"]] for p in added + updated if p.get("notes"))
+    public = [{k: v for k, v in p.items() if k != "notes"} for p in P]
+    json.dump(public, open(f"{ROOT}/programs.json", "w"), indent=1, ensure_ascii=False)
     json.dump(E, open(f"{ROOT}/data/events.json", "w"), indent=1, ensure_ascii=False)
     write_sql(added, updated, newev, out_sql)
     print(f"{len(added)} added, {len(updated)} updated, {len(newev)} dates; total {len(P)} programs")
