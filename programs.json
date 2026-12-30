@@ -94810,6 +94810,14 @@
 "lat": 42.6455,
 "lng": -70.9576,
 "geo": "county"
+},
+{
+"town": "Manchester, NH",
+"venue": "Derryfield School",
+"roles": [],
+"lat": 42.9898,
+"lng": -71.453,
+"geo": "town"
 }
 ],
 "notes": "2027 spring tryouts Jan 2, 9 and 23 at Danvers Indoor rechecked against proof link 2026-12-27; spring season Mar 22-Jun 6/13 2027. Also appears in Merrimack/Middlesex MA fragments; dedupe on merge. Rechecked Jan 2027 tryout dates vs proof Dec 27-28 2026.",
@@ -95807,6 +95815,22 @@
 "roles": [],
 "lat": 42.8507,
 "lng": -70.8588,
+"geo": "town"
+},
+{
+"town": "Salem, NH",
+"venue": "",
+"roles": [],
+"lat": 42.7846,
+"lng": -71.2176,
+"geo": "town"
+},
+{
+"town": "Windham, NH",
+"venue": "",
+"roles": [],
+"lat": 42.8051,
+"lng": -71.3067,
 "geo": "town"
 }
 ],
@@ -99127,6 +99151,14 @@
 "lat": 42.4538,
 "lng": -71.3036,
 "geo": "county"
+},
+{
+"town": "Salem, NH",
+"venue": "St. Joseph Regional Catholic School",
+"roles": [],
+"lat": 42.7846,
+"lng": -71.2176,
+"geo": "town"
 }
 ],
 "notes": "Based in Lowell (Middlesex County) with Lawrence/Andover venues in this cluster. Related to WSD Basketball training in Methuen. Rooted in Lowell (Middlesex); some practices/tryouts in Lawrence (Essex) and Salem NH Merged at state merge from essex, middlesex regional rows (one row per program).",
@@ -122284,6 +122316,6006 @@
 "website": "https://woodstockvt.myrec.com/info/activities/program_details.aspx?ProgramID=16631",
 "lat": 43.6248,
 "lng": -72.5385,
+"geo": "town"
+},
+{
+"name": "Lou Athanas Youth Basketball League (LAYBL)",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Laconia (Belknap)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-9 (girls division grades 5-9)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026",
+"evidence": "Laconia-resident youth basketball league; annual invitational tournament (New England Basketball Championship qualifier) with co-ed 1st/2nd and 3rd/4th and girls/boys 5th/6th and 7th/8th divisions",
+"source": "https://laybl.org/invitational-tournament/",
+"slug": "lou-athanas-youth-basketball-league-laybl",
+"locations": [
+{
+"town": "Laconia",
+"venue": "Laconia High School; Laconia Middle School; Laconia Community Center; Holy Trinity",
+"roles": [],
+"lat": 43.5727,
+"lng": -71.4781,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Tournament dates on site were past 2026 dates, so no dates-file row.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://laybl.org",
+"lat": 43.5727,
+"lng": -71.4781,
+"geo": "town"
+},
+{
+"name": "Revolution United Sports Group Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Alton (Belknap)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades K-6 (Kindergarten, 8U, 10U, 12U)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Recreational basketball grades K-6 boys & girls, no tryouts, equal playing time, weekly practice and Saturday games Dec-Mar; also competitive travel basketball (spring) and Alton basketball camp",
+"source": "https://revsunited.com/programs/rec-basketball",
+"slug": "revolution-united-sports-group-basketball",
+"locations": [
+{
+"town": "Alton",
+"venue": "Prospect Mountain High School; other gyms outside county",
+"roles": [],
+"lat": 43.463,
+"lng": -71.2297,
+"geo": "town",
+"home": true
+},
+{
+"town": "Barnstead",
+"venue": "",
+"roles": [],
+"lat": 43.3349,
+"lng": -71.2887,
+"geo": "town"
+},
+{
+"town": "Gilmanton",
+"venue": "Gilmanton (10U)",
+"roles": [],
+"lat": 43.4175,
+"lng": -71.4121,
+"geo": "town"
+},
+{
+"town": "Wolfeboro",
+"venue": "",
+"roles": [],
+"lat": 43.595,
+"lng": -71.1908,
+"geo": "town"
+}
+],
+"notes": "Source says boys & girls by age division; separate girls divisions not stated, so Co-ed. Families also from New Durham, Milton, Farmington (outside assignment counties). Travel/camp girls ages not stated on pages checked.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://revsunited.com/programs/rec-basketball",
+"email": "admin@revsunited.com",
+"phone": "603-255-3700",
+"lat": 43.463,
+"lng": -71.2297,
+"geo": "town"
+},
+{
+"name": "Conway Parks and Recreation Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Conway (Carroll)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 2-6 (plus Biddy Ballers)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jan 2026",
+"evidence": "Grade 2-3 co-ed basketball, grade 4-6 intramural with separate girls teams/practices, Biddy Ballers, boys and girls travel teams toward Carroll County tournament; joint skills competition with Fryeburg ME rec",
+"source": "https://conwaynh.myrec.com/email_files/uploads/Winter_newsletter_Week_3_2026.pdf",
+"slug": "conway-parks-and-recreation-youth-basketball",
+"locations": [
+{
+"town": "Conway",
+"venue": "Marshall Gym",
+"roles": [],
+"lat": 43.9742,
+"lng": -71.1503,
+"geo": "town",
+"home": true
+},
+{
+"town": "North Conway",
+"venue": "",
+"roles": [],
+"lat": 44.0336,
+"lng": -71.1238,
+"geo": "town"
+}
+],
+"notes": "No 2026-27 registration proof found yet. Fryeburg ME is partner/opponent only, not rowed.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://conwaynhrec.gov",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/conwayrecnh"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/conwayparksandrecreationdepartment"
+}
+],
+"lat": 43.9742,
+"lng": -71.1503,
+"geo": "town"
+},
+{
+"name": "Kents Hill Sports Camp (Basketball Major)",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Wolfeboro (Carroll)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Ages 8-16",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "All-girls overnight sports camp at Brewster Academy; campers choose one or two majors including basketball and train daily; two three-week sessions summer 2027",
+"source": "https://www.kentshillsportscamp.com/about/",
+"slug": "kents-hill-sports-camp-basketball-major",
+"locations": [
+{
+"town": "Wolfeboro",
+"venue": "Brewster Academy",
+"roles": [],
+"lat": 43.595,
+"lng": -71.1908,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Multi-sport camp; basketball is one of eight majors, not basketball-only.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.kentshillsportscamp.com/about/",
+"email": "info@kentshillsportscamp.com",
+"phone": "866-271-9691",
+"lat": 43.595,
+"lng": -71.1908,
+"geo": "town"
+},
+{
+"name": "Moultonborough Recreation Department Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Moultonborough (Carroll)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K through grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"last": "Feb 2026",
+"evidence": "Youth basketball Pre-K-grade 6; separate 1st-grade girls and boys sessions; grades 4-6 in Carroll County Basketball Tournament; Basketball Hoopla event for boys and girls preschool-grade 6",
+"source": "https://www.moultonboroughnh.gov/ArchiveCenter/ViewFile/Item/1266",
+"slug": "moultonborough-recreation-department-youth-basketball",
+"locations": [
+{
+"town": "Moultonborough",
+"venue": "Moultonborough Central School",
+"roles": [],
+"lat": 43.7281,
+"lng": -71.3922,
+"geo": "town",
+"home": true
+}
+],
+"notes": "No 2026-27 dates proof found; Jan 2026 dates are past and not reused.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.moultonboroughnh.gov",
+"phone": "603-476-8868",
+"lat": 43.7281,
+"lng": -71.3922,
+"geo": "town"
+},
+{
+"name": "Ossipee Parks & Recreation Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Ossipee (Carroll)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Age 4 and under (First Hoops); grades K-6",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"last": "2024-25 season",
+"evidence": "First Hoops for age 4 and under; youth basketball K-6 with December evaluations; 6th graders placed on boys or girls travel team unless they opt out; teen open gym",
+"source": "https://www.ossipee.org/sites/g/files/vyhlif3641/f/uploads/2024-2025_winter_brochure.pdf",
+"slug": "ossipee-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Ossipee",
+"venue": "Ossipee Town Hall / Bub Avery Gymnasium; Ossipee Central School",
+"roles": [],
+"lat": 43.6945,
+"lng": -71.1129,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls travel team explicit for grade 6; younger division structure not stated.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.ossipee.org/ossipee-parks-recreation",
+"email": "recdept@ossipee.org",
+"phone": "603-539-1307",
+"lat": 43.6945,
+"lng": -71.1129,
+"geo": "town"
+},
+{
+"name": "ELMM Community Center Winter Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Winchester (Cheshire)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades K-6; co-ed teams grades 3-6; skills and drills K-2",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Community-center winter youth basketball; December practices and Saturday games from January",
+"source": "https://www.facebook.com/ELMMCommunityCenter/posts/pfbid02XU8LyuZrRczKCWNqX31pYDtz6GerBbr4zTsee7AsBUd6BRNqnXbkeSnAoEPw4j4jl",
+"slug": "elmm-community-center-winter-basketball",
+"locations": [
+{
+"town": "Winchester",
+"venue": "Winchester School",
+"roles": [],
+"lat": 42.7788,
+"lng": -72.344,
+"geo": "town",
+"home": true
+},
+{
+"town": "Ashuelot",
+"venue": "",
+"roles": [],
+"lat": 42.7851,
+"lng": -72.4349,
+"geo": "town"
+}
+],
+"notes": "Co-ed explicitly on 2026 flyer; registration closed Nov 20 (year from post date 2026); no exact 2027 game dates published so no date row",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.elmmcenter.org/winter-basketball.html",
+"email": "elmmcenter@comcast.net",
+"phone": "603-239-4316",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/ELMMCommunityCenter"
+}
+],
+"lat": 42.7788,
+"lng": -72.344,
+"geo": "town"
+},
+{
+"name": "Fazio Basketball Skills Camp",
+"state": "NH",
+"region": "Southern NH",
+"area": "Keene (Cheshire)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed, with a girls-only session",
+"girlsOnly": false,
+"ages": "Ages 9-15",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Jul 2026",
+"evidence": "Summer skills camp with a co-ed session and a girls-only session (2026: co-ed Jun 22-25, girls only Jul 6-9, Mon-Thu 9am-12pm)",
+"source": "https://sites.google.com/view/faziobasketballskillscamp/home",
+"slug": "fazio-basketball-skills-camp",
+"locations": [
+{
+"town": "Keene",
+"venue": "Keene High School",
+"roles": [],
+"lat": 42.9627,
+"lng": -72.2955,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Not a school-sponsored event per flyer. 2027 dates not found as of 2026-12-29; do not assume 2026 dates repeat.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://sites.google.com/view/faziobasketballskillscamp/home",
+"email": "faziobasketballcamp@gmail.com",
+"lat": 42.9627,
+"lng": -72.2955,
+"geo": "town"
+},
+{
+"name": "Keene State College Owl Hoop School",
+"state": "NH",
+"region": "Southern NH",
+"area": "Keene (Cheshire)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Girls ages 8-17",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Jul 2026",
+"evidence": "Keene State women's basketball day camp (2026: Jul 20-24, 9am-3:30pm)",
+"source": "https://keeneowls.com/services/download_file.ashx?file_location=https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/keeneowls.com/documents/2026/3/13/2026_Owl_Hoop_School_Camp_Brochure.pdf",
+"slug": "keene-state-college-owl-hoop-school",
+"locations": [
+{
+"town": "Keene",
+"venue": "Keene State College",
+"roles": [],
+"lat": 42.9627,
+"lng": -72.2955,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2027 camp dates not posted as of 2026-12-29.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://keeneowls.com",
+"email": "kscsummercamps@keene.edu",
+"phone": "603-358-2802",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/kscwbasketball"
+}
+],
+"lat": 42.9627,
+"lng": -72.2955,
+"geo": "town"
+},
+{
+"name": "Monadnock Husky Pups Basketball Clinics",
+"state": "NH",
+"region": "Southern NH",
+"area": "Swanzey (Cheshire)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Pre-K through grade 6 (boys and girls)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Oct 2026",
+"evidence": "Four Saturday youth clinics led by Monadnock High School boys basketball players/coaches; not a school-sponsored activity per flyer",
+"source": "https://www.facebook.com/FitzRec/posts/pfbid0eQKpxPLL2T72LvHTmBE8i3WLJKYHuSFQXdh9jgSe7rEJb5uSx9d7vpxq4BLZbyrgl",
+"slug": "monadnock-husky-pups-basketball-clinics",
+"locations": [
+{
+"town": "Swanzey",
+"venue": "Paul Breckell Gym",
+"roles": [],
+"lat": 42.8411,
+"lng": -72.3301,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Fall 2026 clinics Oct 31-Nov 21 (past as of 2026-12-29, no date row). Flyer circulated by Fitzwilliam Recreation; Monadnock district towns include Swanzey, Gilsum and Roxbury. Verify venue town and next session.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/FitzRec"
+}
+],
+"lat": 42.8411,
+"lng": -72.3301,
+"geo": "town"
+},
+{
+"name": "New England Jayhawks",
+"state": "NH",
+"region": "Southern NH",
+"area": "Keene (Cheshire)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 7-12 (girls 7th, 8th, 9th, 10th and varsity teams listed fall 2026)",
+"levels": [
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Fall 2026",
+"evidence": "Keene-based AAU program with boys and girls middle-school through high-school teams; summer camps/clinics also offered",
+"source": "https://basketbull.org/events/hall-of-fame-fall-classic-2026",
+"slug": "new-england-jayhawks",
+"locations": [
+{
+"town": "Keene",
+"venue": "",
+"roles": [],
+"lat": 42.9627,
+"lng": -72.2955,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls teams listed by grade at BasketBull Hall of Fame Fall Classic 2026; HoopSearch listing updated 2026-12-16 describes Keene-based boys and girls grades 7-12. No 2027 tryout date found. Email shown is the published camp contact on the Jayhawks site.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://sites.google.com/view/nejayhawks/home",
+"email": "faziobasketballcamp@gmail.com",
+"lat": 42.9627,
+"lng": -72.2955,
+"geo": "town"
+},
+{
+"name": "Walpole Recreation Youth Basketball (NH)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Walpole (Cheshire)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Boys and girls grades 1-6 (winter); ages 10-14 (summer league)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Winter rec basketball (grades 1/2 co-ed Saturday mornings; grades 3/4 and 5/6 practices/games, games also in Alstead, Charlestown and Westmoreland in 2023-24) plus co-ed summer league ages 10-14 open to any town",
+"source": "https://www.facebook.com/walpolenhrecreation/posts/pfbid02PnrdXsXfUwb8XLcbkndzgfJB9vDFUbjzWWDwd4cZQw11qfjiX8VvDEqg8svengHtl",
+"slug": "walpole-recreation-youth-basketball-nh",
+"locations": [
+{
+"town": "Walpole",
+"venue": "Walpole Elementary School; Frank W. Whitcomb Park (summer)",
+"roles": [],
+"lat": 43.0765,
+"lng": -72.4155,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 winter season runs Nov 30, 2026-Feb 13, 2027 per flyer (start already passed, so no date row). Not Walpole MA WYBA, which is already listed in the MA file.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.walpolenh.us/recreation/page/walpole-summer-basketball-league",
+"email": "recdirector@walpolenh.us",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/walpolenhrecreation"
+}
+],
+"lat": 43.0765,
+"lng": -72.4155,
+"geo": "town"
+},
+{
+"name": "Colebrook Recreation Department — Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Colebrook (Coos)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 1-6: Mini-Hoopers grades 1-4; Rec League Plus grades 1-2 and 3-4; Tournament Team grades 5-6",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Town rec basketball: Mini-Hoopers fundamental skills/rules/teamwork 3v3 in November (boys and girls grades 1-4 in 2025 flyer), Rec League Plus Dec-Feb (must do Mini-Hoopers), grade 5-6 Tournament Team Dec-Feb open to Colebrook Elementary team members; resident/non-resident fees",
+"source": "https://www.facebook.com/colebrookrecreation/posts/pfbid0mQpHdbT1QYEpANF2iLfm616YDCr15d7oCAzTp1iriQetrFYZdK7nYw8gFRJGReKel",
+"slug": "colebrook-recreation-department-basketball",
+"locations": [
+{
+"town": "Colebrook",
+"venue": "Colebrook Recreation Department; Tillotson Center (forms)",
+"roles": [],
+"lat": 44.9078,
+"lng": -71.4793,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Boys & girls explicitly for Mini-Hoopers (2025 flyer); girls divisions for Rec League Plus/Tournament Team not stated - verify. Grade 5-6 tournament team limited to Colebrook Elementary team members (school-linked eligibility). Tournament dates on Oct 2026 flyer (Jan/Feb, no year printed) not entered as dates - never guess year. Distinct from Colebrook CT in CT file",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://colebrookrecreation.weebly.com",
+"email": "colebrookrecreation@gmail.com",
+"phone": "603-237-8576",
+"lat": 44.9078,
+"lng": -71.4793,
+"geo": "town"
+},
+{
+"name": "Colonel Town Recreation — Basketball (Lancaster)",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Lancaster (Coos)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 3-5 Start Smart; Kindergarten-1st grade; In-House League grades 2-6 (teams grades 2-4 and 5-6); travel team (must play in-house first)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town recreation basketball 2026-2027: Start Smart parent/child ages 3-5 Saturdays, K-1, in-house league grades 2-6 with equal playing time 1-2 games and 1-2 practices/week, teams not co-ed if enough players; travel basketball for in-house players",
+"source": "https://COLONELTOWNNH.MYREC.COM/info/activities/program_details.aspx?ProgramID=29434",
+"slug": "colonel-town-recreation-basketball-lancaster",
+"locations": [
+{
+"town": "Lancaster",
+"venue": "Colonel Town Recreation, 16 High St",
+"roles": [],
+"lat": 44.4921,
+"lng": -71.5591,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls divisions implied by 'teams will NOT be co-ed' if enough players; verify a girls team actually formed in 2026-27. Serves Lancaster area; non-resident eligibility not stated",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://COLONELTOWNNH.MYREC.COM/info/activities/program_details.aspx?ProgramID=29434",
+"email": "recreation@coloneltown.com",
+"phone": "603-788-3321",
+"lat": 44.4921,
+"lng": -71.5591,
+"geo": "town"
+},
+{
+"name": "White Mountain Wrath",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Berlin (Coos)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 5-12 (Spring 2027 tryouts boys & girls 5th grade through high school); Fall 2026 girls grades 7-9 tryout group",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Spring and fall AAU basketball program from North Country NH since 2023; 5th spring season 2027; player development and extra skill practices; girls teams in Exposure/Maine Hoop events (5th/6th, 7th/8th, 9th)",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid0J4EccjLdGbEHd7Mrz6SgVd36nwdMsLLweohkP1kQhx6DFcGqBAcRXZoc6JPGMSMhl&id=100090544234194",
+"slug": "white-mountain-wrath",
+"locations": [
+{
+"town": "Berlin",
+"venue": "Berlin Recreation (672 First Ave, Berlin)",
+"roles": [],
+"lat": 44.4811,
+"lng": -71.1892,
+"geo": "town",
+"home": true
+},
+{
+"town": "Whitefield",
+"venue": "",
+"roles": [],
+"lat": 44.3681,
+"lng": -71.6035,
+"geo": "town"
+},
+{
+"town": "Lincoln",
+"venue": "Lin-Wood School",
+"roles": [],
+"lat": 44.0582,
+"lng": -71.6727,
+"geo": "town"
+},
+{
+"town": "Woodstock",
+"venue": "",
+"roles": [],
+"lat": 43.9776,
+"lng": -71.6851,
+"geo": "town"
+}
+],
+"notes": "Base town not stated on flyer; tryouts/practices at Berlin Rec; a 2025 school newsletter called it a Whitefield NH team - verify base before loading. Spring 2027 tryouts Feb 13 2027 Berlin Rec girls check — summer 2025 workout flyer does not state girls teams; verify girls offering and base town",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://www.wrathbasketball.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/whitemountainwrath"
+}
+],
+"lat": 44.4811,
+"lng": -71.1892,
+"geo": "town"
+},
+{
+"name": "Whitefield Recreation Department — Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Whitefield (Coos)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "PreK/Pre-1st through 6th grade; in-house grades 2-6; travel team grades 3-6",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Town rec basketball with in-house season and travel teams (travel requires in-house participation, invite/selection if oversubscribed, weekend tournaments, extended season); 2nd-4th grade girls in-house group recruited Oct 2025; non-residents accepted",
+"source": "https://www.facebook.com/northerngatewaychamber/posts/pfbid024p2A39zviTqJhfjWeJGuH79zua8uekKz8Den98iCM3Cwoi4UZUAq71jAgrSgt3qXl",
+"slug": "whitefield-recreation-department-basketball",
+"locations": [
+{
+"town": "Whitefield",
+"venue": "Whitefield Recreation (Community Room behind town office for sign-ups)",
+"roles": [],
+"lat": 44.3681,
+"lng": -71.6035,
+"geo": "town",
+"home": true
+},
+{
+"town": "Dalton",
+"venue": "",
+"roles": [],
+"lat": 44.3681,
+"lng": -71.6035,
+"geo": "town"
+},
+{
+"town": "Jefferson",
+"venue": "",
+"roles": [],
+"lat": 44.3999,
+"lng": -71.4518,
+"geo": "town"
+}
+],
+"notes": "2026 registration Oct 2-19 (grades 2-6), Pre-1st to Oct 26. Girls team proof: 2025 girls 2nd-4th recruitment and Whitefield Rec 3/4 girls team Feb 2026. Dalton/Jefferson listed as nearby towns with no own program found - verify eligibility; non-resident fee exists",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"email": "recreation@whitefieldnh.gov",
+"phone": "603-616-6012",
+"lat": 44.3681,
+"lng": -71.6035,
+"geo": "town"
+},
+{
+"name": "Bethlehem Recreation Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Bethlehem (Grafton)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-6 (K-2; girls and boys teams sought for 3/4 and 5/6)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Town rec basketball 2026-2027 season",
+"source": "https://www.facebook.com/BethlehemRecreation/posts/pfbid0eTixJxZTq96ooQn2xTr8wtAUZ6htRKQRP4b3px1WdQX16y8De9r696MhHdZoiw7Ll",
+"slug": "bethlehem-recreation-youth-basketball",
+"locations": [
+{
+"town": "Bethlehem",
+"venue": "",
+"roles": [],
+"lat": 44.2808,
+"lng": -71.6829,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Registration Oct 19-Nov 6 2026; rec director email omitted as personal-name address",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://bethlehemrec.recdesk.com/Community/Home",
+"phone": "603-616-5701",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/BethlehemRecreation"
+}
+],
+"lat": 44.2808,
+"lng": -71.6829,
+"geo": "town"
+},
+{
+"name": "Dartmouth Athletics National Girls & Women in Sports Day Clinic",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Hanover (Grafton)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Girls kindergarten-grade 8 (2023 clinic); 2026 clinic ages not stated",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Feb 2026",
+"evidence": "Free annual multi-sport clinic in Hanover with stations from Dartmouth women's teams including women's basketball",
+"source": "https://dartmouthsports.com/news/2026/1/16/athletics-dartmouth-to-host-tenth-annual-national-girls-and-women-in-sports-day-clinic",
+"slug": "dartmouth-athletics-national-girls-women-in-sports-day-clinic",
+"locations": [
+{
+"town": "Hanover",
+"venue": "Leverone Field House, Dartmouth College",
+"roles": [],
+"lat": 43.7045,
+"lng": -72.285,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Tenth annual clinic Feb 7 2026; multi-sport not basketball-only; watch for 2027 date, do not guess",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://dartmouthsports.com/news/2026/1/16/athletics-dartmouth-to-host-tenth-annual-national-girls-and-women-in-sports-day-clinic",
+"email": "athletic.sales@dartmouth.edu",
+"lat": 43.7045,
+"lng": -72.285,
+"geo": "town"
+},
+{
+"name": "Hanover Parks & Recreation Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Hanover (Grafton)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Preschool-grade 6 youth athletics; Hank Tenney Classic 3/4 and 5/6 boys and girls divisions",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Town youth athletics winter basketball plus annual Hank Tenney Classic youth tournament with girls divisions",
+"source": "https://www.hanovernh.org/699/Youth-Athletics",
+"slug": "hanover-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Hanover",
+"venue": "Frances C. Richmond Middle School",
+"roles": [],
+"lat": 43.7045,
+"lng": -72.285,
+"geo": "town",
+"home": true
+},
+{
+"town": "Lyme",
+"venue": "Bernice A. Ray Elementary School (tournament)",
+"roles": [],
+"lat": 43.7913,
+"lng": -72.162,
+"geo": "town"
+}
+],
+"notes": "Girls divisions verified via 50th Hank Tenney Classic Feb 21-23 2025 flyer (instagram.com/p/DFf1DrwyXmV); current season girls team structure not on youth athletics page",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.hanovernh.org/699/Youth-Athletics",
+"phone": "603-643-4123",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/hanovernhparksandrec"
+}
+],
+"lat": 43.7045,
+"lng": -72.285,
+"geo": "town"
+},
+{
+"name": "Holderness School Bulls Summer Hoops Clinic",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Holderness (Grafton)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Rising grades 1-9 boys and girls",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Aug 2026",
+"evidence": "Summer hoops clinic at Holderness School with staff/team coaching, drills and games",
+"source": "https://www.instagram.com/p/Day-YqcxoKk/",
+"slug": "holderness-school-bulls-summer-hoops-clinic",
+"locations": [
+{
+"town": "Holderness",
+"venue": "Holderness School",
+"roles": [],
+"lat": 43.7378,
+"lng": -71.6044,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Aug 3-6 2026 clinic; private-school-run public clinic - parent decision on school-run camps",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/holdernessboysbasketball"
+}
+],
+"lat": 43.7378,
+"lng": -71.6044,
+"geo": "town"
+},
+{
+"name": "KB Training",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Lisbon (Grafton)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Boys and girls grades K-12 (K-2, 3-6, 7-12 groups)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Jul 2026",
+"evidence": "KB Training summer camps at Lisbon Town Hall (one-day and two-day camps July 2026)",
+"source": "https://www.instagram.com/p/DYnETNyDgDb/",
+"slug": "kb-training",
+"locations": [
+{
+"town": "Lisbon",
+"venue": "Lisbon Town Hall",
+"roles": [],
+"lat": 44.2148,
+"lng": -71.8966,
+"geo": "town",
+"home": true
+},
+{
+"town": "Lancaster",
+"venue": "Colonel Town Recreation, 16 High St",
+"roles": [],
+"lat": 44.4921,
+"lng": -71.5591,
+"geo": "town"
+}
+],
+"notes": "UPDATE to KB Training row already in VT file (Danville clinics) - add Lisbon NH camp location; do not duplicate as new program UPDATE to KB Training already in letherhoop-vt-programs.csv (Danville VT clinics): add Lancaster NH clinic location. Trainer based outside Coos (college women's basketball staff); Lancaster is a clinic site, not verified base. Public phone/email on older flyer omitted as personal",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.kbtrainingbasketball.com/home",
+"lat": 44.2148,
+"lng": -71.8966,
+"geo": "town"
+},
+{
+"name": "Lebanon Recreation, Arts, and Parks Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Lebanon (Grafton)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades K-6 (K-2 boys and girls intro; 3-6 traveling scholastic teams)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Town youth basketball; K-2 introduction for boys and girls, grades 3-6 traveling scholastic teams",
+"source": "https://lebanonnh.gov/272/Basketball",
+"slug": "lebanon-recreation-arts-and-parks-youth-basketball",
+"locations": [
+{
+"town": "Lebanon",
+"venue": "",
+"roles": [],
+"lat": 43.6435,
+"lng": -72.2473,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls explicitly in K-2; girls divisions for 3-6 travel not stated on town page - verify before loading as girls divisions",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://lebanonnh.gov/272/Basketball",
+"email": "recreation@lebanonnh.gov",
+"phone": "603-448-5121",
+"lat": 43.6435,
+"lng": -72.2473,
+"geo": "town"
+},
+{
+"name": "Littleton Parks & Recreation Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Littleton (Grafton)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-6 in-house (K-2 coed; 3/4 and 5/6 girls and boys); travel grades 3-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "In-house fundamentals season plus competitive travel teams with away games and tournaments",
+"source": "https://littletonnh.myrec.com/info/activities/program_details.aspx?ProgramID=29927",
+"slug": "littleton-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Littleton",
+"venue": "Mildred C. Lakeway Elementary School",
+"roles": [],
+"lat": 44.3112,
+"lng": -71.7768,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-2027 season; travel starts week of Jan 4 2027 ends Feb 19 2027; staff email omitted as personal",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://littletonnh.myrec.com/info/activities/program_details.aspx?ProgramID=29927",
+"phone": "603-575-9175",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/Littletonparksandrec"
+}
+],
+"lat": 44.3112,
+"lng": -71.7768,
+"geo": "town"
+},
+{
+"name": "Mascoma Youth Sports League Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Enfield (Grafton)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-6 (K-2 skill clinics; 3-4 and 5-6 boys and girls teams)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Youth basketball for Mascoma district towns with girls teams, jamborees and annual skills clinic with Mascoma HS coaches",
+"source": "https://www.facebook.com/EnfieldNHRecreation/posts/pfbid0My9Dt9V66R3HFkDDpCPgu2phr7bsxMjF6HCij5prJymzpvHj8NFNFsvGnhPv99Tvl",
+"slug": "mascoma-youth-sports-league-basketball",
+"locations": [
+{
+"town": "Enfield",
+"venue": "Mascoma Valley Regional High School; SAU gyms",
+"roles": [],
+"lat": 43.6256,
+"lng": -72.127,
+"geo": "town",
+"home": true
+},
+{
+"town": "Canaan",
+"venue": "",
+"roles": [],
+"lat": 43.6601,
+"lng": -72.0297,
+"geo": "town"
+},
+{
+"town": "Dorchester",
+"venue": "",
+"roles": [],
+"lat": 43.8044,
+"lng": -71.848,
+"geo": "town"
+},
+{
+"town": "Grafton",
+"venue": "",
+"roles": [],
+"lat": 43.5727,
+"lng": -71.9634,
+"geo": "town"
+},
+{
+"town": "Orange",
+"venue": "",
+"roles": [],
+"lat": 43.6601,
+"lng": -72.0297,
+"geo": "town"
+}
+],
+"notes": "2026-2027 registration open Oct 2026; covers Dorchester/Grafton/Orange which have no separate rec found",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://mascomayouthsports.sportngin.com",
+"email": "recreation@enfieldnh.gov",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/EnfieldNHRecreation"
+}
+],
+"lat": 43.6256,
+"lng": -72.127,
+"geo": "town"
+},
+{
+"name": "North Country Bulldogs AAU Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Lisbon (Grafton)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Boys/girls grades 3-7 (tryouts); 3/4 and 5/6 girls jamboree teams",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Aug 2026",
+"evidence": "AAU/travel basketball based Lisbon area, girls teams playing Upper Valley jamborees",
+"source": "https://www.facebook.com/groups/lisbonnhcommunity/permalink/1409032433909568/",
+"slug": "north-country-bulldogs-aau-basketball",
+"locations": [
+{
+"town": "Lisbon",
+"venue": "Lisbon Town Hall (tryouts)",
+"roles": [],
+"lat": 44.2148,
+"lng": -71.8966,
+"geo": "town",
+"home": true
+},
+{
+"town": "Littleton",
+"venue": "Lisbon/Littleton gyms (practices)",
+"roles": [],
+"lat": 44.3112,
+"lng": -71.7768,
+"geo": "town"
+},
+{
+"town": "Bath",
+"venue": "",
+"roles": [],
+"lat": 44.1808,
+"lng": -71.9828,
+"geo": "town"
+},
+{
+"town": "Landaff",
+"venue": "",
+"roles": [],
+"lat": 44.2148,
+"lng": -71.8966,
+"geo": "town"
+},
+{
+"town": "Lyman",
+"venue": "",
+"roles": [],
+"lat": 44.2148,
+"lng": -71.8966,
+"geo": "town"
+},
+{
+"town": "Lancaster",
+"venue": "",
+"roles": [],
+"lat": 44.4921,
+"lng": -71.5591,
+"geo": "town"
+},
+{
+"town": "Berlin",
+"venue": "",
+"roles": [],
+"lat": 44.4811,
+"lng": -71.1892,
+"geo": "town"
+},
+{
+"town": "Groveton",
+"venue": "",
+"roles": [],
+"lat": 44.5984,
+"lng": -71.5064,
+"geo": "town"
+}
+],
+"notes": "Tryouts Jan 3 (year in post context 2026, posted Dec 27-29 2025) Lisbon; girls jamboree teams Aug 2026 OUTSIDE CLUB: based Lisbon/Littleton (Grafton County), included because it explicitly draws Coos players (Lancaster/Berlin/Groveton); county shown Coos for this file - coordinator may reassign to Grafton. Girls teams confirmed by Sept 2026 sponsor post for girls teams. Jan 3 tryout post was Dec 2025 (past)",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"email": "northcountrybulldogs2025@gmail.com",
+"lat": 44.2148,
+"lng": -71.8966,
+"geo": "town"
+},
+{
+"name": "Plymouth Recreation Youth Basketball / Plymouth ELITE Travel",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Plymouth (Grafton)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 3-6 ELITE travel clinics/tryouts boys and girls; grades 7-8 SAU 48 and Ashland coed program",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Plymouth Rec youth basketball, ELITE competitive travel for SAU 48 grades 3-6, and SAU 48 grades 7-8 Sunday skills program led by PRHS varsity staff",
+"source": "https://www.facebook.com/plymouthrec/posts/pfbid0oWPVtUx4hgryGav9YrktPtiB6wXbtyTyxCaMqFVm3MZy8NRwpah7aNYErhXMQkp2l",
+"slug": "plymouth-recreation-youth-basketball-plymouth-elite-travel",
+"locations": [
+{
+"town": "Plymouth",
+"venue": "Plymouth Elementary School; Plymouth Regional High School",
+"roles": [],
+"lat": 43.757,
+"lng": -71.6881,
+"geo": "town",
+"home": true
+},
+{
+"town": "Holderness",
+"venue": "",
+"roles": [],
+"lat": 43.7378,
+"lng": -71.6044,
+"geo": "town"
+},
+{
+"town": "Campton",
+"venue": "",
+"roles": [],
+"lat": 43.9742,
+"lng": -71.5807,
+"geo": "town"
+},
+{
+"town": "Thornton",
+"venue": "",
+"roles": [],
+"lat": 43.905,
+"lng": -71.647,
+"geo": "town"
+},
+{
+"town": "Rumney",
+"venue": "",
+"roles": [],
+"lat": 43.8044,
+"lng": -71.848,
+"geo": "town"
+},
+{
+"town": "Wentworth",
+"venue": "",
+"roles": [],
+"lat": 43.8685,
+"lng": -71.9097,
+"geo": "town"
+},
+{
+"town": "Ashland",
+"venue": "",
+"roles": [],
+"lat": 43.7034,
+"lng": -71.6121,
+"geo": "town"
+}
+],
+"notes": "SAU 48 7/8 Sundays Dec 6,13 and Jan 10,17,24,31 10-11:15am per Dec 2026 flyer (year for January not printed - no date row); contact email on flyer is a school staff address, omitted as personal",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/plymouthrec"
+}
+],
+"lat": 43.757,
+"lng": -71.6881,
+"geo": "town"
+},
+{
+"name": "Rebels / Lady Rebels AAU Basketball (Upper Valley)",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Lebanon (Grafton)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-12 (Lady Rebels 3-6 and 7-12)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Affordable Upper Valley AAU spring and fall ball; Lady Rebels girls teams, tournaments in NH/VT/ME, practices Lebanon area schools",
+"source": "https://www.instagram.com/p/Dg5hQFOhJyW/",
+"slug": "rebels-lady-rebels-aau-basketball-upper-valley",
+"locations": [
+{
+"town": "Lebanon",
+"venue": "Lebanon High School (tryouts)",
+"roles": [],
+"lat": 43.6435,
+"lng": -72.2473,
+"geo": "town",
+"home": true
+},
+{
+"town": "Hanover",
+"venue": "",
+"roles": [],
+"lat": 43.7045,
+"lng": -72.285,
+"geo": "town"
+},
+{
+"town": "Enfield",
+"venue": "",
+"roles": [],
+"lat": 43.6256,
+"lng": -72.127,
+"geo": "town"
+},
+{
+"town": "Canaan",
+"venue": "",
+"roles": [],
+"lat": 43.6601,
+"lng": -72.0297,
+"geo": "town"
+}
+],
+"notes": "Spring 2027 tryouts Jan 24, Jan 31, Feb 7 2027 at Lebanon High School; registration rebelsbasketball.sportngin.com per flyer",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://rebels.sportngin.com/aboutus",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/nhrebelsbasketballorganization"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/LadyRebelsAAU"
+}
+],
+"lat": 43.6435,
+"lng": -72.2473,
+"geo": "town"
+},
+{
+"name": "Tapply-Thompson Community Center (TTCC) Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Bristol (Grafton)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Lil Hoops; grades 1-2; 3-4 girls; 5-6 girls; 7-8; high school; tournament team",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Newfound Area youth basketball Nov-Feb, over 200 children, girls divisions grades 3-6 plus older divisions",
+"source": "https://ttccrec.org/wp-content/uploads/2022/10/2026-Basketball-sponsor-form.pdf",
+"slug": "tapply-thompson-community-center-ttcc-youth-basketball",
+"locations": [
+{
+"town": "Bristol",
+"venue": "Tapply-Thompson Community Center",
+"roles": [],
+"lat": 43.612,
+"lng": -71.7507,
+"geo": "town",
+"home": true
+},
+{
+"town": "Alexandria",
+"venue": "",
+"roles": [],
+"lat": 43.612,
+"lng": -71.7507,
+"geo": "town"
+},
+{
+"town": "Hebron",
+"venue": "",
+"roles": [],
+"lat": 43.7186,
+"lng": -71.827,
+"geo": "town"
+},
+{
+"town": "Bridgewater",
+"venue": "",
+"roles": [],
+"lat": 43.612,
+"lng": -71.7507,
+"geo": "town"
+},
+{
+"town": "Groton",
+"venue": "",
+"roles": [],
+"lat": 43.7186,
+"lng": -71.827,
+"geo": "town"
+}
+],
+"notes": "Newfound Area towns listed are service area inferred from district - verify exact town eligibility; Danbury (Merrimack County) may also feed Newfound, not rowed here",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://ttccrec.org",
+"email": "info@ttccrec.org",
+"phone": "603-744-2713",
+"lat": 43.612,
+"lng": -71.7507,
+"geo": "town"
+},
+{
+"name": "Amherst Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Amherst (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-9",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town rec basketball; introductory grades 1-2, rec teams in Souhegan Valley Basketball League; Mont Vernon residents eligible at resident rate, some practices at Mont Vernon Village School",
+"source": "https://www.facebook.com/amherstrec/posts/pfbid021MeuQQ6JXLU5Tiz32zzNi1kctKPyvVoTNXc2AdR5st1UP3h2UQs3gzN62JLtwaBBl",
+"slug": "amherst-recreation-youth-basketball",
+"locations": [
+{
+"town": "Amherst",
+"venue": "Amherst school gyms; Amherst gyms",
+"roles": [],
+"lat": 42.8569,
+"lng": -71.6075,
+"geo": "town",
+"home": true
+},
+{
+"town": "Mont Vernon",
+"venue": "Mont Vernon Village School; Mont Vernon Village School (some divisions)",
+"roles": [],
+"lat": 42.8976,
+"lng": -71.6762,
+"geo": "town"
+}
+],
+"notes": "Girls games shown in Dec 15 2026 season post; grade range from secondary listing and town newsletter — verify divisions on town program guide. Not Amherst MA (already in MA file) girls check — newsletter snippet does not state girls divisions/ages by division; rec commission minutes Feb 2026 confirm youth basketball running winter 2025-26. Verify 2026-27 divisions before publishing.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.amherstnh.gov/1334/Recreation",
+"email": "recreation@amherstnh.gov",
+"phone": "603-673-6248",
+"lat": 42.8569,
+"lng": -71.6075,
+"geo": "town"
+},
+{
+"name": "Bedford Basketball League",
+"state": "NH",
+"region": "Southern NH",
+"area": "Bedford (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Summer 2025",
+"evidence": "Bedford winter basketball for boys and girls: recreation grades 1-8, travel grades 3-8 for Bedford residents, high school Biddy League grades 9-12, and summer league grades 2-12; girls travel teams play in the River Valley League",
+"source": "https://www.bedfordbl.com/page/show/8204136-travel-program",
+"slug": "bedford-basketball-league",
+"locations": [
+{
+"town": "Bedford",
+"venue": "Bedford school gyms; New Hampshire Sportsplex; NH Sportsplex",
+"roles": [],
+"lat": 42.9403,
+"lng": -71.5213,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Grade ranges from secondary Hippo Press/Zeffy summaries of league programs; girls travel in River Valley League is on official code-of-conduct page. Verify 2026-27 registration status. Travel page: bedfordbl.com/page/show/8204136-travel-program; listed as affiliate by Bedford Parks & Rec",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://www.bedfordbl.com/page/show/8204136-travel-program",
+"email": "info@bedfordbl.com",
+"lat": 42.9403,
+"lng": -71.5213,
+"geo": "town"
+},
+{
+"name": "Boys & Girls Club of Greater Nashua Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Nashua (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 6-8 middle school basketball",
+"levels": [
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026",
+"evidence": "Middle school basketball open to boys and girls plus interleague basketball vs other clubs",
+"source": "https://www.bgcn.com/athletics/basketball/",
+"slug": "boys-girls-club-of-greater-nashua-basketball",
+"locations": [
+{
+"town": "Nashua",
+"venue": "Boys & Girls Club of Greater Nashua, One Positive Place; Boys & Girls Club of Nashua, 1 Positive Place",
+"roles": [],
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Page does not state separate girls teams; listed co-ed as open to boys and girls. Partner in winter 2026-27 high school league with YMCA/PAL. girls check — no girls-specific BGC Nashua basketball offering found; River Valley gym use is for town teams, not a BGC girls program.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.bgcn.com/athletics/basketball/",
+"email": "bgcnsports@bgcn.com",
+"phone": "603-883-0523",
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town"
+},
+{
+"name": "Girginis Sports Development",
+"state": "NH",
+"region": "Southern NH",
+"area": "Hudson (Hillsborough)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades K-5 (Early Development)",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"last": "Spring 2026",
+"evidence": "Early Development basketball program in Hudson for boys and girls; associated with Basketball Development School (BDS) NH AAU history",
+"source": "https://www.instagram.com/reel/DVqdVFRkWT6/",
+"slug": "girginis-sports-development",
+"locations": [
+{
+"town": "Hudson",
+"venue": "Hudson Memorial Middle School",
+"roles": [],
+"lat": 42.769,
+"lng": -71.4121,
+"geo": "town",
+"home": true
+}
+],
+"notes": "BDS AAU teams (Hudson/Nashua, girls grades 3-8) last clearly documented 2023-24 via Fundamental Hoops; current BDS team status unverified - do not row BDS as active AAU without new proof.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Camp or clinic"
+],
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/girginis_sports_development"
+}
+],
+"lat": 42.769,
+"lng": -71.4121,
+"geo": "town"
+},
+{
+"name": "Goffstown Parks and Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Goffstown (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-8 and high school",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "2025-26 season",
+"evidence": "In-house town basketball program with all practices/games in Goffstown; girls leagues grades 3-5 and 6-8, co-ed instructional grades 1-2, and a high school girls offering (canceled in 2025-26 for low numbers)",
+"source": "https://www.goffstownnh.gov/466/Basketball",
+"slug": "goffstown-parks-and-recreation-youth-basketball",
+"locations": [
+{
+"town": "Goffstown",
+"venue": "Goffstown Parks and Recreation facilities; Goffstown school gyms",
+"roles": [],
+"lat": 43.0201,
+"lng": -71.5697,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 girls registration not verified before search rate limit; grade detail from town commission minutes Oct 2025-Jan 2026. 2026-27 registration opened Oct 1 2026; seasons run Dec-Mar",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.goffstownnh.gov/466/Basketball",
+"phone": "603-497-3003",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/goffstownparksandrec"
+}
+],
+"lat": 43.0201,
+"lng": -71.5697,
+"geo": "town"
+},
+{
+"name": "Goffstown Rebels Travel Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Goffstown (Hillsborough)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "2026-27 season",
+"evidence": "Independent travel basketball for boys and girls grades 3-8 listed by Goffstown Parks and Recreation, with registration at the Parks and Recreation Building",
+"source": "https://www.goffstownnh.gov/265/Independent-Programs",
+"slug": "goffstown-rebels-travel-basketball",
+"locations": [
+{
+"town": "Goffstown",
+"venue": "Goffstown Parks and Recreation Building; Mountain View Middle School",
+"roles": [],
+"lat": 43.0201,
+"lng": -71.5697,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Town page gives dates as TBD and a named individual contact (omitted as personal); currency of program not verified, verify before loading. Listed as independent program by Goffstown Parks & Rec; Oct 2026 tryouts had girls 3-6 and 7-8 slots",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.goffstownnh.gov/265/Independent-Programs",
+"lat": 43.0201,
+"lng": -71.5697,
+"geo": "town"
+},
+{
+"name": "Hillsboro Youth Athletic Association (HYAA) Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Hillsborough (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Boys and girls grades 3-8 in Merrimack Basketball League, 8 guaranteed games vs surrounding communities, weekday practices, weekend games",
+"source": "https://www.hyaanh.org/page/show/7163776-basketball",
+"slug": "hillsboro-youth-athletic-association-hyaa-basketball",
+"locations": [
+{
+"town": "Hillsborough",
+"venue": "",
+"roles": [],
+"lat": 43.1141,
+"lng": -71.8992,
+"geo": "town",
+"home": true
+},
+{
+"town": "Deering",
+"venue": "Hillsboro-Deering Elementary School; Hillsboro-Deering Middle School",
+"roles": [],
+"lat": 43.1141,
+"lng": -71.8992,
+"geo": "town"
+},
+{
+"town": "Windsor",
+"venue": "",
+"roles": [],
+"lat": 43.1141,
+"lng": -71.8992,
+"geo": "town"
+}
+],
+"notes": "Association serves Hillsboro, Deering, Washington and Windsor (Washington outside slice); town name spelled Hillsborough, association uses Hillsboro",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.hyaanh.org/page/show/7163776-basketball",
+"email": "basketball@hyaanh.org",
+"lat": 43.1141,
+"lng": -71.8992,
+"geo": "town"
+},
+{
+"name": "Hollis Brookline Basketball Club",
+"state": "NH",
+"region": "Southern NH",
+"area": "Hollis (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-9 rec; grades 3-8 travel",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Instructional K-2; rec grades 3-9 with individual boys/girls teams in Souhegan Valley Basketball League; travel grades 3-8 boys/girls teams in Manchester Suburban Basketball League; Hollis/Brookline residents",
+"source": "https://www.hbbasketballclub.org/page/show/8227550-frequently-asked-questions",
+"slug": "hollis-brookline-basketball-club",
+"locations": [
+{
+"town": "Hollis",
+"venue": "Hollis/Brookline school gyms",
+"roles": [],
+"lat": 42.7485,
+"lng": -71.5772,
+"geo": "town",
+"home": true
+},
+{
+"town": "Brookline",
+"venue": "Hollis-Brookline town gyms",
+"roles": [],
+"lat": 42.7384,
+"lng": -71.6663,
+"geo": "town"
+}
+],
+"notes": "2026-27 rec games Dec 5-Feb 6, jamboree Feb 13 2027; travel seasons end Feb-Mar 2027 2026-27 rec games Dec 5 2026-Feb 6 2027, jamboree Feb 13 2027; travel seasons to Feb 13 / Mar 14 2027 by grade.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://www.hbbasketballclub.org/page/show/8227550-frequently-asked-questions",
+"email": "hbbasketballclub@gmail.com",
+"lat": 42.7485,
+"lng": -71.5772,
+"geo": "town"
+},
+{
+"name": "Hooksett Youth Basketball (HYAA Basketball)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Hooksett (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K-grade 12; travel grades 3-8",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Boys and girls rec (grades 3/4, 5/6, 7/8) and travel teams grades 3-8 in Manchester Suburban Basketball League; girls rec also plays Londonderry in Southern NH Basketball League",
+"source": "https://clubs.bluesombrero.com/Default.aspx?tabid=1463009",
+"slug": "hooksett-youth-basketball-hyaa-basketball",
+"locations": [
+{
+"town": "Hooksett",
+"venue": "Cawley Middle School",
+"roles": [],
+"lat": 43.0617,
+"lng": -71.4444,
+"geo": "town",
+"home": true
+}
+],
+"notes": "HYAA here is Hooksett Youth Athletic Association, distinct from Hillsboro HYAA",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://clubs.bluesombrero.com/Default.aspx?tabid=1463009",
+"email": "hooksettbasketball@outlook.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/hooksettbasketball"
+}
+],
+"lat": 43.0617,
+"lng": -71.4444,
+"geo": "town"
+},
+{
+"name": "Litchfield Recreational Basketball League (LRBL)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Litchfield (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Instructional grades 1-2; Rec grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "In-town recreation and inter-town travel competitive basketball for Litchfield youth; board includes a Girls Coordinator for the girls program",
+"source": "https://www.lrbl.net",
+"slug": "litchfield-recreational-basketball-league-lrbl",
+"locations": [
+{
+"town": "Litchfield",
+"venue": "Litchfield school gyms; Litchfield Middle School; Talent Hall",
+"roles": [],
+"lat": 42.843,
+"lng": -71.455,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2025 bylaws describe girls program/coordinator and rec+travel structure; exact girls team/division breakdown by grade not stated on homepage - verify.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.lrbl.net",
+"email": "lrblboard@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/litchfield_basketball"
+}
+],
+"lat": 42.843,
+"lng": -71.455,
+"geo": "town"
+},
+{
+"name": "Manchester Rec Basketball League",
+"state": "NH",
+"region": "Southern NH",
+"area": "Manchester (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "City Parks and Recreation no-cut youth league (formerly Manchester Basketball League): grades 1-2 co-ed instructional and girls divisions for grades 3-4, 5-6 and 7-8; one weekday practice and one Sunday game for grades 3-8",
+"source": "https://manchester.inklink.news/registration-extended-for-youth-basketball-leagues/",
+"slug": "manchester-rec-basketball-league",
+"locations": [
+{
+"town": "Manchester",
+"venue": "",
+"roles": [],
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Open to non-residents for 2026-27 after extension. Season end date not stated in sources found, so no dates row.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Announcements",
+"phone": "603-624-6444",
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town"
+},
+{
+"name": "MYA Basketball (Merrimack Youth Association)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Merrimack (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 12 rec; grades 4-8 travel",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Rec divisions incl. Pee Wee Girls 3-4, Junior Girls 5-6, Intermediate Girls 7-8, Senior Girls 9-12, co-ed instructional 1-2; new travel teams grades 4-8 boys/girls (travel players cannot play MYA rec)",
+"source": "https://myabasketball.org/program/116829/202627-mya-basketball-rec",
+"slug": "mya-basketball-merrimack-youth-association",
+"locations": [
+{
+"town": "Merrimack",
+"venue": "Merrimack school gyms; Merrimack school district gyms; MYA Building",
+"roles": [],
+"lat": 42.8667,
+"lng": -71.5128,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Travel info: myabasketball.org/content/18770/Travel-Basketball-Info; separate from Merrimack Prospects Bylaws (amended Aug 2026) state travel teams boys and girls grades 4-8, host leagues may include River Valley Girls; travel players may not also play MYA rec. Distinct from Merrimack Prospects.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://myabasketball.org/program/116829/202627-mya-basketball-rec",
+"email": "info@myabasketball.org",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/official_myabasketball"
+}
+],
+"lat": 42.8667,
+"lng": -71.5128,
+"geo": "town"
+},
+{
+"name": "Nashua Nighthawks Basketball Club",
+"state": "NH",
+"region": "Southern NH",
+"area": "Nashua (Hillsborough)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 4-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Inter-town competitive winter travel; girls play in River Valley League, boys in Merrimack Valley Youth Basketball League; Nov to mid-Mar, pre-season clinics in Oct",
+"source": "https://www.nashuanighthawksbasketball.com/faqs",
+"slug": "nashua-nighthawks-basketball-club",
+"locations": [
+{
+"town": "Nashua",
+"venue": "St. Patrick's School gym (tryouts)",
+"roles": [],
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls playoff tournament Fri-Sun of Feb vacation week; cost set each season grades 4-8.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.nashuanighthawksbasketball.com/",
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town"
+},
+{
+"name": "Nashua Recreation Biddy Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Nashua (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 7-12 for girls (Jr Biddy 7-9; Biddy 10-12)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "City community league Nov-early Mar, weekly practices/games and playoff tournament; Nashua residents only, $20/player",
+"source": "https://www.nashuanh.gov/465/Biddy-Basketball",
+"slug": "nashua-recreation-biddy-basketball",
+"locations": [
+{
+"town": "Nashua",
+"venue": "Nashua elementary/middle school gyms",
+"roles": [],
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Separate Girls Jr Biddy and Girls Biddy schedules posted; ages 13-15 Bantam is boys only on current page, so no girls 13-15 division shown. Registration Sep 1-30.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.nashuanh.gov/465/Biddy-Basketball",
+"phone": "603-589-3370",
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town"
+},
+{
+"name": "New Boston Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "New Boston (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Boys/girls rec K-8: coed K-2, boys/girls divisions grades 3-8, participates in Merrimack Basketball League",
+"source": "https://www.newbostonnh.gov/pages/recreation-kids",
+"slug": "new-boston-recreation-youth-basketball",
+"locations": [
+{
+"town": "New Boston",
+"venue": "New Boston Central School Gym",
+"roles": [],
+"lat": 42.9722,
+"lng": -71.6864,
+"geo": "town",
+"home": true
+}
+],
+"notes": "",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.newbostonnh.gov/pages/recreation-kids",
+"phone": "(603) 487-2880",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/newbostonrecreation"
+}
+],
+"lat": 42.9722,
+"lng": -71.6864,
+"geo": "town"
+},
+{
+"name": "New Hampshire CYO Athletics",
+"state": "NH",
+"region": "Southern NH",
+"area": "Manchester (Hillsborough)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Girls grades 3-8; boys grades 3-12",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Diocesan CYO winter league (Nov/Dec-mid-Mar) in Concord, Manchester, Bedford and Nashua areas; divisions Jr Mites 3-4 coed, Mites 5-6 and Cadets 7-8 boys and girls, Intermediate 9-12 boys only; state champions advance to New England Regionals",
+"source": "https://sjnmerrimack.flocknote.com/note/39057562",
+"slug": "new-hampshire-cyo-athletics",
+"locations": [
+{
+"town": "Manchester",
+"venue": "Parish/school gyms in Manchester and Bedford area; St. Anthony Academy (Manchester); Manchester/Bedford game sites; Parish/school gyms",
+"roles": [],
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town",
+"home": true
+},
+{
+"town": "Nashua",
+"venue": "",
+"roles": [],
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town"
+},
+{
+"town": "Concord",
+"venue": "",
+"roles": [],
+"lat": 43.256,
+"lng": -71.5918,
+"geo": "town"
+},
+{
+"town": "Bedford",
+"venue": "Seton Activity Center and Riddle Brook School (Bedford)",
+"roles": [],
+"lat": 42.9403,
+"lng": -71.5213,
+"geo": "town"
+},
+{
+"town": "Salem",
+"venue": "",
+"roles": [],
+"lat": 42.7846,
+"lng": -71.2176,
+"geo": "town"
+},
+{
+"town": "Windham",
+"venue": "",
+"roles": [],
+"lat": 42.8051,
+"lng": -71.3067,
+"geo": "town"
+},
+{
+"town": "Derry",
+"venue": "",
+"roles": [],
+"lat": 42.8874,
+"lng": -71.302,
+"geo": "town"
+},
+{
+"town": "Epping",
+"venue": "",
+"roles": [],
+"lat": 43.0411,
+"lng": -71.0764,
+"geo": "town"
+}
+],
+"notes": "Eligibility: grades 3-8 play for parish team OR Catholic elementary/middle school team; non-Catholic-school and homeschooled players register for a parish team (not school-only); CYO board helps form multi-parish teams if a parish lacks a division. No girls high-school division. Governed by Diocesan Athletic Board, Office/Secretariat for Catholic Formation. High school CYO division is boys only, so no HS girls offering. Individual parish/school host teams in Manchester area not enumerated; umbrella registration is the parent entry point. League-president personal emails omitted. Rockingham Deanery parishes in slice: Saints Mary and Joseph (Salem), St. Matthew (Windham), St. Thomas Aquinas (Derry), St. Joseph (Epping); only slice girls team verified is St. Joseph Regional school (separate row) — verify parish girls teams in Windham/Derry/Epping before loading those towns",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.nhcyo.com",
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town"
+},
+{
+"name": "New Hampshire Reign AAU Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Manchester (Hillsborough)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 2-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Fall 2026",
+"evidence": "AAU program with separate girls teams/rosters; Fall 2026 practices at PickUP USA in Manchester; girls teams appear in Exposure event team lists",
+"source": "https://girlsyouthsports.com/states/new-hampshire.html",
+"slug": "new-hampshire-reign-aau-basketball",
+"locations": [
+{
+"town": "Manchester",
+"venue": "PickUP USA Fitness (Manchester); PickUP USA",
+"roles": [],
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town",
+"home": true
+},
+{
+"town": "Nashua",
+"venue": "",
+"roles": [],
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town"
+}
+],
+"notes": "Based town split Manchester/Nashua in sources; Nashua is another slice, dedupe on merge. No official website found before search rate limit; contact/ages from secondary directory, verify. No shoe-circuit membership found. Proof is aggregator plus BasketBull team listing (Nashua, NH) - no official club site found before search rate limit; verify girls teams, base town and contacts before publishing. No shoe-circuit claim verified.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.reignaau.com/",
+"email": "newhampshirereign@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/newhampshirereign"
+}
+],
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town"
+},
+{
+"name": "New Ipswich Parks & Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "New Ipswich (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-9",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Rec basketball grades 3-4, 5-6, 7-9 with girls divisions; girls 3-4 travel to Peterborough, Rindge, Wilton and girls 5-6 to Rindge, Wilton, Peterborough, Milford",
+"source": "https://nird.recdesk.com/Community/Program/Detail?programId=669",
+"slug": "new-ipswich-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "New Ipswich",
+"venue": "Boynton Middle School",
+"roles": [],
+"lat": 42.7511,
+"lng": -71.8703,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 registration closed Nov 21 2026",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://nird.recdesk.com/Community/Program/Detail?programId=669",
+"lat": 42.7511,
+"lng": -71.8703,
+"geo": "town"
+},
+{
+"name": "NH Hoop Skills Girls Basketball Camp",
+"state": "NH",
+"region": "Southern NH",
+"area": "Manchester (Hillsborough)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 2-10",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Girls day camp at Southern New Hampshire University (Stan Spirou Field House) run by SNHU women's basketball staff, plus a high school elite clinic for girls grades 9-12",
+"source": "https://snhupenmen.com/sports/2021/5/5/camps-index-copy",
+"slug": "nh-hoop-skills-girls-basketball-camp",
+"locations": [
+{
+"town": "Manchester",
+"venue": "SNHU Stan Spirou Field House; Stan Spirou Field House, Southern New Hampshire University",
+"roles": [],
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town",
+"home": true
+}
+],
+"notes": "No exact 2027 dates posted, so no dates rows; do not guess. Secondary source lists grades 3-9, official SNHU page lists grades 2-10. College-level camp; exact 2027 dates not posted, no date rows.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://snhupenmen.com/sports/2021/5/5/camps-index-copy",
+"phone": "603-645-9662",
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town"
+},
+{
+"name": "Nike Basketball Camp at Saint Anselm College",
+"state": "NH",
+"region": "Southern NH",
+"area": "Manchester (Hillsborough)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7-16",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Co-ed ASA Hoops Nike day camp at Saint Anselm College with Complete Skills and Shooting and Scoring themed weeks, full- and half-day options",
+"source": "https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-saint-anselm",
+"slug": "nike-basketball-camp-at-saint-anselm-college",
+"locations": [
+{
+"town": "Manchester",
+"venue": "Saint Anselm College (Carr Center)",
+"roles": [],
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Nike camp branding is apparel/camp licensing, not Nike EYBL/Girls circuit membership. Camp page notes co-ed sessions typically have a higher male-to-female ratio. Operator ASA Hoops is based outside NH.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-saint-anselm",
+"phone": "1-800-645-3226",
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town"
+},
+{
+"name": "One Dream Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Bedford (Hillsborough)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-high school",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "AAU club stationed in Bedford at NH Sportsplex with elementary to high school teams and a girls program; holiday/vacation clinics and 1:1/small-group training for boys and girls grades 3-high school; accepted into Hoop Group Academic League (HGAL)",
+"source": "https://www.onedreambasketball.com/",
+"slug": "one-dream-basketball",
+"locations": [
+{
+"town": "Bedford",
+"venue": "NH Sportsplex; New Hampshire Sportsplex",
+"roles": [],
+"lat": 42.9403,
+"lng": -71.5213,
+"geo": "town",
+"home": true
+}
+],
+"notes": "HGAL is Hoop Group academic league, not a shoe circuit; no Nike EYBL/Girls, Adidas 3SSB, UA UAA/Rise or Puma circuit membership found. Clinic dates from secondary profile of club site; verify on club calendar. HGAL announcement on site does not specify girls teams in that league - do not label girls HGAL without verification. Girls tryouts Jan 17 and Feb 7 posted Dec 2026 but flyer does not print a year, so not in dates file; verify year on site",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic"
+],
+"website": "https://www.onedreambasketball.com/",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/onedreambasketball"
+}
+],
+"lat": 42.9403,
+"lng": -71.5213,
+"geo": "town"
+},
+{
+"name": "Pelham Parks and Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Pelham (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 4-14",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Dec 2026",
+"evidence": "In-town recreation youth basketball (winter) plus summer Blacktop Basketball coed teams by age at Dennis Lyons Memorial Park",
+"source": "https://www.pelhamweb.com/DocumentCenter/View/5973/Blacktop-BB-Reg-PDF",
+"slug": "pelham-parks-and-recreation-youth-basketball",
+"locations": [
+{
+"town": "Pelham",
+"venue": "Pelham Elementary/Middle School gyms; Pelham Elementary School Gym; Dennis Lyons Memorial Park courts; Memorial Gym",
+"roles": [],
+"lat": 42.7288,
+"lng": -71.3046,
+"geo": "town",
+"home": true
+}
+],
+"notes": "girls check — winter form and Blacktop flyer do not state girls divisions (Blacktop says coed teams); ages not stated in snippets found. Verify 2026-27 details before publishing. Li'l Dribblers Jan 9-Feb 13 2027",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.pelhamweb.com/",
+"email": "Recreation@pelhamweb.com",
+"phone": "603-635-2721",
+"lat": 42.7288,
+"lng": -71.3046,
+"geo": "town"
+},
+{
+"name": "Pelham Travel Basketball (Pelham Pride)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Pelham (Hillsborough)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 4-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Independent nonprofit competitive travel, boys and girls teams vs NH/MA towns, Nov-Mar, tryouts late Sep/early Oct",
+"source": "https://www.pelhamtravelbasketball.com/aboutus",
+"slug": "pelham-travel-basketball-pelham-pride",
+"locations": [
+{
+"town": "Pelham",
+"venue": "Pelham school gyms",
+"roles": [],
+"lat": 42.7288,
+"lng": -71.3046,
+"geo": "town",
+"home": true
+}
+],
+"notes": "4th grade teams may roster some 3rd graders. Separate from Pelham Parks & Rec in-town program. 2026-27 rosters finalized fall 2026",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.pelhamtravelbasketball.com/",
+"email": "ptb.hoops@gmail.com",
+"lat": 42.7288,
+"lng": -71.3046,
+"geo": "town"
+},
+{
+"name": "Peterborough Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Peterborough (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-grade 9; girls skills grades 5-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Rec basketball Pre-K-9th grade (Lil' Dribblers, grades 1-9), girls/boys teams grades 3-6 in Souhegan Valley Basketball League; girls-only pre-season skills & drills for middle school (5-7) and high school (8-12)",
+"source": "https://www.facebook.com/PeterboroughRec/posts/pfbid02xuDn8Lu2e1zxiz2grfM85RJNnm9n2S4CC8cTzsAvAbGiYYXwDHke9tjjdcQxbCv8l",
+"slug": "peterborough-recreation-youth-basketball",
+"locations": [
+{
+"town": "Peterborough",
+"venue": "Isabelle Miller Gym, Peterborough Community Center",
+"roles": [],
+"lat": 42.8856,
+"lng": -71.947,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls pre-season clinic ran October 2026",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://peterboroughnh.myrec.com",
+"phone": "603-924-8080",
+"lat": 42.8856,
+"lng": -71.947,
+"geo": "town"
+},
+{
+"name": "Pure Shot Basketball Camp (Rindge Recreation)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Rindge (Hillsborough)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed, with a girls-only week",
+"girlsOnly": false,
+"ages": "Grades K-12 by week",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Summer 2026",
+"evidence": "Summer camp weeks incl. co-ed K-5 and 6-10 weeks and a girls-only week (grades 6-12)",
+"source": "https://www.instagram.com/p/DYMhcfLHPx4/",
+"slug": "pure-shot-basketball-camp-rindge-recreation",
+"locations": [
+{
+"town": "Rindge",
+"venue": "Rindge Memorial School Gym; Franklin Pierce FieldHouse",
+"roles": [],
+"lat": 42.7544,
+"lng": -72.019,
+"geo": "town",
+"home": true
+},
+{
+"town": "Jaffrey",
+"venue": "Jaffrey Grade School Gym",
+"roles": [],
+"lat": 42.8178,
+"lng": -72.0275,
+"geo": "town"
+}
+],
+"notes": "Summer 2026 ran five weeks Jun 22-Aug 13; no 2027 dates found",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"email": "RecPrograms@RindgeNH.gov",
+"phone": "603-899-6847",
+"lat": 42.7544,
+"lng": -72.019,
+"geo": "town"
+},
+{
+"name": "Rindge Recreation Department Travel Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Rindge (Hillsborough)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Travel boys/girls grades 3-8 with two league options: Souhegan Valley Basketball League (Saturday games, February jamboree) and Manchester Suburban League (tryouts); girls divisions 3/4, 5/6, 7/8 listed",
+"source": "https://rindge.recdesk.com:443/Community/Program/ClearFilters",
+"slug": "rindge-recreation-department-travel-basketball",
+"locations": [
+{
+"town": "Rindge",
+"venue": "Rindge school gyms",
+"roles": [],
+"lat": 42.7544,
+"lng": -72.019,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 registration closed Nov 12 2026",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://rindge.recdesk.com:443/Community/Program/ClearFilters",
+"email": "RecPrograms@RindgeNH.gov",
+"phone": "603-899-6847",
+"lat": 42.7544,
+"lng": -72.019,
+"geo": "town"
+},
+{
+"name": "Rivier University Girls Basketball Camp",
+"state": "NH",
+"region": "Southern NH",
+"area": "Nashua (Hillsborough)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Ages 7-15",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Week-long summer girls basketball camps led by Rivier coaching staff/student-athletes at Muldoon Center; registration open for 2027",
+"source": "https://rivierathletics.com/news/2026/12/21/general-rivier-university-announces-2027-summer-youth-sport-camp-lineup.aspx?print=true",
+"slug": "rivier-university-girls-basketball-camp",
+"locations": [
+{
+"town": "Nashua",
+"venue": "Rivier University Muldoon Center",
+"roles": [],
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2027 girls weeks start Mon Jun 28 and Mon Jul 19 at Muldoon Center; end dates/times not stated on official announcement, so left blank in dates file. No Nashua Community College youth girls camp found in searches before rate limit. College-level camp.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.rivier.edu/camps",
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town"
+},
+{
+"name": "Souhegan Valley Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Amherst (Hillsborough)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8 winter travel; Fall AAU girls grades 5-8",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Winter travel teams in Manchester Suburban League plus Fall AAU tournament teams (girls 5/6 and 7/8) and clinics/development; serves Amherst, Milford, Hollis-Brookline, Wilton-Lyndeborough",
+"source": "https://www.souheganvalleybasketball.com/winter-travel-league",
+"slug": "souhegan-valley-basketball",
+"locations": [
+{
+"town": "Amherst",
+"venue": "",
+"roles": [],
+"lat": 42.8569,
+"lng": -71.6075,
+"geo": "town",
+"home": true
+},
+{
+"town": "Hollis",
+"venue": "",
+"roles": [],
+"lat": 42.7485,
+"lng": -71.5772,
+"geo": "town"
+},
+{
+"town": "Brookline",
+"venue": "",
+"roles": [],
+"lat": 42.7384,
+"lng": -71.6663,
+"geo": "town"
+},
+{
+"town": "Milford",
+"venue": "Boys & Girls Club of Souhegan Valley",
+"roles": [],
+"lat": 42.8285,
+"lng": -71.6606,
+"geo": "town"
+},
+{
+"town": "Wilton",
+"venue": "",
+"roles": [],
+"lat": 42.8368,
+"lng": -71.7541,
+"geo": "town"
+},
+{
+"town": "Lyndeborough",
+"venue": "",
+"roles": [],
+"lat": 42.8954,
+"lng": -71.7744,
+"geo": "town"
+}
+],
+"notes": "Winter travel $165 + $65 uniform; Fall AAU page lists girls tryout times/teams. Base town not stated on proof pages; included for Amherst/Hollis/Brookline service area - dedupe if another NH slice lists it from Milford. Club based in Milford; distinct from Souhegan Valley Basketball League (rec league row) Regional multi-town program based Milford, not single-town rec.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"AAU / travel club",
+"Camp or clinic"
+],
+"website": "https://www.souheganvalleybasketball.com/",
+"email": "souheganvalleyhoops@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/souheganvalleybasketball"
+}
+],
+"lat": 42.8569,
+"lng": -71.6075,
+"geo": "town"
+},
+{
+"name": "Southern NH Basketball League",
+"state": "NH",
+"region": "Southern NH",
+"area": "Londonderry (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Inter-town girls recreation league in 2026-27: grades 3-6 play in Hooksett and Londonderry, grades 7-8 in Hooksett, Windham and Londonderry",
+"source": "https://www.lbchoops.org/recreationgirlsk-8",
+"slug": "southern-nh-basketball-league",
+"locations": [
+{
+"town": "Londonderry",
+"venue": "",
+"roles": [],
+"lat": 42.8656,
+"lng": -71.3772,
+"geo": "town",
+"home": true
+},
+{
+"town": "Hooksett",
+"venue": "",
+"roles": [],
+"lat": 43.0617,
+"lng": -71.4444,
+"geo": "town"
+},
+{
+"town": "Windham",
+"venue": "",
+"roles": [],
+"lat": 42.8051,
+"lng": -71.3067,
+"geo": "town"
+}
+],
+"notes": "League umbrella evidenced only via Londonderry Basketball Club page; Hooksett host program name not verified before search rate limit. Windham is outside this slice. Registration via member town programs, not direct",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.lbchoops.org/recreationgirlsk-8",
+"lat": 42.8656,
+"lng": -71.3772,
+"geo": "town"
+},
+{
+"name": "St. Anthony of Padua CYO Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Manchester (Hillsborough)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Girls grades 3-8; boys grades 3-12",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Parish entry into NH CYO League, no tryouts; season Nov/Dec-mid-Mar, games mostly Manchester and Bedford",
+"source": "https://www.stanthonyofpaduanh.org/cyo-basketball",
+"slug": "st-anthony-of-padua-cyo-basketball",
+"locations": [
+{
+"town": "Manchester",
+"venue": "Manchester/Bedford gyms",
+"roles": [],
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town",
+"home": true
+},
+{
+"town": "Bedford",
+"venue": "",
+"roles": [],
+"lat": 42.9403,
+"lng": -71.5213,
+"geo": "town"
+}
+],
+"notes": "Catholic-school students grades 3-8 directed to school athletic director; others register via parish.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.stanthonyofpaduanh.org/cyo-basketball",
+"phone": "603-625-6409",
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town"
+},
+{
+"name": "St. Elizabeth Seton CYO Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Bedford (Hillsborough)",
+"type": "CYO",
+"cat": "CYO",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Girls and boys grades 3-8; boys grades 9-12",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "2025-26 season",
+"evidence": "Parish CYO basketball program in Bedford playing in Manchester CYO season",
+"source": "https://files.ecatholic.com/1304/bulletins/20250928.pdf?t=1758893435000",
+"slug": "st-elizabeth-seton-cyo-basketball",
+"locations": [
+{
+"town": "Bedford",
+"venue": "St. Elizabeth Seton Gym; Seton Activity Center",
+"roles": [],
+"lat": 42.9403,
+"lng": -71.5213,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 parish-specific proof not found; league-level 2026-27 registration is current. NHCYO 2026-2027 schedule Dec 2026; register via parish/NHCYO",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.stelizabethsetonchurch.org/parish-ministries",
+"phone": "603-669-7444",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/saintelizabethsetonbedfordnh"
+}
+],
+"lat": 42.9403,
+"lng": -71.5213,
+"geo": "town"
+},
+{
+"name": "Team Versatility Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Manchester (Hillsborough)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Ages 12-17 girls night; 12U girls and 15U/varsity girls teams",
+"levels": [
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Mar 2026",
+"evidence": "Manchester AAU program with fall/spring leagues, camps/clinics and free Girls Night skills/open gym recruiting for varsity girls squad",
+"source": "https://www.instagram.com/p/DWP1qaIFZIb/",
+"slug": "team-versatility-basketball",
+"locations": [
+{
+"town": "Manchester",
+"venue": "",
+"roles": [],
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town",
+"home": true
+}
+],
+"notes": "",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic",
+"Training"
+],
+"website": "https://teamversatilitybasketball.com/board-of-directors/",
+"email": "teamversatility@yahoo.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/teamversatilitybasketball"
+}
+],
+"lat": 42.9863,
+"lng": -71.4525,
+"geo": "town"
+},
+{
+"name": "Weare Athletic Club Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Weare (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K-grade 8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "In-house Little Dribblers Pre-K/K and grades 1-2; grades 3-4, 5-6, 7-8 teams (boys and girls) in Merrimack Basketball League, games from early December, February playoffs",
+"source": "https://www.weareathleticclub.com/basketball1",
+"slug": "weare-athletic-club-basketball",
+"locations": [
+{
+"town": "Weare",
+"venue": "Weare Middle School; Center Woods Elementary",
+"roles": [],
+"lat": 43.0714,
+"lng": -71.7038,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Winter 26/27 dates on club page; girls teams confirmed in club meeting minutes and league schedule",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.weareathleticclub.com/basketball1",
+"lat": 43.0714,
+"lng": -71.7038,
+"geo": "town"
+},
+{
+"name": "Wilton Junior Athletic Association (WJAA) Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Wilton (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K-grade 6",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Pre-K/K intro clinic and grades 1-2 clinic Saturday mornings; Junior/Senior League grades 3-6 Dec-Feb with girls teams (5/6 girls) in Souhegan Valley Basketball League",
+"source": "https://www.facebook.com/WJAAnh/posts/pfbid0tej7LgCwneq3y8orBvCpTvejv8ARfHP3mo1FFk8W7Dfcfg9qbcJjDdhXT74heNnml",
+"slug": "wilton-junior-athletic-association-wjaa-basketball",
+"locations": [
+{
+"town": "Wilton",
+"venue": "Florence Rideout Elementary School (FRES)",
+"roles": [],
+"lat": 42.8368,
+"lng": -71.7541,
+"geo": "town",
+"home": true
+},
+{
+"town": "Lyndeborough",
+"venue": "",
+"roles": [],
+"lat": 42.8954,
+"lng": -71.7744,
+"geo": "town"
+}
+],
+"notes": "Serves Wilton and Lyndeborough; website printed on flyer as wjaanh.org",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"email": "wjaabasketballnh@gmail.com",
+"lat": 42.8368,
+"lng": -71.7541,
+"geo": "town"
+},
+{
+"name": "YMCA of Greater Nashua Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Nashua (Hillsborough)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 5-14 (divisions 5-6, 7-9, 10-14); high school community league with Nashua PAL and Boys & Girls Club of Greater Nashua",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Co-ed youth basketball league Saturdays at Westwood Park Y; branches in Nashua and Merrimack; winter high school league in partnership with Nashua PAL and BGC Greater Nashua (tryouts Dec 27 2026)",
+"source": "https://www.facebook.com/YMCAofGreaterNashua/posts/pfbid021CtxTLWdv2ZG26B5GstFSUVW7csEffyT9RaSYBbkKmfdHDC87AWkJDYtL1AqaxWtl",
+"slug": "ymca-of-greater-nashua-youth-basketball",
+"locations": [
+{
+"town": "Nashua",
+"venue": "Westwood Park YMCA; Nashua YMCA; Westwood Park YMCA",
+"roles": [],
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town",
+"home": true
+},
+{
+"town": "Merrimack",
+"venue": "Merrimack YMCA",
+"roles": [],
+"lat": 42.8667,
+"lng": -71.5128,
+"geo": "town"
+}
+],
+"notes": "High school league gender not stated in Dec 2026 posts - girls eligibility for HS league unconfirmed; ages 5-14 league is co-ed. girls check — YMCA pages/posts found list youth basketball ages/branches but do not state girls teams/divisions or co-ed status; Dec 2026 posts confirm YBL registration and high school league tryouts Dec 27 (past). Verify girls offering.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic"
+],
+"website": "https://www.nmymca.org",
+"phone": "603-882-2011",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/ymcaofgreaternashua"
+}
+],
+"lat": 42.7576,
+"lng": -71.486,
+"geo": "town"
+},
+{
+"name": "Bow Athletic Club Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Bow (Merrimack)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 1-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town basketball: grades 1-2 in-town, grades 3-8 Manchester Suburban League and Merrimack Basketball League teams, grades 9-12 rec league",
+"source": "https://bowathleticclub.sportngin.com/register/form/893791455",
+"slug": "bow-athletic-club-basketball",
+"locations": [
+{
+"town": "Bow",
+"venue": "Bow Elementary School; Bow Memorial School; Bow High School",
+"roles": [],
+"lat": 43.1291,
+"lng": -71.5424,
+"geo": "town",
+"home": true
+},
+{
+"town": "Dunbarton",
+"venue": "",
+"roles": [],
+"lat": 43.1025,
+"lng": -71.6169,
+"geo": "town"
+}
+],
+"notes": "2026-27 registration boys and girls grades 1-12 with girls evals 3/4, 5/6, 7/8; Dunbarton grades 3-6 may try out for BAC Suburban teams, grades 7-12 may play BAC Merrimack league; high school girls if enough registrants",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://www.bowathleticclub.com",
+"email": "hoopsbac@gmail.com",
+"lat": 43.1291,
+"lng": -71.5424,
+"geo": "town"
+},
+{
+"name": "Cap City Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Concord (Merrimack)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-high school",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "AAU teams spring and fall plus vacation camps and winter Sunday league",
+"source": "https://hippopress.com/tag/250814/page/2/",
+"slug": "cap-city-basketball",
+"locations": [
+{
+"town": "Concord",
+"venue": "Capital City Sports & Fitness; Capital City Sports & Fitness",
+"roles": [],
+"lat": 43.2501,
+"lng": -71.5936,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Hippo guide says AAU for boys and girls grades 3-high school; old site claimed Adidas Jr Gauntlet for boys - no current girls shoe-circuit verified; MLK camp listing does not state girls/ages Zero Gravity girls team seen in NH events (Girls 7th Select).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic",
+"Rec league",
+"Training"
+],
+"website": "https://www.capcitybasketball.com",
+"email": "capcitybasketball@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/capcitybasketball"
+}
+],
+"lat": 43.2501,
+"lng": -71.5936,
+"geo": "town"
+},
+{
+"name": "Concord Parks and Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Concord (Merrimack)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 4-grade 12; Tide camp grades 3-9",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Winter youth basketball league, travel teams and Crimson Tide summer basketball camp with girls week",
+"source": "https://mailchi.mp/518b7b13d16d/city-managers-newsletter-october-23-2026",
+"slug": "concord-parks-and-recreation-youth-basketball",
+"locations": [
+{
+"town": "Concord",
+"venue": "Concord High School; City Wide Community Center; Green Street Community Center",
+"roles": [],
+"lat": 43.2501,
+"lng": -71.5936,
+"geo": "town",
+"home": true
+}
+],
+"notes": "City newsletter Oct 23 2026: registration until Dec 4, season Jan 4-Feb 13; girls proof from 2023 minutes (7th/8th grade girls travel teams added) and 2026 brochure girls Tide camp July 13-17 grades 3-9 - verify current girls divisions/ages on rec brochure",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://www.concordnh.gov",
+"email": "recreation@concordnh.gov",
+"phone": "603-225-8690",
+"lat": 43.2501,
+"lng": -71.5936,
+"geo": "town"
+},
+{
+"name": "Dunbarton Recreation Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Dunbarton (Merrimack)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-6",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Dec 2026",
+"evidence": "Town rec basketball November to before February break; kindergarten coed, grades 1-6 boys and girls teams in Merrimack Basketball League",
+"source": "https://www.dunbartonnh.org/1428/Recreation-Opportunities",
+"slug": "dunbarton-recreation-basketball",
+"locations": [
+{
+"town": "Dunbarton",
+"venue": "",
+"roles": [],
+"lat": 43.1025,
+"lng": -71.6169,
+"geo": "town",
+"home": true
+}
+],
+"notes": "For DES/homeschool Dunbarton students; older grades via Bow Athletic Club",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.dunbartonnh.org/1428/Recreation-Opportunities",
+"email": "Dunbartonrec@gmail.com",
+"phone": "603-774-3541",
+"lat": 43.1025,
+"lng": -71.6169,
+"geo": "town"
+},
+{
+"name": "Epsom Youth Athletic Association Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Epsom (Merrimack)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "PreK-high school (Merrimack League grades 3-8)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "2025-26 season",
+"evidence": "EYAA basketball mid-October-February: PreK-2 in-house coed, grades 3-8 boys/girls Merrimack Basketball League, high school coed",
+"source": "https://www.eyaasports.net/Default.aspx?tabid=913152",
+"slug": "epsom-youth-athletic-association-basketball",
+"locations": [
+{
+"town": "Epsom",
+"venue": "Epsom Central School",
+"roles": [],
+"lat": 43.2174,
+"lng": -71.3546,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Separate boys/girls teams grades 3-8 implied by Boys/Girls divisions; high school coed games in Londonderry 2025-26",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.eyaasports.net",
+"phone": "603-692-5299",
+"lat": 43.2174,
+"lng": -71.3546,
+"geo": "town"
+},
+{
+"name": "Henniker Youth Athletics Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Henniker (Merrimack)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "K-2 program plus older youth grades not stated",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Oct 2025",
+"evidence": "Town youth basketball administered by Henniker Youth Athletic Committee",
+"source": "https://www.henniker.org/henniker-youth-athletics/minutes/henniker-youth-athletics-meeting-minutes-21",
+"slug": "henniker-youth-athletics-basketball",
+"locations": [
+{
+"town": "Henniker",
+"venue": "",
+"roles": [],
+"lat": 43.1791,
+"lng": -71.8159,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Minutes Oct 20 2025: basketball registrations open, K-2 registration Nov 1, fifth/sixth grade girls tournament in Henniker; exact girls grades/league not stated",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://www.henniker.org",
+"lat": 43.1791,
+"lng": -71.8159,
+"geo": "town"
+},
+{
+"name": "Hopkinton Youth Sports Association Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Hopkinton (Merrimack)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Not listed",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Dec 2026",
+"evidence": "HYSA recreational basketball for Hopkinton and Contoocook youth",
+"source": "https://hysasportsnh.com/volunteer",
+"slug": "hopkinton-youth-sports-association-basketball",
+"locations": [
+{
+"town": "Hopkinton",
+"venue": "",
+"roles": [],
+"lat": 43.1978,
+"lng": -71.6968,
+"geo": "town",
+"home": true
+}
+],
+"notes": "HYSA coach quote: coaching basketball (boys & girls); town guide lists basketball among HYSA sports; grades/season not stated in sources found - verify on HYSA registration",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://hysasportsnh.com",
+"lat": 43.1978,
+"lng": -71.6968,
+"geo": "town"
+},
+{
+"name": "Merrimack Basketball League",
+"state": "NH",
+"region": "Southern NH",
+"area": "Bow (Merrimack)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-8 girls and boys; high school division boys (girls if enough registrants in some towns)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Central/southern NH winter league of about 20 towns/schools/rec programs, Saturday games; member towns include Bow, Dunbarton, Henniker, Hopkinton, Weare, New Boston, Hillsboro, Hooksett and Antrim",
+"source": "https://hysasportsnh.com/basketball",
+"slug": "merrimack-basketball-league",
+"locations": [
+{
+"town": "Bow",
+"venue": "Member town gyms",
+"roles": [],
+"lat": 43.1291,
+"lng": -71.5424,
+"geo": "town",
+"home": true
+},
+{
+"town": "Dunbarton",
+"venue": "",
+"roles": [],
+"lat": 43.1025,
+"lng": -71.6169,
+"geo": "town"
+},
+{
+"town": "Henniker",
+"venue": "",
+"roles": [],
+"lat": 43.1791,
+"lng": -71.8159,
+"geo": "town"
+},
+{
+"town": "Hopkinton",
+"venue": "",
+"roles": [],
+"lat": 43.1978,
+"lng": -71.6968,
+"geo": "town"
+},
+{
+"town": "Hooksett",
+"venue": "",
+"roles": [],
+"lat": 43.0617,
+"lng": -71.4444,
+"geo": "town"
+},
+{
+"town": "Epsom",
+"venue": "",
+"roles": [],
+"lat": 43.2174,
+"lng": -71.3546,
+"geo": "town"
+},
+{
+"town": "Concord",
+"venue": "",
+"roles": [],
+"lat": 43.2501,
+"lng": -71.5936,
+"geo": "town"
+},
+{
+"town": "Weare",
+"venue": "",
+"roles": [],
+"lat": 43.0714,
+"lng": -71.7038,
+"geo": "town"
+},
+{
+"town": "New Boston",
+"venue": "",
+"roles": [],
+"lat": 42.9722,
+"lng": -71.6864,
+"geo": "town"
+},
+{
+"town": "Hillsborough",
+"venue": "",
+"roles": [],
+"lat": 43.1141,
+"lng": -71.8992,
+"geo": "town"
+},
+{
+"town": "Antrim",
+"venue": "",
+"roles": [],
+"lat": 43.0595,
+"lng": -71.9387,
+"geo": "town"
+}
+],
+"notes": "NH-based league spanning Merrimack and Hillsborough counties; league HQ town not published in sources checked, county set to Merrimack by name/member core - verify. Distinct from Merrimack Valley Youth Basketball League (boys, MA/Nashua area). League website as listed by member/secondary sources; registration is via member town programs, not direct League itself is not a direct family signup; included as regional trail - coordinator may drop in favor of town rows only",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://www.merrimackleague.com/",
+"lat": 43.1291,
+"lng": -71.5424,
+"geo": "town"
+},
+{
+"name": "NH Combo Hoops",
+"state": "NH",
+"region": "Southern NH",
+"area": "Concord (Merrimack)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 2-high school (winter league grades 2-8)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Spring AAU tiers (Premier/Select/Development), invite-only winter AAU, winter in-house league and Sunday group training in Concord; girls head coach listed",
+"source": "https://www.combohoops.com/upcoming-events",
+"slug": "nh-combo-hoops",
+"locations": [
+{
+"town": "Concord",
+"venue": "Concord Christian Academy; Green Street Gym; Bishop Brady High School",
+"roles": [],
+"lat": 43.2501,
+"lng": -71.5936,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Combo Hoops Girls 5th/6th team in Zero Gravity Rumble for the Ring NH Oct 2026 confirms girls AAU teams. Winter league for boys and girls grades 2-8; girls AAU team listed at BasketBull Hall of Fame Fall Classic 2026; summer camp form does not state girls-only",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Rec league",
+"Camp or clinic"
+],
+"website": "https://www.combohoops.com/upcoming-events",
+"email": "combohoops@gmail.com",
+"phone": "603-731-2563",
+"lat": 43.2501,
+"lng": -71.5936,
+"geo": "town"
+},
+{
+"name": "Paul Hogan Basketball Camps",
+"state": "NH",
+"region": "Southern NH",
+"area": "Concord (Merrimack)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Gold Rush grades 4-8; workouts grades 4-12; fall clinics grades 4-9",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Summer camps, spring Gold Rush no-cut club (Feb-May, alternative to travel AAU), fall clinics and small-group workouts in Concord",
+"source": "https://www.facebook.com/HoganCamps/posts/pfbid0vRPpBbNQmP5YS16pdnYHUtpCbCDFHxjHrNJ3Rqxdiidmk8wWQNtw9gYFcUTagB6Tl",
+"slug": "paul-hogan-basketball-camps",
+"locations": [
+{
+"town": "Concord",
+"venue": "Bishop Brady High School; NHTI",
+"roles": [],
+"lat": 43.2501,
+"lng": -71.5936,
+"geo": "town",
+"home": true
+},
+{
+"town": "Bristol",
+"venue": "",
+"roles": [],
+"lat": 43.612,
+"lng": -71.7507,
+"geo": "town"
+},
+{
+"town": "Lancaster",
+"venue": "",
+"roles": [],
+"lat": 44.4921,
+"lng": -71.5591,
+"geo": "town"
+}
+],
+"notes": "Website URL as printed on program flyers (hogancamps.com). Workouts explicitly boys and girls grades 4-12; Gold Rush price listed two ways on site - verify",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Other",
+"AAU / travel club"
+],
+"website": "https://www.hogancamps.com",
+"phone": "603-340-1719",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/HoganCamps"
+}
+],
+"lat": 43.2501,
+"lng": -71.5936,
+"geo": "town"
+},
+{
+"name": "REPS Girls Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Epsom (Merrimack)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-12; Puma showcase grades 7-11",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Girls' AAU club based in Epsom with practices and tryouts in the Concord area; spring 2027 player interest list is open",
+"source": "https://www.instagram.com/p/DQXSA3tDrKw/",
+"slug": "reps-girls-basketball",
+"locations": [
+{
+"town": "Epsom",
+"venue": "Granite State Elite Sports Academy (Epsom); Elite Sports Academy",
+"roles": [],
+"lat": 43.2174,
+"lng": -71.3546,
+"geo": "town",
+"home": true
+},
+{
+"town": "Concord",
+"venue": "Concord Christian Academy (tryouts)",
+"roles": [],
+"lat": 43.2501,
+"lng": -71.5936,
+"geo": "town"
+}
+],
+"notes": "Shoe-circuit: club's own Oct 2025 posts claim REPS Girls PUMA NXT PRO/PRO16 (grades 7-11, spring 2026 tryouts Nov 13 2025 in Concord); not independently confirmed on a published Puma/NXTPRO team list in this check, and spring 2027 events not yet listed - verify current circuit status before loading as Puma. Fall 2026 posts also showed boys teams, so listed as Girls teams not Girls-only despite all-girls announcement. Announced all-girls program Oct 2026; no spring 2027 tryout date or price posted as of Dec 24 2026 check; regional/national events claimed but not listed - no shoe circuit verified",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic",
+"Training"
+],
+"website": "https://repsbasketball.com",
+"phone": "603-254-8455",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/repsball"
+}
+],
+"lat": 43.2174,
+"lng": -71.3546,
+"geo": "town"
+},
+{
+"name": "Suncook Athletics Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Pembroke (Merrimack)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Not listed",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Dec 2026",
+"evidence": "Local youth basketball for girls and boys in Suncook area",
+"source": "https://leagues.bluesombrero.com/Default.aspx?tabid=1308004",
+"slug": "suncook-athletics-basketball",
+"locations": [
+{
+"town": "Pembroke",
+"venue": "",
+"roles": [],
+"lat": 43.1604,
+"lng": -71.4179,
+"geo": "town",
+"home": true
+},
+{
+"town": "Allenstown",
+"venue": "",
+"roles": [],
+"lat": 43.1604,
+"lng": -71.4179,
+"geo": "town"
+}
+],
+"notes": "Site says aims to provide local girls and boys sports opportunity; grades, season dates and girls team structure not stated on homepage - verify via Facebook page (not linked in search result)",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"website": "https://leagues.bluesombrero.com/Default.aspx?tabid=1308004",
+"lat": 43.1604,
+"lng": -71.4179,
+"geo": "town"
+},
+{
+"name": "Auburn Recreational Basketball League (ARBL)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Auburn (Rockingham)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 8 (travel grades 3/4, 5/6, 7/8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Sunday recreational basketball plus travel basketball registration/tryouts for boys and girls",
+"source": "https://www.facebook.com/auburnnhbasketball/posts/pfbid02XH7Mp42VtLtFZHf1Y2hKLiXQ7wTRuL6jCXAG9zzL5iKtTQWQtpde4B91MqGsyjVcl",
+"slug": "auburn-recreational-basketball-league-arbl",
+"locations": [
+{
+"town": "Auburn",
+"venue": "Auburn school gyms",
+"roles": [],
+"lat": 42.9925,
+"lng": -71.3449,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-2027 Sunday schedule Dec-Mar posted Dec 2026 with 2nd-4th girls and 5th-8th groups; travel tryouts Sep 2026; no website found — Facebook only. Not Auburn MA youth basketball",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/auburnnhbasketball"
+}
+],
+"lat": 42.9925,
+"lng": -71.3449,
+"geo": "town"
+},
+{
+"name": "Breakthrough Basketball Camp Hampton",
+"state": "NH",
+"region": "Southern NH",
+"area": "Hampton (Rockingham)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 3-8 June; grades 5-12 July",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Three-day skills camps for boys and girls at The Rim Sports Complex Hampton",
+"source": "https://www.breakthroughbasketball.com/camps/basketball-camp/hampton-nh",
+"slug": "breakthrough-basketball-camp-hampton",
+"locations": [
+{
+"town": "Hampton",
+"venue": "The Rim Sports Complex",
+"roles": [],
+"lat": 42.9359,
+"lng": -70.8243,
+"geo": "town",
+"home": true
+}
+],
+"notes": "National touring camp operator; Hampton venue row. Dec 28-30 2026 session excluded from dates (starts before 2026-12-29).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.breakthroughbasketball.com/camps/basketball-camp/hampton-nh",
+"lat": 42.9359,
+"lng": -70.8243,
+"geo": "town"
+},
+{
+"name": "Candia Youth Athletic Association (CYAA) Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Candia (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "K-1 clinic; grade 2 clinic/scrimmage; grades 3/4, 5/6, 7/8 league",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Feb 2026",
+"evidence": "Candia youth basketball in Lamprey River Basketball League with boys and girls divisions, plus K-1 and 2nd grade clinic programs",
+"source": "https://www.cyaasports.com/sports/youth-basketball/",
+"slug": "candia-youth-athletic-association-cyaa-basketball",
+"locations": [
+{
+"town": "Candia",
+"venue": "CYAA fieldhouse",
+"roles": [],
+"lat": 43.0585,
+"lng": -71.3049,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Candia 5/6 girls won Lamprey River title Feb 2026; league season early Dec-early Feb (3/4 from early Jan)",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.cyaasports.com/sports/youth-basketball/",
+"email": "basketball@cyaasports.com",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/candiayouthaa"
+}
+],
+"lat": 43.0585,
+"lng": -71.3049,
+"geo": "town"
+},
+{
+"name": "Chester Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Chester (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-2 co-ed instructional; grades 3-8 separate girls teams; grades 9-12 HS program",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Town basketball in Lamprey River Basketball League (grades 3-8) plus K-2 instructional and new grades 9-12 program through Lamprey River",
+"source": "https://www.chesternh.org/1290/Basketball",
+"slug": "chester-recreation-youth-basketball",
+"locations": [
+{
+"town": "Chester",
+"venue": "Chester Academy gym; Multi-Purpose Room",
+"roles": [],
+"lat": 42.9678,
+"lng": -71.245,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Games began Dec 2026 per rec Facebook; HS grades 9-12 detail from Chester registration site, girls eligibility for HS division not stated",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.chesternh.org/1290/Basketball",
+"email": "director@chesternhrec.org",
+"phone": "603-887-3636",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/chesternhrecreation"
+}
+],
+"lat": 42.9678,
+"lng": -71.245,
+"geo": "town"
+},
+{
+"name": "Deerfield Hoop Classic",
+"state": "NH",
+"region": "Southern NH",
+"area": "Deerfield (Rockingham)",
+"type": "Other",
+"cat": "Other",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3/4 and 5/6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Mar 2026",
+"evidence": "Regional youth basketball tournament with boys and girls 3/4 and 5/6 divisions; team entry",
+"source": "https://www.facebook.com/deerfieldhoopclassic/posts/pfbid0shgstQwLc7GdKcooMDPi2qUbccMtryudiqikwmKZUxMjKwRMyMWwN3d6pBgHE1sol",
+"slug": "deerfield-hoop-classic",
+"locations": [
+{
+"town": "Deerfield",
+"venue": "Deerfield gyms",
+"roles": [],
+"lat": 43.1378,
+"lng": -71.2513,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2027 tournament Mar 8-21 2027 announced Oct 2026; families join through town/tournament teams",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/deerfieldhoopclassic"
+}
+],
+"lat": 43.1378,
+"lng": -71.2513,
+"geo": "town"
+},
+{
+"name": "Deerfield Parks & Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Deerfield (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K/kindergarten Lil Dribblers; grades 3/4 and 5/6 verified (7/8 not verified)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Gender-specific rec teams in Southeast NH Recreational Basketball League, plus tournament-team tryouts for Deerfield Hoop Classic and Lil Dribblers in-house program",
+"source": "https://deerfield.recdesk.com/Community/Program/Detail?programId=1094",
+"slug": "deerfield-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Deerfield",
+"venue": "Deerfield Community School",
+"roles": [],
+"lat": 43.1378,
+"lng": -71.2513,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2027 season registration Oct-Nov 2026; grades 7/8 offering not verified in sources found",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://deerfield.recdesk.com/Community/Program/Detail?programId=1094",
+"email": "parks@deerfieldnh.gov",
+"phone": "603-463-8811",
+"lat": 43.1378,
+"lng": -71.2513,
+"geo": "town"
+},
+{
+"name": "Derry Parks & Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Derry (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 3-kindergarten peewee; grades 1-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Instructional winter rec basketball with separate girls divisions grades 1/2, 3/4, 5/6, 7/8; Saturday games January-March",
+"source": "https://www.derrynh.gov/DocumentCenter/View/6260/2027-Grades-1-8-Winter-Basketball-Registration-Form-PDF",
+"slug": "derry-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Derry",
+"venue": "Derry school gyms; Veterans Hall",
+"roles": [],
+"lat": 42.8874,
+"lng": -71.302,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2027 winter registration Sep-Nov 2026; most divisions full per town page Dec 2026",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.derrynh.gov/170/Parks-Recreation",
+"email": "derryrecreation@derrynh.gov",
+"phone": "603-432-6136",
+"lat": 42.8874,
+"lng": -71.302,
+"geo": "town"
+},
+{
+"name": "Epping Youth Athletic Association (EYAA) Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Epping (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 6 (7/8 interest explored)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Youth basketball: K-2 skills/drills, 3/4 and 5/6 team development and games; Epping teams in Lamprey River League",
+"source": "https://www.facebook.com/eyaa.org/posts/pfbid02PKYF3D6aquFkwDMyg3X9PnJQW18YCBjcnNbercpx9Y6zaf8DGZvMrbvYc24KQKjHl",
+"slug": "epping-youth-athletic-association-eyaa-basketball",
+"locations": [
+{
+"town": "Epping",
+"venue": "Epping Middle School; Allen Gym (Epping)",
+"roles": [],
+"lat": 43.0411,
+"lng": -71.0764,
+"geo": "town",
+"home": true
+}
+],
+"notes": "girls check — 2026/27 flyer does not state girls divisions; Lamprey River League itself has girls divisions and Epping girls teams appear in league schedules",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.eyaa.org/Default.aspx?tabid=812904&mid=835925&newskeyid=HN1&ctl=viewallnews",
+"email": "basketball@eyaa.org",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/eyaa.org"
+}
+],
+"lat": 43.0411,
+"lng": -71.0764,
+"geo": "town"
+},
+{
+"name": "Exeter Parks & Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Exeter (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-grade 8 (girls-only grade 1-2 3v3 pilot; co-ed Pre-K-2; grades 3-8 Lamprey River league)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town rec basketball: in-house co-ed Pre-K-2, new girls-only 1-2 3v3, grades 3-8 teams in Lamprey River Youth Basketball League, fall clinic grades 3-6 with girls session",
+"source": "https://mailchi.mp/exeternh.gov/fall-youth-programs-12854899",
+"slug": "exeter-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Exeter",
+"venue": "Exeter Community Center area; Lincoln Street School Gymnasium",
+"roles": [],
+"lat": 42.9815,
+"lng": -70.9478,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Lamprey River Basketball League itself already rowed in seacoast-c - not duplicated here.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"lat": 42.9815,
+"lng": -70.9478,
+"geo": "town"
+},
+{
+"name": "Exeter Youth Basketball (EYBB)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Exeter (Rockingham)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8 (site also states grades 5-8 focus)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Volunteer intermediate/advanced town travel for SAU16 boys and girls, NH town travel league games/tournaments mid-Nov-mid-Mar",
+"source": "https://leagues.teamlinkt.com/exeteryouthbasketball/ABOUT",
+"slug": "exeter-youth-basketball-eybb",
+"locations": [
+{
+"town": "Exeter",
+"venue": "SAU16 gyms, Exeter area",
+"roles": [],
+"lat": 42.9815,
+"lng": -70.9478,
+"geo": "town",
+"home": true
+},
+{
+"town": "Brentwood",
+"venue": "",
+"roles": [],
+"lat": 42.9815,
+"lng": -70.9478,
+"geo": "town"
+},
+{
+"town": "East Kingston",
+"venue": "",
+"roles": [],
+"lat": 42.907,
+"lng": -70.9876,
+"geo": "town"
+},
+{
+"town": "Stratham",
+"venue": "",
+"roles": [],
+"lat": 43.0194,
+"lng": -70.8997,
+"geo": "town"
+},
+{
+"town": "Kensington",
+"venue": "",
+"roles": [],
+"lat": 42.9815,
+"lng": -70.9478,
+"geo": "town"
+}
+],
+"notes": "SAU16 towns listed from district composition; confirm exact residency eligibility per grade. Covers Brentwood/East Kingston/Kensington/Stratham travel option.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://leagues.teamlinkt.com/exeteryouthbasketball/ABOUT",
+"lat": 42.9815,
+"lng": -70.9478,
+"geo": "town"
+},
+{
+"name": "Hampton Youth Association (HYA) Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Hampton (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-8 (co-ed 1-2; girls leagues 3-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Rec league with separate girls ratings/leagues plus HYA Travel for rec registrants; open to Hampton, Hampton Falls, North Hampton, Seabrook, South Hampton",
+"source": "https://www.hyasports.org/basketballhome",
+"slug": "hampton-youth-association-hya-basketball",
+"locations": [
+{
+"town": "Hampton",
+"venue": "Hampton Academy",
+"roles": [],
+"lat": 42.9359,
+"lng": -70.8243,
+"geo": "town",
+"home": true
+},
+{
+"town": "Hampton Falls",
+"venue": "Marston School",
+"roles": [],
+"lat": 42.9263,
+"lng": -70.8876,
+"geo": "town"
+},
+{
+"town": "North Hampton",
+"venue": "Centre School",
+"roles": [],
+"lat": 42.9776,
+"lng": -70.8267,
+"geo": "town"
+},
+{
+"town": "Seabrook",
+"venue": "Lincoln Akerman",
+"roles": [],
+"lat": 42.8854,
+"lng": -70.8646,
+"geo": "town"
+},
+{
+"town": "South Hampton",
+"venue": "The Sports Barn",
+"roles": [],
+"lat": 42.907,
+"lng": -70.9876,
+"geo": "town"
+}
+],
+"notes": "Covers North Hampton/Hampton Falls/South Hampton families; no separate standalone programs found in those towns.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.hyasports.org/basketballhome",
+"lat": 42.9359,
+"lng": -70.8243,
+"geo": "town"
+},
+{
+"name": "Journeyman Basketball / JHAWKS",
+"state": "NH",
+"region": "Southern NH",
+"area": "Portsmouth (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Girls grades 5-8 (JHAWKS schedule listing); sessions fall/summer/winter training",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Fall 2026",
+"evidence": "Seasonal developmental league/training sessions; JHAWKS is the girls program (fall mid-Sep-Nov, summer mid-Jun-Aug, winter Sunday training late Jan-mid Mar)",
+"source": "https://www.journeymanbasketball.com/j-hawks/",
+"slug": "journeyman-basketball-jhawks",
+"locations": [
+{
+"town": "Portsmouth",
+"venue": "Saint Patrick Academy Portsmouth; Community Campus Portsmouth; SAU16 schools",
+"roles": [],
+"lat": 43.0729,
+"lng": -70.8052,
+"geo": "town",
+"home": true
+},
+{
+"town": "Exeter",
+"venue": "",
+"roles": [],
+"lat": 42.9815,
+"lng": -70.9478,
+"geo": "town"
+},
+{
+"town": "Stratham",
+"venue": "",
+"roles": [],
+"lat": 43.0194,
+"lng": -70.8997,
+"geo": "town"
+},
+{
+"town": "Hampton",
+"venue": "Sacred Heart Hampton",
+"roles": [],
+"lat": 42.9359,
+"lng": -70.8243,
+"geo": "town"
+}
+],
+"notes": "Founded in Exeter, players Seacoast-wide, current fall venue Portsmouth; base town ambiguous across Exeter/Portsmouth - rowed once here. No exact 2027 winter dates published, so no date row; do not guess year/dates.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic"
+],
+"website": "https://www.journeymanbasketball.com/j-hawks/",
+"email": "info@journeymanbasketball.com",
+"lat": 43.0729,
+"lng": -70.8052,
+"geo": "town"
+},
+{
+"name": "Lamprey River Basketball League",
+"state": "NH",
+"region": "Southern NH",
+"area": "Raymond (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3/4, 5/6, 7/8 (plus HS program via Chester)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2025-26 season",
+"evidence": "Regional town rec league with boys and girls divisions; member towns include Candia, Chester, Epping, Nottingham, Raymond plus Epsom, Oyster River/Durham, Sanborn, Exeter, Newmarket",
+"source": "https://www.cyaasports.com/sports/youth-basketball/",
+"slug": "lamprey-river-basketball-league",
+"locations": [
+{
+"town": "Raymond",
+"venue": "Member-town gyms",
+"roles": [],
+"lat": 43.0325,
+"lng": -71.1912,
+"geo": "town",
+"home": true
+},
+{
+"town": "Candia",
+"venue": "",
+"roles": [],
+"lat": 43.0585,
+"lng": -71.3049,
+"geo": "town"
+},
+{
+"town": "Chester",
+"venue": "",
+"roles": [],
+"lat": 42.9678,
+"lng": -71.245,
+"geo": "town"
+},
+{
+"town": "Epping",
+"venue": "",
+"roles": [],
+"lat": 43.0411,
+"lng": -71.0764,
+"geo": "town"
+},
+{
+"town": "Nottingham",
+"venue": "",
+"roles": [],
+"lat": 43.1196,
+"lng": -71.111,
+"geo": "town"
+}
+],
+"notes": "League-level row: families register through their town program, not directly; league site titled Raymond NH; overlaps town rows above",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.leaguelineup.com/schedules.asp?url=lampreyriverbball&sid=968920012&divisionid=381479",
+"lat": 43.0325,
+"lng": -71.1912,
+"geo": "town"
+},
+{
+"name": "Londonderry Basketball Club (LBC)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Londonderry (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town-sanctioned rec and travel: girls rec K-8 (grades 3-6 play Hooksett/Londonderry, 7-8 Hooksett/Windham/Londonderry in Southern NH Basketball League), high school rec grades 9-12 incl. new girls league 2026-27, travel boys/girls grades 3-8",
+"source": "https://www.lbchoops.org/recreationgirlsk-8",
+"slug": "londonderry-basketball-club-lbc",
+"locations": [
+{
+"town": "Londonderry",
+"venue": "Londonderry school gyms",
+"roles": [],
+"lat": 42.8656,
+"lng": -71.3772,
+"geo": "town",
+"home": true
+}
+],
+"notes": "County set to Hillsborough per slice spec; Londonderry is actually in Rockingham County — coordinator to confirm county handling",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.lbchoops.org/recreationgirlsk-8",
+"email": "vprecreational@lbchoops.org",
+"lat": 42.8656,
+"lng": -71.3772,
+"geo": "town"
+},
+{
+"name": "Newmarket Youth Athletic Association (NYAA) Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Newmarket (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Youth basketball with K-2 Saturday program and grades 3-8 girls and boys teams (3/4, 5/6, 7/8 girls) playing a cooperative / Seacoast league schedule against surrounding towns",
+"source": "https://newmarketyouthsports.com/node/41",
+"slug": "newmarket-youth-athletic-association-nyaa-basketball",
+"locations": [
+{
+"town": "Newmarket",
+"venue": "Newmarket Elementary School; Newmarket Jr./Sr. High School",
+"roles": [],
+"lat": 43.0726,
+"lng": -70.9553,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Official NYAA schedule page still shows 2023 season detail; current activity confirmed by Dec 2026 Seacoast Basketball League schedules listing Newmarket opponents; verify current registration window",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://newmarketyouthsports.com/node/41",
+"lat": 43.0726,
+"lng": -70.9553,
+"geo": "town"
+},
+{
+"name": "NH Spartans",
+"state": "NH",
+"region": "Southern NH",
+"area": "Derry (Rockingham)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Kindergarten-high school",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Year-round club teams (entry-level and select), summer/winter leagues, camps/clinics, Little Spartans K-2 and private training; Derry-area and Seacoast (Hampton) teams",
+"source": "https://www.nhspartans.com/about-us-1",
+"slug": "nh-spartans",
+"locations": [
+{
+"town": "Derry",
+"venue": "Derry/Manchester area gyms; Derry/Manchester area",
+"roles": [],
+"lat": 42.8874,
+"lng": -71.302,
+"geo": "town",
+"home": true
+},
+{
+"town": "Hampton",
+"venue": "The Sports Barn (Hampton); The Sports Barn",
+"roles": [],
+"lat": 42.9359,
+"lng": -70.8243,
+"geo": "town"
+}
+],
+"notes": "Winter tryouts Dec 2026 (Manchester/Hampton); spring tryouts Jan/Feb per FAQ, exact 2027 dates not posted; Hampton base may duplicate Seacoast slice — dedupe on merge, one row per program Hampton Sports Barn is a primary base (slice A).",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic",
+"Rec league"
+],
+"website": "https://www.nhspartans.com/about-us-1",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/NHSpartans"
+}
+],
+"lat": 42.8874,
+"lng": -71.302,
+"geo": "town"
+},
+{
+"name": "Nike Basketball Camps Hampton (ASA Hoops)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Hampton (Rockingham)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7-15 Rim; ages 7-16 Sports Barn (half day 7-9)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Co-ed Nike/US Sports Camps day camps run by ASA Hoops at The Rim and The Sports Barn Hampton, grouped by age/ability",
+"source": "https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-at-the-rim-sports-complex",
+"slug": "nike-basketball-camps-hampton-asa-hoops",
+"locations": [
+{
+"town": "Hampton",
+"venue": "The Rim Sports Complex; The Sports Barn",
+"roles": [],
+"lat": 42.9359,
+"lng": -70.8243,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Operator ASA Hoops is MA-based/listed in MA file as ASA Wildcats - this is Hampton venue camp row/update only, merge with ASA record if directory is one-row-per-operator. Not a shoe-circuit team program.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-at-the-rim-sports-complex",
+"lat": 42.9359,
+"lng": -70.8243,
+"geo": "town"
+},
+{
+"name": "Nottingham Parks & Recreation / Nottingham Youth Association Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Nottingham (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 8 (K, 1/2, 3/4, 5/6, 7/8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Winter rec basketball run jointly by Nottingham Parks & Recreation and NYA; grades 5-8 in Lamprey River League",
+"source": "https://myemail.constantcontact.com/RECREATION-BASKETBALL.html?soid=1134523717609&aid=jSCnWHtouSE",
+"slug": "nottingham-parks-recreation-nottingham-youth-association-basketball",
+"locations": [
+{
+"town": "Nottingham",
+"venue": "Nottingham School",
+"roles": [],
+"lat": 43.1196,
+"lng": -71.111,
+"geo": "town",
+"home": true
+}
+],
+"notes": "girls check — 2026-27 sources confirm grades/league and a Nottingham 3/4 girls team at Deerfield Hoop Classic Mar 2026, but do not explicitly state current girls divisions; personal coordinator emails omitted",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://NOTTINGHAM-NH.GOV/parks-recreation-department/pages/i-youth-programs",
+"email": "recreation2@nottingham-nh.gov",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/NottinghamYouthAssociation"
+}
+],
+"lat": 43.1196,
+"lng": -71.111,
+"geo": "town"
+},
+{
+"name": "Portsmouth Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Portsmouth (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-grade 4 (girls grades 1-2 and 3-4; co-ed Pre-K/K)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "City rec basketball with girls divisions and co-ed skills/drills and winter clinic; grades 5-6 run through schools",
+"source": "https://www.portsmouthnh.gov/recreation/youth-programs",
+"slug": "portsmouth-recreation-youth-basketball",
+"locations": [
+{
+"town": "Portsmouth",
+"venue": "Connie Bean Center; Community Campus",
+"roles": [],
+"lat": 43.0729,
+"lng": -70.8052,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Season dates on city page Dec 12-Feb 13 (year from current season context); no future-start date row because season already started before 2026-12-29.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.portsmouthnh.gov/recreation/youth-programs",
+"lat": 43.0729,
+"lng": -70.8052,
+"geo": "town"
+},
+{
+"name": "Portsmouth Travel Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Portsmouth (Rockingham)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Community travel teams in Seacoast Basketball League Dec-mid Feb plus fall 3v3 and tournaments; girls 3/4, 5, 6, 7/8 teams 2026-27",
+"source": "https://sites.google.com/view/portsmouth-travel-basketball/seacoast-league",
+"slug": "portsmouth-travel-basketball",
+"locations": [
+{
+"town": "Portsmouth",
+"venue": "Connie Bean Center; Phillips Exeter Academy (fall 3v3)",
+"roles": [],
+"lat": 43.0729,
+"lng": -70.8052,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Residency/community-based; 3rd/4th graders must also play Portsmouth Rec.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://sites.google.com/view/portsmouth-travel-basketball/seacoast-league",
+"email": "portsmouthtravelbasketball@gmail.com",
+"lat": 43.0729,
+"lng": -70.8052,
+"geo": "town"
+},
+{
+"name": "Salem Basketball Organization (Salem Youth Basketball)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Salem (Rockingham)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grade 2 instructional; grades 3-8 rec; grades 4-8 travel",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town travel (girls in River Valley Girls Basketball League), recreational and grade-2 instructional programs for Salem residents (travel)",
+"source": "https://www.salemnhbasketball.org/page/show/8186898-travel",
+"slug": "salem-basketball-organization-salem-youth-basketball",
+"locations": [
+{
+"town": "Salem",
+"venue": "Salem school gyms",
+"roles": [],
+"lat": 42.7846,
+"lng": -71.2176,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-2027 program page; high school rec announced as launching, details not stated; personal contact emails omitted",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league",
+"Camp or clinic"
+],
+"website": "https://www.salemnhbasketball.org/page/show/8186872-programs",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/salemnhyouthbasketball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/SalemNHYouthBasketball"
+}
+],
+"lat": 42.7846,
+"lng": -71.2176,
+"geo": "town"
+},
+{
+"name": "Seacoast Basketball League (SBL)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Exeter (Rockingham)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Regional travel league for town/youth teams: winter 5v5 and fall 3v3 with girls divisions; 2027 New England Championship qualifying league",
+"source": "https://www.seacoastbasketballleague.com/",
+"slug": "seacoast-basketball-league-sbl",
+"locations": [
+{
+"town": "Exeter",
+"venue": "Phillips Exeter Academy; Talbot Gyms; member town gyms",
+"roles": [],
+"lat": 42.9815,
+"lng": -70.9478,
+"geo": "town",
+"home": true
+},
+{
+"town": "Portsmouth",
+"venue": "",
+"roles": [],
+"lat": 43.0729,
+"lng": -70.8052,
+"geo": "town"
+}
+],
+"notes": "League base town not explicitly published - Exeter/Phillips Exeter is fall venue hub; verify base before loading town. Also serves Maine towns York/Kittery (ME-based teams not rowed). Phillips Exeter is venue only; no Phillips Exeter outside-season camp found.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Other"
+],
+"website": "https://www.seacoastbasketballleague.com/",
+"lat": 42.9815,
+"lng": -70.9478,
+"geo": "town"
+},
+{
+"name": "Stratham Parks & Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Stratham (Rockingham)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 6; travel grades 3-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Residents-only rec basketball boys & girls by grade band plus selected travel teams grades 3-6 playing Seacoast/northern MA/southern ME; travel players must play rec",
+"source": "https://www.strathamnh.gov/business_detail_T5_R37.php",
+"slug": "stratham-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Stratham",
+"venue": "Stratham Memorial School gym",
+"roles": [],
+"lat": 43.0194,
+"lng": -70.8997,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Page does not state whether K-6 teams are separate girls teams or co-ed by band - verify division format.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.strathamnh.gov/business_detail_T5_R37.php",
+"phone": "603-772-4741",
+"lat": 43.0194,
+"lng": -70.8997,
+"geo": "town"
+},
+{
+"name": "Timberlane Owls Youth Travel Basketball League",
+"state": "NH",
+"region": "Southern NH",
+"area": "Plaistow (Rockingham)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Not listed",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "2025-26 season",
+"evidence": "Youth travel basketball with girls tryouts/coordinator and boys/girls teams, skills/drills and tournaments for Timberlane district towns",
+"source": "https://tytbl.org/about/",
+"slug": "timberlane-owls-youth-travel-basketball-league",
+"locations": [
+{
+"town": "Plaistow",
+"venue": "Timberlane school gyms, Plaistow area",
+"roles": [],
+"lat": 42.8356,
+"lng": -71.0934,
+"geo": "town",
+"home": true
+},
+{
+"town": "Atkinson",
+"venue": "",
+"roles": [],
+"lat": 42.837,
+"lng": -71.1603,
+"geo": "town"
+},
+{
+"town": "Danville",
+"venue": "",
+"roles": [],
+"lat": 42.9234,
+"lng": -71.121,
+"geo": "town"
+}
+],
+"notes": "Grades/2026-27 tryout dates not published on pages read - blank rather than guess. District also includes Sandown (other slice). Separate Timberlane Youth Basketball nonprofit in Atkinson may be rec counterpart - verify relationship/merge.",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://tytbl.org/about/",
+"email": "president.tytbl@gmail.com",
+"lat": 42.8356,
+"lng": -71.0934,
+"geo": "town"
+},
+{
+"name": "Windham Basketball Club (Windham Hoops)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Windham (Rockingham)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K/K clinic; grades 1-2 clinic; grades 3-8 rec and travel",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town rec and travel basketball; girls travel in River Valley Girls Basketball League, plus beginner/instructional clinics and Champions division",
+"source": "https://www.windhamhoops.org/page/show/8157491-about-us",
+"slug": "windham-basketball-club-windham-hoops",
+"locations": [
+{
+"town": "Windham",
+"venue": "Windham school gyms; Golden Brook School; Center School",
+"roles": [],
+"lat": 42.8051,
+"lng": -71.3067,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-2027 registration/tryouts posted Sep 2026; girls 1/2 skills clinic announced Dec 2026 starting Jan 10 (no year on flyer, omitted from dates); personal contact emails omitted",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Rec league",
+"Camp or clinic"
+],
+"website": "https://www.windhamhoops.org/page/show/8157491-about-us",
+"email": "windhamhoopsinfo@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/wbc03087"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/WindhamNHYouthBasketball"
+}
+],
+"lat": 42.8051,
+"lng": -71.3067,
+"geo": "town"
+},
+{
+"name": "Windham Christian Academy Basketball Summer Clinics",
+"state": "NH",
+"region": "Southern NH",
+"area": "Windham (Rockingham)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Entering grades 8-12",
+"levels": [
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Separate girls and boys summer basketball clinics at the academy",
+"source": "https://www.instagram.com/p/DagVgqdpsWK/",
+"slug": "windham-christian-academy-basketball-summer-clinics",
+"locations": [
+{
+"town": "Windham",
+"venue": "Windham Christian Academy",
+"roles": [],
+"lat": 42.8051,
+"lng": -71.3067,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Girls clinic Jul 14/16/21/23 2026; verify open to non-students and 2027 dates",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"email": "athletics@windhamchristian.org",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/windham_christian_academy"
+}
+],
+"lat": 42.8051,
+"lng": -71.3067,
+"geo": "town"
+},
+{
+"name": "Windham Girls Jag Camp",
+"state": "NH",
+"region": "Southern NH",
+"area": "Windham (Rockingham)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Entering grades 3-8 (week 2); grades 6-8 team camp",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jun 2026",
+"evidence": "Girls summer basketball camp weeks run through Windham Basketball Club channels",
+"source": "https://www.instagram.com/p/DZvrRkkA18c/",
+"slug": "windham-girls-jag-camp",
+"locations": [
+{
+"town": "Windham",
+"venue": "",
+"roles": [],
+"lat": 42.8051,
+"lng": -71.3067,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026 weeks Jun 22-25 and Jun 29-Jul 2 plus team camp; venue and 2027 dates not stated in source; coach contact email omitted as personal",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/wbc03087"
+}
+],
+"lat": 42.8051,
+"lng": -71.3067,
+"geo": "town"
+},
+{
+"name": "Barrington Recreation Department Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Barrington (Strafford)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades Pre-K-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "PreK-2 skills sessions (Shooting Stars, Small Shots, grades 1-2) and grades 3-8 girls and boys travel rec basketball in the Southeast NH Recreational Travel Basketball League, plus spring drop-in",
+"source": "https://barringtonnh.myrec.com/info/activities/program_details.aspx?ProgramID=29839",
+"slug": "barrington-recreation-department-basketball",
+"locations": [
+{
+"town": "Barrington",
+"venue": "Barrington Town Gym / Recreation Department",
+"roles": [],
+"lat": 43.2027,
+"lng": -71.0377,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Grades 3-8 registration deadlines Nov 5 (3/4) and Nov 12, 2026 (5-8); PreK-2 registration deadline Dec 18, 2026",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://barringtonnh.myrec.com/info/activities/program_details.aspx?ProgramID=29839",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/barrington_nh_parksandrec"
+}
+],
+"lat": 43.2027,
+"lng": -71.0377,
+"geo": "town"
+},
+{
+"name": "Dover High School Girls Basketball Camp",
+"state": "NH",
+"region": "Southern NH",
+"area": "Dover (Strafford)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 2-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Summer girls basketball camp at Dover High School led by Dover girls program staff and players mentoring younger girls",
+"source": "https://www.instagram.com/p/DWy7Dl8EaaA/",
+"slug": "dover-high-school-girls-basketball-camp",
+"locations": [
+{
+"town": "Dover",
+"venue": "Dover High School",
+"roles": [],
+"lat": 43.1888,
+"lng": -70.8868,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026 camp 9:00am-12:30pm, $100 per child; 2027 dates not posted at research date; school-team summer workouts excluded, youth camp only",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Likely active",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/dhs_girls_basketball"
+}
+],
+"lat": 43.1888,
+"lng": -70.8868,
+"geo": "town"
+},
+{
+"name": "Dover Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Dover (Strafford)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Winter house leagues with separate girls divisions grades 2-4 and 4-6 plus coed K-1, grades 7-8 and high school; spring/fall coed leagues and girls Skills & Drills",
+"source": "https://www.dover.nh.gov/government/city-operations/recreation/butterfield-gym/youth-basketball/",
+"slug": "dover-recreation-youth-basketball",
+"locations": [
+{
+"town": "Dover",
+"venue": "Dover High School; Woodman Park School; McConnell Center Gym",
+"roles": [],
+"lat": 43.1888,
+"lng": -70.8868,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Grades 7-8 and high school house leagues exclude school-team players; non-residents if space allows after Nov 1",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.dover.nh.gov/government/city-operations/recreation/butterfield-gym/youth-basketball/",
+"phone": "603-516-6422",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/dovernhrecreation"
+}
+],
+"lat": 43.1888,
+"lng": -70.8868,
+"geo": "town"
+},
+{
+"name": "Farmington 500 Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Farmington (Strafford)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 4-5 Little Dribblers; grades 1-6 leagues; grades 6-8 rec; travel 3/4 and 5/6 girls",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Community rec leagues with separate girls divisions at Farmington High School, coed Little Dribblers ages 4-5, travel teams incl. 3/4 and 5/6 girls, and grades 6-8 Saturday rec for players not on school/travel teams; open to all towns, serves Farmington, Middleton and Milton",
+"source": "https://www.farmington500.org/Default.aspx?tabid=1843987",
+"slug": "farmington-500-basketball",
+"locations": [
+{
+"town": "Farmington",
+"venue": "Farmington High School; Farmington 500 Field House; Henry Wilson Memorial School",
+"roles": [],
+"lat": 43.3884,
+"lng": -71.0647,
+"geo": "town",
+"home": true
+},
+{
+"town": "Middleton",
+"venue": "",
+"roles": [],
+"lat": 43.3884,
+"lng": -71.0647,
+"geo": "town"
+},
+{
+"town": "Milton",
+"venue": "",
+"roles": [],
+"lat": 43.4229,
+"lng": -71.0114,
+"geo": "town"
+}
+],
+"notes": "2026-27 registration closed Nov 21, 2026; travel tryouts Nov 8, 2026; Little Dribblers registration posted in January per site, exact 2027 dates not stated",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.farmington500.org/Default.aspx?tabid=1843987",
+"email": "basketball@farmington500.org",
+"phone": "603-755-2311",
+"lat": 43.3884,
+"lng": -71.0647,
+"geo": "town"
+},
+{
+"name": "Oyster River Youth Association (ORYA) Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Durham (Strafford)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Winter rec league teams grades 3-8 with girls and boys groups competing against surrounding communities, K-2 beginner program incl. grades 1-2 girls session, and fall skills-and-scrimmage with a girls group",
+"source": "https://www.oryarec.org/page/show/9660000-winter-programs",
+"slug": "oyster-river-youth-association-orya-basketball",
+"locations": [
+{
+"town": "Durham",
+"venue": "Oyster River Middle School; Moharimet Elementary School",
+"roles": [],
+"lat": 43.1174,
+"lng": -70.9197,
+"geo": "town",
+"home": true
+},
+{
+"town": "Lee",
+"venue": "",
+"roles": [],
+"lat": 43.1192,
+"lng": -70.9969,
+"geo": "town"
+},
+{
+"town": "Madbury",
+"venue": "",
+"roles": [],
+"lat": 43.1729,
+"lng": -70.9412,
+"geo": "town"
+}
+],
+"notes": "Serves Durham, Lee and Madbury; other-town families accepted at higher rate; ORYA also in Lamprey River / Southeast NH rec league play per member-town pages",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.oryarec.org/page/show/9519092-basketball",
+"email": "programs@oryarec.org",
+"phone": "603-868-5150",
+"lat": 43.1174,
+"lng": -70.9197,
+"geo": "town"
+},
+{
+"name": "Rochester Recreation Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Rochester (Strafford)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-12 (travel girls grades 5/6 and 7/8)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Youth recreation basketball K-1 skills and grades 2-HS leagues, plus Rochester Travel Basketball now run through Recreation with girls 5/6 and 7/8 teams in Seacoast Basketball League play",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid0387ngRU216xZzL9a7Scm66suULSvSYy7zPykAyD3fAVbGp8sG9pnxn6FT4gzjfpuyl&id=100063662255740",
+"slug": "rochester-recreation-youth-basketball",
+"locations": [
+{
+"town": "Rochester",
+"venue": "Rochester Recreation / James W. Foley Memorial Community Center",
+"roles": [],
+"lat": 43.2955,
+"lng": -70.9669,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Travel free for Rochester residents only per 2026 flyer; rec registration Nov 1-Dec 11, 2026; rec league gender split not stated on flyer, girls travel teams explicitly listed",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.rochesternh.gov/recreation-arena/pages/facilities-and-parks",
+"phone": "603-332-4120",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/rochester_rec"
+}
+],
+"lat": 43.2955,
+"lng": -70.9669,
+"geo": "town"
+},
+{
+"name": "Somersworth Recreation Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Somersworth (Strafford)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Ages 3-6 Biddy; grades 1-6 rec; grades 5-8 travel",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Saturday rec youth basketball grades 1-6, Biddy Basketball ages 3-6, and travel basketball grades 5-8 for boys and girls now part of Somersworth Recreation, playing Seacoast Basketball League games",
+"source": "https://www.somersworthnh.gov/parks-recreation/pages/youth-programs",
+"slug": "somersworth-recreation-basketball",
+"locations": [
+{
+"town": "Somersworth",
+"venue": "Somersworth High School Gym; Idlehurst Elementary School Gym",
+"roles": [],
+"lat": 43.2525,
+"lng": -70.8756,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Travel practices began Nov 2, 2026; Biddy registration deadline Jan 18, 2027",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.somersworthnh.gov/parks-recreation/pages/youth-programs",
+"phone": "603-692-9507",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/somersworth_recreation"
+}
+],
+"lat": 43.2525,
+"lng": -70.8756,
+"geo": "town"
+},
+{
+"name": "Strafford Recreational Sports Youth Basketball",
+"state": "NH",
+"region": "Southern NH",
+"area": "Strafford (Strafford)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-8; girls leadership clinic grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "K-2 Saturday program and grades 3-4, 5-6 and 7-8 boys and girls teams playing surrounding towns / Southern NH Recreational Basketball League; summer Shoot for the Stars Girls Leadership Basketball Clinic",
+"source": "https://www.straffordrecsports.org/youth-basketball",
+"slug": "strafford-recreational-sports-youth-basketball",
+"locations": [
+{
+"town": "Strafford",
+"venue": "Strafford School; Coe-Brown Gerrish Gym (Northwood)",
+"roles": [],
+"lat": 43.2506,
+"lng": -71.1625,
+"geo": "town",
+"home": true
+}
+],
+"notes": "2026-27 page notes 7/8 teams depend on enough boys/girls registering; 2027 girls clinic dates not yet posted at research date",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.straffordrecsports.org/youth-basketball",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/straffordrec"
+}
+],
+"lat": 43.2506,
+"lng": -71.1625,
+"geo": "town"
+},
+{
+"name": "UNH Women's Basketball Camps (Wildcat / Junior Wildcat / Elite)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Durham (Strafford)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Rising grades K-5 Junior Wildcat; 6-9 Wildcat; 8-12 Elite",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "University of New Hampshire women's basketball day camps and 1-day elite prospect camp with fundamentals, small-sided play and full-court games led by UNH coaches and student-athletes",
+"source": "https://unhwildcats.com/sports/2015/4/21/GEN_20140101106",
+"slug": "unh-womens-basketball-camps-wildcat-junior-wildcat-elite",
+"locations": [
+{
+"town": "Durham",
+"venue": "Lundholm Gymnasium, UNH Field House",
+"roles": [],
+"lat": 43.1174,
+"lng": -70.9197,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Registration opens Jan 13, 2027 per UNH page (page says Thursday; Jan 13, 2027 is a Wednesday — verify); fees due Apr 15, 2027 per camps page; dates subject to change",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://unhwildcats.com/sports/2015/4/21/GEN_20140101106",
+"lat": 43.1174,
+"lng": -70.9197,
+"geo": "town"
+},
+{
+"name": "Claremont Parks & Recreation Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Claremont (Sullivan)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 3-5 and Grades K-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Smart Start ages 3-5; kindergarten and 1st/2nd mini basketball; organized boys and girls divisions grades 3-6 with evaluations, practices and games; 5/6 some travel to Upper Valley towns",
+"source": "https://www.claremontparks.com/programs/youth-programs/basketball/claremont-basketball",
+"slug": "claremont-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Claremont",
+"venue": "Claremont Savings Bank Community Center",
+"roles": [],
+"lat": 43.3679,
+"lng": -72.3422,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Registration Oct 1-Nov 27 and games from Jan 2 shown without a year on page, so no date row added; 5/6 girls division shown on grades 5-6 page",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.claremontparks.com/programs/youth-programs/basketball/claremont-basketball",
+"email": "cccprograms@claremontnh.com",
+"phone": "(603) 542-7019",
+"lat": 43.3679,
+"lng": -72.3422,
+"geo": "town"
+},
+{
+"name": "Grantham Athletics Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Grantham (Sullivan)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Kindergarten, 1st and 2nd co-ed; 3rd/4th girls and 5th/6th girls teams (two 5/6 girls teams in 2026/2027) with Saturday games vs local town teams; open to neighboring communities if program not offered in home town",
+"source": "https://www.granthamnh.gov/index.asp?SEC=E07D65EE-0524-402B-9162-5770BA161C7B&DE=CD3EA823-5AA3-424D-B80E-3DE46D3EE1CD",
+"slug": "grantham-athletics-youth-basketball",
+"locations": [
+{
+"town": "Grantham",
+"venue": "Grantham Village School area",
+"roles": [],
+"lat": 43.5103,
+"lng": -72.1334,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Registration for 2026/2027 closed at check; K-2 practices week of Jan 4 2027 through week of Feb 8 2027",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.granthamnh.gov/athletics",
+"phone": "(603) 443-2010",
+"lat": 43.5103,
+"lng": -72.1334,
+"geo": "town"
+},
+{
+"name": "Newport Recreation Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Newport (Sullivan)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-6; girls 3/4 shown",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town recreation youth basketball; girls 3/4 teams play Grantham, Sunapee, Mount Royal Academy and Unity in local league play",
+"source": "https://www.facebook.com/newportnhrecreation/posts/pfbid07EG6x8Sw3ERLaUQ1CgHza65Df3xRVEetkaMhehU4N1b3TxYfSnVbxNKEoSFPBzDRl",
+"slug": "newport-recreation-basketball",
+"locations": [
+{
+"town": "Newport",
+"venue": "Towle School / Wheeler Gym",
+"roles": [],
+"lat": 43.3532,
+"lng": -72.1838,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Fall 2026 post promotes grades 3-6 basketball and K-6 coaches/sponsors; girls 3/4 schedule 2024-25 on newportrec.com confirms girls teams; current girls grades beyond 3/4 not shown",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.newportrec.com/gfs2/media/pdfs/newport_rec_34girlsblack2425.pdf",
+"email": "recreation@newportnh.gov",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/newportnhrecreation"
+}
+],
+"lat": 43.3532,
+"lng": -72.1838,
+"geo": "town"
+},
+{
+"name": "Noble Hoops NH",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Grantham (Sullivan)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8; Tiny Hoopers PreK-Grade 2 shown fall 2026",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Girls and boys 3/4, 5/6 and 7/8 teams, 2 practices/week, 4-5 jamborees (3 in Grantham) plus optional AAU/travel tournaments (Zero Gravity, Vertical Hoops, Hall of Fame); founded in Grantham 2024",
+"source": "https://www.noblehoops.com/join",
+"slug": "noble-hoops-nh",
+"locations": [
+{
+"town": "Grantham",
+"venue": "Grantham Village School, 75 Learning Drive",
+"roles": [],
+"lat": 43.5103,
+"lng": -72.1334,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Spring 2027 Feb 2-Jun 30 2027; $100 returning / $150 new shown; no athlete turned away for financial reasons",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.noblehoops.com/",
+"phone": "603-667-8485",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/noblehoopsnh"
+}
+],
+"lat": 43.5103,
+"lng": -72.1334,
+"geo": "town"
+},
+{
+"name": "Sugar River Basketball League",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Grantham (Sullivan)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2025-26 season",
+"evidence": "Local winter league of neighboring towns created to minimize travel; member towns shown as Grantham, Newport, Unity, Mount Royal Academy and Sunapee; girls and boys 3/4 and 5/6 teams",
+"source": "https://www.sunapeenh.gov/recreation-department/page/sports",
+"slug": "sugar-river-basketball-league",
+"locations": [
+{
+"town": "Grantham",
+"venue": "Grantham Village School",
+"roles": [],
+"lat": 43.5103,
+"lng": -72.1334,
+"geo": "town",
+"home": true
+},
+{
+"town": "Newport",
+"venue": "Towle School Newport",
+"roles": [],
+"lat": 43.3532,
+"lng": -72.1838,
+"geo": "town"
+},
+{
+"town": "Sunapee",
+"venue": "Sherburne Gym Sunapee",
+"roles": [],
+"lat": 43.3868,
+"lng": -72.095,
+"geo": "town"
+},
+{
+"town": "Unity",
+"venue": "Unity Elementary School",
+"roles": [],
+"lat": 43.3679,
+"lng": -72.3422,
+"geo": "town"
+}
+],
+"notes": "League row for families; register through home-town rec program (see town rows); Mount Royal Academy is a school team in the league and is not rowed separately",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.sunapeenh.gov/recreation-department/page/sports",
+"lat": 43.5103,
+"lng": -72.1334,
+"geo": "town"
+},
+{
+"name": "Sunapee Recreation Youth Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Sunapee (Sullivan)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Kindergarten-Grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Co-ed preschool/kindergarten and 1st/2nd skills and drills; 3rd/4th and 5th/6th boys and girls teams compete in Sugar River Basketball League",
+"source": "https://www.sunapeenh.gov/recreation-department/page/sports",
+"slug": "sunapee-recreation-youth-basketball",
+"locations": [
+{
+"town": "Sunapee",
+"venue": "Sherburne Gym",
+"roles": [],
+"lat": 43.3868,
+"lng": -72.095,
+"geo": "town",
+"home": true
+}
+],
+"notes": "Open-gym dates on winter page show no year and appear to be a prior season, so no date row added",
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-29",
+"statusText": "Active",
+"website": "https://www.sunapeenh.gov/recreation-department/page/winter-sports",
+"email": "recreation@sunapeenh.gov",
+"lat": 43.3868,
+"lng": -72.095,
 "geo": "town"
 }
 ]

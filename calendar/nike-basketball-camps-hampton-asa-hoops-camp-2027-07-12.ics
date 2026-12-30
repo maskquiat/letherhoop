@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camps-hampton-asa-hoops-camp-2027-07-12@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270717
+SUMMARY:Nike Basketball Camp at The Sports Barn - Complete Skills (Nike Basketball Camps Hampton (ASA Hoops))
+LOCATION:The Sports Barn\, Hampton
+DESCRIPTION:\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-hampton\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-hampton
+END:VEVENT
+END:VCALENDAR

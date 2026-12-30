@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:cap-city-basketball-tryout-2027-01-10@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Spring 2027 AAU tryouts (Cap City Basketball)
+LOCATION:Capital City Sports & Fitness\, Concord
+DESCRIPTION:4:30-5:45 PM\nDetails: https://capcitybasketball.sportngin.com/register/form/904326863\nhttps://letherhoop.com/calendar
+URL:https://capcitybasketball.sportngin.com/register/form/904326863
+END:VEVENT
+END:VCALENDAR

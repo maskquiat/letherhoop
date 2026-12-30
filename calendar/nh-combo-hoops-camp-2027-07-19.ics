@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nh-combo-hoops-camp-2027-07-19@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270722
+SUMMARY:Think Fast Court IQ & 3v3 Camp (NH Combo Hoops)
+LOCATION:Concord
+DESCRIPTION:8 AM-12 PM\nDetails: https://pci.jotform.com/form/261936686380065\nhttps://letherhoop.com/calendar
+URL:https://pci.jotform.com/form/261936686380065
+END:VEVENT
+END:VCALENDAR

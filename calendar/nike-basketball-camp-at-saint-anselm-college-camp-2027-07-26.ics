@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nike-basketball-camp-at-saint-anselm-college-camp-2027-07-26@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270731
+SUMMARY:Nike Basketball Camp Complete Skills II (Nike Basketball Camp at Saint Anselm College)
+LOCATION:Saint Anselm College\, Manchester
+DESCRIPTION:\nDetails: https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-saint-anselm\nhttps://letherhoop.com/calendar
+URL:https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-saint-anselm
+END:VEVENT
+END:VCALENDAR

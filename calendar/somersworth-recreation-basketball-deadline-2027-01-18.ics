@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:somersworth-recreation-basketball-deadline-2027-01-18@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Biddy Basketball registration deadline (Somersworth Recreation Basketball)
+LOCATION:Somersworth Recreation
+DESCRIPTION:\nDetails: https://somersworth.recdesk.com/Community/Program/Detail?programId=108\nhttps://letherhoop.com/calendar
+URL:https://somersworth.recdesk.com/Community/Program/Detail?programId=108
+END:VEVENT
+END:VCALENDAR

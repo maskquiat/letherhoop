@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:kents-hill-sports-camp-basketball-major-camp-2027-06-26@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270717
+SUMMARY:Kents Hill Sports Camp Session 1 (basketball major available) (Kents Hill Sports Camp (Basketball Major))
+LOCATION:Brewster Academy\, Wolfeboro
+DESCRIPTION:\nDetails: https://www.kentshillsportscamp.com/about/\nhttps://letherhoop.com/calendar
+URL:https://www.kentshillsportscamp.com/about/
+END:VEVENT
+END:VCALENDAR
