@@ -10807,15 +10807,15 @@
 "cat": "Rec league",
 "girls": "Co-ed",
 "girlsOnly": false,
-"ages": "Grades 1-12 (divisions 1-2, 3-5, 6-8, 9-12)",
+"ages": "Grades 1-12 (1-2, 3-5, 6-8, 9-12)",
 "levels": [
 "Elementary",
 "Middle school",
 "High school"
 ],
 "status": "Active",
-"last": "Nov 2026",
-"evidence": "Town rec league Jan-Mar 2027; boys and girls divided if numbers allow in younger divisions; older divisions co-ed",
+"last": "Dec 2026",
+"evidence": "Town rec league, January to March 2027, $95 per player. Register at bloominggrove.recdesk.com. Girls and boys play separately in grades 1-5 if numbers allow; grades 6-12 are co-ed. Tentative nights: grades 1-2 Wednesday (Taft), 3-5 Tuesday and 6-8 Thursday (Little Britain), 9-12 Sunday (CYO gym).",
 "source": "https://www.facebook.com/bgrecreationdept/posts/pfbid0pP9GAsprn9tRnMeTtBNp8znBV7CDKKxSxCSeNteyyzJ83V3KBYTSb39YaHRNTaigl",
 "slug": "blooming-grove-recreation-youth-basketball-league",
 "locations": [
@@ -10823,9 +10823,9 @@
 "town": "Blooming Grove",
 "venue": "Taft; Little Britain; CYO gym",
 "roles": [],
-"lat": 41.4017,
-"lng": -74.2872,
-"geo": "county",
+"lat": 41.4093,
+"lng": -74.1951,
+"geo": "town",
 "home": true
 },
 {
@@ -10840,12 +10840,12 @@
 "addedBy": "agent:muse (Dec 2026 research)",
 "added": "2026-12-21",
 "statusText": "Active",
-"website": "https://bloominggrove-ny.gov/Recreation/Welcome-Page/PageYear1176/2007/PageMonth1176/9",
+"website": "https://bloominggrove.recdesk.com",
 "email": "bgrecreation@hotmail.com",
 "phone": "845-496-9201",
-"lat": 41.4017,
-"lng": -74.2872,
-"geo": "county"
+"lat": 41.4093,
+"lng": -74.1951,
+"geo": "town"
 },
 {
 "name": "Showtime Basketball",
