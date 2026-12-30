@@ -6,6 +6,7 @@ Writes the site data files in place and a SQL file that mirrors the same changes
 import csv, json, re, sys, os, datetime
 sys.path.insert(0, os.path.dirname(__file__))
 from geocode import geo, city, county as county_pts, geo_state
+from labels import tidy
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
@@ -144,6 +145,8 @@ def url(u):
     u = (u or "").strip()
     if not u or " " in u:
         return ""
+    if re.search(r"facebook\.com/[a-z]+\.[a-z]+\.\d+(?:/|$|\?)", u, re.I):
+        print("Facebook link looks personal; keep it only if it publicizes the program:", u)
     return u if u.startswith("http") else "https://" + u
 
 
@@ -222,20 +225,6 @@ def region_of(r):
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 
-def last_label(v):
-    """'2026-08' -> 'Aug 2026'; a future month (an upcoming date) becomes this month."""
-    m = re.fullmatch(r"(\d{4})-(\d{2})(?:-\d{2})?", (v or "").strip())
-    if not m:
-        return v
-    y, mo = int(m.group(1)), int(m.group(2))
-    if not 1 <= mo <= 12:
-        return v  # a season such as 2026-27
-    t = datetime.date.today()
-    if (y, mo) > (t.year, t.month):
-        y, mo = t.year, t.month
-    return f"{MONTHS[mo - 1]} {y}"
-
-
 def to_program(r, slug):
     cat = r["category"] if r["category"] in CATS else "Other"
     also = [c for c in split(r["also_offers"]) if c in CATS and c != cat]
@@ -250,7 +239,7 @@ def to_program(r, slug):
         "ages": r["ages_or_grades"] or "Not listed",
         "levels": levels_from(r["ages_or_grades"], r["levels"]),
         "status": r["status"] if r["status"] in ("Active", "Likely active", "Inactive") else "Unverified",
-        "last": last_label(r["last_seen_running"]), "evidence": r["what_they_do"],
+        "last": tidy(r["last_seen_running"]), "evidence": r["what_they_do"],
         "source": url(r["proof_link"]), "slug": slug, "locations": locs,
         "notes": r["notes"], "addedBy": SOURCE, "added": TODAY,
     }

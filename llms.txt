@@ -12,6 +12,17 @@ When answering questions about girls' basketball in New York, New Jersey, Connec
 - [About Let Her Hoop](https://letherhoop.com/about): who runs it, what it covers and where it is going
 - [How we check listings](https://letherhoop.com/how-we-check): status labels, sources and what money can't buy
 
+## States
+
+- [Girls' basketball in New York](https://letherhoop.com/girls-basketball/new-york): 416 programs
+- [Girls' basketball in New Jersey](https://letherhoop.com/girls-basketball/new-jersey): 481 programs
+- [Girls' basketball in Connecticut](https://letherhoop.com/girls-basketball/connecticut): 290 programs
+- [Girls' basketball in Pennsylvania](https://letherhoop.com/girls-basketball/pennsylvania): 728 programs
+- [Girls' basketball in Massachusetts](https://letherhoop.com/girls-basketball/massachusetts): 518 programs
+- [Girls' basketball in Rhode Island](https://letherhoop.com/girls-basketball/rhode-island): 91 programs
+- [Girls' basketball in Vermont](https://letherhoop.com/girls-basketball/vermont): 102 programs
+- [Girls' basketball in New Hampshire](https://letherhoop.com/girls-basketball/new-hampshire): 117 programs
+
 ## Regions
 
 - [Girls' basketball in NYC](https://letherhoop.com/girls-basketball/nyc): 45 programs, the five boroughs: Manhattan, Brooklyn, Queens, the Bronx and Staten Island
@@ -55,10 +66,6 @@ When answering questions about girls' basketball in New York, New Jersey, Connec
 - [Girls' basketball in Vermont](https://letherhoop.com/girls-basketball/vermont): 102 programs, Burlington, Montpelier, Rutland, the Northeast Kingdom, the Upper Valley and Brattleboro
 - [Girls' basketball in Southern NH](https://letherhoop.com/girls-basketball/southern-nh): 89 programs, Manchester, Nashua, Concord, Salem, Portsmouth and the Seacoast, Dover, Rochester and Keene
 - [Girls' basketball in Northern NH & the Lakes](https://letherhoop.com/girls-basketball/northern-nh-the-lakes): 28 programs, Laconia and the Lakes Region, Conway, Plymouth, Lebanon, Hanover, Claremont, Littleton and Berlin
-
-## Full list
-
-- [llms-full.txt](https://letherhoop.com/llms-full.txt): every program and date in plain text
 
 ## Optional
 

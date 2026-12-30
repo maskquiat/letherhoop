@@ -2,7 +2,10 @@
 @font-face{font-family:"Big Shoulders Display";font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/big-shoulders-display-latin-wght-normal.woff2) format("woff2-variations")}
 @font-face{font-family:"Hanken Grotesk";font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2-variations")}
 @font-face{font-family:"Hanken Grotesk";font-style:italic;font-display:swap;font-weight:100 900;src:url(fonts/hanken-grotesk-latin-wght-italic.woff2) format("woff2-variations")}
-:root{--display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--text:"Hanken Grotesk",system-ui,sans-serif}
+/* System fonts resized to match, so text doesn't jump when the real fonts arrive */
+@font-face{font-family:"Big Fallback";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Neue Bold"),local("Roboto Bold"),local("Liberation Sans Bold");font-weight:100 900;size-adjust:65%;ascent-override:151%;descent-override:33%;line-gap-override:0%}
+@font-face{font-family:"Hanken Fallback";src:local("Arial"),local("ArialMT"),local("Helvetica Neue"),local("Roboto"),local("Liberation Sans");size-adjust:101%;ascent-override:99%;descent-override:30%;line-gap-override:0%}
+:root{--display:"Big Shoulders Display","Big Fallback","Arial Narrow",Impact,sans-serif;--text:"Hanken Grotesk","Hanken Fallback",system-ui,sans-serif}
 body{font-family:var(--text)!important}
 h1,h2,h3,.display{font-family:var(--display);font-weight:800;letter-spacing:.005em;text-transform:uppercase;line-height:.98}
 h1{font-size:clamp(46px,7.2vw,92px)}

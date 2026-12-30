@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Let Her Hoop//Calendar//EN
 BEGIN:VEVENT
 UID:blazers-basketball-club-tryout-2027-01-18-2@letherhoop.com
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Spring 2027 girls tryouts grades 7-8 (Blazers Basketball Club)

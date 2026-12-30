@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Let Her Hoop//Calendar//EN
 BEGIN:VEVENT
 UID:rise-as-one-aau-basketball-tryout-2027-03-07@letherhoop.com
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Spring AAU tryouts high school (Rise As One AAU Basketball)
