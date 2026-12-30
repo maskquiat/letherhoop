@@ -145,9 +145,27 @@ def url(u):
     u = (u or "").strip()
     if not u or " " in u:
         return ""
-    if re.search(r"facebook\.com/[a-z]+\.[a-z]+\.\d+(?:/|$|\?)", u, re.I):
-        print("Facebook link looks personal; keep it only if it publicizes the program:", u)
     return u if u.startswith("http") else "https://" + u
+
+
+def facebook_page(u):
+    """The page or group behind a Facebook link. Many programs exist only on Facebook, so a link is never thrown away."""
+    u = (u or "").strip()
+    if u.startswith("@"):
+        return "https://www.facebook.com/" + u.strip("@")
+    if "facebook.com/" not in u or " " in u:
+        return ""
+    u = u if u.startswith("http") else "https://" + u
+    m = re.search(r"/permalink\.php\?.*?\bid=(\d+)", u)
+    if m:
+        return "https://www.facebook.com/profile.php?id=" + m[1]
+    m = re.search(r"facebook\.com/groups/([^/?]+)", u)
+    if m:
+        return "https://www.facebook.com/groups/" + m[1]
+    m = re.search(r"facebook\.com/([A-Za-z0-9.\-]+)/posts/", u)
+    if m and not re.fullmatch(r"[a-z]+\.[a-z]+(?:\.\d+)?", m[1]):
+        return "https://www.facebook.com/" + m[1]
+    return u  # a person's post about the program: link the post itself
 
 
 def socials(r):
@@ -157,11 +175,9 @@ def socials(r):
         h = re.sub(r"^https?://(www\.)?instagram\.com/", "", ig).strip("@/ ").split("/")[0].split("?")[0]
         if h and h not in ("p", "reel") and re.fullmatch(r"[A-Za-z0-9._]+", h):
             out.append({"name": "Instagram", "url": f"https://www.instagram.com/{h}"})
-    fb = (r.get("facebook") or "").strip()
-    if fb.startswith("http") and not re.search(r"/posts/|permalink|/groups/|/reel/|/share/|story_fbid", fb):
+    fb = facebook_page(r.get("facebook"))
+    if fb:
         out.append({"name": "Facebook", "url": fb})
-    elif fb.startswith("@"):
-        out.append({"name": "Facebook", "url": "https://www.facebook.com/" + fb.strip("@")})
     return out
 
 

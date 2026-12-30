@@ -20380,7 +20380,13 @@
 "website": "https://www.cjmbasketball.com/",
 "lat": 40.8578,
 "lng": -74.1531,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/cliftonjuniormustangsbasketball"
+}
+]
 },
 {
 "name": "Clifton Sports Panthers AAU",
@@ -21495,7 +21501,13 @@
 "phone": "973-696-2896",
 "lat": 40.9471,
 "lng": -74.2466,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/waynenjpal"
+}
+]
 },
 {
 "name": "West Milford Recreation Basketball",
@@ -21579,6 +21591,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/woodlandparkrecreation"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/WoodlandParkRecreation"
 }
 ],
 "lat": 40.9504,
@@ -21631,7 +21647,13 @@
 ],
 "lat": 40.9614,
 "lng": -74.7524,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/AndoverNewtonBasketball"
+}
+]
 },
 {
 "name": "Frankford Youth Basketball League",
@@ -21760,7 +21782,13 @@
 "email": "hamptonbballnj@gmail.com",
 "lat": 41.1179,
 "lng": -74.6623,
-"geo": "county"
+"geo": "county",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/hamptonsandystonrecbball"
+}
+]
 },
 {
 "name": "Hopatcong Jr Chiefs Travel Basketball",
@@ -21935,7 +21963,13 @@
 "email": "lvprecreationbasketball@gmail.com",
 "lat": 41.1179,
 "lng": -74.6623,
-"geo": "county"
+"geo": "county",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/514784698616660"
+}
+]
 },
 {
 "name": "Ogdensburg Recreation Association Basketball",
@@ -21975,7 +22009,13 @@
 ],
 "lat": 41.0767,
 "lng": -74.5982,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/OburgRA"
+}
+]
 },
 {
 "name": "Our Lady of the Lake CYO Basketball",
@@ -22961,6 +23001,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/ladylinerhoops"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/Ladylineraau"
 }
 ],
 "lat": 40.7079,
@@ -23003,7 +23047,13 @@
 "website": "https://app.teamlinkt.com/register/find/pohatcongbasketball",
 "lat": 40.8129,
 "lng": -74.9966,
-"geo": "county"
+"geo": "county",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/pohatcongrec"
+}
+]
 },
 {
 "name": "Saints Philip and James CYO Basketball",
@@ -26421,6 +26471,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/chatham_basketball_club"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/chathambasketballclub"
 }
 ],
 "lat": 40.7305,
@@ -26911,6 +26965,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/easthanoverrec"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/EastHanoverRec"
 }
 ],
 "lat": 40.8192,
@@ -27151,7 +27209,13 @@
 "email": "recadmin@hanovertownship.com",
 "lat": 40.8584,
 "lng": -74.5041,
-"geo": "county"
+"geo": "county",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100069379785519"
+}
+]
 },
 {
 "name": "IYB Basketball (Sky AAU Girls Basketball / Blaze Basketball Club)",
@@ -27196,6 +27260,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/iybbasketball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/iybbasketball"
 }
 ],
 "lat": 40.9049,
@@ -27243,7 +27311,13 @@
 "email": "jbajefferson@gmail.com",
 "lat": 40.8584,
 "lng": -74.5041,
-"geo": "county"
+"geo": "county",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/jeffersonbasketballassociation"
+}
+]
 },
 {
 "name": "Jersey Basketball League (JBL)",
@@ -27433,6 +27507,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/lakelandhillsymca"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/lakelandhillsymca"
 }
 ],
 "lat": 40.8904,
@@ -27522,7 +27600,13 @@
 ],
 "lat": 40.9208,
 "lng": -74.2995,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/1049040207031822"
+}
+]
 },
 {
 "name": "Long Hill Township Recreation Basketball",
@@ -27955,6 +28039,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/montvilletwprec"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/Montvillerec"
 }
 ],
 "lat": 40.9049,
@@ -28100,7 +28188,13 @@
 "phone": "973-292-6717",
 "lat": 40.7952,
 "lng": -74.4873,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/townofmorristown"
+}
+]
 },
 {
 "name": "Morristown Recreation Basketball League",
@@ -28431,7 +28525,13 @@
 "phone": "973.263.7257",
 "lat": 40.8621,
 "lng": -74.4117,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61594554226102"
+}
+]
 },
 {
 "name": "Randolph Travel Basketball",
@@ -28766,6 +28866,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/st_therese_girls_cyo"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/sttheresesuccasunna"
 }
 ],
 "lat": 40.8539,
@@ -29213,7 +29317,13 @@
 "phone": "908-753-3097",
 "lat": 40.6174,
 "lng": -74.4191,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/cityofplainfieldnj"
+}
+]
 },
 {
 "name": "Clark Recreation Basketball League",
@@ -29334,6 +29444,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/cranfordrecreationandparks"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/CranfordRecreationAndParks"
 }
 ],
 "lat": 40.6554,
@@ -29606,7 +29720,13 @@
 ],
 "lat": 40.6759,
 "lng": -74.2944,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/577722551099497"
+}
+]
 },
 {
 "name": "Linden PAL Basketball",
@@ -29648,6 +29768,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/lindenpal"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/LindenPAL"
 }
 ],
 "lat": 40.6354,
@@ -29915,7 +30039,13 @@
 "phone": "732-669-3610",
 "lat": 40.6087,
 "lng": -74.2819,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/RahwayPAL"
+}
+]
 },
 {
 "name": "Roselle Park Recreation Basketball",
@@ -29963,7 +30093,13 @@
 "phone": "908-245-2776",
 "lat": 40.6651,
 "lng": -74.267,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/RoselleParkRec"
+}
+]
 },
 {
 "name": "Scotch Plains Parks & Recreation Youth Basketball League",
@@ -30011,6 +30147,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/scotchplainsrecreation"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/scotchplainsrecreation"
 }
 ],
 "lat": 40.6379,
@@ -30105,7 +30245,13 @@
 "email": "springfieldnjbasketball@gmail.com",
 "lat": 40.7015,
 "lng": -74.3227,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/springfieldnjrec"
+}
+]
 },
 {
 "name": "St. Bartholomew Academy CYO Basketball",
@@ -56154,7 +56300,13 @@
 "email": "Tigerbiddyball@gmail.com",
 "lat": 40.1159,
 "lng": -74.8536,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/biddy.bball"
+}
+]
 },
 {
 "name": "Bucks County Knights",
@@ -56751,7 +56903,13 @@
 "statusText": "Active",
 "lat": 40.2084,
 "lng": -74.8291,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/TrinityJohnCYO"
+}
+]
 },
 {
 "name": "Hustle Hoops Warminster / Team Hustle",
@@ -57007,7 +57165,13 @@
 "phone": "267-566-4730",
 "lat": 40.3004,
 "lng": -75.0655,
-"geo": "county"
+"geo": "county",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/lsaabasketball"
+}
+]
 },
 {
 "name": "Nativity of Our Lord CYO Basketball (Warminster)",
@@ -57139,7 +57303,13 @@
 "statusText": "Active",
 "lat": 40.3265,
 "lng": -75.1228,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/OurLadyOfMtCarmelDoylestown"
+}
+]
 },
 {
 "name": "Palisades Youth Basketball Association",
@@ -57202,7 +57372,13 @@
 ],
 "lat": 40.531,
 "lng": -75.2117,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/SilverCreekAthleticAssociation"
+}
+]
 },
 {
 "name": "Pennsbury Regional Basketball League (PRBL)",
@@ -57351,7 +57527,13 @@
 "website": "https://perkasieknights.org/",
 "lat": 40.3765,
 "lng": -75.2648,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100066897706824"
+}
+]
 },
 {
 "name": "Pure Skills Basketball Camps",
@@ -57932,7 +58114,13 @@
 "statusText": "Active",
 "lat": 40.2892,
 "lng": -75.2149,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/stjudeschoolchalfont"
+}
+]
 },
 {
 "name": "St. Mark CYO Basketball (Bristol)",
@@ -58013,7 +58201,13 @@
 "statusText": "Active",
 "lat": 40.2167,
 "lng": -75.0029,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100092593788873"
+}
+]
 },
 {
 "name": "TeamX Sports Basketball - Quakertown",
@@ -58309,7 +58503,13 @@
 "website": "https://www.valleyaa.com",
 "lat": 40.1109,
 "lng": -74.9378,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/ValleyAA.Bensalem"
+}
+]
 },
 {
 "name": "Warminster Basketball Association",
@@ -58349,7 +58549,13 @@
 ],
 "lat": 40.2067,
 "lng": -75.0905,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61582941089666"
+}
+]
 },
 {
 "name": "Warrington-Warwick Girls Basketball (WWGB)",
@@ -66679,7 +66885,13 @@
 "email": "labcbasketball@gmail.com",
 "lat": 40.8299,
 "lng": -75.6974,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/LABCINDIANS"
+}
+]
 },
 {
 "name": "Lehighton Girls Basketball Camp (Skills and Drills)",
@@ -66846,7 +67058,13 @@
 "email": "palmertonyouthbasketball@gmail.com",
 "lat": 40.817,
 "lng": -75.6011,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/PalmertonTowamensingAthleticAssocation"
+}
+]
 },
 {
 "name": "Panther Valley Youth Basketball Association",
@@ -68334,7 +68552,13 @@
 "website": "https://esya-sports.org",
 "lat": 41.0652,
 "lng": -75.1461,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/ESYA2016"
+}
+]
 },
 {
 "name": "Pleasant Valley Youth Association (PVYA) Basketball",
@@ -68517,7 +68741,13 @@
 "email": "pmeyba@gmail.com",
 "lat": 41.0879,
 "lng": -75.3483,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/pmeyba"
+}
+]
 },
 {
 "name": "Pocono Mountain West Youth Basketball Association (PMWYBA)",
@@ -68568,7 +68798,13 @@
 "phone": "570-894-2575",
 "lat": 41.1836,
 "lng": -75.3918,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/pmwyba"
+}
+]
 },
 {
 "name": "Q.Brice Training Academy",
@@ -68880,7 +69116,13 @@
 "email": "dvgirlshoops@gmail.com",
 "lat": 41.3228,
 "lng": -74.8824,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/dvyouthbasketball"
+}
+]
 },
 {
 "name": "USA Basketball Open Court - Milford, PA",
@@ -70007,7 +70249,13 @@
 "website": "https://app.teamlinkt.com/register/find/waynehighlandsmissybasketball",
 "lat": 41.5792,
 "lng": -75.2528,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/honesdalemissybasketball"
+}
+]
 },
 {
 "name": "Wallenpaupack Girls Basketball Commissioners Camp",
@@ -70130,7 +70378,13 @@
 "statusText": "Active",
 "lat": 41.4395,
 "lng": -75.4313,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/WesternWayneSchools"
+}
+]
 },
 {
 "name": "Kettel Basketball Camp at Keystone College",
@@ -73396,7 +73650,13 @@
 "email": "nextgenhoops22@gmail.com",
 "lat": 39.9193,
 "lng": -77.647,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61588454130667"
+}
+]
 },
 {
 "name": "Penn State Mont Alto Women's Basketball ID Clinic",
@@ -73941,7 +74201,13 @@
 "website": "https://www.annvilleyouth.com/about/sports/64083",
 "lat": 40.3456,
 "lng": -76.5447,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/AnnvilleYouthLeague"
+}
+]
 },
 {
 "name": "Annville-Cleona Girls Basketball Camp",
@@ -74185,6 +74451,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/elcoyouthbasketball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100086839968830"
 }
 ],
 "lat": 40.3789,
@@ -74393,6 +74663,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/wj_creating_brightness"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/nationalwleague"
 }
 ],
 "lat": 40.3564,
@@ -74568,7 +74842,13 @@
 "email": "VikingYBA@gmail.com",
 "lat": 40.4524,
 "lng": -76.4267,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/NLVYBA"
+}
+]
 },
 {
 "name": "Juniata Valley YMCA Youth Competitive Basketball",
@@ -86275,7 +86555,13 @@
 "email": "Bradfordgybl16701@gmail.com",
 "lat": 41.9547,
 "lng": -78.654,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/reel/3061687024162794/"
+}
+]
 },
 {
 "name": "Breakthrough Basketball Camp - Smethport",
@@ -97261,6 +97547,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/ashland_youth_basketball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/ashlandyouthbasketballMA"
 }
 ],
 "lat": 42.2539,
@@ -97765,6 +98055,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/bgcavalley"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/BGCAValley"
 }
 ],
 "lat": 42.4321,
@@ -99213,6 +99507,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/hudsonrecreation"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/HudsonRecreation"
 }
 ],
 "lat": 42.3918,
@@ -100039,6 +100337,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/natickyouthbasketball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/natickbasketball"
 }
 ],
 "lat": 42.2875,
@@ -107084,6 +107386,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/bmybl"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/bmybl1"
 }
 ],
 "lat": 42.0287,
@@ -107709,7 +108015,13 @@
 "website": "https://douglasyouthbasketball.sportngin.com/",
 "lat": 42.0528,
 "lng": -71.7509,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/DouglasYouthBasketball"
+}
+]
 },
 {
 "name": "Dudley Youth Basketball",
@@ -107750,7 +108062,13 @@
 "website": "https://www.dudleyyouthbasketball.org/",
 "lat": 42.0489,
 "lng": -71.8932,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61551683865174"
+}
+]
 },
 {
 "name": "Fitchburg Parks & Recreation Biddy League Basketball",
@@ -108141,7 +108459,13 @@
 "email": "hyblboard@gmail.com",
 "lat": 42.1268,
 "lng": -71.5376,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/HopedaleHoops"
+}
+]
 },
 {
 "name": "Hustle Basketball",
@@ -108847,7 +109171,13 @@
 "email": "board@nipmucyb.com",
 "lat": 42.0967,
 "lng": -71.5499,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/NipmucYouthBasketball"
+}
+]
 },
 {
 "name": "No Excuse Produce Basketball",
@@ -109017,7 +109347,13 @@
 "website": "https://leagues.bluesombrero.com/northbridgeyouthbasketballassociation",
 "lat": 42.1494,
 "lng": -71.6564,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/NorthbridgeYouthBasketballAssociation"
+}
+]
 },
 {
 "name": "Oxford Girls Basketball Summer Clinic",
@@ -109709,7 +110045,13 @@
 "email": "sturbridgeyouthbasketball@gmail.com",
 "lat": 42.1126,
 "lng": -72.0842,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/sturbridgebball"
+}
+]
 },
 {
 "name": "Sutton Summer Programs Girls Basketball Clinic",
@@ -109928,6 +110270,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/tri.community.ymca"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/tricomYMCA"
 }
 ],
 "lat": 42.075,
@@ -109976,6 +110322,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/uxbridgespartanbasketball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/uxbridgebasketball"
 }
 ],
 "lat": 42.0744,
@@ -110774,7 +111124,13 @@
 "phone": "401-245-2444",
 "lat": 41.7443,
 "lng": -71.3175,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/BaysideYMCA"
+}
+]
 },
 {
 "name": "Bristol Warren Youth Basketball Wolfpack",
@@ -111066,7 +111422,13 @@
 "statusText": "Active",
 "lat": 41.6825,
 "lng": -71.2676,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/saitelizabethchurch.net"
+}
+]
 },
 {
 "name": "St. Luke School CAL Basketball",
@@ -111297,7 +111659,7 @@
 "status": "Likely active",
 "last": "Jul 2026",
 "evidence": "Annual summer basketball camp for boys and girls; 25th year in 2026 with two June-July weeks",
-"source": "",
+"source": "https://www.facebook.com/will.tenaglia/posts/pfbid0XZhE4MCceTTRtkCeCtQBT7mnWHoxjgMTPD31VET1mK5GmY1nVZcJgKYJTHqhQNzGl",
 "slug": "coventry-hoopsters-basketball-camp",
 "locations": [
 {
@@ -112140,7 +112502,7 @@
 "status": "Likely active",
 "last": "Dec 2025",
 "evidence": "Saturday morning instructional sessions and mini games for girls",
-"source": "",
+"source": "https://www.facebook.com/marykate.kinnane/posts/pfbid0S3v7L4LzPaErHowW9tzcP3J7y8MoW8pzNxYscxoSctDoJeJGUpukqtN7rWUhCiAcl",
 "slug": "little-compton-girls-basketball-league",
 "locations": [
 {
@@ -113020,6 +113382,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/cybaprogram"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100063683673426"
 }
 ],
 "lat": 41.9484,
@@ -113303,6 +113669,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/lincoln_youth_basketball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/LincolnYouthBasketballAssociation"
 }
 ],
 "lat": 41.9089,
@@ -113348,7 +113718,13 @@
 "website": "https://www.wwois.com",
 "lat": 41.9724,
 "lng": -71.5508,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/WideWorldofIndoorSports"
+}
+]
 },
 {
 "name": "North Smithfield Hoops (NS Hoops)",
@@ -113391,7 +113767,13 @@
 "email": "nshoopsri@gmail.com",
 "lat": 41.9724,
 "lng": -71.5508,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61573533596629"
+}
+]
 },
 {
 "name": "Northern Rhode Island Swarm",
@@ -114061,7 +114443,13 @@
 "email": "charihohoops@gmail.com",
 "lat": 41.4007,
 "lng": -71.6615,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61594670560535"
+}
+]
 },
 {
 "name": "Coach Mullen Camps (URI Women's Basketball)",
@@ -114157,7 +114545,13 @@
 "email": "EWGYouthHoops@gmail.com",
 "lat": 41.574,
 "lng": -71.6076,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100054392175406"
+}
+]
 },
 {
 "name": "HOF Details Basketball Camp (Hopkinton Rec)",
@@ -114366,7 +114760,7 @@
 "status": "Likely active",
 "last": "Jun 2026",
 "evidence": "Two-day girls fundamentals and confidence clinic at Narragansett High School gym, run by school coaches outside season",
-"source": "",
+"source": "https://www.facebook.com/jpalmieri86/posts/pfbid02wGKGjHUUXd1Didg5RVTufNiNnWDfQ3F5isPHCBvwfZMVMvQma5StSbGYvCu9PKAfl",
 "slug": "narragansett-lady-warriors-girls-basketball-clinic",
 "locations": [
 {
@@ -114560,6 +114954,10 @@
 {
 "name": "Instagram",
 "url": "https://www.instagram.com/ri_basketballacademy"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100063505152386"
 }
 ],
 "lat": 41.574,
@@ -118199,7 +118597,13 @@
 "statusText": "Active",
 "lat": 43.5781,
 "lng": -73.0424,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61577862783251"
+}
+]
 },
 {
 "name": "Vermont Wraith AAU Girls Basketball",
@@ -118219,7 +118623,7 @@
 "status": "Likely active",
 "last": "May 2026",
 "evidence": "Girls AAU travel teams playing spring tournaments in VT/NY/ME; recruiting 5th/6th grade girls Jan 2026; teams at Slate Valley tournament Mar 2026",
-"source": "",
+"source": "https://www.facebook.com/ryan.mattison.5/posts/pfbid02UjZu5V25Vt5Hy6HVDsuiYnD1TD9SF4YV3PikcCXHMDaF98m4AHP8K6szjodeBJTYl",
 "slug": "vermont-wraith-aau-girls-basketball",
 "locations": [
 {
@@ -118336,7 +118740,13 @@
 "website": "https://www.barreyouthsports.com",
 "lat": 44.1945,
 "lng": -72.4936,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/bysabasketball"
+}
+]
 },
 {
 "name": "Berlin VT Athletics Basketball",
@@ -118462,7 +118872,13 @@
 "website": "https://granitecityblast.com/",
 "lat": 44.1945,
 "lng": -72.4936,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61555987692627"
+}
+]
 },
 {
 "name": "Harwood Youth Basketball Association",
@@ -118685,7 +119101,13 @@
 "email": "northfieldybball@gmail.com",
 "lat": 44.1512,
 "lng": -72.6565,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/NorthfieldYouthBasketball"
+}
+]
 },
 {
 "name": "Norwich University RISE Basketball Coed Camp",
@@ -119432,7 +119854,13 @@
 "phone": "802-436-2790",
 "lat": 43.5708,
 "lng": -72.4131,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/hartland.department"
+}
+]
 },
 {
 "name": "Ludlow Parks & Recreation Youth Basketball",
@@ -119585,7 +120013,7 @@
 "status": "Active",
 "last": "Nov 2026",
 "evidence": "Girls AAU/travel program with fall training, tournaments and clinics; Vermont expansion of Huskies Basketball",
-"source": "",
+"source": "https://www.facebook.com/kabray.rockwood/posts/pfbid02PeS78jwo8gXQceyWwjfFfaLdXb8gRzmtpppdGrwQyeeQMXMub4JemaUqusWZNuGql",
 "slug": "vermont-huskies-girls-basketball",
 "locations": [
 {
@@ -119817,7 +120245,13 @@
 "website": "https://woodstockvt.myrec.com/info/activities/program_details.aspx?ProgramID=16631",
 "lat": 43.6248,
 "lng": -72.5385,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/woodstock.rec"
+}
+]
 },
 {
 "name": "Lou Athanas Youth Basketball League (LAYBL)",
@@ -120185,7 +120619,7 @@
 "status": "Active",
 "last": "Jul 2026",
 "evidence": "Summer skills camp with a co-ed session and a girls-only session (2026: co-ed Jun 22-25, girls only Jul 6-9, Mon-Thu 9am-12pm)",
-"source": "https://sites.google.com/view/faziobasketballskillscamp/home",
+"source": "https://www.facebook.com/eric.faz.77/posts/pfbid0XE3zFtsfohyEXB3AQGCSX19Q39hJ9BZzsEruYEb5TkRue6wPDbbrBV7Y1ckcMnhXl",
 "slug": "fazio-basketball-skills-camp",
 "locations": [
 {
@@ -120205,7 +120639,13 @@
 "email": "faziobasketballcamp@gmail.com",
 "lat": 42.9627,
 "lng": -72.2955,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/eric.faz.77"
+}
+]
 },
 {
 "name": "Keene State College Owl Hoop School",
@@ -121092,7 +121532,13 @@
 "email": "northcountrybulldogs2025@gmail.com",
 "lat": 44.2148,
 "lng": -71.8966,
-"geo": "town"
+"geo": "town",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61583843302400"
+}
+]
 },
 {
 "name": "Plymouth Recreation Youth Basketball / Plymouth ELITE Travel",
@@ -125700,6 +126146,212 @@
 "email": "recreation@sunapeenh.gov",
 "lat": 43.3868,
 "lng": -72.095,
+"geo": "town"
+},
+{
+"name": "Groveton Recreation — Girls Basketball Skills & Drills Camp",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Groveton (Coos)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 3-6 (2026 camp); grades 2-4 girls clinic (2025)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Aug 2026",
+"evidence": "Groveton Rec girls basketball skills & drills camp, Mondays from July 6 2026 3:00-4:30pm at Groveton High School; earlier free grades 2-4 girls clinic July 2025 at Green Court",
+"source": "https://www.facebook.com/groups/1431932113737682/permalink/4237234989874033/",
+"slug": "groveton-recreation-girls-basketball-skills-drills-camp",
+"locations": [
+{
+"town": "Groveton",
+"venue": "Groveton High School; Green Court",
+"roles": [],
+"lat": 44.5984,
+"lng": -71.5064,
+"geo": "town",
+"home": true
+},
+{
+"town": "Northumberland",
+"venue": "",
+"roles": [],
+"lat": 44.6014,
+"lng": -71.373,
+"geo": "county"
+}
+],
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-30",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/1431932113737682"
+}
+],
+"lat": 44.5984,
+"lng": -71.5064,
+"geo": "town"
+},
+{
+"name": "FCA North Country Girls AAU Basketball",
+"state": "NH",
+"region": "Northern NH & the Lakes",
+"area": "Lisbon (Grafton)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Girls 16U ages 14-16",
+"levels": [
+"High school"
+],
+"status": "Active",
+"last": "Mar 2026",
+"evidence": "Girls' AAU team run through the Fellowship of Christian Athletes: skill development and mentorship. Spring 2026 16U tryout was at Lisbon Regional School.",
+"source": "https://www.facebook.com/groups/508652419820606/permalink/1857824208236747/",
+"slug": "fca-north-country-girls-aau-basketball",
+"locations": [
+{
+"town": "Lisbon",
+"venue": "Lisbon Regional School",
+"roles": [],
+"lat": 44.2148,
+"lng": -71.8966,
+"geo": "town",
+"home": true
+},
+{
+"town": "Littleton",
+"venue": "",
+"roles": [],
+"lat": 44.3112,
+"lng": -71.7768,
+"geo": "town"
+},
+{
+"town": "Franconia",
+"venue": "",
+"roles": [],
+"lat": 44.2053,
+"lng": -71.7518,
+"geo": "town"
+},
+{
+"town": "Bethlehem",
+"venue": "",
+"roles": [],
+"lat": 44.2808,
+"lng": -71.6829,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-30",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/508652419820606"
+}
+],
+"lat": 44.2148,
+"lng": -71.8966,
+"geo": "town"
+},
+{
+"name": "Lady Astros Basketball Camp (Pinkerton Academy)",
+"state": "NH",
+"region": "Southern NH",
+"area": "Derry (Rockingham)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Girls ages 8-14",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jun 2026",
+"evidence": "Girls summer skills camp at Pinkerton Academy with mini-clinics, team practices and games; not sponsored by Derry school district",
+"source": "https://www.facebook.com/groups/ChesterNH/permalink/26317385151199679/",
+"slug": "lady-astros-basketball-camp-pinkerton-academy",
+"locations": [
+{
+"town": "Derry",
+"venue": "Pinkerton Academy",
+"roles": [],
+"lat": 42.8874,
+"lng": -71.302,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-30",
+"statusText": "Likely active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/ChesterNH"
+}
+],
+"lat": 42.8874,
+"lng": -71.302,
+"geo": "town"
+},
+{
+"name": "Spaulding Girls Basketball Youth Summer Camp",
+"state": "NH",
+"region": "Southern NH",
+"area": "Rochester (Strafford)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 4-5 and middle school",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Aug 2026",
+"evidence": "Girls youth summer camp at Spaulding High School gymnasium with dribbling, shooting, team building, defensive drills and games, supporting Spaulding girls basketball",
+"source": "https://www.facebook.com/groups/253012774723734/permalink/37134525776145636/",
+"slug": "spaulding-girls-basketball-youth-summer-camp",
+"locations": [
+{
+"town": "Rochester",
+"venue": "Spaulding High School Gymnasium",
+"roles": [],
+"lat": 43.2955,
+"lng": -70.9669,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Dec 2026 research)",
+"added": "2026-12-30",
+"statusText": "Likely active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/253012774723734"
+}
+],
+"lat": 43.2955,
+"lng": -70.9669,
 "geo": "town"
 }
 ]
