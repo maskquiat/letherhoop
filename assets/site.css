@@ -116,3 +116,6 @@ details summary{cursor:pointer;font-weight:700;margin:12px 0}
 .phead .stats{display:flex;gap:28px;margin-top:24px;flex-wrap:wrap}
 .phead .stats b{display:block;font-size:32px;font-weight:900;color:#ff6fae}
 .phead .stats span{font-size:14px;color:#ddd}
+.mini{align-content:start}
+.phead p>.btn{margin:0 4px 8px 0}
+main{overflow-wrap:anywhere}

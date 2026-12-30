@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Let Her Hoop//Calendar//EN
 BEGIN:VEVENT
 UID:n-zone-sports-metro-boston-youth-basketball-league-season-2027-01-31@letherhoop.com
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Winter 2027 Basketball League start (8 weeks\, Sunday afternoons) (N Zone Sports Metro Boston Youth Basketball League)

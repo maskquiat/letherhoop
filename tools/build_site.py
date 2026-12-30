@@ -13,16 +13,22 @@ It also adds a "slug" to every program in programs.json.
 Run from the site folder:  python3 tools/build_site.py
 """
 import datetime as dt
+import hashlib
 import html
 import json
 import re
 import urllib.parse
 from pathlib import Path
 
+from labels import tidy
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://letherhoop.com"
 EMAIL = ""  # set to "hello@letherhoop.com" once that inbox works; blank hides it everywhere
 TODAY = dt.date.today()
+# Swapped for the day a page's own content last changed (see dated()), so a rebuild alone never looks like an update.
+MOD, MOD_NICE = "@@MOD@@", "@@MODNICE@@"
+DATES = ROOT / "tools" / "page-dates.json"
 e = lambda s: html.escape(str(s or ""), quote=True)
 
 KIND = {
@@ -151,7 +157,7 @@ def ics(ev, url):
     esc = lambda s: str(s).replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
     return "\r\n".join([
         "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Let Her Hoop//Calendar//EN", "BEGIN:VEVENT",
-        f"UID:{ev['id']}@letherhoop.com", f"DTSTAMP:{TODAY:%Y%m%d}T000000Z",
+        f"UID:{ev['id']}@letherhoop.com", f"DTSTAMP:{ev.get("checked", ev["start"]).replace("-", "")}T000000Z",
         f"DTSTART;VALUE=DATE:{a:%Y%m%d}", f"DTEND;VALUE=DATE:{b:%Y%m%d}",
         f"SUMMARY:{esc(ev['title'] + ' (' + ev['program'] + ')')}",
         f"LOCATION:{esc(ev.get('where', ''))}",
@@ -175,8 +181,13 @@ def head(title, desc, canonical, pre, extra=""):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canonical)}">
 <meta property="og:image" content="{SITE}/hero-court.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Let Her Hoop">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{pre}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{pre}apple-touch-icon.png">
+<link rel="preload" href="{pre}assets/fonts/big-shoulders-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{pre}assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{pre}assets/site.css">
 <link rel="stylesheet" href="{pre}assets/fonts.css">
 <script src="{pre}assets/lhh.js" defer></script>
@@ -225,7 +236,7 @@ def region_state(r):
 
 
 def cover_list(states):
-    names = [STATE_NAME[x] for x in ["NY", "NJ", "CT", "PA", "MA", "RI", "VT", "NH"] if x in states]
+    names = [STATE_NAME[x] for x in STATE_CODES if x in states]
     return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
 REGION_NOTE = {
     "NYC": "the five boroughs: Manhattan, Brooklyn, Queens, the Bronx and Staten Island",
@@ -276,8 +287,41 @@ CAT_PLURAL = {"AAU / travel club": "AAU and travel clubs", "Town travel": "Town 
               "Other": "Other programs"}
 
 
+def low_plural(c):
+    """Lower case for the middle of a sentence, keeping AAU and CYO."""
+    t = CAT_PLURAL[c]
+    return t if t[:3].isupper() else t[0].lower() + t[1:]
+
+
 def region_slug(r):
     return re.sub(r"[^a-z0-9]+", "-", r.lower()).strip("-")
+
+
+STATE_CODES = ["NY", "NJ", "CT", "PA", "MA", "RI", "VT", "NH"]
+
+
+def state_slug(code):
+    return region_slug(STATE_NAME[code])
+
+
+def state_regions(code):
+    return [r for r in ACTIVE_REGIONS if region_state(r) == code]
+
+
+def state_crumb(code):
+    """The state's own page, for states split into several regions."""
+    return (STATE_NAME[code], f"{SITE}/girls-basketball/{state_slug(code)}") if len(state_regions(code)) > 1 else None
+
+
+def with_state(region):
+    """'Rockland, NY', but 'Western NY' and 'North Jersey' already say it."""
+    code = region_state(region)
+    said = region == STATE_NAME[code] or re.search(rf"\b{code}\b|NYC|Jersey|Philadelphia|Philly|Pittsburgh", region)
+    return region if said else f"{region}, {code}"
+
+
+def short_title(text):
+    return text + " | Let Her Hoop" if len(text) <= 48 else text
 
 
 ACTIVE_REGIONS = list(REGION_ORDER)  # set in main() to the regions that have listings
@@ -285,10 +329,11 @@ ACTIVE_REGIONS = list(REGION_ORDER)  # set in main() to the regions that have li
 
 def region_links(pre):
     out = []
-    for code in ["NY", "NJ", "CT", "PA", "MA", "RI", "VT", "NH"]:
+    for code in STATE_CODES:
         rs = [r for r in ACTIVE_REGIONS if region_state(r) == code]
         if rs:
-            out.append(f"<b>{STATE_NAME[code]}:</b> " + " · ".join(
+            name = f'<a href="{pre}girls-basketball/{state_slug(code)}">{STATE_NAME[code]}</a>' if len(rs) > 1 else STATE_NAME[code]
+            out.append(f"<b>{name}:</b> " + " · ".join(
                 f'<a href="{pre}girls-basketball/{region_slug(r)}">{e(r)}</a>' for r in rs))
     return " &nbsp;|&nbsp; ".join(out)
 
@@ -353,7 +398,7 @@ def program_ld(p, url, desc, mine):
     if mine:
         ld["event"] = [event_ld(x, p) for x in mine]
     ld["subjectOf"] = {"@type": "WebPage", "url": url, "publisher": {"@id": f"{SITE}/#org"},
-                       "dateModified": TODAY.isoformat()}
+                       "dateModified": MOD}
     return ld
 
 
@@ -376,11 +421,13 @@ def region_page(region, programs, events, by_name):
     ups = sorted([x for x in events if by_name[x["program"]]["region"] == region and d(x["end"]) >= TODAY],
                  key=lambda x: x["start"])
     cats = {c: [p for p in live if p.get("cat") == c or c in (p.get("alsoCats") or [])] for c in CAT_ORDER}
-    counts = ", ".join(f"{len(v)} {CAT_PLURAL[c].lower()}" for c, v in cats.items() if v)
+    counts = ", ".join(f"{len(v)} {low_plural(c)}" for c, v in cats.items() if v)
     sc = region_state(region)
     whole = region == STATE_NAME[sc]  # a small state kept as one region
-    full = region if whole else f"{region}, {STATE_NAME[sc]}"
-    title = f"Girls' basketball in {region if whole else region + ', ' + sc}: AAU, travel, CYO, rec, training and camps | Let Her Hoop"
+    full = region if whole or with_state(region) == region else f"{region}, {STATE_NAME[sc]}"
+    title = short_title(f"{with_state(region)} girls' basketball: AAU, rec, camps")
+    meta = (f"{len(live)} girls' basketball programs in {with_state(region)}: AAU, travel, CYO, rec, training and camps, "
+            "with tryout dates and when we last confirmed each one.")
     desc = (f"{len(live)} girls' basketball programs in {full} ({REGION_NOTE[region]}), including "
             f"{len(girls_only)} girls-only programs, with tryout and camp dates and the date we last confirmed each one.")
     aau = [p["name"] for p in cats["AAU / travel club"]][:8]
@@ -399,14 +446,14 @@ def region_page(region, programs, events, by_name):
          "Programs can claim their listing for free, families can send updates, and verification is never sold."),
     ]
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Girls' basketball in {full}",
-           "url": url, "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "dateModified": TODAY.isoformat(),
+           "url": url, "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "dateModified": MOD,
            "about": {"@type": "AdministrativeArea", "name": full},
            "mainEntity": {"@type": "ItemList", "numberOfItems": len(live), "itemListElement": [
                {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/programs/{p['slug']}", "name": p["name"]} for n, p in enumerate(live)]}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
               {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
-          crumbs([("Let Her Hoop", f"{SITE}/"), (region, url)])]
-    out = [head(title, desc, url, pre, "".join(jsonld(x) for x in ld))]
+          crumbs([("Let Her Hoop", f"{SITE}/"), state_crumb(sc), (region, url)])]
+    out = [head(title, meta, url, pre, "".join(jsonld(x) for x in ld))]
     sections = "".join(
         f'<h2>{e(CAT_PLURAL[c])} <span class="soft">({len(v)})</span></h2><ul class="plist">' + "".join(program_line(x, pre) for x in v) + "</ul>"
         for c, v in cats.items() if v)
@@ -414,9 +461,11 @@ def region_page(region, programs, events, by_name):
                 (f'<p><a href="{pre}calendar">See all {len(ups)} dates on the calendar →</a></p>' if len(ups) > 12 else "")) if ups \
         else '<p class="soft">No upcoming dates on file yet for this region.</p>'
     faq_html = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)
+    others = [r for r in state_regions(sc) if r != region]
+    sibs = (f"<h2>More of {e(STATE_NAME[sc])}</h2><p>" + " · ".join(f'<a href="{region_slug(r)}">{e(r)}</a>' for r in others) + "</p>") if others else ""
     out.append(f"""<main>
 <section class="band phead"><div class="wrap">
-  <p class="crumb"><a href="/#find">Programs</a> › {e(region)}</p>
+  <p class="crumb"><a href="/#find">Programs</a>{f' › <a href="{state_slug(sc)}">{e(STATE_NAME[sc])}</a>' if state_crumb(sc) else ''} › {e(region)}</p>
   <h1>Girls' basketball in {e(region)}</h1>
   <p class="lead">{e(desc)}</p>
   <p><a class="btn" href="{pre}path">Find her path</a> <a class="btn ghost" href="/#find">Search by ZIP</a></p>
@@ -427,11 +476,118 @@ def region_page(region, programs, events, by_name):
   {upcoming}
   <h2>Questions families ask</h2>
   {faq_html}
-  <p class="soft">Updated {TODAY.strftime('%B %-d, %Y')}. Listings are checked regularly, but always confirm details with the program.</p>
+  {sibs}
+  <p class="soft">Updated {MOD_NICE}. Listings are checked regularly, but always confirm details with the program.</p>
 </div></section>
 </main>
 """ + foot(pre))
     return "".join(out)
+
+
+def state_page(code, programs, events, by_name):
+    """One page for a whole state, for states split into several regions."""
+    pre = "../"
+    name = STATE_NAME[code]
+    url = f"{SITE}/girls-basketball/{state_slug(code)}"
+    live = [p for p in programs if st(p) == code and p["status"] != "Inactive"]
+    rank = {"Active": 0, "Likely active": 1, "Unverified": 2}
+    live.sort(key=lambda x: (rank.get(x["status"], 3), x["name"].casefold()))
+    girls_only = [p for p in live if p.get("girlsOnly")]
+    clubs = [p for p in live if p.get("cat") == "AAU / travel club" or "AAU / travel club" in (p.get("alsoCats") or [])]
+    ups = sorted([x for x in events if st(by_name[x["program"]]) == code and d(x["end"]) >= TODAY], key=lambda x: x["start"])
+    tryouts = [x for x in ups if x["kind"] == "tryout" and d(x["start"]) >= TODAY]
+    cats = {c: sum(p.get("cat") == c or c in (p.get("alsoCats") or []) for p in live) for c in CAT_ORDER}
+    counts = ", ".join(f"{n} {low_plural(c)}" for c, n in cats.items() if n)
+    regs = [(r, [p for p in live if p["region"] == r]) for r in state_regions(code)]
+    loose = [p for p in live if p["region"] not in REGION_ORDER]
+    title = short_title(f"{name} girls' basketball: teams, camps, tryouts")
+    desc = (f"{len(live)} girls' basketball programs in {name}: AAU, travel, CYO, rec, training and camps, "
+            "with tryout dates and when we last confirmed each one.")
+    faq = [
+        (f"How many girls' basketball programs are in {name}?",
+         f"Let Her Hoop lists {len(live)} girls' basketball programs in {name}: {counts}. {len(girls_only)} of them are girls-only. Some programs do more than one of these."),
+        (f"When are girls' basketball tryouts in {name}?",
+         ("The next tryouts on file: " + "; ".join(f"{x['program']}: {date_range(x)}" for x in tryouts[:6]) + ". The full list is on the Let Her Hoop calendar.")
+         if tryouts else f"No upcoming tryouts are on file for {name} yet. Spring AAU tryouts usually run from late January into April."),
+        (f"Which part of {name} has the most girls' basketball programs?",
+         "By number of listings: " + ", ".join(f"{r} ({len(v)})" for r, v in sorted(regs, key=lambda x: -len(x[1]))) + "."),
+    ]
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Girls' basketball in {name}", "url": url,
+           "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "dateModified": MOD, "about": {"@type": "State", "name": name},
+           "mainEntity": {"@type": "ItemList", "numberOfItems": len(regs), "itemListElement": [
+               {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/girls-basketball/{region_slug(r)}", "name": f"Girls' basketball in {r}"}
+               for n, (r, _) in enumerate(regs)]}},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+              {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+          crumbs([("Let Her Hoop", f"{SITE}/"), (name, url)])]
+    cards = "".join(f'<a class="mini" href="{region_slug(r)}"><b>{e(r)}</b><span>{len(v)} programs, {sum(bool(p.get("girlsOnly")) for p in v)} girls-only</span>'
+                    f'<span>{e(REGION_NOTE[r])}</span></a>' for r, v in regs)
+    lst = lambda v: '<ul class="plist">' + "".join(program_line(x, pre) for x in v) + "</ul>"
+    dates = ("".join(ev_card(x, pre, by_name) for x in (tryouts or ups)[:10]) +
+             f'<p><a href="{pre}calendar">See all {len(ups)} {name} dates on the calendar →</a></p>') if ups else '<p class="soft">No upcoming dates on file yet.</p>'
+    return head(title, desc, url, pre, "".join(jsonld(x) for x in ld)) + f"""<main>
+<section class="band phead"><div class="wrap">
+  <p class="crumb"><a href="/#find">Programs</a> › {e(name)}</p>
+  <h1>Girls' basketball in {e(name)}</h1>
+  <p class="lead">{len(live)} programs across {len(regs)} regions: {e(counts)}. {len(girls_only)} are girls-only, and every listing shows when we last confirmed it.</p>
+  <p><a class="btn" href="{pre}path">Find her path</a> <a class="btn ghost" href="/#find">Search by ZIP</a></p>
+</div></section>
+<section class="band"><div class="wrap">
+  <h2>Choose your part of {e(name)}</h2>
+  <div class="minis">{cards}</div>
+</div></section>
+<section class="band"><div class="wrap narrow">
+  <h2>{"Upcoming tryouts" if tryouts else "Upcoming dates"}</h2>
+  {dates}
+  <h2>Girls-only programs <span class="soft">({len(girls_only)})</span></h2>
+  {lst(girls_only)}
+  <h2>AAU and travel clubs <span class="soft">({len(clubs)})</span></h2>
+  {lst(clubs)}
+  {f'<h2>Statewide or no town listed <span class="soft">({len(loose)})</span></h2>' + lst(loose) if loose else ''}
+  <h2>Questions families ask</h2>
+  {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
+  <p class="soft">Updated {MOD_NICE}. Always confirm details with the program.</p>
+</div></section>
+</main>
+""" + WHEN_JS + foot(pre)
+
+
+def not_found_page():
+    return (head("Page not found | Let Her Hoop", "This page isn't here. Search girls' basketball programs near you instead.", f"{SITE}/404", "/")
+            .replace(f'<link rel="canonical" href="{SITE}/404">', '<meta name="robots" content="noindex">') + f"""<main>
+<section class="band phead"><div class="wrap">
+  <h1>We couldn't find that page.</h1>
+  <p class="lead">The link may be old, or the program's page may have moved. Try searching by ZIP code, town or program name.</p>
+  <p><a class="btn" href="/#find">Search programs</a> <a class="btn ghost" href="/calendar">Tryouts and camps</a></p>
+</div></section>
+</main>
+""" + foot("/"))
+
+
+def home_card(p):
+    """A listing card in the home page's own HTML, matching the ones the page's script draws."""
+    locs = p.get("locations") or []
+    home = next((l for l in locs if l.get("home")), locs[0] if locs else None)
+    more = f' · <span class="more">+{len(locs) - 1} more location{"s" if len(locs) > 2 else ""}</span>' if len(locs) > 1 else ""
+    where = (e(place(home)) + more if home else e(p.get("area"))) + " · " + e(p["region"])
+    tags = ('<span class="tag g">Girls-only</span>' if p.get("girlsOnly") else f'<span class="tag">{e(p["girls"])}</span>') + "".join(
+        f'<span class="tag">{e(t)}</span>' for t in [p["cat"]] + (p.get("alsoCats") or []) + ([p["ages"]] if p.get("ages") not in (None, "", "Not listed") else []))
+    dot = "Likely" if p["status"] == "Likely active" else p["status"]
+    return (f'<article class="p"><h3><a href="programs/{p["slug"]}">{e(p["name"])}</a></h3><div class="where">{where}</div><div class="tags">{tags}</div>'
+            f'<div class="st {dot}"><i></i><span><b>{e(p["statusText"])}</b>{" · last confirmed " + e(p["last"]) if p.get("last") else ""}</span></div>'
+            f'<div class="ev">{e(p.get("evidence"))}</div><div class="row"><a href="programs/{p["slug"]}">Details</a></div></article>')
+
+
+def dated(url, text, dates):
+    """Fill in the day this page's own content last changed. Menus and footers don't count."""
+    m = re.search(r"<main>.*</main>", text, re.S)
+    own = (re.search(r"<title>.*?</title>", text) or [""])[0] + (m[0] if m else re.sub(r'<span class="regions">.*?</span>', "", text, flags=re.S))
+    h = hashlib.sha1(own.encode()).hexdigest()[:10]
+    key = url.removeprefix(SITE)
+    if dates.get(key, [None])[0] != h:
+        dates[key] = [h, TODAY.isoformat()]
+    day = d(dates[key][1])
+    return text.replace(MOD_NICE, day.strftime("%B %-d, %Y")).replace(MOD, day.isoformat())
 
 
 def contact_line():
@@ -452,7 +608,7 @@ def about_page(programs):
     url = f"{SITE}/about"
     c = site_counts(programs)
     girls_only = sum(1 for p in programs if p["status"] == "Active" and p.get("girlsOnly"))
-    desc = (f"Let Her Hoop is a free directory of girls' basketball programs, run by Hoopers Academy. It covers {COVER} today, "
+    desc = (f"Let Her Hoop is a free directory of girls' basketball programs in {c['sStates']} states, run by Hoopers Academy, "
             "with more states on the way.")
     faq = [
         ("Is Let Her Hoop free?", "Yes. Searching is free for families, and a basic listing is free for programs."),
@@ -463,7 +619,7 @@ def about_page(programs):
         ("Does Let Her Hoop run these programs?", "No. We help families find them. Each program sets its own tryouts, prices and schedule, so please confirm details with the program directly."),
     ]
     ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": "About Let Her Hoop", "url": url,
-           "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": f"{SITE}/#org"}, "dateModified": TODAY.isoformat()},
+           "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": f"{SITE}/#org"}, "dateModified": MOD},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
               {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
           crumbs([("Let Her Hoop", f"{SITE}/"), ("About", url)])]
@@ -503,9 +659,9 @@ def check_page(programs):
     pre = ""
     url = f"{SITE}/how-we-check"
     n = len(programs)
-    desc = "How Let Her Hoop finds, checks and labels girls' basketball programs in " + COVER + ", and how programs and families can keep listings current."
+    desc = "How Let Her Hoop finds, checks and labels girls' basketball programs, and how families and programs can help keep listings current."
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": "How Let Her Hoop checks listings", "url": url,
-           "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "dateModified": TODAY.isoformat()},
+           "description": desc, "isPartOf": {"@id": f"{SITE}/#website"}, "dateModified": MOD},
           crumbs([("Let Her Hoop", f"{SITE}/"), ("How we check listings", url)])]
     return head("How Let Her Hoop checks girls' basketball listings | Let Her Hoop", desc, url, pre,
                 "".join(jsonld(x) for x in ld)) + f"""<main>
@@ -533,7 +689,7 @@ def check_page(programs):
 """ + foot(pre)
 
 
-def llms_files(programs, events, by_name):
+def llms_file(programs, events):
     live = [p for p in programs if p["status"] != "Inactive"]
     by_region = {r: [p for p in live if p["region"] == r] for r in REGION_ORDER}
     ups = sorted([x for x in events if d(x["end"]) >= TODAY], key=lambda x: x["start"])
@@ -552,33 +708,16 @@ def llms_files(programs, events, by_name):
             f"- [Tryouts and camps calendar]({SITE}/calendar): upcoming tryouts, camps and deadlines\n"
             f"- [About Let Her Hoop]({SITE}/about): who runs it, what it covers and where it is going\n"
             f"- [How we check listings]({SITE}/how-we-check): status labels, sources and what money can't buy\n\n"
-            "## Regions\n\n" + "".join(
+            "## States\n\n" + "".join(
+                f"- [Girls' basketball in {STATE_NAME[c]}]({SITE}/girls-basketball/{state_slug(c)}): {sum(st(p) == c for p in live)} programs\n"
+                for c in STATE_CODES if state_regions(c)) +
+            "\n## Regions\n\n" + "".join(
                 f"- [Girls' basketball in {r}]({SITE}/girls-basketball/{region_slug(r)}): {len(by_region[r])} programs, {REGION_NOTE[r]}\n"
                 for r in REGION_ORDER if by_region[r]) +
-            "\n## Full list\n\n"
-            f"- [llms-full.txt]({SITE}/llms-full.txt): every program and date in plain text\n\n"
-            "## Optional\n\n"
+            "\n## Optional\n\n"
             f"- [For programs]({SITE}/#programs): free listings, claiming a listing and paid visibility\n"
             f"- Contact: {EMAIL or SITE + '/#suggest'}\n")
-    full = [intro, core, "\n# All programs\n"]
-    for r in REGION_ORDER + ["Statewide", "Location not confirmed"]:
-        ps = sorted([p for p in live if p["region"] == r], key=lambda x: x["name"])
-        if not ps:
-            continue
-        full.append(f"\n## {r}\n\n")
-        for p in ps:
-            bits = [p.get("cat"), p.get("area"), p.get("ages") if p.get("ages") not in (None, "Not listed") else None,
-                    "girls-only" if p.get("girlsOnly") else p.get("girls"),
-                    p["status"] + (f", last confirmed {p['last']}" if p.get("last") else "")]
-            full.append(f"- [{p['name']}]({SITE}/programs/{p['slug']}): " + " · ".join(b for b in bits if b) +
-                        (f". {p['evidence']}" if p.get("evidence") else "") + "\n")
-    full.append("\n# Upcoming dates\n\n")
-    for x in ups:
-        p = by_name[x["program"]]
-        full.append(f"- {date_range(x)}: {x['title']} ({KIND.get(x['kind'], ('Date',))[0].lower()}), {x['program']}"
-                    + (f", {x['where']}" if x.get("where") else "") + (f", {x['ages']}" if x.get("ages") else "")
-                    + (", girls-only" if x.get("girlsOnly") else "") + f" — {SITE}/programs/{p['slug']}\n")
-    return intro + core, "".join(full)
+    return intro + core
 
 
 ROBOTS = """# Let Her Hoop welcomes search engines and AI assistants.
@@ -655,13 +794,14 @@ def profile_extras(p):
 def program_page(p, programs, events, programs_by_name):
     pre = "../"
     url = f"{SITE}/programs/{p['slug']}"
+    sc = p.get("state") or region_state(p["region"])
     st = p["status"]
     dot = "Likely" if st == "Likely active" else st
     girls = "Girls-only program" if p.get("girlsOnly") else p.get("girls", "")
     desc = (f"{p['name']}: {p.get('type','')} in {p.get('area','')} ({p['region']}). {girls}. "
             f"Status: {p.get('statusText', st)}" + (f", last confirmed {p['last']}." if p.get('last') else "."))
     mine = sorted([x for x in events if x["program"] == p["name"] and d(x["end"]) >= TODAY], key=lambda x: x["start"])
-    extra = jsonld(program_ld(p, url, desc, mine)) + jsonld(crumbs([("Let Her Hoop", f"{SITE}/"),
+    extra = jsonld(program_ld(p, url, desc, mine)) + jsonld(crumbs([("Let Her Hoop", f"{SITE}/"), state_crumb(sc),
         (p["region"], f"{SITE}/girls-basketball/{region_slug(p['region'])}") if p["region"] in REGION_ORDER else None,
         (p["name"], url)]))
     rank = {"Active": 0, "Likely active": 1, "Unverified": 2, "Inactive": 3}
@@ -676,7 +816,7 @@ def program_page(p, programs, events, programs_by_name):
     out = [head(f"{p['name']} · girls' basketball · {p['region']} | Let Her Hoop", desc, url, pre, extra)]
     out.append(f"""<main>
 <section class="band phead"><div class="wrap">
-  <p class="crumb"><a href="/#find">Programs</a> › {e(p['region'])}</p>
+  <p class="crumb"><a href="/#find">Programs</a>{f' › <a href="../girls-basketball/{state_slug(sc)}">{e(STATE_NAME[sc])}</a>' if state_crumb(sc) else ''} › {f'<a href="../girls-basketball/{region_slug(p["region"])}">{e(p["region"])}</a>' if p["region"] in REGION_ORDER else e(p["region"])}</p>
   <h1>{e(p['name'])}</h1>
   <p class="where">{e(place(next((l for l in p.get('locations') or [] if l.get('home')), {})) or p.get('area'))}{f" · +{len(p['locations'])-1} more location{'s' if len(p['locations'])>2 else ''}" if len(p.get('locations') or [])>1 else ''} · {e(p['region'])}</p>
   <div class="tags">{'<span class="tag g">Girls-only</span>' if p.get('girlsOnly') else ''}<span class="tag">{e(p.get('cat'))}</span>{''.join(f'<span class="tag">{e(c)}</span>' for c in p.get('alsoCats') or [])}{f'<span class="tag">{e(p["ages"])}</span>' if p.get('ages') and p['ages'] != 'Not listed' else ''}</div>
@@ -726,13 +866,13 @@ def calendar_page(events, programs_by_name):
     pre = ""
     up = sorted([x for x in events if d(x["end"]) >= TODAY], key=lambda x: (x["start"], x["end"]))
     regions = [r for r in REGION_ORDER if any(programs_by_name.get(x["program"], {}).get("region") == r for x in up)]
-    desc = "Girls' basketball tryouts, registration deadlines, camps and clinics across " + COVER + ", with the date each one was checked."
+    desc = f"{len(up)} upcoming girls' basketball tryouts, deadlines, camps and clinics in {len({st(p) for p in programs_by_name.values()})} states, with the date we checked each one."
     cards = "\n".join(ev_card(x, pre, programs_by_name) for x in up)
     opts = "".join(f"<option>{e(r)}</option>" for r in regions)
-    states = [c for c in ["NY", "NJ", "CT", "PA", "MA", "RI", "VT", "NH"] if any(region_state(r) == c for r in regions)]
+    states = [c for c in STATE_CODES if any(region_state(r) == c for r in regions)]
     state_opts = "".join(f'<option value="{c}">{STATE_NAME[c]}</option>' for c in states)
     rs = json.dumps({r: region_state(r) for r in regions})
-    return head("Girls' basketball tryouts, camps & deadlines in " + COVER + " | Let Her Hoop", desc, f"{SITE}/calendar", pre) + f"""<main>
+    return head("Girls' basketball tryouts, camps & deadlines | Let Her Hoop", desc, f"{SITE}/calendar", pre) + f"""<main>
 <section class="band phead"><div class="wrap">
   <h1>Tryouts, camps and deadlines</h1>
   <p class="lead">Every date links to the program's own page, and shows when we last checked it. Dates change, so confirm before you go.</p>
@@ -792,7 +932,7 @@ def path_page():
               '<div class="where5"><label>ZIP code<input id="pzip" inputmode="numeric" maxlength="5" pattern="[0-9]{5}" placeholder="e.g. 12553" autocomplete="postal-code"></label>'
               '<label>How far will you drive?<select id="prad"><option value="10">10 miles</option><option value="20" selected>20 miles</option><option value="30">30 miles</option><option value="50">50 miles</option></select></label></div>'
               '<p id="perr" class="err" hidden></p><button type="button" class="btn" id="pgo">Show her matches</button></section>')
-    return head("Find her path: the right girls' basketball program for your daughter | Let Her Hoop", desc, f"{SITE}/path", pre) + f"""<main>
+    return head("Find her path: girls' basketball quiz | Let Her Hoop", desc, f"{SITE}/path", pre) + f"""<main>
 <section class="band phead"><div class="wrap">
   <h1>Find her path</h1>
   <p class="lead">Five quick questions, then a shortlist of programs near you that fit her age, level and what she wants from the game. Nothing is sold here: paid listings never change who shows up.</p>
@@ -864,6 +1004,7 @@ def main():
         p["slug"] = slugify(p["name"], used)
     for p in programs:
         p.pop("notes", None)  # research notes stay out of the public file
+        p["last"] = tidy(p.get("last"))
     (ROOT / "programs.json").write_text(json.dumps(programs, ensure_ascii=False, indent=0))
     global COVER, ACTIVE_REGIONS
     COVER = cover_list({st(p) for p in programs})
@@ -873,19 +1014,23 @@ def main():
     if missing:
         raise SystemExit(f"Events name programs not in the directory: {missing}")
 
+    dates = json.loads(DATES.read_text()) if DATES.exists() else {}
+    page = lambda path, text: (ROOT / f"{path}.html").write_text(dated(f"{SITE}/{path}", text, dates))
+
     (ROOT / "programs").mkdir(exist_ok=True)
     for f in (ROOT / "programs").glob("*.html"):
         f.unlink()
     for p in programs:
-        (ROOT / "programs" / f"{p['slug']}.html").write_text(program_page(p, programs, events, by_name))
+        page(f"programs/{p['slug']}", program_page(p, programs, events, by_name))
 
     (ROOT / "calendar").mkdir(exist_ok=True)
     for f in (ROOT / "calendar").glob("*.ics"):
         f.unlink()
     for x in events:
         (ROOT / "calendar" / f"{x['id']}.ics").write_text(ics(x, f"{SITE}/calendar"))
-    (ROOT / "calendar.html").write_text(calendar_page(events, by_name))
-    (ROOT / "path.html").write_text(path_page())
+    page("calendar", calendar_page(events, by_name))
+    page("path", path_page())
+    (ROOT / "404.html").write_text(not_found_page())
 
     up = sorted([dict(x, slug=by_name[x["program"]]["slug"], region=by_name[x["program"]]["region"], state=st(by_name[x["program"]]),
                       range=date_range(x), label=KIND.get(x["kind"], ("Date", ""))[0])
@@ -897,7 +1042,10 @@ def main():
         f.unlink()
     regions = [r for r in REGION_ORDER if any(p["region"] == r for p in programs)]
     for r in regions:
-        (ROOT / "girls-basketball" / f"{region_slug(r)}.html").write_text(region_page(r, programs, events, by_name))
+        page(f"girls-basketball/{region_slug(r)}", region_page(r, programs, events, by_name))
+    states = [c for c in STATE_CODES if len(state_regions(c)) > 1]
+    for c in states:
+        page(f"girls-basketball/{state_slug(c)}", state_page(c, programs, events, by_name))
     home = (ROOT / "index.html").read_text()
     home = re.sub(r'<span class="regions">.*?</span>',
                   f'<span class="regions">Browse by region: {region_links("")} · <a href="about">About</a> · <a href="how-we-check">How we check listings</a></span>',
@@ -906,19 +1054,29 @@ def main():
     for key, val in site_counts(programs).items():
         home = re.sub(rf'(<b id="{key}">)[^<]*(</b>)', rf'\g<1>{val}\g<2>', home, count=1)
     home = re.sub(r'("logo": "[^"]*", )(?:"email": "[^"]*", )?', lambda m: m[1] + (f'"email": "{EMAIL}", ' if EMAIL else ""), home, count=1)
-    (ROOT / "index.html").write_text(home)
-    (ROOT / "about.html").write_text(about_page(programs))
-    (ROOT / "how-we-check.html").write_text(check_page(programs))
-    short, full = llms_files(programs, events, by_name)
-    (ROOT / "llms.txt").write_text(short)
-    (ROOT / "llms-full.txt").write_text(full)
+    # Real listings and state links in the page itself, for crawlers that don't run scripts.
+    order = {r: n for n, r in enumerate(re.findall(r"'([^']+)'", re.search(r"const regionOrder = \[(.*?)\];", home)[1]))}
+    rank = {"Active": 0, "Likely active": 1, "Unverified": 2}
+    live = sorted([p for p in programs if p["status"] in rank], key=lambda p: (rank[p["status"]], order[p["region"]], p["name"].casefold()))
+    fill = lambda name, text: re.sub(rf"<!--{name}-->.*?<!--/{name}-->", lambda _: f"<!--{name}-->{text}<!--/{name}-->", home, count=1, flags=re.S)
+    home = fill("first", "".join(home_card(p) for p in live[:30]))
+    home = fill("states", "".join(f'<a href="girls-basketball/{state_slug(c)}"><b>{STATE_NAME[c]}</b><span>{sum(st(p) == c for p in live)} programs</span></a>'
+                                  for c in STATE_CODES if state_regions(c)))
+    home = re.sub(r"in \d+ Northeast states", f"in {len({st(p) for p in programs})} Northeast states", home)
+    (ROOT / "index.html").write_text(dated(f"{SITE}/", home, dates))
+    page("about", about_page(programs))
+    page("how-we-check", check_page(programs))
+    (ROOT / "llms.txt").write_text(llms_file(programs, events))
 
     urls = ([f"{SITE}/", f"{SITE}/calendar", f"{SITE}/path", f"{SITE}/about", f"{SITE}/how-we-check"]
+            + [f"{SITE}/girls-basketball/{state_slug(c)}" for c in states]
             + [f"{SITE}/girls-basketball/{region_slug(r)}" for r in regions]
             + [f"{SITE}/programs/{p['slug']}" for p in programs])
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+        + "".join(f"<url><loc>{u}</loc><lastmod>{dates[u.removeprefix(SITE)][1]}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+    keep = {u.removeprefix(SITE) for u in urls}
+    DATES.write_text(json.dumps({k: dates[k] for k in sorted(keep)}, indent=0))
     (ROOT / "robots.txt").write_text(ROBOTS)
     print(f"{len(programs)} program pages, {len(up)} upcoming events, {len(urls)} sitemap URLs")
 

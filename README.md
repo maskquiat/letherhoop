@@ -1,6 +1,6 @@
 # Let Her Hoop
 
-Directory of girls' basketball programs in New York (letherhoop.com). Powered by Hoopers Academy.
+Directory of girls' basketball programs in the Northeast (letherhoop.com), growing state by state. Powered by Hoopers Academy.
 
 - `index.html` — the website (static, hosted on GitHub Pages)
 - `programs.json` — published program listings

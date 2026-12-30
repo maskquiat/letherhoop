@@ -15,22 +15,25 @@ KEY = "373cf8dc8605842bc703e857311887cb"
 def page_url(path):
     if not path.endswith(".html") or path.startswith((".github/", "tools/", "supabase/", "assets/")):
         return None
+    if path == "404.html":
+        return None
     if path == "index.html":
         return SITE + "/"
     return SITE + "/" + path[:-5]
 
 
 def changed():
+    """Pages whose own content changed, from tools/page-dates.json. Menu and footer changes don't count."""
+    old = subprocess.run(["git", "show", "HEAD~1:tools/page-dates.json"], cwd=ROOT, capture_output=True, text=True)
+    if old.returncode == 0:
+        was, now = json.loads(old.stdout), json.loads((ROOT / "tools/page-dates.json").read_text())
+        return sorted(SITE + k for k in was.keys() | now.keys() if was.get(k) != now.get(k))
     out = subprocess.run(["git", "diff", "--name-only", "HEAD~1", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout
-    files = out.split()
-    urls = {u for u in map(page_url, files) if u}
-    if any(f in ("llms.txt", "llms-full.txt", "sitemap.xml") for f in files):
-        urls |= {SITE + "/llms.txt", SITE + "/llms-full.txt"}
-    return sorted(urls)
+    return sorted({u for u in map(page_url, out.split()) if u})
 
 
 def everything():
-    return re.findall(r"<loc>(.*?)</loc>", (ROOT / "sitemap.xml").read_text()) + [SITE + "/llms.txt", SITE + "/llms-full.txt"]
+    return re.findall(r"<loc>(.*?)</loc>", (ROOT / "sitemap.xml").read_text())
 
 
 def main():

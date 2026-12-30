@@ -6,6 +6,7 @@ Writes the site data files in place and a SQL file that mirrors the same changes
 import csv, json, re, sys, os, datetime
 sys.path.insert(0, os.path.dirname(__file__))
 from geocode import geo, city, county as county_pts, geo_state
+from labels import tidy
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
@@ -147,6 +148,26 @@ def url(u):
     return u if u.startswith("http") else "https://" + u
 
 
+def facebook_page(u):
+    """The page or group behind a Facebook link. Many programs exist only on Facebook, so a link is never thrown away."""
+    u = (u or "").strip()
+    if u.startswith("@"):
+        return "https://www.facebook.com/" + u.strip("@")
+    if "facebook.com/" not in u or " " in u:
+        return ""
+    u = u if u.startswith("http") else "https://" + u
+    m = re.search(r"/permalink\.php\?.*?\bid=(\d+)", u)
+    if m:
+        return "https://www.facebook.com/profile.php?id=" + m[1]
+    m = re.search(r"facebook\.com/groups/([^/?]+)", u)
+    if m:
+        return "https://www.facebook.com/groups/" + m[1]
+    m = re.search(r"facebook\.com/([A-Za-z0-9.\-]+)/posts/", u)
+    if m and not re.fullmatch(r"[a-z]+\.[a-z]+(?:\.\d+)?", m[1]):
+        return "https://www.facebook.com/" + m[1]
+    return u  # a person's post about the program: link the post itself
+
+
 def socials(r):
     out = []
     ig = (r.get("instagram") or "").strip()
@@ -154,11 +175,9 @@ def socials(r):
         h = re.sub(r"^https?://(www\.)?instagram\.com/", "", ig).strip("@/ ").split("/")[0].split("?")[0]
         if h and h not in ("p", "reel") and re.fullmatch(r"[A-Za-z0-9._]+", h):
             out.append({"name": "Instagram", "url": f"https://www.instagram.com/{h}"})
-    fb = (r.get("facebook") or "").strip()
-    if fb.startswith("http") and not re.search(r"/posts/|permalink|/groups/|/reel/|/share/|story_fbid", fb):
+    fb = facebook_page(r.get("facebook"))
+    if fb:
         out.append({"name": "Facebook", "url": fb})
-    elif fb.startswith("@"):
-        out.append({"name": "Facebook", "url": "https://www.facebook.com/" + fb.strip("@")})
     return out
 
 
@@ -222,20 +241,6 @@ def region_of(r):
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 
-def last_label(v):
-    """'2026-08' -> 'Aug 2026'; a future month (an upcoming date) becomes this month."""
-    m = re.fullmatch(r"(\d{4})-(\d{2})(?:-\d{2})?", (v or "").strip())
-    if not m:
-        return v
-    y, mo = int(m.group(1)), int(m.group(2))
-    if not 1 <= mo <= 12:
-        return v  # a season such as 2026-27
-    t = datetime.date.today()
-    if (y, mo) > (t.year, t.month):
-        y, mo = t.year, t.month
-    return f"{MONTHS[mo - 1]} {y}"
-
-
 def to_program(r, slug):
     cat = r["category"] if r["category"] in CATS else "Other"
     also = [c for c in split(r["also_offers"]) if c in CATS and c != cat]
@@ -250,7 +255,7 @@ def to_program(r, slug):
         "ages": r["ages_or_grades"] or "Not listed",
         "levels": levels_from(r["ages_or_grades"], r["levels"]),
         "status": r["status"] if r["status"] in ("Active", "Likely active", "Inactive") else "Unverified",
-        "last": last_label(r["last_seen_running"]), "evidence": r["what_they_do"],
+        "last": tidy(r["last_seen_running"]), "evidence": r["what_they_do"],
         "source": url(r["proof_link"]), "slug": slug, "locations": locs,
         "notes": r["notes"], "addedBy": SOURCE, "added": TODAY,
     }

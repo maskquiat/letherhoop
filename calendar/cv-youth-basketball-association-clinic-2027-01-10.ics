@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Let Her Hoop//Calendar//EN
 BEGIN:VEVENT
 UID:cv-youth-basketball-association-clinic-2027-01-10@letherhoop.com
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270125
 SUMMARY:Kindergarten Basketball Clinics (CV Youth Basketball Association)

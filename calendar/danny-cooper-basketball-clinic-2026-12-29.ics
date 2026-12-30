@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Let Her Hoop//Calendar//EN
 BEGIN:VEVENT
 UID:danny-cooper-basketball-clinic-2026-12-29@letherhoop.com
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Winter Break Clinic (Danny Cooper Basketball)

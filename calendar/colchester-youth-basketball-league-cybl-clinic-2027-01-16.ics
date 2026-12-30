@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Let Her Hoop//Calendar//EN
 BEGIN:VEVENT
 UID:colchester-youth-basketball-league-cybl-clinic-2027-01-16@letherhoop.com
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270214
 SUMMARY:Kindergarten Basketball Saturdays (registration open) (Colchester Youth Basketball League (CYBL))
