@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:white-mountain-wrath-tryout-2027-02-13@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Spring 2027 AAU Tryouts (Boys & Girls 5th Grade-High School) (White Mountain Wrath)
+LOCATION:Berlin Recreation\, Berlin
+DESCRIPTION:10:00 AM-2:00 PM\nDetails: https://www.facebook.com/permalink.php?story_fbid=pfbid0J4EccjLdGbEHd7Mrz6SgVd36nwdMsLLweohkP1kQhx6DFcGqBAcRXZoc6JPGMSMhl&id=100090544234194\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0J4EccjLdGbEHd7Mrz6SgVd36nwdMsLLweohkP1kQhx6DFcGqBAcRXZoc6JPGMSMhl&id=100090544234194
+END:VEVENT
+END:VCALENDAR

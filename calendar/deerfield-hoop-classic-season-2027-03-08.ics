@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:deerfield-hoop-classic-season-2027-03-08@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270322
+SUMMARY:Deerfield Hoop Classic 2027 tournament (girls 3/4 and 5/6 divisions) (Deerfield Hoop Classic)
+LOCATION:Deerfield
+DESCRIPTION:\nDetails: https://www.facebook.com/deerfieldhoopclassic/posts/pfbid0shgstQwLc7GdKcooMDPi2qUbccMtryudiqikwmKZUxMjKwRMyMWwN3d6pBgHE1sol\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/deerfieldhoopclassic/posts/pfbid0shgstQwLc7GdKcooMDPi2qUbccMtryudiqikwmKZUxMjKwRMyMWwN3d6pBgHE1sol
+END:VEVENT
+END:VCALENDAR

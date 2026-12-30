@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:noble-hoops-nh-season-2027-02-02@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270701
+SUMMARY:Spring 2027 season (girls and boys 3/4\, 5/6\, 7/8) (Noble Hoops NH)
+LOCATION:Grantham Village School\, Grantham
+DESCRIPTION:\nDetails: https://www.noblehoops.com/join\nhttps://letherhoop.com/calendar
+URL:https://www.noblehoops.com/join
+END:VEVENT
+END:VCALENDAR

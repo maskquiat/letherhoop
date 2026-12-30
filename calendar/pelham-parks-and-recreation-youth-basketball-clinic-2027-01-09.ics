@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:pelham-parks-and-recreation-youth-basketball-clinic-2027-01-09@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270214
+SUMMARY:Li'l Dribblers (Pelham Parks and Recreation Youth Basketball)
+LOCATION:Pelham Elementary School Gym
+DESCRIPTION:Saturday afternoons\nDetails: https://www.pelhamweb.com/328/Basketball-Lil-Dribblers\nhttps://letherhoop.com/calendar
+URL:https://www.pelhamweb.com/328/Basketball-Lil-Dribblers
+END:VEVENT
+END:VCALENDAR

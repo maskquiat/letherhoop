@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:rivier-university-girls-basketball-camp-camp-2027-06-28@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Girls Basketball Week 1 (Rivier University Girls Basketball Camp)
+LOCATION:Muldoon Center\, Rivier University\, Nashua
+DESCRIPTION:\nDetails: https://rivierathletics.com/news/2026/12/21/general-rivier-university-announces-2027-summer-youth-sport-camp-lineup.aspx?print=true\nhttps://letherhoop.com/calendar
+URL:https://rivierathletics.com/news/2026/12/21/general-rivier-university-announces-2027-summer-youth-sport-camp-lineup.aspx?print=true
+END:VEVENT
+END:VCALENDAR

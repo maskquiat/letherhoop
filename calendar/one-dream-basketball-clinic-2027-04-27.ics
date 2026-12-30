@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:one-dream-basketball-clinic-2027-04-27@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:April Vacation Clinic (One Dream Basketball)
+LOCATION:NH Sportsplex\, Bedford
+DESCRIPTION:9:30-11:30 AM\nDetails: https://www.onedreambasketball.com/training\nhttps://letherhoop.com/calendar
+URL:https://www.onedreambasketball.com/training
+END:VEVENT
+END:VCALENDAR

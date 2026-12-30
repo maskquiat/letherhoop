@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:unh-women-s-basketball-camps-wildcat-junior-wildcat-elite-camp-2027-06-28@letherhoop.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:Junior Wildcat Girls Basketball Camp Session 1 (UNH Women's Basketball Camps (Wildcat / Junior Wildcat / Elite))
+LOCATION:Lundholm Gymnasium\, Durham
+DESCRIPTION:9:00am-3:00pm\nDetails: https://unhwildcats.com/sports/2015/4/21/GEN_20140101106\nhttps://letherhoop.com/calendar
+URL:https://unhwildcats.com/sports/2015/4/21/GEN_20140101106
+END:VEVENT
+END:VCALENDAR
