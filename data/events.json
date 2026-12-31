@@ -155,7 +155,7 @@
  },
  {
   "id": "ocheat-winter-group-2027",
-  "program": "Orange County Heat - basketball training",
+  "program": "Orange County Heat",
   "kind": "season",
   "title": "Winter group training in session",
   "start": "2026-11-21",
@@ -9325,5 +9325,50 @@
   "where": "Concord",
   "source": "https://pci.jotform.com/form/261936686380065",
   "checked": "2026-12-29"
+ },
+ {
+  "id": "ocheat-girls-tryouts-2027-02-27",
+  "program": "Orange County Heat",
+  "kind": "tryout",
+  "title": "Girls' AAU spring tryouts (10U-15U)",
+  "start": "2027-02-27",
+  "end": "2027-02-27",
+  "time": "10:30 AM - 4:00 PM, by age group",
+  "ages": "Girls 10U-15U",
+  "girlsOnly": true,
+  "where": "The Jump, 1717 NY-17M, Goshen",
+  "source": "https://www.orangecountyheat.org/aau-basketball",
+  "note": "10U-11U 10:30 AM-12 PM; 12U-13U 12-2 PM; 14U-15U 2-4 PM. Co-ed 9U is 9-10:30 AM. $10, registration required.",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "nodat-clinic-2027-01-02",
+  "program": "NODAT Training (No Days Off Training)",
+  "kind": "clinic",
+  "title": "Season-Ready Skills Clinic",
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "time": "12:00 PM - 3:00 PM, by grade",
+  "ages": "Middle and high school",
+  "girlsOnly": false,
+  "where": "St. Luke's School, 377 N. Wilton Rd, New Canaan",
+  "source": "https://www.nodattraining.com/clinics-1746645251234",
+  "note": "Middle school 12-1:30 PM; high school 1:30-3 PM. 15 girls' spots per session. $45 plus tax.",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "nodat-clinic-2027-01-03",
+  "program": "NODAT Training (No Days Off Training)",
+  "kind": "clinic",
+  "title": "No Luck Just Reps Clinic",
+  "start": "2027-01-03",
+  "end": "2027-01-03",
+  "time": "3:00 PM - 6:00 PM, by grade",
+  "ages": "Middle and high school",
+  "girlsOnly": false,
+  "where": "Pratt & Whitney Aircraft Club, 200 Clement Rd, East Hartford",
+  "source": "https://www.nodattraining.com/clinics-1746645251234",
+  "note": "Middle school 3-4:30 PM; high school 4:30-6 PM. 15 girls' spots per session. $45 plus tax.",
+  "checked": "2026-12-30"
  }
 ]

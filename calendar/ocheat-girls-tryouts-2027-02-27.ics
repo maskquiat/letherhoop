@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:ocheat-girls-tryouts-2027-02-27@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Girls' AAU spring tryouts (10U-15U) (Orange County Heat)
+LOCATION:The Jump\, 1717 NY-17M\, Goshen
+DESCRIPTION:10:30 AM - 4:00 PM\, by age group\nDetails: https://www.orangecountyheat.org/aau-basketball\nhttps://letherhoop.com/calendar
+URL:https://www.orangecountyheat.org/aau-basketball
+END:VEVENT
+END:VCALENDAR

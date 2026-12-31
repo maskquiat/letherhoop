@@ -1,14 +1,14 @@
 {
 "/": [
-"081eefde79",
+"76225131a0",
 "2026-12-30"
 ],
 "/about": [
-"e5029353c1",
+"047f1d7410",
 "2026-12-30"
 ],
 "/calendar": [
-"b902ce167a",
+"d197c6a155",
 "2026-12-30"
 ],
 "/girls-basketball/boston": [
@@ -20,7 +20,7 @@
 "2026-12-30"
 ],
 "/girls-basketball/central-jersey": [
-"140073e90b",
+"2a50828583",
 "2026-12-30"
 ],
 "/girls-basketball/central-ny": [
@@ -32,11 +32,11 @@
 "2026-12-30"
 ],
 "/girls-basketball/connecticut": [
-"401206d74a",
+"5ae9766f34",
 "2026-12-30"
 ],
 "/girls-basketball/eastern-ct": [
-"dda08f9052",
+"22aed02ff5",
 "2026-12-30"
 ],
 "/girls-basketball/erie-northwest-pa": [
@@ -48,7 +48,7 @@
 "2026-12-30"
 ],
 "/girls-basketball/fairfield-county": [
-"0854e9d701",
+"67763f3d2a",
 "2026-12-30"
 ],
 "/girls-basketball/hartford-county": [
@@ -56,7 +56,7 @@
 "2026-12-30"
 ],
 "/girls-basketball/jersey-shore": [
-"b49a4e6a1f",
+"1133303738",
 "2026-12-30"
 ],
 "/girls-basketball/lehigh-valley": [
@@ -80,7 +80,7 @@
 "2026-12-30"
 ],
 "/girls-basketball/mid-hudson": [
-"45695cd02f",
+"dd6a3aee1c",
 "2026-12-30"
 ],
 "/girls-basketball/middlesex-county": [
@@ -100,11 +100,11 @@
 "2026-12-30"
 ],
 "/girls-basketball/new-jersey": [
-"9893ce9785",
+"176134e3b3",
 "2026-12-30"
 ],
 "/girls-basketball/new-york": [
-"8022764808",
+"a90bd537fe",
 "2026-12-30"
 ],
 "/girls-basketball/north-central-pa": [
@@ -132,15 +132,15 @@
 "2026-12-30"
 ],
 "/girls-basketball/nyc": [
-"872e12b073",
+"d2213518d9",
 "2026-12-30"
 ],
 "/girls-basketball/pennsylvania": [
-"9fcda28c5b",
+"b7722b0b3a",
 "2026-12-30"
 ],
 "/girls-basketball/philadelphia": [
-"996a7d6520",
+"e9b7fba234",
 "2026-12-30"
 ],
 "/girls-basketball/philly-suburbs": [
@@ -148,7 +148,7 @@
 "2026-12-30"
 ],
 "/girls-basketball/pittsburgh-western-pa": [
-"8cd9f4b16d",
+"78a2be9de8",
 "2026-12-30"
 ],
 "/girls-basketball/rhode-island": [
@@ -160,7 +160,7 @@
 "2026-12-30"
 ],
 "/girls-basketball/rockland": [
-"19a3cb4a24",
+"d26d289af8",
 "2026-12-30"
 ],
 "/girls-basketball/south-jersey": [
@@ -184,7 +184,7 @@
 "2026-12-30"
 ],
 "/girls-basketball/westchester": [
-"e01492327f",
+"570d96c690",
 "2026-12-30"
 ],
 "/girls-basketball/western-ma": [
@@ -200,7 +200,7 @@
 "2026-12-30"
 ],
 "/how-we-check": [
-"b6885986de",
+"f754260901",
 "2026-12-30"
 ],
 "/path": [
@@ -235,6 +235,10 @@
 "f200d4bd28",
 "2026-12-30"
 ],
+"/programs/6th-boro-hoops": [
+"b0214ba397",
+"2026-12-30"
+],
 "/programs/716-united-basketball-niagara-falls-boys-girls-club": [
 "dd2c83e36d",
 "2026-12-30"
@@ -244,11 +248,11 @@
 "2026-12-30"
 ],
 "/programs/845-elite": [
-"b6fb4a018e",
+"15d57b4ef3",
 "2026-12-30"
 ],
 "/programs/845-venom": [
-"12fa08cbb9",
+"fd82cf4776",
 "2026-12-30"
 ],
 "/programs/a-game-sports": [
@@ -547,6 +551,10 @@
 "7b3e128fcf",
 "2026-12-30"
 ],
+"/programs/auf-lady-hawks": [
+"82d07b4ae5",
+"2026-12-30"
+],
 "/programs/averill-park-youth-basketball": [
 "e9ce702f39",
 "2026-12-30"
@@ -688,7 +696,7 @@
 "2026-12-30"
 ],
 "/programs/beacon-hoops-summer-league-girls-division": [
-"65fe33fb7b",
+"cd0d3f27ac",
 "2026-12-30"
 ],
 "/programs/beast-coast-basketball-summer-camp": [
@@ -720,11 +728,11 @@
 "2026-12-30"
 ],
 "/programs/bedminster-recreation-basketball": [
-"b6fda20dbc",
+"9ed2da9525",
 "2026-12-30"
 ],
 "/programs/beekman-basketball-league": [
-"0dd2763825",
+"d87d18d2f1",
 "2026-12-30"
 ],
 "/programs/behn-basketball-camp": [
@@ -864,7 +872,7 @@
 "2026-12-30"
 ],
 "/programs/bethlehem-township-winter-basketball": [
-"d057c1c68a",
+"27db93efb0",
 "2026-12-30"
 ],
 "/programs/beverly-girls-travel-basketball-bgtb": [
@@ -940,7 +948,7 @@
 "2026-12-30"
 ],
 "/programs/blooming-grove-recreation-youth-basketball-league": [
-"bc900c309c",
+"d0365ac814",
 "2026-12-30"
 ],
 "/programs/blue-mountain-recreation-youth-basketball": [
@@ -972,7 +980,7 @@
 "2026-12-30"
 ],
 "/programs/born-ready-basketball-skills-camp": [
-"460e2ec831",
+"ac9eeef48a",
 "2026-12-30"
 ],
 "/programs/boston-college-womens-basketball-camps": [
@@ -1008,7 +1016,7 @@
 "2026-12-30"
 ],
 "/programs/bound-brook-recreation-basketball": [
-"1410121606",
+"3de7dd8ff8",
 "2026-12-30"
 ],
 "/programs/bourne-basketball-association": [
@@ -1128,7 +1136,7 @@
 "2026-12-30"
 ],
 "/programs/boys-girls-clubs-of-mercer-county-basketball": [
-"5e39f601d5",
+"6b0acf73f9",
 "2026-12-30"
 ],
 "/programs/boys-girls-clubs-of-metrowest-youth-basketball-league": [
@@ -1172,7 +1180,7 @@
 "2026-12-30"
 ],
 "/programs/branchburg-basketball-association": [
-"441be7e0a9",
+"27d3daaa1d",
 "2026-12-30"
 ],
 "/programs/brandeis-judges-womens-basketball-elite-clinic": [
@@ -1663,8 +1671,12 @@
 "b8af2c0dc3",
 "2026-12-30"
 ],
+"/programs/central-jersey-hawks": [
+"95a2bd2df2",
+"2026-12-30"
+],
 "/programs/central-jersey-north-brunswick-basketball-league-cjnb": [
-"60b5d63cdb",
+"97c3b56ad8",
 "2026-12-30"
 ],
 "/programs/central-ma-shamrocks": [
@@ -1896,7 +1908,7 @@
 "2026-12-30"
 ],
 "/programs/city-of-newburgh-recreation-youth-basketball-clinics": [
-"7d3b63da8d",
+"d12143ad03",
 "2026-12-30"
 ],
 "/programs/city-of-olean-youth-recreation-girls-youth-basketball": [
@@ -1992,7 +2004,7 @@
 "2026-12-30"
 ],
 "/programs/clinton-ccya-basketball-town-of-clinton": [
-"6f45b35d50",
+"1e71839616",
 "2026-12-30"
 ],
 "/programs/clinton-county-youth-basketball-program": [
@@ -2072,7 +2084,7 @@
 "2026-12-30"
 ],
 "/programs/coaches-choice-usa-select": [
-"c056b0f4b6",
+"7b20194b5c",
 "2026-12-30"
 ],
 "/programs/coaching-victory-cv-aau": [
@@ -2244,7 +2256,7 @@
 "2026-12-30"
 ],
 "/programs/cornwall-girls-basketball-league": [
-"8c4ed478db",
+"04e7f7930e",
 "2026-12-30"
 ],
 "/programs/corpus-christi-cyo-basketball": [
@@ -2367,6 +2379,10 @@
 "a88c63a717",
 "2026-12-30"
 ],
+"/programs/ct-spartans-elite-basketball": [
+"780d675c4f",
+"2026-12-30"
+],
 "/programs/ct-swish-basketball-camp-at-uconn-avery-point": [
 "e6a2132681",
 "2026-12-30"
@@ -2396,7 +2412,7 @@
 "2026-12-30"
 ],
 "/programs/cym-sports-league-diocese-of-metuchen": [
-"86e64d46b2",
+"ad1e7c3f1b",
 "2026-12-30"
 ],
 "/programs/cyo-archdiocese-of-new-york-bronx-manhattan-staten-island-regions": [
@@ -2408,11 +2424,11 @@
 "2026-12-30"
 ],
 "/programs/cyo-dutchess-parishes": [
-"aa373cfa59",
+"165c160b99",
 "2026-12-30"
 ],
 "/programs/cyo-hudson-valley-spring-basketball": [
-"d2af43e3b2",
+"902a48dc4a",
 "2026-12-30"
 ],
 "/programs/cyo-of-long-island-diocese-of-rockville-centre": [
@@ -2420,11 +2436,11 @@
 "2026-12-30"
 ],
 "/programs/cyo-of-mercer-county-basketball-league": [
-"90c7fc6893",
+"8c6a5493da",
 "2026-12-30"
 ],
 "/programs/cyo-orange-ulster-parishes": [
-"17db1a4d94",
+"d88426f1cb",
 "2026-12-30"
 ],
 "/programs/cyo-rockland-county-girls": [
@@ -2452,7 +2468,7 @@
 "2026-12-30"
 ],
 "/programs/dan-schantz-basketball-camp": [
-"92a15b8116",
+"6b981a7d47",
 "2026-12-30"
 ],
 "/programs/danbury-pal-danbury-police-activities-league": [
@@ -2532,11 +2548,11 @@
 "2026-12-30"
 ],
 "/programs/delaware-township-athletic-association-dtaa-basketball": [
-"33d9c6743a",
+"10083b584f",
 "2026-12-30"
 ],
 "/programs/delaware-valley-basketball-league-dvbl": [
-"4eafc1d480",
+"9cfb2e04f4",
 "2026-12-30"
 ],
 "/programs/delaware-valley-girls-basketball-camp": [
@@ -2760,7 +2776,7 @@
 "2026-12-30"
 ],
 "/programs/drive-sports-drive-wolves-travel-basketball": [
-"59688cbfbd",
+"db9bb7ce93",
 "2026-12-30"
 ],
 "/programs/druker-school-of-basketball": [
@@ -2772,7 +2788,7 @@
 "2026-12-30"
 ],
 "/programs/dst-basketball-drills-skills-thrills": [
-"e7e9b13b3d",
+"9a0a430896",
 "2026-12-30"
 ],
 "/programs/dtx-basketball": [
@@ -2804,7 +2820,7 @@
 "2026-12-30"
 ],
 "/programs/dunellen-recreation-youth-basketball": [
-"8f18ab0a2f",
+"97ef967bf9",
 "2026-12-30"
 ],
 "/programs/dunkirk-warriors-youth-athletics-girls-basketball": [
@@ -2940,7 +2956,7 @@
 "2026-12-30"
 ],
 "/programs/east-windsor-pal-basketball": [
-"cf95af9798",
+"009a4cd09b",
 "2026-12-30"
 ],
 "/programs/east-windsor-youth-basketball": [
@@ -2992,11 +3008,11 @@
 "2026-12-30"
 ],
 "/programs/edge-athletics-summer-basketball": [
-"7e8f9472dd",
+"4f3f91bb6b",
 "2026-12-30"
 ],
 "/programs/edison-township-youth-basketball-etyb": [
-"a23c6b60da",
+"e174e5dfef",
 "2026-12-30"
 ],
 "/programs/egg-harbor-city-crusaders-rec-basketball": [
@@ -3036,7 +3052,7 @@
 "2026-12-30"
 ],
 "/programs/elite-basketball-of-the-hudson-valley": [
-"5e9775bb08",
+"5d07fee475",
 "2026-12-30"
 ],
 "/programs/elizabethtown-college-womens-basketball-id-clinic": [
@@ -3208,7 +3224,7 @@
 "2026-12-30"
 ],
 "/programs/ewing-recreation-basketball-league-erbl": [
-"ab294c2206",
+"8f417e847f",
 "2026-12-30"
 ],
 "/programs/exeter-parks-recreation-youth-basketball": [
@@ -3227,8 +3243,8 @@
 "3eb09ceb89",
 "2026-12-30"
 ],
-"/programs/exodus-northstar-aau-basketball": [
-"9fe70a24f6",
+"/programs/exodus-northstar-aau-basketball-nss-naturals": [
+"6c4404b1e9",
 "2026-12-30"
 ],
 "/programs/exodus-nyc": [
@@ -3304,7 +3320,7 @@
 "2026-12-30"
 ],
 "/programs/fan-favorite-club": [
-"95373637a1",
+"871fde5d25",
 "2026-12-30"
 ],
 "/programs/fannett-metal-girls-summer-basketball-camp": [
@@ -3328,7 +3344,7 @@
 "2026-12-30"
 ],
 "/programs/fast-break-basketball": [
-"36c83b6003",
+"2cd0ef992f",
 "2026-12-30"
 ],
 "/programs/fast-break-basketball-camp": [
@@ -3372,7 +3388,7 @@
 "2026-12-30"
 ],
 "/programs/fishkill-recreation-summer-hoops-league": [
-"180a46bc4c",
+"15bfa091ac",
 "2026-12-30"
 ],
 "/programs/fitchburg-parks-recreation-biddy-league-basketball": [
@@ -3384,7 +3400,7 @@
 "2026-12-30"
 ],
 "/programs/flemington-raritan-youth-basketball-fryb": [
-"e9b751d696",
+"324e2c60be",
 "2026-12-30"
 ],
 "/programs/flood-city-lightning-basketball-club": [
@@ -3452,11 +3468,11 @@
 "2026-12-30"
 ],
 "/programs/franklin-township-recreation-youth-basketball": [
-"86e9073e72",
+"ddc0efdd19",
 "2026-12-30"
 ],
 "/programs/franklin-township-recreation-youth-basketball-clinic": [
-"780e19537d",
+"5c85ff6180",
 "2026-12-30"
 ],
 "/programs/freehold-borough-basketball-league": [
@@ -3592,7 +3608,7 @@
 "2026-12-30"
 ],
 "/programs/ggi-basketball-skills-drills-town-of-poughkeepsie-rec": [
-"e9c5b4ff44",
+"a4b88900a1",
 "2026-12-30"
 ],
 "/programs/giac-firebirds-basketball": [
@@ -3676,7 +3692,7 @@
 "2026-12-30"
 ],
 "/programs/goshen-travel-basketball-trotters": [
-"9753a42faa",
+"239452bc5b",
 "2026-12-30"
 ],
 "/programs/grafton-recreation-youth-basketball": [
@@ -3736,7 +3752,7 @@
 "2026-12-30"
 ],
 "/programs/greater-somerset-county-ymca-youth-sports-leagues": [
-"7e5ce7990d",
+"7c8481ade3",
 "2026-12-30"
 ],
 "/programs/greater-waterbury-ymca-youth-basketball": [
@@ -3792,7 +3808,7 @@
 "2026-12-30"
 ],
 "/programs/grit-basketball-game-ready-intense-training": [
-"340da76878",
+"431a3af1f6",
 "2026-12-30"
 ],
 "/programs/groton-basketball-association-town-of-groton-parks-recreation": [
@@ -3860,7 +3876,7 @@
 "2026-12-30"
 ],
 "/programs/gymratz-performance": [
-"33216ec2e8",
+"3106c103d1",
 "2026-12-30"
 ],
 "/programs/hackensack-recreation-youth-basketball-hyb-lady-comets": [
@@ -3908,7 +3924,7 @@
 "2026-12-30"
 ],
 "/programs/hamilton-pal-girls-basketball": [
-"c412ab52df",
+"b3619a0d1c",
 "2026-12-30"
 ],
 "/programs/hamilton-wenham-youth-basketball-hwybb": [
@@ -4052,11 +4068,11 @@
 "2026-12-30"
 ],
 "/programs/hba-spartans-aau-hba-miller-elite-girls": [
-"876b341929",
+"b24670ae36",
 "2026-12-30"
 ],
 "/programs/healthquest-hoopquest-basketball-academy": [
-"6ca7fcbfc8",
+"e448329f8a",
 "2026-12-30"
 ],
 "/programs/heart-desire-basketball-camp": [
@@ -4108,7 +4124,7 @@
 "2026-12-30"
 ],
 "/programs/high-bridge-youth-basketball-hbyb": [
-"68114a2a5d",
+"4cb6db293f",
 "2026-12-30"
 ],
 "/programs/high-hoops-basketball-hurricanes": [
@@ -4128,11 +4144,11 @@
 "2026-12-30"
 ],
 "/programs/highland-park-recreation-youth-basketball": [
-"ce8f17bfa8",
+"59b51712be",
 "2026-12-30"
 ],
 "/programs/highland-recreational-basketball-league-town-of-lloyd": [
-"e11fd3a388",
+"2055c9c0ca",
 "2026-12-30"
 ],
 "/programs/highlander-basketball-camp": [
@@ -4160,11 +4176,11 @@
 "2026-12-30"
 ],
 "/programs/hillsborough-recreation-girls-cross-town-winter-basketball": [
-"ef984621c0",
+"06b801a12d",
 "2026-12-30"
 ],
 "/programs/hillsborough-travel-basketball-club": [
-"62b2efc5db",
+"1c09ffac63",
 "2026-12-30"
 ],
 "/programs/hillside-recreation-basketball": [
@@ -4180,7 +4196,7 @@
 "2026-12-30"
 ],
 "/programs/hiswil-training-girls-basketball-clinic": [
-"1d67aca90d",
+"db7a898afa",
 "2026-12-30"
 ],
 "/programs/hoboken-recreation-basketball": [
@@ -4304,7 +4320,7 @@
 "2026-12-30"
 ],
 "/programs/hoopers-academy": [
-"8b0f435692",
+"73b8e3ec40",
 "2026-12-30"
 ],
 "/programs/hoopers-ny": [
@@ -4344,7 +4360,7 @@
 "2026-12-30"
 ],
 "/programs/hoopsamerica-us-hoops": [
-"73bb507e7e",
+"02deda9177",
 "2026-12-30"
 ],
 "/programs/hoopscamp-net": [
@@ -4380,7 +4396,7 @@
 "2026-12-30"
 ],
 "/programs/hopewell-basketball-association-hba": [
-"e486731a6d",
+"056b934056",
 "2026-12-30"
 ],
 "/programs/hopewell-girls-youth-basketball-little-lady-vikings": [
@@ -4440,11 +4456,11 @@
 "2026-12-30"
 ],
 "/programs/hudson-valley-elite": [
-"01817e705f",
+"a4edce7065",
 "2026-12-30"
 ],
 "/programs/hudson-valley-knights": [
-"aa999e8199",
+"a9f58009ee",
 "2026-12-30"
 ],
 "/programs/hudson-valley-travel-basketball-league-hvtbl": [
@@ -4452,7 +4468,7 @@
 "2026-12-30"
 ],
 "/programs/hunterdon-hoops": [
-"b8b0823f72",
+"f396538187",
 "2026-12-30"
 ],
 "/programs/huntingdon-little-cats-basketball-program": [
@@ -4504,7 +4520,7 @@
 "2026-12-30"
 ],
 "/programs/i9-sports-orange-s-ulster-newburgh-armory": [
-"dfce053618",
+"78f7e20fc7",
 "2026-12-30"
 ],
 "/programs/i9-sports-rockland-girls-winter-basketball-league": [
@@ -4536,7 +4552,7 @@
 "2026-12-30"
 ],
 "/programs/immaculate-conception-parish-cyo-basketball": [
-"c3c08ed1d7",
+"f67cd457a1",
 "2026-12-30"
 ],
 "/programs/immaculate-heart-of-mary-cyo-basketball": [
@@ -4564,7 +4580,7 @@
 "2026-12-30"
 ],
 "/programs/inner-drive-hoops-id-hoops": [
-"ca07b8db80",
+"82c8a2c2df",
 "2026-12-30"
 ],
 "/programs/ipswich-travel-basketball": [
@@ -4660,7 +4676,7 @@
 "2026-12-30"
 ],
 "/programs/jersey-cardinals-aau": [
-"46497e1115",
+"0022c748df",
 "2026-12-30"
 ],
 "/programs/jersey-city-recreation-basketball": [
@@ -4752,7 +4768,7 @@
 "2026-12-30"
 ],
 "/programs/jump-shot-gym": [
-"dd86b8460c",
+"64c56b000a",
 "2026-12-30"
 ],
 "/programs/juniata-elementary-girls-basketball": [
@@ -4876,7 +4892,7 @@
 "2026-12-30"
 ],
 "/programs/kingston-biddy-league-basketball-city-of-kingston-parks-recreation": [
-"cd04c17736",
+"e229ad8a3e",
 "2026-12-30"
 ],
 "/programs/kingston-recreation-center-youth-basketball": [
@@ -4888,7 +4904,7 @@
 "2026-12-30"
 ],
 "/programs/kingwood-township-basketball-league-ktbl": [
-"39fa6c2f04",
+"5a6160e141",
 "2026-12-30"
 ],
 "/programs/kinnelon-travel-basketball-colts": [
@@ -5052,7 +5068,7 @@
 "2026-12-30"
 ],
 "/programs/lambertville-basketball-association-lba": [
-"5e24835154",
+"4b79f5e12c",
 "2026-12-30"
 ],
 "/programs/lamoille-county-youth-basketball": [
@@ -5112,7 +5128,7 @@
 "2026-12-30"
 ],
 "/programs/lawrence-township-recreation-youth-basketball": [
-"bbc9c1a6f0",
+"e0a4996b28",
 "2026-12-30"
 ],
 "/programs/lawrence-travel-basketball": [
@@ -5136,7 +5152,7 @@
 "2026-12-30"
 ],
 "/programs/lebanon-township-athletic-association-ltaa-basketball": [
-"b17a1ee4ef",
+"0509ed1cb2",
 "2026-12-30"
 ],
 "/programs/lebanon-travel-basketball": [
@@ -5468,7 +5484,7 @@
 "2026-12-30"
 ],
 "/programs/made-different-sports-important-r-e-p-s": [
-"3b6f3be267",
+"9f26e3ff7a",
 "2026-12-30"
 ],
 "/programs/madison-area-ymca-y-winners-girls-basketball": [
@@ -5548,7 +5564,7 @@
 "2026-12-30"
 ],
 "/programs/manville-recreation-winter-travel-basketball": [
-"4311c115ae",
+"419137b028",
 "2026-12-30"
 ],
 "/programs/maple-city-basketball-league": [
@@ -5588,7 +5604,7 @@
 "2026-12-30"
 ],
 "/programs/marlboro-youth-basketball-ny": [
-"814cd29fdf",
+"0f32f7297d",
 "2026-12-30"
 ],
 "/programs/marlton-recreation-council-marlton-basketball": [
@@ -5616,7 +5632,7 @@
 "2026-12-30"
 ],
 "/programs/mary-mother-of-god-cyo-basketball": [
-"c2ea190b2b",
+"c7bb3c0061",
 "2026-12-30"
 ],
 "/programs/mary-mother-of-the-redeemer-cyo-basketball": [
@@ -5696,7 +5712,7 @@
 "2026-12-30"
 ],
 "/programs/mba-elite-basketball": [
-"2e27cb1ea3",
+"4116c54018",
 "2026-12-30"
 ],
 "/programs/mbp-basketball": [
@@ -5768,7 +5784,7 @@
 "2026-12-30"
 ],
 "/programs/mercer-county-community-college-summer-sports-camps-basketball": [
-"ee1de868de",
+"1fc4e4de3f",
 "2026-12-30"
 ],
 "/programs/mercyhurst-university-womens-basketball-camps": [
@@ -5828,11 +5844,11 @@
 "2026-12-30"
 ],
 "/programs/metuchen-ymca-girls-basketball": [
-"30ce088075",
+"eb7a36a1fc",
 "2026-12-30"
 ],
 "/programs/metuchen-youth-basketball-metuchen-bulldogs": [
-"f325705400",
+"2f38ff2c70",
 "2026-12-30"
 ],
 "/programs/mid-cape-hoop-school": [
@@ -6004,7 +6020,7 @@
 "2026-12-30"
 ],
 "/programs/monroe-township-hoops-association": [
-"8d0271334c",
+"a143b7fd36",
 "2026-12-30"
 ],
 "/programs/monroe-township-youth-basketball-mtyb": [
@@ -6028,7 +6044,7 @@
 "2026-12-30"
 ],
 "/programs/montgomery-basketball-association": [
-"6fb328e0f4",
+"263b07736e",
 "2026-12-30"
 ],
 "/programs/montgomery-basketball-association-mba": [
@@ -6148,7 +6164,7 @@
 "2026-12-30"
 ],
 "/programs/mount-saint-mary-college-girls-basketball-camp": [
-"cb896e8ab0",
+"2171aec9dd",
 "2026-12-30"
 ],
 "/programs/mount-union-elementary-girls-basketball": [
@@ -6364,7 +6380,7 @@
 "2026-12-30"
 ],
 "/programs/new-brunswick-recreation-youth-basketball": [
-"82b2324ea5",
+"d09aee6283",
 "2026-12-30"
 ],
 "/programs/new-canaan-basketball-association-ncba": [
@@ -6444,7 +6460,7 @@
 "2026-12-30"
 ],
 "/programs/new-jersey-wizards-lady-wizards-basketball": [
-"1dc3a526dc",
+"96f5aa1451",
 "2026-12-30"
 ],
 "/programs/new-kensington-arnold-youth-basketball": [
@@ -6468,7 +6484,7 @@
 "2026-12-30"
 ],
 "/programs/new-paltz-youth-basketball-association": [
-"51739a151b",
+"c64c08087c",
 "2026-12-30"
 ],
 "/programs/new-providence-recreation-youth-basketball": [
@@ -6492,19 +6508,19 @@
 "2026-12-30"
 ],
 "/programs/newburgh-armory-unity-center-aau-girls-teams": [
-"ac22fc8aba",
+"886332780b",
 "2026-12-30"
 ],
 "/programs/newburgh-armory-unity-center-all-city-wide-basketball-league": [
-"7b68d855dc",
+"f40ed135d1",
 "2026-12-30"
 ],
 "/programs/newburgh-youth-basketball-nyb": [
-"84ee1bade7",
+"fd74c27f08",
 "2026-12-30"
 ],
 "/programs/newburgh-zion-lions-girls-aau-all-girls-league": [
-"815dd707aa",
+"cf7cd452b4",
 "2026-12-30"
 ],
 "/programs/newburyport-girls-basketball-association-ngba": [
@@ -6680,7 +6696,7 @@
 "2026-12-30"
 ],
 "/programs/nike-basketball-camp-at-princeton-day-school": [
-"90c612a59f",
+"94c8c902c3",
 "2026-12-30"
 ],
 "/programs/nike-basketball-camp-at-saint-anselm-college": [
@@ -6776,7 +6792,7 @@
 "2026-12-30"
 ],
 "/programs/nj-celtics-basketball-clinic": [
-"1fe3b5e402",
+"198c530dde",
 "2026-12-30"
 ],
 "/programs/nj-dream-elite": [
@@ -6813,6 +6829,10 @@
 ],
 "/programs/noble-hoops-nh": [
 "4f2890d76f",
+"2026-12-30"
+],
+"/programs/nodat-training-no-days-off-training": [
+"1ac6ef5689",
 "2026-12-30"
 ],
 "/programs/nonnewaug-basketball-club-woodbury-parks-and-recreation": [
@@ -6856,7 +6876,7 @@
 "2026-12-30"
 ],
 "/programs/north-brunswick-basketball-association": [
-"8e41d8127b",
+"c553027ffb",
 "2026-12-30"
 ],
 "/programs/north-clarion-youth-girls-basketball-camp": [
@@ -7063,10 +7083,6 @@
 "e32b0d2387",
 "2026-12-30"
 ],
-"/programs/nss-naturals-aau-basketball": [
-"c9be9e4374",
-"2026-12-30"
-],
 "/programs/nutley-recreation-traveling-basketball": [
 "f6bc90827f",
 "2026-12-30"
@@ -7075,8 +7091,16 @@
 "21fdf27634",
 "2026-12-30"
 ],
+"/programs/ny-bread-dreamers": [
+"985383ce91",
+"2026-12-30"
+],
 "/programs/ny-extreme-hoops": [
 "f8dad4bde3",
+"2026-12-30"
+],
+"/programs/ny-flight-845": [
+"fe73bfa61a",
 "2026-12-30"
 ],
 "/programs/ny-gauchos-girls": [
@@ -7108,7 +7132,7 @@
 "2026-12-30"
 ],
 "/programs/oc-flight-basketball": [
-"b824d13c10",
+"ac2e45d9ec",
 "2026-12-30"
 ],
 "/programs/ocean-city-recreation-basketball": [
@@ -7148,7 +7172,7 @@
 "2026-12-30"
 ],
 "/programs/old-bridge-basketball-association": [
-"c2fe68aad4",
+"57e9b8629b",
 "2026-12-30"
 ],
 "/programs/old-colony-girls-basketball-league": [
@@ -7191,8 +7215,8 @@
 "4bda1dfa66",
 "2026-12-30"
 ],
-"/programs/orange-county-heat-basketball-training": [
-"74521f52a2",
+"/programs/orange-county-heat": [
+"981207b55f",
 "2026-12-30"
 ],
 "/programs/orange-recreation-association-basketball-camp": [
@@ -7260,7 +7284,7 @@
 "2026-12-30"
 ],
 "/programs/our-lady-of-sorrows-st-anthony-youth-sports-cyo": [
-"772bdfdc52",
+"a5e8f7ad8c",
 "2026-12-30"
 ],
 "/programs/our-lady-of-the-cross-cyo-basketball": [
@@ -7317,6 +7341,10 @@
 ],
 "/programs/pa-md-girls-basketball-camp-at-alvernia-university": [
 "d268452e27",
+"2026-12-30"
+],
+"/programs/pa-royals-basketball": [
+"ba41143da2",
 "2026-12-30"
 ],
 "/programs/packlife-training": [
@@ -7399,8 +7427,12 @@
 "ed0ad008e5",
 "2026-12-30"
 ],
+"/programs/patient-grind": [
+"4109c0a220",
+"2026-12-30"
+],
 "/programs/patterson-recreation-youth-winter-basketball-league": [
-"b939418249",
+"8bd5603b0f",
 "2026-12-30"
 ],
 "/programs/paul-hogan-basketball-camps": [
@@ -7408,7 +7440,7 @@
 "2026-12-30"
 ],
 "/programs/pawling-recreation-youth-basketball-league": [
-"8fd5a73ed1",
+"b22f8d0274",
 "2026-12-30"
 ],
 "/programs/paxton-rutland-winter-youth-basketball": [
@@ -7536,7 +7568,7 @@
 "2026-12-30"
 ],
 "/programs/perth-amboy-recreation-girls-basketball-league": [
-"9f77c78b30",
+"dcc98ab55b",
 "2026-12-30"
 ],
 "/programs/peterborough-recreation-youth-basketball": [
@@ -7565,6 +7597,10 @@
 ],
 "/programs/pgc-basketball-playmaker-college-essex-high-school": [
 "888da14601",
+"2026-12-30"
+],
+"/programs/pgh-legacy": [
+"d4903ac654",
 "2026-12-30"
 ],
 "/programs/phd-basketball-premier-hoops-development": [
@@ -7636,7 +7672,7 @@
 "2026-12-30"
 ],
 "/programs/pinnacle-basketball": [
-"869829632b",
+"11bd82bfaa",
 "2026-12-30"
 ],
 "/programs/pinnacle-hoops-development-competitive-basketball-league": [
@@ -7648,7 +7684,7 @@
 "2026-12-30"
 ],
 "/programs/piscataway-township-recreation-basketball": [
-"cb0c323da0",
+"a1b3f2db2e",
 "2026-12-30"
 ],
 "/programs/pitman-recreation-young-gunners-basketball": [
@@ -7704,11 +7740,11 @@
 "2026-12-30"
 ],
 "/programs/playmakers-academy-pumas-playmaker-u-pumas": [
-"44bf0d72eb",
+"f2b34fb95b",
 "2026-12-30"
 ],
 "/programs/pleasant-valley-recreation-basketball": [
-"d0ea2fcabf",
+"4da481c9a3",
 "2026-12-30"
 ],
 "/programs/pleasant-valley-youth-association-pvya-basketball": [
@@ -7860,15 +7896,15 @@
 "2026-12-30"
 ],
 "/programs/princeton-recreation-basketball-league": [
-"1be1624afc",
+"e9c13096f4",
 "2026-12-30"
 ],
 "/programs/princeton-university-girls-basketball-camps": [
-"4a63e6c4a1",
+"cecb6b76b8",
 "2026-12-30"
 ],
 "/programs/princeton-ymca-youth-basketball": [
-"60da7a1f94",
+"3a282d3f29",
 "2026-12-30"
 ],
 "/programs/pro-skills-basketball-long-island": [
@@ -7916,7 +7952,7 @@
 "2026-12-30"
 ],
 "/programs/purpose-basketball": [
-"381eb0ab4e",
+"47bce8581f",
 "2026-12-30"
 ],
 "/programs/putnam-recreation-youth-hoops": [
@@ -8008,7 +8044,7 @@
 "2026-12-30"
 ],
 "/programs/readington-recreation-basketball": [
-"61fe0d083d",
+"571ecc5573",
 "2026-12-30"
 ],
 "/programs/rebels-basketball-club": [
@@ -8048,7 +8084,7 @@
 "2026-12-30"
 ],
 "/programs/regina-coeli-cyo-basketball": [
-"07f77c9a7b",
+"360ffe0b0c",
 "2026-12-30"
 ],
 "/programs/rehoboth-youth-basketball-ryb": [
@@ -8132,7 +8168,7 @@
 "2026-12-30"
 ],
 "/programs/ridge-youth-sports-inc-rysi-girls-basketball": [
-"e93b9c5f39",
+"0c18ebe080",
 "2026-12-30"
 ],
 "/programs/ridgefield-basketball-association-rba": [
@@ -8160,7 +8196,7 @@
 "2026-12-30"
 ],
 "/programs/ring-city-elite": [
-"32b4fd8db0",
+"9c80435363",
 "2026-12-30"
 ],
 "/programs/ringgold-youth-basketball-association": [
@@ -8196,7 +8232,7 @@
 "2026-12-30"
 ],
 "/programs/river-crossing-ymca-hunterdon-county-deer-path-flemington-basketball": [
-"3c6483c30f",
+"72da6802b3",
 "2026-12-30"
 ],
 "/programs/river-valley-girls-basketball-league": [
@@ -8216,7 +8252,7 @@
 "2026-12-30"
 ],
 "/programs/robbinsville-basketball-league-rbl": [
-"3fb7f87f45",
+"ecf620dee6",
 "2026-12-30"
 ],
 "/programs/robert-morris-womens-basketball-elite-camp": [
@@ -8364,7 +8400,7 @@
 "2026-12-30"
 ],
 "/programs/saint-ann-cyo-basketball": [
-"1185b56f62",
+"8e48de232f",
 "2026-12-30"
 ],
 "/programs/saint-dominic-rec-basketball-league": [
@@ -8468,7 +8504,7 @@
 "2026-12-30"
 ],
 "/programs/saugerties-athletic-association-girls-only-league": [
-"7925b1224c",
+"5b0a5294d7",
 "2026-12-30"
 ],
 "/programs/saugus-girls-travel-basketball": [
@@ -8488,7 +8524,7 @@
 "2026-12-30"
 ],
 "/programs/sayreville-athletic-association-basketball": [
-"3d0a910f58",
+"8e22f5aeab",
 "2026-12-30"
 ],
 "/programs/schnecksville-playground-association-basketball": [
@@ -8664,7 +8700,7 @@
 "2026-12-30"
 ],
 "/programs/showtime-basketball": [
-"57f1fb769d",
+"7824b7939b",
 "2026-12-30"
 ],
 "/programs/shrewsbury-basketball-association-sba": [
@@ -8784,7 +8820,7 @@
 "2026-12-30"
 ],
 "/programs/somerville-recreation-winter-basketball": [
-"e37c681541",
+"bf24b1ef69",
 "2026-12-30"
 ],
 "/programs/sos-ballers": [
@@ -8800,11 +8836,11 @@
 "2026-12-30"
 ],
 "/programs/south-brunswick-pal-travel-basketball-sbpal": [
-"040b88eadc",
+"9e6b843518",
 "2026-12-30"
 ],
 "/programs/south-brunswick-parks-recreation-youth-basketball": [
-"541b50ad17",
+"b98c2bb3e6",
 "2026-12-30"
 ],
 "/programs/south-burlington-recreation-parks-youth-basketball": [
@@ -8864,7 +8900,7 @@
 "2026-12-30"
 ],
 "/programs/south-orange-family-ymca-girls-basketball": [
-"5e0df89a4c",
+"9b74136717",
 "2026-12-30"
 ],
 "/programs/south-orange-maplewood-travel-basketball-mapso": [
@@ -8880,7 +8916,7 @@
 "2026-12-30"
 ],
 "/programs/south-plainfield-recreation-travel-basketball": [
-"14632d7e02",
+"0e1168914b",
 "2026-12-30"
 ],
 "/programs/south-plymouth-youth-basketball-spyb": [
@@ -8888,7 +8924,7 @@
 "2026-12-30"
 ],
 "/programs/south-river-recreation-basketball": [
-"582ac0e196",
+"8ee78f6f4c",
 "2026-12-30"
 ],
 "/programs/south-shore-basketball-league-ssbl": [
@@ -8924,7 +8960,7 @@
 "2026-12-30"
 ],
 "/programs/southeast-recreation-youth-basketball-league": [
-"a10d201a05",
+"f971baeb04",
 "2026-12-30"
 ],
 "/programs/southeastern-connecticut-regional-girls-basketball-league": [
@@ -8996,7 +9032,7 @@
 "2026-12-30"
 ],
 "/programs/spotswood-charger-summer-camps-girls-basketball": [
-"8cb0820111",
+"0a573b21c8",
 "2026-12-30"
 ],
 "/programs/spring-ford-youth-basketball-sfyb": [
@@ -9116,7 +9152,7 @@
 "2026-12-30"
 ],
 "/programs/st-bernard-of-clairvaux-cym-cyo-basketball": [
-"dc42cdff4a",
+"afa181807a",
 "2026-12-30"
 ],
 "/programs/st-bernard-regional-catholic-school-cyo-girls-basketball": [
@@ -9140,11 +9176,11 @@
 "2026-12-30"
 ],
 "/programs/st-christopher-st-sylvia-cyo-basketball": [
-"138075cc72",
+"7615288ac5",
 "2026-12-30"
 ],
 "/programs/st-columba-cyo-basketball": [
-"a5d766f10c",
+"38e2a5994f",
 "2026-12-30"
 ],
 "/programs/st-cyril-of-jerusalem-cyo-basketball-jamison": [
@@ -9196,7 +9232,7 @@
 "2026-12-30"
 ],
 "/programs/st-gregory-the-great-cyo-basketball": [
-"5611e28478",
+"1b0d4705c3",
 "2026-12-30"
 ],
 "/programs/st-helena-cyo-basketball": [
@@ -9228,7 +9264,7 @@
 "2026-12-30"
 ],
 "/programs/st-johns-mahopac-cyo-basketball": [
-"4ef0210c4c",
+"54d3534cc1",
 "2026-12-30"
 ],
 "/programs/st-johns-sports-association-cyo-basketball": [
@@ -9284,7 +9320,7 @@
 "2026-12-30"
 ],
 "/programs/st-martin-de-porres-cyo-basketball": [
-"203d8a0856",
+"757fa0e724",
 "2026-12-30"
 ],
 "/programs/st-mary-magdalen-cyo-basketball": [
@@ -9304,7 +9340,7 @@
 "2026-12-30"
 ],
 "/programs/st-marys-cyo-basketball-washingtonville": [
-"66afd933f8",
+"6aecc2c442",
 "2026-12-30"
 ],
 "/programs/st-marys-franklin-cyo-basketball": [
@@ -9348,7 +9384,7 @@
 "2026-12-30"
 ],
 "/programs/st-raphael-holy-angels-sports-association-cyo": [
-"b34e601a0f",
+"0c2cc83a08",
 "2026-12-30"
 ],
 "/programs/st-rita-cyo-basketball-webster": [
@@ -9548,7 +9584,7 @@
 "2026-12-30"
 ],
 "/programs/sullivan-county-ballaz": [
-"120eec6998",
+"a4734c8517",
 "2026-12-30"
 ],
 "/programs/summit-basketball-club": [
@@ -9576,7 +9612,7 @@
 "2026-12-30"
 ],
 "/programs/suny-sullivan-boys-girls-basketball-camp": [
-"156523b7da",
+"4ee20f1fbf",
 "2026-12-30"
 ],
 "/programs/supreme-hoops-training": [
@@ -9700,7 +9736,7 @@
 "2026-12-30"
 ],
 "/programs/tcnj-womens-basketball-elite-clinics": [
-"b3ca7e2178",
+"40b094134a",
 "2026-12-30"
 ],
 "/programs/td-elite-basketball": [
@@ -9728,7 +9764,7 @@
 "2026-12-30"
 ],
 "/programs/team-finest-new-yorks-finest-athletes": [
-"0266d75360",
+"816d5a851f",
 "2026-12-30"
 ],
 "/programs/team-hines-basketball-academy": [
@@ -9848,7 +9884,7 @@
 "2026-12-30"
 ],
 "/programs/the-jump-goshen-sports-complex": [
-"6cee533dca",
+"fe05fbebf2",
 "2026-12-30"
 ],
 "/programs/the-lab-branford-wallingford": [
@@ -9856,7 +9892,7 @@
 "2026-12-30"
 ],
 "/programs/the-net-netsports": [
-"9348776fad",
+"dbd5a0fe6f",
 "2026-12-30"
 ],
 "/programs/the-pickleball-place-ct-hoops-lab-basketball-training": [
@@ -9912,7 +9948,7 @@
 "2026-12-30"
 ],
 "/programs/tiger-basketball-camp": [
-"478f72a9c4",
+"dee65f366e",
 "2026-12-30"
 ],
 "/programs/tim-welsh-basketball-camp": [
@@ -10004,7 +10040,7 @@
 "2026-12-30"
 ],
 "/programs/town-of-carmel-recreation-basketball": [
-"f74034eca3",
+"340a3b5a00",
 "2026-12-30"
 ],
 "/programs/town-of-clarkstown-parks-recreation-youth-basketball": [
@@ -10016,11 +10052,11 @@
 "2026-12-30"
 ],
 "/programs/town-of-east-fishkill-recreation-youth-basketball": [
-"01ed1dc01e",
+"1fe13c095e",
 "2026-12-30"
 ],
 "/programs/town-of-fallsburg-youth-basketball": [
-"712d314050",
+"c157329bcf",
 "2026-12-30"
 ],
 "/programs/town-of-greenwich-parks-recreation-basketball": [
@@ -10036,7 +10072,7 @@
 "2026-12-30"
 ],
 "/programs/town-of-newburgh-chadwick-hoop-stars-summer-camp": [
-"b331938a59",
+"bd17d3324e",
 "2026-12-30"
 ],
 "/programs/town-of-orangetown-parks-recreation-basketball-clinics-youth-open-gym": [
@@ -10044,11 +10080,11 @@
 "2026-12-30"
 ],
 "/programs/town-of-red-hook-recreation-girls-basketball": [
-"ad654a58a5",
+"0a9a76d8b1",
 "2026-12-30"
 ],
 "/programs/town-of-thompson-youth-basketball-leagues-free": [
-"609c9e1833",
+"cfdbc267bd",
 "2026-12-30"
 ],
 "/programs/town-of-tupper-lake-recreation-lil-ballers-basketball": [
@@ -10056,7 +10092,7 @@
 "2026-12-30"
 ],
 "/programs/town-of-ulster-biddy-basketball-league": [
-"09245f755d",
+"554703be66",
 "2026-12-30"
 ],
 "/programs/township-of-union-recreation-summer-basketball-league": [
@@ -10108,11 +10144,11 @@
 "2026-12-30"
 ],
 "/programs/triple-threat-basketball-training-academy": [
-"09f28b207e",
+"aba508543f",
 "2026-12-30"
 ],
 "/programs/triple-threat-elite-elite-girls-basketball": [
-"f1e45d23f3",
+"8eb3042d59",
 "2026-12-30"
 ],
 "/programs/triple-threat-hoops-aau": [
@@ -10148,7 +10184,7 @@
 "2026-12-30"
 ],
 "/programs/twin-athletics": [
-"7ab6613e6d",
+"a28426916d",
 "2026-12-30"
 ],
 "/programs/twin-tier-elite": [
@@ -10192,7 +10228,7 @@
 "2026-12-30"
 ],
 "/programs/undrafted-elite-basketball": [
-"4ab21ba32a",
+"97e687f3de",
 "2026-12-30"
 ],
 "/programs/unh-womens-basketball-camps-wildcat-junior-wildcat-elite": [
@@ -10208,7 +10244,7 @@
 "2026-12-30"
 ],
 "/programs/union-township-recreation-utrec-youth-basketball": [
-"3f188d6259",
+"17408a445a",
 "2026-12-30"
 ],
 "/programs/unionville-recreation-association-ura-basketball": [
@@ -10216,7 +10252,7 @@
 "2026-12-30"
 ],
 "/programs/united-aau-basketball-nextup-girls-west": [
-"a7e925470d",
+"4742e463df",
 "2026-12-30"
 ],
 "/programs/united-nj-east-united-aau-basketball": [
@@ -10436,7 +10472,7 @@
 "2026-12-30"
 ],
 "/programs/village-of-warwick-summer-recreation-basketball": [
-"6e8ff0412d",
+"2b7c0696f2",
 "2026-12-30"
 ],
 "/programs/villanova-university-womens-basketball-camp": [
@@ -10536,7 +10572,7 @@
 "2026-12-30"
 ],
 "/programs/warren-youth-basketball-association": [
-"6a195b892a",
+"3270e9cb90",
 "2026-12-30"
 ],
 "/programs/warrington-warwick-girls-basketball-wwgb": [
@@ -10788,7 +10824,7 @@
 "2026-12-30"
 ],
 "/programs/west-windsor-recreation-ultimate-girls-basketball-camp": [
-"a4c7f9a6d5",
+"4864b767f9",
 "2026-12-30"
 ],
 "/programs/westborough-recreation-youth-basketball": [
@@ -11120,7 +11156,7 @@
 "2026-12-30"
 ],
 "/programs/woodbridge-township-recreation-rec-basketball-league": [
-"789c1a9982",
+"e82c8edad3",
 "2026-12-30"
 ],
 "/programs/woodland-park-recreation-basketball": [

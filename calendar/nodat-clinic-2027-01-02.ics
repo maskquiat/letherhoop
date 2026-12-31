@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nodat-clinic-2027-01-02@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Season-Ready Skills Clinic (NODAT Training (No Days Off Training))
+LOCATION:St. Luke's School\, 377 N. Wilton Rd\, New Canaan
+DESCRIPTION:12:00 PM - 3:00 PM\, by grade\nDetails: https://www.nodattraining.com/clinics-1746645251234\nhttps://letherhoop.com/calendar
+URL:https://www.nodattraining.com/clinics-1746645251234
+END:VEVENT
+END:VCALENDAR

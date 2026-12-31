@@ -896,25 +896,6 @@
 "website": ""
 },
 {
-"name": "NSS Naturals AAU Basketball",
-"region": "Location not confirmed",
-"area": "Not stated",
-"type": "AAU club",
-"cat": "AAU / travel club",
-"girls": "Girls teams",
-"girlsOnly": false,
-"ages": "Not listed",
-"levels": [],
-"status": "Unverified",
-"statusText": "Unverified",
-"last": "",
-"evidence": "Listed in Prep Girls Hoops NY club database (no city given)",
-"source": "https://prepgirlshoops.com/new-york/clubs/club-programs/",
-"slug": "nss-naturals-aau-basketball",
-"locations": [],
-"website": ""
-},
-{
 "name": "Palisades Elite",
 "region": "Rockland",
 "area": "Rockland County (Rockland)",
@@ -5136,23 +5117,25 @@
 "website": "https://villageofwarwickny.gov/summer-recreation/"
 },
 {
-"name": "Orange County Heat - basketball training",
+"name": "Orange County Heat",
 "region": "Mid-Hudson",
 "area": "Goshen (The Jump, Goshen Sports Complex)",
-"type": "Training",
-"cat": "Training",
-"girls": "Co-ed",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
 "girlsOnly": false,
-"ages": "Ages 7-18",
+"ages": "Girls' AAU 10U-15U, co-ed 9U; training ages 7-18",
 "levels": [
-"Elementary"
+"Elementary",
+"Middle school",
+"High school"
 ],
 "status": "Active",
 "statusText": "Active",
-"last": "2026-27 season",
-"evidence": "Individual and group training; winter group training Nov 21, 2026 - Feb 14, 2027",
-"source": "https://www.orangecountyheat.org/training",
-"slug": "orange-county-heat-basketball-training",
+"last": "Dec 2026",
+"evidence": "Girls' AAU teams from 10U to 15U and a co-ed 9U team, with spring 2027 tryouts on February 27. Also runs individual and group training.",
+"source": "https://www.orangecountyheat.org/aau-basketball",
+"slug": "orange-county-heat",
 "lat": 41.3946,
 "lng": -74.3302,
 "geo": "town",
@@ -5167,7 +5150,10 @@
 "geo": "town"
 }
 ],
-"website": "https://www.orangecountyheat.org/training"
+"website": "https://www.orangecountyheat.org/",
+"alsoCats": [
+"Training"
+]
 },
 {
 "name": "The Jump (Goshen Sports Complex)",
@@ -126355,7 +126341,7 @@
 "geo": "town"
 },
 {
-"name": "Exodus NorthStar AAU Basketball",
+"name": "Exodus NorthStar AAU Basketball (NSS Naturals)",
 "state": "NY",
 "region": "Mid-Hudson",
 "area": "Poughkeepsie (Dutchess)",
@@ -126370,9 +126356,9 @@
 "status": "Active",
 "statusText": "Active",
 "last": "Dec 2026",
-"evidence": "Girls' AAU teams based in Poughkeepsie, partnered with Exodus NYC and NorthStar Sports. Plays national events including Nike Nationals. Tryout news and an interest form are on its X page.",
+"evidence": "Girls' AAU teams based in Poughkeepsie, partnered with Exodus NYC and NorthStar Sports. Also known as NorthStar Naturals. Plays national events including Nike Nationals. Tryout news and an interest form are on its X page.",
 "source": "https://x.com/NSSAAUBBALL",
-"slug": "exodus-northstar-aau-basketball",
+"slug": "exodus-northstar-aau-basketball-nss-naturals",
 "social": [
 {
 "name": "X",
@@ -126392,6 +126378,527 @@
 ],
 "lat": 41.6971,
 "lng": -73.8869,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
+},
+{
+"name": "NY Flight 845",
+"state": "NY",
+"region": "Mid-Hudson",
+"area": "Poughkeepsie (Dutchess)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": true,
+"ages": "Not listed; ask about age groups (16U team)",
+"levels": [
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Summer 2026",
+"evidence": "Nonprofit girls' travel program serving Poughkeepsie and Dutchess County, also known as Elite 40. Its 2026 schedule ran from April to August with events in New York, Atlantic City, Houston and Louisville.",
+"source": "https://www.nyflight845inc.org/",
+"slug": "ny-flight-845",
+"website": "https://www.nyflight845inc.org/",
+"email": "coachluck@nyflight845inc.org",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/nyflight845_e40"
+},
+{
+"name": "X",
+"url": "https://x.com/nyflight845"
+}
+],
+"locations": [
+{
+"town": "Poughkeepsie",
+"venue": "",
+"roles": [],
+"lat": 41.6971,
+"lng": -73.8869,
+"geo": "town",
+"home": true
+}
+],
+"lat": 41.6971,
+"lng": -73.8869,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
+},
+{
+"name": "6th Boro Hoops",
+"state": "NY",
+"region": "Westchester",
+"area": "Yonkers (Westchester)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Fall 2026",
+"evidence": "Girls' local AAU teams and a high school girls' travel program, plus skills clinics and camps. The girls' page lists the Fall 2026 season, with tryouts at Hackley School.",
+"source": "https://www.6thborohoops.com/girlsaau",
+"slug": "6th-boro-hoops",
+"website": "https://www.6thborohoops.com/girlsaau",
+"phone": "(914) 888-6574",
+"alsoCats": [
+"Training",
+"Camp or clinic"
+],
+"locations": [
+{
+"town": "Yonkers",
+"venue": "",
+"roles": [
+"Camps"
+],
+"lat": 40.9398,
+"lng": -73.87,
+"geo": "town",
+"home": true
+},
+{
+"town": "Rye",
+"venue": "Rye Country Day School",
+"roles": [
+"Training"
+],
+"lat": 40.9734,
+"lng": -73.6907,
+"geo": "town"
+},
+{
+"town": "Tarrytown",
+"venue": "Hackley School",
+"roles": [
+"Tryouts"
+],
+"lat": 41.0897,
+"lng": -73.844,
+"geo": "town"
+}
+],
+"lat": 40.9398,
+"lng": -73.87,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
+},
+{
+"name": "AUF Lady Hawks",
+"state": "NJ",
+"region": "Central Jersey",
+"area": "West Windsor (Mercer)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": true,
+"ages": "High school",
+"levels": [
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Jun 2026",
+"evidence": "Girls' high school AAU program that runs two to three teams a year. News and results are on its X page.",
+"source": "https://x.com/AauAuf",
+"slug": "auf-lady-hawks",
+"social": [
+{
+"name": "X",
+"url": "https://x.com/AauAuf"
+}
+],
+"locations": [
+{
+"town": "West Windsor",
+"venue": "",
+"roles": [],
+"lat": 40.2652,
+"lng": -74.7033,
+"geo": "town",
+"home": true
+}
+],
+"lat": 40.2652,
+"lng": -74.7033,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
+},
+{
+"name": "Central Jersey Hawks",
+"state": "NJ",
+"region": "Jersey Shore",
+"area": "Marlboro (Monmouth)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 10-12 (ask about younger teams)",
+"levels": [
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Dec 2026",
+"evidence": "Long-running AAU club, also called CJ Hawks. Its site lists three girls' teams for 2026, in grades 10 to 12. Check the practice gym with the club.",
+"source": "https://www.centraljerseyhawks.org/",
+"slug": "central-jersey-hawks",
+"website": "https://www.centraljerseyhawks.org/",
+"social": [
+{
+"name": "X (2027 girls' team)",
+"url": "https://x.com/CJHawks2027"
+}
+],
+"locations": [
+{
+"town": "Marlboro",
+"venue": "",
+"roles": [],
+"lat": 40.3182,
+"lng": -74.2639,
+"geo": "town",
+"home": true
+}
+],
+"lat": 40.3182,
+"lng": -74.2639,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
+},
+{
+"name": "PA Royals Basketball",
+"state": "PA",
+"region": "Philadelphia",
+"area": "Philadelphia (Philadelphia)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "High school (ask about younger teams)",
+"levels": [
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Sep 2026",
+"evidence": "Girls' and boys' AAU program. Posted girls' high school tryouts for the spring and summer 2027 season in September 2026.",
+"source": "https://x.com/PaRoyalsBball",
+"slug": "pa-royals-basketball",
+"social": [
+{
+"name": "X",
+"url": "https://x.com/PaRoyalsBball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/100064176374977"
+}
+],
+"locations": [
+{
+"town": "Philadelphia",
+"venue": "",
+"roles": [],
+"lat": 39.9984,
+"lng": -75.1468,
+"geo": "town",
+"home": true
+}
+],
+"lat": 39.9984,
+"lng": -75.1468,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
+},
+{
+"name": "PGH Legacy",
+"state": "PA",
+"region": "Pittsburgh & Western PA",
+"area": "Pittsburgh (Allegheny)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": true,
+"ages": "Grades 5-9 (ask about other grades)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Sep 2026",
+"evidence": "Girls' AAU teams in the Pittsburgh area. Tryouts for the 2027 season were announced for September 2026 at the Canonsburg Armory.",
+"source": "https://x.com/pghlegacy",
+"slug": "pgh-legacy",
+"social": [
+{
+"name": "X",
+"url": "https://x.com/pghlegacy"
+}
+],
+"locations": [
+{
+"town": "Pittsburgh",
+"venue": "",
+"roles": [],
+"lat": 40.4441,
+"lng": -79.9872,
+"geo": "town",
+"home": true
+},
+{
+"town": "Canonsburg",
+"venue": "Canonsburg Armory",
+"roles": [
+"Tryouts"
+],
+"lat": 40.2706,
+"lng": -80.1668,
+"geo": "town"
+}
+],
+"lat": 40.4441,
+"lng": -79.9872,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
+},
+{
+"name": "CT Spartans Elite Basketball",
+"state": "CT",
+"region": "Eastern CT",
+"area": "Lebanon (New London)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "10U and up; ask about current girls' teams",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Fall 2026",
+"evidence": "Boys' and girls' AAU club with a Fall 2026 season under way. Tryouts are held at Lebanon Middle School.",
+"source": "https://ctspartanselitebasketball.com/tryouts",
+"slug": "ct-spartans-elite-basketball",
+"website": "https://ctspartanselitebasketball.com/",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/Ctspartanselite"
+},
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/Ctspartanselite"
+},
+{
+"name": "X",
+"url": "https://x.com/CtSpartansElite"
+}
+],
+"locations": [
+{
+"town": "Lebanon",
+"venue": "Lebanon Middle School",
+"roles": [
+"Tryouts"
+],
+"lat": 41.636,
+"lng": -72.2126,
+"geo": "town",
+"home": true
+}
+],
+"lat": 41.636,
+"lng": -72.2126,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
+},
+{
+"name": "Patient Grind",
+"state": "NY",
+"region": "Rockland",
+"area": "Pearl River (Rockland)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Not listed; ask about girls' teams",
+"levels": [],
+"status": "Unverified",
+"statusText": "Unverified",
+"last": "",
+"evidence": "Basketball training and AAU teams. Its AAU page shows a girls' team, but nothing on the page is dated, so ask about the current season.",
+"source": "https://patient-grind.com/aau-travel/",
+"slug": "patient-grind",
+"website": "https://patient-grind.com/",
+"phone": "(914) 527-5544",
+"email": "info@patient-grind.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/patient.grind/"
+}
+],
+"alsoCats": [
+"Training"
+],
+"locations": [
+{
+"town": "Pearl River",
+"venue": "",
+"roles": [],
+"lat": 41.0629,
+"lng": -74.0159,
+"geo": "town",
+"home": true
+}
+],
+"lat": 41.0629,
+"lng": -74.0159,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
+},
+{
+"name": "NY Bread Dreamers",
+"state": "NY",
+"region": "NYC",
+"area": "Queens and the Bronx",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Ages 12-17",
+"levels": [
+"Middle school",
+"High school"
+],
+"status": "Unverified",
+"statusText": "Unverified",
+"last": "",
+"evidence": "Says it runs AAU travel teams for boys and girls ages 12 to 17. The X account opened in April 2026 and has no posts yet, so confirm before you go.",
+"source": "https://x.com/NYBREADDREAMERS",
+"slug": "ny-bread-dreamers",
+"phone": "(929) 771-4978",
+"social": [
+{
+"name": "X",
+"url": "https://x.com/NYBREADDREAMERS"
+}
+],
+"locations": [
+{
+"town": "Queens",
+"venue": "",
+"roles": [],
+"lat": 40.6855,
+"lng": -73.7914,
+"geo": "town",
+"home": true
+},
+{
+"town": "Bronx",
+"venue": "",
+"roles": [],
+"lat": 40.849,
+"lng": -73.8781,
+"geo": "town"
+}
+],
+"lat": 40.6855,
+"lng": -73.7914,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
+},
+{
+"name": "NODAT Training (No Days Off Training)",
+"state": "CT",
+"region": "Fairfield County",
+"area": "New Canaan (Fairfield)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Middle school and high school clinics; ask about other ages",
+"levels": [
+"Middle school",
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Dec 2026",
+"evidence": "Private, small-group, team and virtual training for players in Connecticut and New York. Its January 2027 clinics hold 15 of 30 spots in each session for girls. Ask about New York training locations.",
+"source": "https://www.nodattraining.com/clinics-1746645251234",
+"slug": "nodat-training-no-days-off-training",
+"website": "https://www.nodattraining.com/",
+"phone": "(203) 350-7676",
+"email": "steve@nodattraining.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/nodattraining_/"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/NODATTraining"
+},
+{
+"name": "X",
+"url": "https://x.com/StevenJNODAT"
+}
+],
+"alsoCats": [
+"Camp or clinic"
+],
+"locations": [
+{
+"town": "New Canaan",
+"venue": "St. Luke's School",
+"roles": [
+"Clinics"
+],
+"lat": 41.151,
+"lng": -73.4944,
+"geo": "town",
+"home": true
+},
+{
+"town": "East Hartford",
+"venue": "Pratt & Whitney Aircraft Club",
+"roles": [
+"Clinics"
+],
+"lat": 41.7638,
+"lng": -72.6141,
+"geo": "town"
+}
+],
+"lat": 41.151,
+"lng": -73.4944,
 "geo": "town",
 "addedBy": "ken",
 "added": "2026-12-30"

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:nodat-clinic-2027-01-03@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:No Luck Just Reps Clinic (NODAT Training (No Days Off Training))
+LOCATION:Pratt & Whitney Aircraft Club\, 200 Clement Rd\, East Hartford
+DESCRIPTION:3:00 PM - 6:00 PM\, by grade\nDetails: https://www.nodattraining.com/clinics-1746645251234\nhttps://letherhoop.com/calendar
+URL:https://www.nodattraining.com/clinics-1746645251234
+END:VEVENT
+END:VCALENDAR
