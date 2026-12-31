@@ -126353,5 +126353,47 @@
 "lat": 43.2955,
 "lng": -70.9669,
 "geo": "town"
+},
+{
+"name": "Exodus NorthStar AAU Basketball",
+"state": "NY",
+"region": "Mid-Hudson",
+"area": "Poughkeepsie (Dutchess)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "High school (17U; ask about younger teams)",
+"levels": [
+"High school"
+],
+"status": "Active",
+"statusText": "Active",
+"last": "Dec 2026",
+"evidence": "Girls' AAU teams based in Poughkeepsie, partnered with Exodus NYC and NorthStar Sports. Plays national events including Nike Nationals. Tryout news and an interest form are on its X page.",
+"source": "https://x.com/NSSAAUBBALL",
+"slug": "exodus-northstar-aau-basketball",
+"social": [
+{
+"name": "X",
+"url": "https://x.com/NSSAAUBBALL"
+}
+],
+"locations": [
+{
+"town": "Poughkeepsie",
+"venue": "",
+"roles": [],
+"lat": 41.6971,
+"lng": -73.8869,
+"geo": "town",
+"home": true
+}
+],
+"lat": 41.6971,
+"lng": -73.8869,
+"geo": "town",
+"addedBy": "ken",
+"added": "2026-12-30"
 }
 ]
