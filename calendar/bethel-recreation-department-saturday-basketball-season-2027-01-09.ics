@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:bethel-recreation-department-saturday-basketball-season-2027-01-09@letherhoop.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270307
+SUMMARY:2027 Saturday Basketball season (Bethel Recreation Department Saturday Basketball)
+LOCATION:Telstar Gymnasium\, Bethel
+DESCRIPTION:Saturday mornings (times by grade)\nDetails: https://bethelmaine.sportngin.com/register/form/951309778\nhttps://letherhoop.com/calendar
+URL:https://bethelmaine.sportngin.com/register/form/951309778
+END:VEVENT
+END:VCALENDAR

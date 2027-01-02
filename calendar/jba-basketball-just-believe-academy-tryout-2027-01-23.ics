@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:jba-basketball-just-believe-academy-tryout-2027-01-23@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Spring 2027 tryouts - girls sessions (JBA Basketball (Just Believe Academy))
+LOCATION:Kennebec Valley Community College\, 677 Skowhegan Road\, Fairfield
+DESCRIPTION:Girls grades 3-5 3:00-4:00 PM\; grades 6-8 4:00-5:00 PM\; grades 9-12 5:00-6:00 PM (boys earlier same day)\nDetails: https://jbabasketball.com\nhttps://letherhoop.com/calendar
+URL:https://jbabasketball.com
+END:VEVENT
+END:VCALENDAR

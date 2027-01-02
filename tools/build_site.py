@@ -50,7 +50,7 @@ REGION_ORDER = ['Mid-Hudson', 'Westchester', 'Rockland', 'NYC', 'Long Island', '
                 'North Jersey', 'Essex & Hudson', 'Morris & Union', 'Central Jersey', 'Jersey Shore', 'South Jersey',
                 'Fairfield County', 'New Haven County', 'Hartford County', 'Litchfield County', 'Eastern CT',
                 'Philadelphia', 'Philly Suburbs', 'Lehigh Valley', 'Northeast PA & Poconos', 'Central PA', 'North Central PA', 'Pittsburgh & Western PA', 'Erie & Northwest PA',
-                'Boston', 'North Shore & Merrimack Valley', 'Middlesex County', 'Metro South & South Shore', 'Worcester County', 'Southeast MA & Cape Cod', 'Western MA', 'Rhode Island', 'Vermont', 'Southern NH', 'Northern NH & the Lakes', 'Statewide',
+                'Boston', 'North Shore & Merrimack Valley', 'Middlesex County', 'Metro South & South Shore', 'Worcester County', 'Southeast MA & Cape Cod', 'Western MA', 'Rhode Island', 'Vermont', 'Southern NH', 'Northern NH & the Lakes', 'Southern Maine', 'Central & Midcoast Maine', 'Northern & Downeast Maine', 'Statewide',
                 'Location not confirmed']
 
 
@@ -217,13 +217,15 @@ REGION_ORDER = ["NYC", "Long Island", "Westchester", "Rockland", "Mid-Hudson", "
                 "North Jersey", "Essex & Hudson", "Morris & Union", "Central Jersey", "Jersey Shore", "South Jersey",
                 "Fairfield County", "New Haven County", "Hartford County", "Litchfield County", "Eastern CT",
                 "Philadelphia", "Philly Suburbs", "Lehigh Valley", "Northeast PA & Poconos", "Central PA", "North Central PA", "Pittsburgh & Western PA", "Erie & Northwest PA",
-                "Boston", "North Shore & Merrimack Valley", "Middlesex County", "Metro South & South Shore", "Worcester County", "Southeast MA & Cape Cod", "Western MA", "Rhode Island", "Vermont", "Southern NH", "Northern NH & the Lakes"]
-STATE_NAME = {"NY": "New York", "NJ": "New Jersey", "CT": "Connecticut", "PA": "Pennsylvania", "MA": "Massachusetts", "RI": "Rhode Island", "VT": "Vermont", "NH": "New Hampshire"}
+                "Boston", "North Shore & Merrimack Valley", "Middlesex County", "Metro South & South Shore", "Worcester County", "Southeast MA & Cape Cod", "Western MA", "Rhode Island", "Vermont", "Southern NH", "Northern NH & the Lakes",
+                "Southern Maine", "Central & Midcoast Maine", "Northern & Downeast Maine"]
+STATE_NAME = {"NY": "New York", "NJ": "New Jersey", "CT": "Connecticut", "PA": "Pennsylvania", "MA": "Massachusetts", "RI": "Rhode Island", "VT": "Vermont", "NH": "New Hampshire", "ME": "Maine"}
 REGION_STATE = {"North Jersey": "NJ", "Essex & Hudson": "NJ", "Morris & Union": "NJ", "Central Jersey": "NJ",
                 "Jersey Shore": "NJ", "South Jersey": "NJ", "Fairfield County": "CT", "New Haven County": "CT",
                 "Hartford County": "CT", "Litchfield County": "CT", "Eastern CT": "CT",
                 "Philadelphia": "PA", "Philly Suburbs": "PA", "Lehigh Valley": "PA", "Northeast PA & Poconos": "PA", "Central PA": "PA", "North Central PA": "PA", "Pittsburgh & Western PA": "PA", "Erie & Northwest PA": "PA",
-                "Boston": "MA", "North Shore & Merrimack Valley": "MA", "Middlesex County": "MA", "Metro South & South Shore": "MA", "Worcester County": "MA", "Southeast MA & Cape Cod": "MA", "Western MA": "MA", "Rhode Island": "RI", "Vermont": "VT", "Southern NH": "NH", "Northern NH & the Lakes": "NH"}
+                "Boston": "MA", "North Shore & Merrimack Valley": "MA", "Middlesex County": "MA", "Metro South & South Shore": "MA", "Worcester County": "MA", "Southeast MA & Cape Cod": "MA", "Western MA": "MA", "Rhode Island": "RI", "Vermont": "VT", "Southern NH": "NH", "Northern NH & the Lakes": "NH",
+                "Southern Maine": "ME", "Central & Midcoast Maine": "ME", "Northern & Downeast Maine": "ME"}
 COVER = "New York"  # set in main() from the states that have listings
 
 
@@ -279,6 +281,9 @@ REGION_NOTE = {
     "Rhode Island": "Providence, Warwick, Cranston, Newport, South County and the East Bay",
     "Southern NH": "Manchester, Nashua, Concord, Salem, Portsmouth and the Seacoast, Dover, Rochester and Keene",
     "Northern NH & the Lakes": "Laconia and the Lakes Region, Conway, Plymouth, Lebanon, Hanover, Claremont, Littleton and Berlin",
+    "Southern Maine": "Portland, South Portland, Saco, Biddeford, Brunswick and York and Cumberland counties",
+    "Central & Midcoast Maine": "Lewiston, Auburn, Augusta, Waterville, Farmington, Skowhegan, Bath, Rockland and Belfast",
+    "Northern & Downeast Maine": "Bangor, Orono, Dover-Foxcroft, Ellsworth, Bar Harbor, Calais, Houlton, Presque Isle and Caribou",
     "Vermont": "Burlington, Montpelier, Rutland, the Northeast Kingdom, the Upper Valley and Brattleboro",
 }
 CAT_ORDER = ["AAU / travel club", "Town travel", "CYO", "Rec league", "Training", "Camp or clinic", "Other"]
@@ -297,7 +302,7 @@ def region_slug(r):
     return re.sub(r"[^a-z0-9]+", "-", r.lower()).strip("-")
 
 
-STATE_CODES = ["NY", "NJ", "CT", "PA", "MA", "RI", "VT", "NH"]
+STATE_CODES = ["NY", "NJ", "CT", "PA", "MA", "RI", "VT", "NH", "ME"]
 
 
 def state_slug(code):
@@ -316,7 +321,7 @@ def state_crumb(code):
 def with_state(region):
     """'Rockland, NY', but 'Western NY' and 'North Jersey' already say it."""
     code = region_state(region)
-    said = region == STATE_NAME[code] or re.search(rf"\b{code}\b|NYC|Jersey|Philadelphia|Philly|Pittsburgh", region)
+    said = region == STATE_NAME[code] or re.search(rf"\b{code}\b|NYC|Jersey|Philadelphia|Philly|Pittsburgh|Maine", region)
     return region if said else f"{region}, {code}"
 
 

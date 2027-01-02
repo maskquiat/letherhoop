@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:maine-firecrackers-famon3-tryout-2027-01-08@letherhoop.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Spring 2027 tryouts grades 3-6 (Maine Firecrackers (FAMon3))
+LOCATION:SoFive\, Saco
+DESCRIPTION:Grades 3-4 6:00 PM\; Grades 5-6 7:15 PM\; $20\nDetails: https://app.smore.com/n/7vbey-the-famon3-huddle-holiday-edition\nhttps://letherhoop.com/calendar
+URL:https://app.smore.com/n/7vbey-the-famon3-huddle-holiday-edition
+END:VEVENT
+END:VCALENDAR

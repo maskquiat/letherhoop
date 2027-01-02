@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:fort-kent-recreation-parks-youth-basketball-season-2027-01-05@letherhoop.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Grades 1-3 Co-ed Basketball (Fort Kent Recreation & Parks Youth Basketball)
+LOCATION:Fort Kent Elementary School
+DESCRIPTION:Tue & Thu 4-5pm in January 2027\nDetails: https://www.facebook.com/permalink.php?story_fbid=pfbid0Rmg9Vb5nPoGiGD77JqKKAHXK1ecSootUCN9XDosVvYCPqkkSDKACY4gwjfTFc8HCl&id=100067542742982\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid0Rmg9Vb5nPoGiGD77JqKKAHXK1ecSootUCN9XDosVvYCPqkkSDKACY4gwjfTFc8HCl&id=100067542742982
+END:VEVENT
+END:VCALENDAR

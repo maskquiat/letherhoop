@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:breakthrough-basketball-camp-saco-camp-2027-07-13@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270716
+SUMMARY:Essential Skills Basketball Camp (Breakthrough Basketball Camp - Saco)
+LOCATION:Maine Sports Arena\, Saco
+DESCRIPTION:9:00 AM-3:00 PM\nDetails: https://www.breakthroughbasketball.com/camps/basketball-camp/saco-me\nhttps://letherhoop.com/calendar
+URL:https://www.breakthroughbasketball.com/camps/basketball-camp/saco-me
+END:VEVENT
+END:VCALENDAR

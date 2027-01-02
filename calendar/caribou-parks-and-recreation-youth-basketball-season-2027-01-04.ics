@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:caribou-parks-and-recreation-youth-basketball-season-2027-01-04@letherhoop.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270304
+SUMMARY:Grades 4-6 Girls Basketball (Caribou Parks and Recreation Youth Basketball)
+LOCATION:Caribou Wellness & Recreation Center
+DESCRIPTION:Mon & Wed 3-4:15pm\nDetails: https://www.caribourec.org/wp-content/uploads/2026-2027-WINTER-SPRING-PROGRAMS-.pdf\nhttps://letherhoop.com/calendar
+URL:https://www.caribourec.org/wp-content/uploads/2026-2027-WINTER-SPRING-PROGRAMS-.pdf
+END:VEVENT
+END:VCALENDAR

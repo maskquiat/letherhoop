@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:lewiston-recreation-youth-basketball-jr-blue-devils-season-2027-01-02@letherhoop.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270207
+SUMMARY:Jr. Blue Devils game dates (Saturdays) (Lewiston Recreation Youth Basketball (Jr. Blue Devils))
+LOCATION:Lewiston Armory Gymnasium\, Lewiston
+DESCRIPTION:\nDetails: https://lewistonme.myrec.com/info/activities/program_details.aspx?ProgramID=29888\nhttps://letherhoop.com/calendar
+URL:https://lewistonme.myrec.com/info/activities/program_details.aspx?ProgramID=29888
+END:VEVENT
+END:VCALENDAR
