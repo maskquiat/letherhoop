@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:maine-xlp-basketball-tryout-2027-01-18@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Maine XLP Spring Assessments (Maine XLP Basketball)
+LOCATION:Cheverus High School\, 267 Ocean Ave\, Portland
+DESCRIPTION:Girls grades 4-6 2:00-3:30 PM\; grades 7-8 court 2\; $20\nDetails: https://www.instagram.com/p/DhRKXEkym29/\nhttps://letherhoop.com/calendar
+URL:https://www.instagram.com/p/DhRKXEkym29/
+END:VEVENT
+END:VCALENDAR

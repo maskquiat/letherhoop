@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:tgk-athletics-tryout-2027-01-17@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:TGK Spring AAU evaluation (TGK Athletics)
+LOCATION:St. James Gymnasium\, 11 Green St\, Biddeford
+DESCRIPTION:3:00-7:00 PM\; Girls grades 3-5 3:45 PM\, 6-8 5:00 PM\, high school 6:15 PM\nDetails: https://www.facebook.com/thegrindknows/posts/pfbid0vBDJxWRJBkt3EvEYer2qQzfckVq4WeFjxnVbbgnHFppzVexqTH6sLCUWvHrFDH3Ml\nhttps://letherhoop.com/calendar
+URL:https://www.facebook.com/thegrindknows/posts/pfbid0vBDJxWRJBkt3EvEYer2qQzfckVq4WeFjxnVbbgnHFppzVexqTH6sLCUWvHrFDH3Ml
+END:VEVENT
+END:VCALENDAR

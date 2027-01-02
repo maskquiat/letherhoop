@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:brunswick-parks-recreation-youth-basketball-clinic-2027-03-06@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270328
+SUMMARY:Special Olympics Basketball (youth with disabilities\, free) (Brunswick Parks & Recreation Youth Basketball)
+LOCATION:Harriet Beecher Stowe School Gym\, Brunswick
+DESCRIPTION:Saturdays 1:00-1:45 PM\nDetails: https://www.brunswickme.gov/DocumentCenter/View/13074/FINAL-2027-Winter-Brochure\nhttps://letherhoop.com/calendar
+URL:https://www.brunswickme.gov/DocumentCenter/View/13074/FINAL-2027-Winter-Brochure
+END:VEVENT
+END:VCALENDAR

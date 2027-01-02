@@ -48,8 +48,17 @@ if __name__=='__main__':
 
 
 # ---- Any supported state (added for New Jersey, Dec 2026) ----
-STATE_NAMES = {'NY': 'New York', 'NJ': 'New Jersey', 'CT': 'Connecticut', 'PA': 'Pennsylvania', 'MA': 'Massachusetts', 'RI': 'Rhode Island', 'VT': 'Vermont', 'NH': 'New Hampshire'}
+STATE_NAMES = {'NY': 'New York', 'NJ': 'New Jersey', 'CT': 'Connecticut', 'PA': 'Pennsylvania', 'MA': 'Massachusetts', 'RI': 'Rhode Island', 'VT': 'Vermont', 'NH': 'New Hampshire', 'ME': 'Maine'}
 _by_state = {}
+# Towns with no ZIP code city of their own.
+EXTRA_TOWNS = {'ME': {
+    'arrowsic': (43.866, -69.783), 'arundel': (43.383, -70.478), 'chelsea': (44.25, -69.717), 'china': (44.479, -69.517), 'clifton': (44.817, -68.517),
+    'cumberland': (43.796, -70.259), 'dayton': (43.549, -70.576), 'dedham': (44.692, -68.662), 'dover-foxcroft': (45.183, -69.227), 'embden': (44.911, -69.95),
+    'fayette': (44.409, -70.033), 'glenburn': (44.917, -68.853), 'hermon': (44.81, -68.913), 'hodgdon': (46.054, -67.867), 'hollis': (43.608, -70.593),
+    'lamoine': (44.494, -68.317), 'lyman': (43.505, -70.638), 'mercer': (44.678, -69.933), 'moscow': (45.083, -69.883), 'newburgh': (44.725, -69.016),
+    'newfield': (43.648, -70.847), 'pittston': (44.222, -69.756), 'sidney': (44.413, -69.729), 'south gardiner': (44.178, -69.762), 'st. agatha': (47.243, -68.31),
+    'st. albans': (44.91, -69.41), 'st. george': (44.018, -69.198), 'tremont': (44.254, -68.41), 'trenton': (44.439, -68.37), 'veazie': (44.839, -68.705),
+    'wales': (44.167, -70.065), 'west bath': (43.879, -69.855), 'west gardiner': (44.229, -69.842)}}
 
 
 def tables(state):
@@ -91,7 +100,9 @@ def geo_state(town, county_text, state):
                 if (cand, c) in in_county:
                     return in_county[(cand, c)], 'town'
         for cand in cands:
-            if cand in cities and not ctys:
+            if cand in EXTRA_TOWNS.get(state, {}):
+                return EXTRA_TOWNS[state][cand], 'town'
+            if cand in cities and (not ctys or state == 'ME'):  # leagues and clubs often serve towns in the next county
                 return cities[cand], 'town'
     for c in ctys:
         if c in counties_:

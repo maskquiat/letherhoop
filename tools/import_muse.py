@@ -75,6 +75,13 @@ for c in "hillsborough,rockingham,merrimack,strafford,cheshire".split(","):
     REGION[("NH", c)] = "Southern NH"
 for c in "belknap,carroll,grafton,sullivan,coos".split(","):
     REGION[("NH", c)] = "Northern NH & the Lakes"
+for r, cs in {
+    "Southern Maine": "york,cumberland",
+    "Central & Midcoast Maine": "androscoggin,kennebec,oxford,franklin,somerset,sagadahoc,lincoln,knox,waldo",
+    "Northern & Downeast Maine": "penobscot,piscataquis,aroostook,hancock,washington",
+}.items():
+    for c in cs.split(","):
+        REGION[("ME", c)] = r
 
 CATS = ["AAU / travel club", "Town travel", "Rec league", "CYO", "Training", "Camp or clinic", "Other"]
 LEVELS = ["Elementary", "Middle school", "High school"]
@@ -183,7 +190,7 @@ def socials(r):
 
 def state_of(r):
     s = (r.get("state") or "NY").strip().upper()
-    return s if s in ("NY", "NJ", "CT", "PA", "MA", "RI", "VT", "NH") else "NY"
+    return s if s in ("NY", "NJ", "CT", "PA", "MA", "RI", "VT", "NH", "ME") else "NY"
 
 
 def locate(town, cty, state="NY"):

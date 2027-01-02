@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:bethel-recreation-department-saturday-basketball-deadline-2027-01-04@letherhoop.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Register by for best pricing (2027 Saturday Basketball) (Bethel Recreation Department Saturday Basketball)
+LOCATION:Bethel / Telstar Gymnasium
+DESCRIPTION:\nDetails: https://bethelmaine.sportngin.com/register/form/951309778\nhttps://letherhoop.com/calendar
+URL:https://bethelmaine.sportngin.com/register/form/951309778
+END:VEVENT
+END:VCALENDAR

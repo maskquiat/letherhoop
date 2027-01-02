@@ -126902,5 +126902,7074 @@
 "geo": "town",
 "addedBy": "ken",
 "added": "2026-12-30"
+},
+{
+"name": "Basketball Maine (Maine Hoops)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Clinics for grades 4-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Clinics, shooting school, open gym and Maine Hoops tournaments with girls divisions. Runs The Maine Basketball League.",
+"source": "https://www.basketballmaine.com/teams-leagues",
+"slug": "basketball-maine-maine-hoops",
+"locations": [
+{
+"town": "Portland",
+"venue": "Maine Basketball Academy; Portland Sports Complex",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+},
+{
+"town": "Saco",
+"venue": "SoFive and Maine Sports Arena",
+"roles": [],
+"lat": 43.5209,
+"lng": -70.4546,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic",
+"Other"
+],
+"website": "https://www.basketballmaine.com/teams-leagues",
+"phone": "207-749-9492",
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "Blue Wave Basketball (Blue Wave Elite)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 2-12; girls' assessments grades 3-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Boys and girls AAU/travel club based at Maine Basketball Academy; spring assessments by grade band.",
+"source": "https://www.bluewavebasketball.com/site/register/register?EventID=22885",
+"slug": "blue-wave-basketball-blue-wave-elite",
+"locations": [
+{
+"town": "Portland",
+"venue": "Maine Basketball Academy, 631 Stevens Ave; Portland Sports Complex, 512 Warren Ave",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://www.bluewavebasketball.com",
+"phone": "207-329-2565",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/bluewave.basketball"
+}
+],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "Cape Hoops / Cape Elizabeth Community Services Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Cape Elizabeth (Cumberland)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Saturday skills sessions for grades 3-6, town rec travel teams, and Cape Hoops club travel teams in The Maine Basketball League.",
+"source": "https://www.capecommunityservices.org/2025-26-basketball/",
+"slug": "cape-hoops-cape-elizabeth-community-services-basketball",
+"locations": [
+{
+"town": "Cape Elizabeth",
+"venue": "Cape Elizabeth school gyms; Falmouth High School; South Portland and Scarborough gyms",
+"roles": [],
+"lat": 43.6017,
+"lng": -70.2301,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league",
+"Camp or clinic"
+],
+"website": "https://www.capecommunityservices.org/2025-26-basketball/",
+"lat": 43.6017,
+"lng": -70.2301,
+"geo": "town"
+},
+{
+"name": "Cheverus Girls Basketball Camp",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 2-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Girls' summer basketball camp week at Cheverus High School with skill work and games. Registration for summer 2027 opened in December 2026.",
+"source": "https://www.cheverus.org/student-life/summer-at-cheverus-2/",
+"slug": "cheverus-girls-basketball-camp",
+"locations": [
+{
+"town": "Portland",
+"venue": "Cheverus High School, 267 Ocean Ave",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.cheverus.org/student-life/summer-at-cheverus-2/",
+"email": "summer@cheverus.org",
+"phone": "(207) 774-6238",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/cheverus"
+}
+],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "Cumberland Recreation Youth Basketball (Greely / CNY)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Cumberland (Cumberland)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town league with separate girls' teams and Saturday games at Greely Middle School. Greely girls' travel teams also play in The Maine Basketball League. Serves Cumberland and North Yarmouth.",
+"source": "https://anc.apm.activecommunities.com/cumberlandeducationrec/activity/search/detail/7259?onlineSiteId=0&from_original_cui=true",
+"slug": "cumberland-recreation-youth-basketball-greely-cny",
+"locations": [
+{
+"town": "Cumberland",
+"venue": "Greely Middle School gym; Greely High School Commons gym",
+"roles": [],
+"lat": 43.796,
+"lng": -70.259,
+"geo": "town",
+"home": true
+},
+{
+"town": "North Yarmouth",
+"venue": "NYCC Gym (North Yarmouth)",
+"roles": [],
+"lat": 43.8579,
+"lng": -70.2341,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://anc.apm.activecommunities.com/cumberlandeducationrec/activity/search/detail/7259?onlineSiteId=0&from_original_cui=true",
+"phone": "207-829-2208",
+"lat": 43.796,
+"lng": -70.259,
+"geo": "town"
+},
+{
+"name": "Future Stars Basketball Camp at University of Southern Maine (Portland)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 6-16",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Summer 2026",
+"evidence": "Weekly summer basketball day camp sessions 9 AM-4 PM at USM Portland, grouped by age/ability.",
+"source": "https://www.fscamps.com/portland/basketball-camp",
+"slug": "future-stars-basketball-camp-at-university-of-southern-maine-portland",
+"locations": [
+{
+"town": "Portland",
+"venue": "University of Southern Maine, 66 Falmouth Street",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://www.fscamps.com/portland/basketball-camp",
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "GNG Youth Basketball Association",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Gray (Cumberland)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Basketball for Gray and New Gloucester, November to February. Girls' teams play in the Windham and Falmouth leagues and The Maine Basketball League.",
+"source": "https://www.gngyba.org/",
+"slug": "gng-youth-basketball-association",
+"locations": [
+{
+"town": "Gray",
+"venue": "",
+"roles": [],
+"lat": 43.8942,
+"lng": -70.3429,
+"geo": "town",
+"home": true
+},
+{
+"town": "New Gloucester",
+"venue": "",
+"roles": [],
+"lat": 43.9608,
+"lng": -70.2974,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://www.gngyba.org/",
+"lat": 43.8942,
+"lng": -70.3429,
+"geo": "town"
+},
+{
+"name": "Gorham Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Gorham (Cumberland)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town youth basketball. Gorham girls' travel teams in grades 4-8 play in The Maine Basketball League.",
+"source": "https://basketball.exposureevents.com/276627/the-maine-basketball-league/documents/schedule?layout=court",
+"slug": "gorham-recreation-youth-basketball",
+"locations": [
+{
+"town": "Gorham",
+"venue": "Gorham school gyms",
+"roles": [],
+"lat": 43.6843,
+"lng": -70.468,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://gorhamme.myrec.com/",
+"lat": 43.6843,
+"lng": -70.468,
+"geo": "town"
+},
+{
+"name": "Holistic Hoops",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Gorham (Cumberland)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 5-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Fall 2026",
+"evidence": "Girls' AAU teams plus summer 3v3, skills, performance and mindset training at USM Gorham.",
+"source": "https://www.instagram.com/p/DTlOu5ij7GS/",
+"slug": "holistic-hoops",
+"locations": [
+{
+"town": "Gorham",
+"venue": "University of Southern Maine Hill Gym, 37 College Ave",
+"roles": [],
+"lat": 43.6843,
+"lng": -70.468,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/holistichoops33"
+}
+],
+"lat": 43.6843,
+"lng": -70.468,
+"geo": "town"
+},
+{
+"name": "Hoop Camp (Hoop Basketball Camp)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Casco (Cumberland)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Girls' overnight camp grades 5-10; co-ed day camp",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Summer 2026",
+"evidence": "Sleepaway basketball camp on Pleasant Lake in Casco, with girls' overnight sessions and a co-ed day camp.",
+"source": "https://hoopcamp.org/",
+"slug": "hoop-camp-hoop-basketball-camp",
+"locations": [
+{
+"town": "Casco",
+"venue": "1 Hoop Camp Drive, Casco (Pleasant Lake)",
+"roles": [],
+"lat": 43.9596,
+"lng": -70.526,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://hoopcamp.org/",
+"lat": 43.9596,
+"lng": -70.526,
+"geo": "town"
+},
+{
+"name": "Jr. Celtics Academy Summer Camp - South Portland",
+"state": "ME",
+"region": "Southern Maine",
+"area": "South Portland (Cumberland)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 7-14",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "",
+"evidence": "Boston Celtics youth academy summer camp weeks at The Point Community Center. Check the 2027 weeks with Jr. Celtics Academy before you plan.",
+"source": "https://basketballtrainer.com/portland-me-basketball-camps/",
+"slug": "jr-celtics-academy-summer-camp-south-portland",
+"locations": [
+{
+"town": "South Portland",
+"venue": "The Point Community Center",
+"roles": [],
+"lat": 43.6318,
+"lng": -70.2709,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://www.nba.com/celtics/jrceltics",
+"lat": 43.6318,
+"lng": -70.2709,
+"geo": "town"
+},
+{
+"name": "Maine XLP Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 4-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Boys' and girls' AAU club with spring assessments. Girls' teams played in fall 2026 tournaments.",
+"source": "https://www.instagram.com/p/DhRKXEkym29/",
+"slug": "maine-xlp-basketball",
+"locations": [
+{
+"town": "Portland",
+"venue": "512 Warren Ave; Cheverus High School, 267 Ocean Ave, Portland (assessments)",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.xlpbasketball.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/mainexlpbasketball"
+}
+],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "MP4 Basketball Training",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 4-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Summer 2026",
+"evidence": "Basketball training sessions, memberships, VertiMax and summer camps at Maine Basketball Academy.",
+"source": "https://www.mp4basketballtraining.com/",
+"slug": "mp4-basketball-training",
+"locations": [
+{
+"town": "Portland",
+"venue": "Maine Basketball Academy, 631 Stevens Ave",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.mp4basketballtraining.com/",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/mp4basketballtraining"
+}
+],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "Naples Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Naples (Cumberland)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"last": "",
+"evidence": "Town youth basketball: K fundamentals, grades 1-2 skill/small-sided play, grades 3-4 and 5-6 team league with separate boys/girls divisions, Saturday games vs neighboring towns, round-robin/postseason tournament.",
+"source": "https://seemylegacy.com/pages/spotlights-community-sign-ups-naples-youth-basketball-registration",
+"slug": "naples-recreation-youth-basketball",
+"locations": [
+{
+"town": "Naples",
+"venue": "",
+"roles": [],
+"lat": 43.9681,
+"lng": -70.5988,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://www.townofnaples.org/",
+"lat": 43.9681,
+"lng": -70.5988,
+"geo": "town"
+},
+{
+"name": "Ole Port Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Volunteer-run Portland travel basketball with fall assessments. Teams play in The Maine Basketball League or the Falmouth 3rd/4th grade league from mid-November to mid-February.",
+"source": "https://www.oleportbasketball.com/",
+"slug": "ole-port-basketball",
+"locations": [
+{
+"town": "Portland",
+"venue": "Portland gyms (practices); games Portland, Saco and local towns",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.oleportbasketball.com/",
+"email": "oleportbasketball@gmail.com",
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "Portland Parks, Recreation and Facilities Youth Basketball (Jr. Celtics Academy Gallagher/Caldwell)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-6 (Gallagher 1-4; Caldwell 5-6)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "City rec youth basketball in partnership with Jr. Celtics Academy; girls, boys and co-ed options by neighborhood region.",
+"source": "https://portlandme.myrec.com/info/activities/program_details.aspx?ProgramID=30535",
+"slug": "portland-parks-recreation-and-facilities-youth-basketball-jr-celtics-a",
+"locations": [
+{
+"town": "Portland",
+"venue": "Portland school gyms; Riverton Community Center; East End Community Center",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://portlandme.myrec.com/info/activities/program_details.aspx?ProgramID=30535",
+"email": "recreation@portlandmaine.gov",
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "Raymond Parks and Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Raymond (Cumberland)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Elementary grades and grades 7-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town youth basketball with Saturday games from December. Includes a grades 7-8 development league for girls and boys.",
+"source": "https://myemail.constantcontact.com/December-Flyer--Make-It-a-December-to-Remember-with-Raymond-Parks-and-Recreation.html?soid=1142139019226&aid=nvLa7IgeUp4",
+"slug": "raymond-parks-and-recreation-youth-basketball",
+"locations": [
+{
+"town": "Raymond",
+"venue": "Raymond Elementary School; Jordan-Small Middle School",
+"roles": [],
+"lat": 43.9219,
+"lng": -70.4498,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://raymond.recdesk.com/",
+"lat": 43.9219,
+"lng": -70.4498,
+"geo": "town"
+},
+{
+"name": "RSU5 Community Programs Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Freeport (Cumberland)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8 (rec 3-6; travel 5-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Rec league for grades 3-6 and travel teams for grades 5-8, serving Freeport, Durham and Pownal. Girls' travel teams play in The Maine Basketball League.",
+"source": "https://rsu5cp.myrec.com/info/calendar/list.aspx?FacilityID=14721&AreaID=14726",
+"slug": "rsu5-community-programs-youth-basketball",
+"locations": [
+{
+"town": "Freeport",
+"venue": "Freeport High School; Freeport Middle School",
+"roles": [],
+"lat": 43.857,
+"lng": -70.1031,
+"geo": "town",
+"home": true
+},
+{
+"town": "Durham",
+"venue": "Durham Community School",
+"roles": [],
+"lat": 43.9614,
+"lng": -70.1308,
+"geo": "town"
+},
+{
+"town": "Pownal",
+"venue": "Mast Landing School",
+"roles": [],
+"lat": 43.8945,
+"lng": -70.1835,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://rsu5cp.myrec.com/info/calendar/list.aspx?FacilityID=14721&AreaID=14726",
+"email": "cp@rsu5.org",
+"lat": 43.857,
+"lng": -70.1031,
+"geo": "town"
+},
+{
+"name": "Saint Joseph's College Monks Basketball Camps",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Standish (Cumberland)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Day camp grades 1-8 boys and girls; high school girls team camp",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Summer 2026",
+"evidence": "Summer day camps for boys and girls at the Alfond Center in Standish, plus a high school girls' team camp.",
+"source": "https://gomonks.com/news/2026/6/8/general-join-the-monks-this-summer-2026-sports-camps-information.aspx",
+"slug": "saint-josephs-college-monks-basketball-camps",
+"locations": [
+{
+"town": "Standish",
+"venue": "Alfond Center, Saint Joseph's College",
+"roles": [],
+"lat": 43.8142,
+"lng": -70.4807,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://gomonks.com/news/2026/6/8/general-join-the-monks-this-summer-2026-sports-camps-information.aspx",
+"lat": 43.8142,
+"lng": -70.4807,
+"geo": "town"
+},
+{
+"name": "Scarborough Community Services Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Scarborough (Cumberland)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 5-6; grades 9-12 co-ed; ask about other grades",
+"levels": [
+"Elementary",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town youth basketball. Grades 5-6 teams play nearby towns on Saturdays, and Scarborough girls' teams play in The Maine Basketball League. Co-ed rec league for grades 9-12.",
+"source": "https://somecatesre.com/blog/scarboroughs-holiday-season-runs-on-three-weekends-and-december-5-is-the-busiest",
+"slug": "scarborough-community-services-youth-basketball",
+"locations": [
+{
+"town": "Scarborough",
+"venue": "Scarborough school gyms",
+"roles": [],
+"lat": 43.5835,
+"lng": -70.3457,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"phone": "207-730-4150",
+"lat": 43.5835,
+"lng": -70.3457,
+"geo": "town"
+},
+{
+"name": "South Portland Parks, Recreation & Waterfront Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "South Portland (Cumberland)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-8 (1-2, 3-4, 5-6, 7-8 leagues)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "City rec basketball leagues with separate girls and boys divisions; Saturday games grades 1-6, Wednesday nights grades 7-8; summer camps including Lil' Red Riot Hoopers K-2.",
+"source": "http://southportlandme.myrec.com/documents/Player__Parent_Handbook_-_Grade_1-2_Rec_Basketball_2026-2027_05a37f66-bd6c-40a9-a2d1-4f466c18d244.pdf",
+"slug": "south-portland-parks-recreation-waterfront-youth-basketball",
+"locations": [
+{
+"town": "South Portland",
+"venue": "South Portland Community Center; South Portland elementary schools; Redbank",
+"roles": [],
+"lat": 43.6318,
+"lng": -70.2709,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://southportlandme.myrec.com/",
+"phone": "(207) 767-7650",
+"lat": 43.6318,
+"lng": -70.2709,
+"geo": "town"
+},
+{
+"name": "Standish Parks & Recreation Girls Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Standish (Cumberland)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Not listed",
+"levels": [],
+"status": "Likely active",
+"last": "",
+"evidence": "Town rec girls basketball using volunteer coaches, with town-provided location, practice/game schedule and coaching guidelines.",
+"source": "https://standishme.myrec.com/info/activities/program_details.aspx?ProgramID=28791",
+"slug": "standish-parks-recreation-girls-basketball",
+"locations": [
+{
+"town": "Standish",
+"venue": "",
+"roles": [],
+"lat": 43.8142,
+"lng": -70.4807,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://standishme.myrec.com/info/activities/program_details.aspx?ProgramID=28791",
+"phone": "207-642-2875",
+"lat": 43.8142,
+"lng": -70.4807,
+"geo": "town"
+},
+{
+"name": "The DRIP Academy",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 3-high school",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Girls-only fall and spring AAU, camps, 1-on-1 and strength training.",
+"source": "https://www.thedripacademy.org/",
+"slug": "the-drip-academy",
+"locations": [
+{
+"town": "Portland",
+"venue": "",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic"
+],
+"website": "https://www.thedripacademy.org/",
+"email": "thedripacademy.basketball@gmail.com",
+"phone": "(207) 620-6393",
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "The Maine Basketball League (TMBL)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "Other",
+"cat": "Other",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 4-8 (3rd graders play up to 4th)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Town and community travel league run by Basketball Maine, with two sessions and playoffs from November to February. Families join through their own town program. Also runs a winter 3v3 league in Saco.",
+"source": "https://www.basketballmaine.com/teams-leagues",
+"slug": "the-maine-basketball-league-tmbl",
+"locations": [
+{
+"town": "Portland",
+"venue": "Maine Basketball Academy and Portland Sports Complex (Portland); Cheverus (Portland)",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+},
+{
+"town": "South Portland",
+"venue": "The Point (South Portland)",
+"roles": [],
+"lat": 43.6318,
+"lng": -70.2709,
+"geo": "town"
+},
+{
+"town": "Scarborough",
+"venue": "",
+"roles": [],
+"lat": 43.5835,
+"lng": -70.3457,
+"geo": "town"
+},
+{
+"town": "Cape Elizabeth",
+"venue": "",
+"roles": [],
+"lat": 43.6017,
+"lng": -70.2301,
+"geo": "town"
+},
+{
+"town": "Falmouth",
+"venue": "",
+"roles": [],
+"lat": 43.734,
+"lng": -70.2625,
+"geo": "town"
+},
+{
+"town": "Cumberland",
+"venue": "",
+"roles": [],
+"lat": 43.796,
+"lng": -70.259,
+"geo": "town"
+},
+{
+"town": "North Yarmouth",
+"venue": "",
+"roles": [],
+"lat": 43.8579,
+"lng": -70.2341,
+"geo": "town"
+},
+{
+"town": "Yarmouth",
+"venue": "",
+"roles": [],
+"lat": 43.8009,
+"lng": -70.175,
+"geo": "town"
+},
+{
+"town": "Gorham",
+"venue": "",
+"roles": [],
+"lat": 43.6843,
+"lng": -70.468,
+"geo": "town"
+},
+{
+"town": "Windham",
+"venue": "",
+"roles": [],
+"lat": 43.7917,
+"lng": -70.4056,
+"geo": "town"
+},
+{
+"town": "Westbrook",
+"venue": "",
+"roles": [],
+"lat": 43.6843,
+"lng": -70.358,
+"geo": "town"
+},
+{
+"town": "Brunswick",
+"venue": "Brunswick Rec",
+"roles": [],
+"lat": 43.8973,
+"lng": -69.9779,
+"geo": "town"
+},
+{
+"town": "Saco",
+"venue": "Maine Sports Arena and SoFive (Saco); Saco MS",
+"roles": [],
+"lat": 43.5209,
+"lng": -70.4546,
+"geo": "town"
+},
+{
+"town": "Biddeford",
+"venue": "St. James, Biddeford MS/Intermediate (Biddeford)",
+"roles": [],
+"lat": 43.4935,
+"lng": -70.4883,
+"geo": "town"
+},
+{
+"town": "Old Orchard Beach",
+"venue": "",
+"roles": [],
+"lat": 43.5254,
+"lng": -70.3883,
+"geo": "town"
+},
+{
+"town": "Kennebunk",
+"venue": "",
+"roles": [],
+"lat": 43.3881,
+"lng": -70.5478,
+"geo": "town"
+},
+{
+"town": "Wells",
+"venue": "",
+"roles": [],
+"lat": 43.3144,
+"lng": -70.5969,
+"geo": "town"
+},
+{
+"town": "York",
+"venue": "",
+"roles": [],
+"lat": 43.1544,
+"lng": -70.6578,
+"geo": "town"
+},
+{
+"town": "Kittery",
+"venue": "",
+"roles": [],
+"lat": 43.0921,
+"lng": -70.7429,
+"geo": "town"
+},
+{
+"town": "Eliot",
+"venue": "",
+"roles": [],
+"lat": 43.1309,
+"lng": -70.7822,
+"geo": "town"
+},
+{
+"town": "South Berwick",
+"venue": "",
+"roles": [],
+"lat": 43.2292,
+"lng": -70.7859,
+"geo": "town"
+},
+{
+"town": "North Berwick",
+"venue": "",
+"roles": [],
+"lat": 43.3254,
+"lng": -70.7212,
+"geo": "town"
+},
+{
+"town": "Berwick",
+"venue": "",
+"roles": [],
+"lat": 43.2899,
+"lng": -70.855,
+"geo": "town"
+},
+{
+"town": "Lebanon",
+"venue": "",
+"roles": [],
+"lat": 43.4597,
+"lng": -70.9152,
+"geo": "town"
+},
+{
+"town": "Sanford",
+"venue": "",
+"roles": [],
+"lat": 43.4285,
+"lng": -70.7585,
+"geo": "town"
+},
+{
+"town": "Buxton",
+"venue": "",
+"roles": [],
+"lat": 43.6379,
+"lng": -70.5189,
+"geo": "town"
+},
+{
+"town": "Standish",
+"venue": "",
+"roles": [],
+"lat": 43.8142,
+"lng": -70.4807,
+"geo": "town"
+},
+{
+"town": "Hollis",
+"venue": "",
+"roles": [],
+"lat": 43.608,
+"lng": -70.593,
+"geo": "town"
+},
+{
+"town": "Limington",
+"venue": "",
+"roles": [],
+"lat": 43.726,
+"lng": -70.6752,
+"geo": "town"
+},
+{
+"town": "Gray",
+"venue": "",
+"roles": [],
+"lat": 43.8942,
+"lng": -70.3429,
+"geo": "town"
+},
+{
+"town": "New Gloucester",
+"venue": "",
+"roles": [],
+"lat": 43.9608,
+"lng": -70.2974,
+"geo": "town"
+},
+{
+"town": "Naples",
+"venue": "",
+"roles": [],
+"lat": 43.9681,
+"lng": -70.5988,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://www.basketballmaine.com/teams-leagues",
+"phone": "207-749-9492",
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "University of Southern Maine Girls' Swish Basketball Day Camp",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Gorham (Cumberland)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "",
+"evidence": "Girls' day camp run by USM women's basketball at the Costello Sports Complex in Gorham. Ask USM for the 2027 dates.",
+"source": "https://usm.maine.edu/sports-camps-clinics/girls-swish-basketball-day-camp",
+"slug": "university-of-southern-maine-girls-swish-basketball-day-camp",
+"locations": [
+{
+"town": "Gorham",
+"venue": "Costello Sports Complex, USM Gorham",
+"roles": [],
+"lat": 43.6843,
+"lng": -70.468,
+"geo": "town",
+"home": true
+},
+{
+"town": "Portland",
+"venue": "",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://usm.maine.edu/sports-camps-clinics/girls-swish-basketball-day-camp",
+"phone": "207-780-5475",
+"lat": 43.6843,
+"lng": -70.468,
+"geo": "town"
+},
+{
+"name": "Westbrook Paper City Hoops",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Westbrook (Cumberland)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Nonprofit travel basketball for Westbrook boys and girls. Girls' teams play in The Maine Basketball League.",
+"source": "https://papercity.teamsnapsites.com/league-guidelines/",
+"slug": "westbrook-paper-city-hoops",
+"locations": [
+{
+"town": "Westbrook",
+"venue": "Westbrook school gyms; Westbrook Community Center",
+"roles": [],
+"lat": 43.6843,
+"lng": -70.358,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://papercity.teamsnapsites.com/league-guidelines/",
+"lat": 43.6843,
+"lng": -70.358,
+"geo": "town"
+},
+{
+"name": "Windham Youth Basketball Association (WYBA)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Windham (Cumberland)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8 (Junior League 3-4; Senior League 5-6; travel 3-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Rec leagues for grades 3-4 and 5-6 plus boys' and girls' travel teams chosen at early October tryouts.",
+"source": "https://www.windhamyouthbasketball.com/page/show/7531924-travel-teams-",
+"slug": "windham-youth-basketball-association-wyba",
+"locations": [
+{
+"town": "Windham",
+"venue": "Windham school gyms",
+"roles": [],
+"lat": 43.7917,
+"lng": -70.4056,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://www.windhamyouthbasketball.com/page/show/7531924-travel-teams-",
+"lat": 43.7917,
+"lng": -70.4056,
+"geo": "town"
+},
+{
+"name": "Yarmouth Community Services Youth Basketball (Y-Town Hoops)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Yarmouth (Cumberland)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-6 rec; grades 4-8 travel",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Town youth basketball with girls' teams by grade. Y-Town travel girls' teams play in The Maine Basketball League.",
+"source": "https://yarmouthme.myrec.com/info/calendar/list.aspx",
+"slug": "yarmouth-community-services-youth-basketball-y-town-hoops",
+"locations": [
+{
+"town": "Yarmouth",
+"venue": "Yarmouth Elementary School gym; William H. Rowe School gym",
+"roles": [],
+"lat": 43.8009,
+"lng": -70.175,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://yarmouthme.myrec.com/info/calendar/list.aspx",
+"lat": 43.8009,
+"lng": -70.175,
+"geo": "town"
+},
+{
+"name": "YES! Basketball (Yes to Youth)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Portland (Cumberland)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 4-high school AAU; summer league grades 2/3-8/9",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Dec 2026",
+"evidence": "Boys and girls AAU teams, Basketball Academy skills training and summer league run by Yes to Youth nonprofit.",
+"source": "https://yestoyouth.org/registration/",
+"slug": "yes-basketball-yes-to-youth",
+"locations": [
+{
+"town": "Portland",
+"venue": "USM Sullivan Gymnasium, 66 Falmouth St, Portland (historic assessments)",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"alsoCats": [
+"Training",
+"Rec league"
+],
+"website": "https://yestoyouth.org/registration/",
+"email": "yestoyou@maine.rr.com",
+"phone": "(207) 272-0982",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/yes_basketball_program"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/yestoyouthsummer"
+}
+],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+},
+{
+"name": "57 Stallions Youth Basketball Association",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Alfred (York)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Nonprofit youth basketball for the Massabesic area, with leveled teams, small-group skills sessions and girls' teams in The Maine Basketball League.",
+"source": "https://www.57stallions.org/Default.aspx?tabid=2116353",
+"slug": "57-stallions-youth-basketball-association",
+"locations": [
+{
+"town": "Alfred",
+"venue": "Alfred Elementary; Massabesic Middle School; Massabesic High School; Line Elementary",
+"roles": [],
+"lat": 43.4875,
+"lng": -70.6961,
+"geo": "town",
+"home": true
+},
+{
+"town": "Waterboro",
+"venue": "",
+"roles": [],
+"lat": 43.5661,
+"lng": -70.7431,
+"geo": "town"
+},
+{
+"town": "Limerick",
+"venue": "",
+"roles": [],
+"lat": 43.6963,
+"lng": -70.7866,
+"geo": "town"
+},
+{
+"town": "Newfield",
+"venue": "",
+"roles": [],
+"lat": 43.648,
+"lng": -70.847,
+"geo": "town"
+},
+{
+"town": "Shapleigh",
+"venue": "",
+"roles": [],
+"lat": 43.5674,
+"lng": -70.8286,
+"geo": "town"
+},
+{
+"town": "Lyman",
+"venue": "",
+"roles": [],
+"lat": 43.505,
+"lng": -70.638,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic",
+"Rec league"
+],
+"website": "https://www.57stallions.org",
+"email": "57stallionshoops@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/57stallions"
+}
+],
+"lat": 43.4875,
+"lng": -70.6961,
+"geo": "town"
+},
+{
+"name": "Berwick Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Berwick (York)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Age 4-grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"last": "2025-26 season",
+"evidence": "Skills and Drills for the youngest players plus a Youth Recreational Basketball League for boys and girls grades 3-6; boys travel runs through the town, girls travel grades 3-6 runs through Noble Youth Basketball.",
+"source": "https://www.berwickmaine.gov/articles_T47_R616.php",
+"slug": "berwick-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Berwick",
+"venue": "Noble Middle School; Knowlton School",
+"roles": [],
+"lat": 43.2899,
+"lng": -70.855,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"alsoCats": [
+"Training"
+],
+"website": "https://www.berwickmaine.gov/articles_T47_R616.php",
+"phone": "207-698-1101",
+"lat": 43.2899,
+"lng": -70.855,
+"geo": "town"
+},
+{
+"name": "Biddeford Recreation Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Biddeford (York)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "PreK-grade 6 rec; grades 3-7 travel",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Tiger Recreation Basketball with girls' and boys' divisions in grades 1-6, plus girls' travel teams in The Maine Basketball League.",
+"source": "https://biddefordme.myrec.com/info/activities/program_details.aspx?ProgramID=25084",
+"slug": "biddeford-recreation-basketball",
+"locations": [
+{
+"town": "Biddeford",
+"venue": "",
+"roles": [],
+"lat": 43.4935,
+"lng": -70.4883,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://biddefordme.myrec.com/info/activities/program_details.aspx?ProgramID=25084",
+"email": "recreation@biddefordmaine.org",
+"phone": "207-283-0841",
+"lat": 43.4935,
+"lng": -70.4883,
+"geo": "town"
+},
+{
+"name": "Breakthrough Basketball Camp - Saco",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Saco (York)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Essential Skills youth basketball camp for boys and girls, grouped by grade and gender for skill work, limit 60 players.",
+"source": "https://www.breakthroughbasketball.com/camps/basketball-camp/saco-me",
+"slug": "breakthrough-basketball-camp-saco",
+"locations": [
+{
+"town": "Saco",
+"venue": "Maine Sports Arena, 15 Lund Rd",
+"roles": [],
+"lat": 43.5209,
+"lng": -70.4546,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.breakthroughbasketball.com/camps/basketball-camp/saco-me",
+"lat": 43.5209,
+"lng": -70.4546,
+"geo": "town"
+},
+{
+"name": "Buxton Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Buxton (York)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Kindergarten-Grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Winter rec league with separate 3rd-4th and 5th-6th grade girls leagues, 1st-2nd grade league and kindergarten clinic; moderate travel to other local rec departments for grades 3-6.",
+"source": "https://BUXTONME.MYREC.COM/info/activities/program_details.aspx?ProgramID=26935",
+"slug": "buxton-recreation-youth-basketball",
+"locations": [
+{
+"town": "Buxton",
+"venue": "Buxton Center Elementary School",
+"roles": [],
+"lat": 43.6379,
+"lng": -70.5189,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://buxtonrec.com",
+"email": "recreation@buxton.me.us",
+"phone": "207-929-8381",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/BuxtonRecreationDepartment"
+}
+],
+"lat": 43.6379,
+"lng": -70.5189,
+"geo": "town"
+},
+{
+"name": "Hollis Parks & Recreation Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Hollis (York)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Not listed",
+"levels": [],
+"status": "Likely active",
+"last": "Dec 2026",
+"evidence": "Recreational basketball leagues for multiple grade levels including boys, girls and co-ed divisions, plus after-school basketball skill programs.",
+"source": "https://www.hollismaine.org/1293/Programs-We-Offer",
+"slug": "hollis-parks-recreation-basketball",
+"locations": [
+{
+"town": "Hollis",
+"venue": "",
+"roles": [],
+"lat": 43.608,
+"lng": -70.593,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"alsoCats": [
+"Training"
+],
+"website": "https://www.hollismaine.org/1293/Programs-We-Offer",
+"phone": "207-929-5142",
+"lat": 43.608,
+"lng": -70.593,
+"geo": "town"
+},
+{
+"name": "KAK Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Kennebunk (York)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Regional rec basketball partnership of Kennebunk, Kennebunkport and Arundel Parks & Recreation; residents register with their own town, practices and games are joint; 3/4 girls teams in 2026-27.",
+"source": "https://arundelme.myrec.com/documents/2026-2027_KAK_Basketball_-_3_4_Girls_Schedule_9b648009-b1f5-4b6a-a97f-c438191d007e.pdf",
+"slug": "kak-basketball",
+"locations": [
+{
+"town": "Kennebunk",
+"venue": "Kennebunk Elementary School Gymnasium",
+"roles": [],
+"lat": 43.3881,
+"lng": -70.5478,
+"geo": "town",
+"home": true
+},
+{
+"town": "Kennebunkport",
+"venue": "",
+"roles": [],
+"lat": 43.3923,
+"lng": -70.4729,
+"geo": "town"
+},
+{
+"town": "Arundel",
+"venue": "Mildred L. Day School Gymnasium",
+"roles": [],
+"lat": 43.383,
+"lng": -70.478,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://arundelme.myrec.com/documents/2026-2027_KAK_Basketball_-_3_4_Girls_Schedule_9b648009-b1f5-4b6a-a97f-c438191d007e.pdf",
+"lat": 43.3881,
+"lng": -70.5478,
+"geo": "town"
+},
+{
+"name": "Kennebunk Hoops",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Kennebunk (York)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town travel basketball for Kennebunk, Kennebunkport and Arundel, with girls' teams in grades 3-6 in The Maine Basketball League.",
+"source": "https://basketball.exposureevents.com/276627/the-maine-basketball-league/documents/schedule?layout=team",
+"slug": "kennebunk-hoops",
+"locations": [
+{
+"town": "Kennebunk",
+"venue": "",
+"roles": [],
+"lat": 43.3881,
+"lng": -70.5478,
+"geo": "town",
+"home": true
+},
+{
+"town": "Kennebunkport",
+"venue": "",
+"roles": [],
+"lat": 43.3923,
+"lng": -70.4729,
+"geo": "town"
+},
+{
+"town": "Arundel",
+"venue": "",
+"roles": [],
+"lat": 43.383,
+"lng": -70.478,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://www.kennebunkhoops.com/Default.aspx?tabid=2326652",
+"lat": 43.3881,
+"lng": -70.5478,
+"geo": "town"
+},
+{
+"name": "Kittery Travel Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Kittery (York)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "2026-27 season",
+"evidence": "Town travel basketball with a grades 6-7 girls' team in The Maine Basketball League in January 2027.",
+"source": "https://basketball.exposureevents.com/283709/the-maine-basketball-league-session-ii/documents/schedule?layout=court",
+"slug": "kittery-travel-basketball",
+"locations": [
+{
+"town": "Kittery",
+"venue": "Kittery Community Center; Traip Academy; Shapleigh Middle School",
+"roles": [],
+"lat": 43.0921,
+"lng": -70.7429,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"email": "KitteryBasketball@gmail.com",
+"lat": 43.0921,
+"lng": -70.7429,
+"geo": "town"
+},
+{
+"name": "Limington Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Limington (York)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Boys and girls winter basketball: 1st-2nd grade introductory skills clinic with January game play, and 3rd-4th and 5th-6th grade boys and girls teams with December practices and January-March games.",
+"source": "https://www.facebook.com/LimingtonRecreation/posts/pfbid0268UkkNatEvt7JU9S2jX3zJAZdYr9yY2mYi9dQFvyqVmsJVA2TTWFEVu96bfwmKGel",
+"slug": "limington-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Limington",
+"venue": "HB Emery Gym",
+"roles": [],
+"lat": 43.726,
+"lng": -70.6752,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://limingtonrec.com",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/LimingtonRecreation"
+}
+],
+"lat": 43.726,
+"lng": -70.6752,
+"geo": "town"
+},
+{
+"name": "Maine Firecrackers (FAMon3)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Saco (York)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 3-high school (Mini Bolts Pre-K-grade 2)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Girls AAU spring season late Feb-early June with Local/Northeast/National and Select 40/Made Hoops team levels; Sunday Night Skills and summer Girls Night Out camp.",
+"source": "https://app.smore.com/n/7vbey-the-famon3-huddle-holiday-edition",
+"slug": "maine-firecrackers-famon3",
+"locations": [
+{
+"town": "Saco",
+"venue": "SoFive",
+"roles": [],
+"lat": 43.5209,
+"lng": -70.4546,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic"
+],
+"website": "https://famon3me.com",
+"email": "firecrackers@famonthree.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/me_firecrackers"
+}
+],
+"lat": 43.5209,
+"lng": -70.4546,
+"geo": "town"
+},
+{
+"name": "Noble Youth Basketball Maine",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Berwick (York)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-6 girls travel",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Volunteer-run youth basketball for the Noble area; girls travel teams grades 3-6 offered separately from Berwick town rec, with a 5th/6th grade girls team in The Maine Basketball League 2026-27.",
+"source": "https://league.teamlinkt.com/nobleyouthbasketballmaine/about",
+"slug": "noble-youth-basketball-maine",
+"locations": [
+{
+"town": "Berwick",
+"venue": "",
+"roles": [],
+"lat": 43.2899,
+"lng": -70.855,
+"geo": "town",
+"home": true
+},
+{
+"town": "North Berwick",
+"venue": "",
+"roles": [],
+"lat": 43.3254,
+"lng": -70.7212,
+"geo": "town"
+},
+{
+"town": "Lebanon",
+"venue": "",
+"roles": [],
+"lat": 43.4597,
+"lng": -70.9152,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://league.teamlinkt.com/nobleyouthbasketballmaine/about",
+"lat": 43.2899,
+"lng": -70.855,
+"geo": "town"
+},
+{
+"name": "Old Orchard Beach Recreation Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Old Orchard Beach (York)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ask about rec and travel grades; summer camp grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "2026-27 season",
+"evidence": "OOB Rec / OOBREC Seagulls recreational and travel basketball plus a summer basketball camp for boys and girls grades 3-5 and 6-8.",
+"source": "https://oldorchardbeachme.myrec.com/documents/basketball_comparision_rec_vs__travel_4d0f80d4-afcd-4090-8716-e7e4eade7f2c.pdf",
+"slug": "old-orchard-beach-recreation-basketball",
+"locations": [
+{
+"town": "Old Orchard Beach",
+"venue": "Old Orchard Beach High School gym (camp)",
+"roles": [],
+"lat": 43.5254,
+"lng": -70.3883,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://www.oobmaine.com/department/recreation-and-ballpark/",
+"phone": "207-934-0860",
+"lat": 43.5254,
+"lng": -70.3883,
+"geo": "town"
+},
+{
+"name": "Saco Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Saco (York)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 1-6 rec; grades 3-6 travel",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town rec basketball plus Saco Travel Basketball in The Maine Basketball League; girls travel teams at 4th, 5th and 6th grade in 2026-27.",
+"source": "https://sacome.myrec.com/documents/Basketball_Programs_Comparison_1689879f-5b48-4193-bab6-cef14a5b38ac.pdf",
+"slug": "saco-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Saco",
+"venue": "Saco Community Center",
+"roles": [],
+"lat": 43.5209,
+"lng": -70.4546,
+"geo": "town",
+"home": true
+},
+{
+"town": "Dayton",
+"venue": "Linnell Gymnasium at Thornton Academy",
+"roles": [],
+"lat": 43.549,
+"lng": -70.576,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://sacome.myrec.com/info/calendar/list.aspx",
+"phone": "207-283-3139",
+"lat": 43.5209,
+"lng": -70.4546,
+"geo": "town"
+},
+{
+"name": "Sanford Spartans Youth Basketball (Jr Spartans Travel Basketball)",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Sanford (York)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 5-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "City youth travel basketball with 5th/6th and 7th/8th grade girls teams playing in The Maine Basketball League; free tryouts at Memorial Gym.",
+"source": "https://basketball.exposureevents.com/276627/the-maine-basketball-league/divisions/teams/1495905",
+"slug": "sanford-spartans-youth-basketball-jr-spartans-travel-basketball",
+"locations": [
+{
+"town": "Sanford",
+"venue": "Memorial Gym",
+"roles": [],
+"lat": 43.4285,
+"lng": -70.7585,
+"geo": "town",
+"home": true
+},
+{
+"town": "Springvale",
+"venue": "Nasson Gym",
+"roles": [],
+"lat": 43.4715,
+"lng": -70.8064,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://sanfordme.myrec.com/info/activities/program_details.aspx?ProgramID=29815",
+"email": "sanfordspartansyouthbasketball@gmail.com",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/sbtbjrspartans/"
+}
+],
+"lat": 43.4285,
+"lng": -70.7585,
+"geo": "town"
+},
+{
+"name": "TGK Athletics",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Saco (York)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-high school AAU; training K-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Spring AAU boys and girls teams plus Grind Lab, 1-on-1 and small-group training.",
+"source": "https://www.facebook.com/thegrindknows/posts/pfbid0vBDJxWRJBkt3EvEYer2qQzfckVq4WeFjxnVbbgnHFppzVexqTH6sLCUWvHrFDH3Ml",
+"slug": "tgk-athletics",
+"locations": [
+{
+"town": "Saco",
+"venue": "TGK gym, 11 Mill Brook Rd",
+"roles": [],
+"lat": 43.5209,
+"lng": -70.4546,
+"geo": "town",
+"home": true
+},
+{
+"town": "Biddeford",
+"venue": "St. James Gymnasium, 11 Green St, Biddeford (tryouts)",
+"roles": [],
+"lat": 43.4935,
+"lng": -70.4883,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://tgkathletics.com",
+"phone": "207-571-9257",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/tgk_athletics"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/thegrindknows"
+}
+],
+"lat": 43.5209,
+"lng": -70.4546,
+"geo": "town"
+},
+{
+"name": "Waterboro Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Waterboro (York)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "PreK-Grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Town rec basketball; grades 3-6 divided by grade and gender with girls 3/4 and 5/6 teams, practices twice weekly and January-March games against area rec programs; coed PreK-K introduction.",
+"source": "https://waterborome.myrec.com/info/activities/program_details.aspx?ProgramID=29849",
+"slug": "waterboro-recreation-youth-basketball",
+"locations": [
+{
+"town": "Waterboro",
+"venue": "Waterboro Elementary School",
+"roles": [],
+"lat": 43.5661,
+"lng": -70.7431,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://waterborome.myrec.com/info/activities/program_details.aspx?ProgramID=29849",
+"email": "rec@waterboromaine.gov",
+"phone": "(207) 247-6166 ext. 115",
+"lat": 43.5661,
+"lng": -70.7431,
+"geo": "town"
+},
+{
+"name": "Wells Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Wells (York)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Youth rec/learn-to-play basketball plus travel teams in The Maine Basketball League; girls travel teams at 4th, 5th, 6th and 8th grade in 2026-27; hosts an annual 3rd/4th grade girls tournament.",
+"source": "https://wellsme.myrec.com/info/activities/program_details.aspx?ProgramID=29938",
+"slug": "wells-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Wells",
+"venue": "Wells Elementary School; Wells Junior High School",
+"roles": [],
+"lat": 43.3144,
+"lng": -70.5969,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league",
+"Camp or clinic"
+],
+"website": "https://wellsme.myrec.com/info/activities/program_details.aspx?ProgramID=29938",
+"phone": "207-646-5826",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/wellsrecreation"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/WellsRec/"
+}
+],
+"lat": 43.3144,
+"lng": -70.5969,
+"geo": "town"
+},
+{
+"name": "York Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "York (York)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 3-4; kindergarten-grade 7",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Lil Ballers for ages 3-4, K-2 sessions, and girls' and boys' leagues for grades 3-6. York girls' travel teams play in The Maine Basketball League.",
+"source": "https://www.yorkparksandrec.org/youth-athletics",
+"slug": "york-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "York",
+"venue": "York Middle School; Village Elementary School; Coastal Ridge Elementary School",
+"roles": [],
+"lat": 43.1544,
+"lng": -70.6578,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.yorkparksandrec.org/youth-athletics",
+"lat": 43.1544,
+"lng": -70.6578,
+"geo": "town"
+},
+{
+"name": "Area Youth Sports (AYS) Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Livermore Falls (Androscoggin)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-Grade 8 (Little Hoopsters Pre-K-grade 1; Minors grades 2-4; Majors grades 5-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "In-house boys and girls basketball at AYS Gym with Saturday games; boys and girls programs alternate start dates, one Nov-Feb and the other Jan-Apr.",
+"source": "https://areayouthsports.sportngin.com/register/form/334800405",
+"slug": "area-youth-sports-ays-basketball",
+"locations": [
+{
+"town": "Livermore Falls",
+"venue": "AYS Gym",
+"roles": [],
+"lat": 44.4325,
+"lng": -70.1427,
+"geo": "town",
+"home": true
+},
+{
+"town": "Livermore",
+"venue": "",
+"roles": [],
+"lat": 44.4079,
+"lng": -70.215,
+"geo": "town"
+},
+{
+"town": "Jay",
+"venue": "",
+"roles": [],
+"lat": 44.516,
+"lng": -70.2099,
+"geo": "town"
+},
+{
+"town": "Fayette",
+"venue": "",
+"roles": [],
+"lat": 44.409,
+"lng": -70.033,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://areayouthsports.sportngin.com/register/form/334800405",
+"email": "board@ayssports.org",
+"phone": "207-897-2266",
+"lat": 44.4325,
+"lng": -70.1427,
+"geo": "town"
+},
+{
+"name": "Bates College Women's Basketball Girls Clinic",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Lewiston (Androscoggin)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Not listed",
+"levels": [],
+"status": "Likely active",
+"last": "Nov 2026",
+"evidence": "Free girls basketball clinic with Bates Women's Basketball team in partnership with Lewiston Recreation.",
+"source": "https://www.findglocal.com/US/Lewiston/202621432925671/Lewiston-Recreation-Department",
+"slug": "bates-college-womens-basketball-girls-clinic",
+"locations": [
+{
+"town": "Lewiston",
+"venue": "Lewiston (venue not stated)",
+"roles": [],
+"lat": 44.0985,
+"lng": -70.1916,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://gobatesbobcats.com/sports/wbball",
+"lat": 44.0985,
+"lng": -70.1916,
+"geo": "town"
+},
+{
+"name": "Lewiston Recreation Youth Basketball (Jr. Blue Devils)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Lewiston (Androscoggin)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-Grade 12 (girls divisions grades 3-6; co-ed grades 1-2, 7-8 and 9-12)",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "City recreation basketball: Jr. Blue Devils Pre-K-grade 6 with boys and girls divisions grades 3-6, plus co-ed middle school and high school leagues; games vs neighboring rec departments.",
+"source": "https://lewistonme.myrec.com/info/activities/program_details.aspx?ProgramID=29888",
+"slug": "lewiston-recreation-youth-basketball-jr-blue-devils",
+"locations": [
+{
+"town": "Lewiston",
+"venue": "Lewiston Armory Gymnasium, 65 Central Ave; Lewiston Middle School; Connors, Geiger and Farwell Elementary Schools",
+"roles": [],
+"lat": 44.0985,
+"lng": -70.1916,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://lewistonme.myrec.com/info/activities/program_details.aspx?ProgramID=29888",
+"phone": "207-513-3005",
+"lat": 44.0985,
+"lng": -70.1916,
+"geo": "town"
+},
+{
+"name": "Lisbon Parks and Recreation Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Lisbon (Androscoggin)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-6 (K-2 clinic; girls travel grades 3-4 and 5-6); summer sports camps K-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Dec 2026",
+"evidence": "Winter basketball: K-2 clinic Jan-Feb and 3rd-4th and 5th-6th girls and boys travel leagues Dec-Feb; summer basketball camp among sports camps.",
+"source": "https://www.lisbonmaine.gov/205/Recreation-Programs",
+"slug": "lisbon-parks-and-recreation-basketball",
+"locations": [
+{
+"town": "Lisbon",
+"venue": "Lisbon Community School",
+"roles": [],
+"lat": 44.0255,
+"lng": -70.1139,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"alsoCats": [
+"Rec league",
+"Camp or clinic"
+],
+"website": "https://www.lisbonmaine.gov/205/Recreation-Programs",
+"phone": "207-353-3000",
+"lat": 44.0255,
+"lng": -70.1139,
+"geo": "town"
+},
+{
+"name": "Poland Knights Basketball (Poland / Mechanic Falls / Minot-Hebron)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Poland (Androscoggin)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-Grade 8 (travel grades 3-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Merged Poland, Mechanic Falls and MHAA (Minot Hebron Athletic Association) basketball: co-ed Pre-K/K and grades 1-2 instructional, boys and girls grades 3-4 and 5-6 in Windham League, grades 7-8 rec, plus Knights Travel tryout program grades 3-8.",
+"source": "https://polandme.myrec.com/info/activities/program_details.aspx?ProgramID=30046",
+"slug": "poland-knights-basketball-poland-mechanic-falls-minot-hebron",
+"locations": [
+{
+"town": "Poland",
+"venue": "Poland Community School; Poland Regional High School; Elm Street School",
+"roles": [],
+"lat": 44.0474,
+"lng": -70.3899,
+"geo": "town",
+"home": true
+},
+{
+"town": "Mechanic Falls",
+"venue": "",
+"roles": [],
+"lat": 44.1117,
+"lng": -70.3917,
+"geo": "town"
+},
+{
+"town": "Minot",
+"venue": "",
+"roles": [],
+"lat": 44.1461,
+"lng": -70.3399,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://polandme.myrec.com/info/activities/program_details.aspx?ProgramID=30046",
+"lat": 44.0474,
+"lng": -70.3899,
+"geo": "town"
+},
+{
+"name": "Sabattus Recreation Club / Oak Hill Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Sabattus (Androscoggin)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Not listed",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Volunteer recreation club youth basketball for Sabattus, Wales and Litchfield; Oak Hill/Sabattus youth teams play neighboring rec programs including Lewiston.",
+"source": "https://lewistonme.myrec.com/info/activities/program_details.aspx?ProgramID=29888",
+"slug": "sabattus-recreation-club-oak-hill-youth-basketball",
+"locations": [
+{
+"town": "Sabattus",
+"venue": "",
+"roles": [],
+"lat": 44.1133,
+"lng": -70.0748,
+"geo": "town",
+"home": true
+},
+{
+"town": "Wales",
+"venue": "",
+"roles": [],
+"lat": 44.167,
+"lng": -70.065,
+"geo": "town"
+},
+{
+"town": "Litchfield",
+"venue": "",
+"roles": [],
+"lat": 44.1654,
+"lng": -69.9377,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.sabattusrec.com/roster_players/15384583?subseason=860638",
+"lat": 44.1133,
+"lng": -70.0748,
+"geo": "town"
+},
+{
+"name": "Teer Basketball Training",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Lewiston (Androscoggin)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Individual training grade 7 and above; group training for younger players",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Private, small-group and team training at a Lewiston gym, with skills camps when scheduled.",
+"source": "https://www.teerbasketballtraining.com/training/",
+"slug": "teer-basketball-training",
+"locations": [
+{
+"town": "Lewiston",
+"venue": "4 Gendron Drive, Lewiston (also other Maine gyms)",
+"roles": [],
+"lat": 44.0985,
+"lng": -70.1916,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.teerbasketballtraining.com/training/",
+"phone": "207-542-1913",
+"lat": 44.0985,
+"lng": -70.1916,
+"geo": "town"
+},
+{
+"name": "YMCA of Auburn-Lewiston Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Auburn (Androscoggin)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-Grade 6 (Biddy grades 1-6; travel grades 3-6; Hoopsters K-1)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Biddy Basketball league for boys and girls grades 1-6, travel basketball grades 3-6 for Biddy players, Skills & Drills Pre-K/K and Hoopsters K-1.",
+"source": "https://alymca.org/basketball/",
+"slug": "ymca-of-auburn-lewiston-youth-basketball",
+"locations": [
+{
+"town": "Auburn",
+"venue": "YMCA of Auburn-Lewiston, 62 Turner St",
+"roles": [],
+"lat": 44.0948,
+"lng": -70.239,
+"geo": "town",
+"home": true
+},
+{
+"town": "Lewiston",
+"venue": "Lewiston Armory, 65 Central Ave",
+"roles": [],
+"lat": 44.0985,
+"lng": -70.1916,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Training"
+],
+"website": "https://alymca.org/basketball/",
+"phone": "207-795-4095",
+"lat": 44.0948,
+"lng": -70.239,
+"geo": "town"
+},
+{
+"name": "Alfond Youth & Community Center Youth Basketball (AYCC)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Waterville (Kennebec)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-grade 6 rec; travel grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Boys & Girls Clubs and YMCA of Greater Waterville rec basketball (Pee Wee co-ed Pre-K/K, grades 1&2 co-ed, grades 3/4 and 5/6 boys & girls, pay-what-you-can) plus Waterville Travel Basketball girls 3/4 and 5/6 teams in the Central Maine Basketball Club league.",
+"source": "https://www.clubaycc.org/programs/youth/athletics/",
+"slug": "alfond-youth-community-center-youth-basketball-aycc",
+"locations": [
+{
+"town": "Waterville",
+"venue": "Alfond Youth & Community Center, 126 North St",
+"roles": [],
+"lat": 44.5543,
+"lng": -69.6178,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://www.clubaycc.org/programs/youth/athletics/",
+"phone": "207-873-0684",
+"lat": 44.5543,
+"lng": -69.6178,
+"geo": "town"
+},
+{
+"name": "Atlantic Youth Sports Inc. Madness Basketball (AYS Inc. / MB Elites / Maine Hype)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "West Gardiner (Kennebec)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Club teams grades 3-12 including MB Elites grades 6-8 and Maine Hype high-school travel; also summer in-house co-ed league grades 3-8, camps, clinics and training; hosts annual Women's Madness girls tournament.",
+"source": "https://www.facebook.com/aysincmb/posts/pfbid02WsCiYqp53YLtAF3njLigsHMiAAwswo3TX1bKYWZfNtqKNVG4HnhLB8UPgHLoRnARl",
+"slug": "atlantic-youth-sports-inc-madness-basketball-ays-inc-mb-elites-maine-h",
+"locations": [
+{
+"town": "West Gardiner",
+"venue": "AYS Sportsplex, 353 Indiana Rd",
+"roles": [],
+"lat": 44.229,
+"lng": -69.842,
+"geo": "town",
+"home": true
+},
+{
+"town": "Augusta",
+"venue": "Augusta Armory (tournament)",
+"roles": [],
+"lat": 44.3232,
+"lng": -69.7665,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league",
+"Camp or clinic",
+"Training"
+],
+"website": "https://www.aysinc.org/signup",
+"email": "info@aysinc.org",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/aysincmb"
+}
+],
+"lat": 44.229,
+"lng": -69.842,
+"geo": "town"
+},
+{
+"name": "Augusta Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Augusta (Kennebec)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-6; Biddy Ball Pre-K/K",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "In-house youth basketball with girls divisions grades 1&2, 3&4 and 5&6; Saturday games at Buker Community Center; Biddy Ball for Pre-K/K; free preseason clinics with girls sessions Nov-Dec 2026.",
+"source": "https://www.facebook.com/Augustaparksandrec/posts/pfbid02c9j33rRa8GrX9DXZZ1hYnBKVQKdhj6tYF5jbwrUyf6K548KyHERv2pQ21Yzrt9jl",
+"slug": "augusta-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Augusta",
+"venue": "Buker Community Center; Lincoln, Farrington and Gilbert schools; Cony High School (Biddy Ball)",
+"roles": [],
+"lat": 44.3232,
+"lng": -69.7665,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://augustame.myrec.com/info/default.aspx",
+"phone": "(207) 626-2350",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/Augustaparksandrec"
+}
+],
+"lat": 44.3232,
+"lng": -69.7665,
+"geo": "town"
+},
+{
+"name": "Capital City Future Stars Basketball Clinic",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Augusta (Kennebec)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Entering grades 3-9",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Jul 2026",
+"evidence": "Summer clinic at the Augusta Civic Center that started in 2026 with its own Girls Week. No 2027 dates posted yet.",
+"source": "https://www.facebook.com/karen.s.magnusson/posts/pfbid02BKMY7fSPFv35npcgrojsQkbHGqDzDaHKPjoNCeLdWBH27VmNaG7BaySqigUhnoTSl",
+"slug": "capital-city-future-stars-basketball-clinic",
+"locations": [
+{
+"town": "Augusta",
+"venue": "Augusta Civic Center, 76 Community Dr",
+"roles": [],
+"lat": 44.3232,
+"lng": -69.7665,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/karen.s.magnusson/posts/pfbid02BKMY7fSPFv35npcgrojsQkbHGqDzDaHKPjoNCeLdWBH27VmNaG7BaySqigUhnoTSl"
+}
+],
+"lat": 44.3232,
+"lng": -69.7665,
+"geo": "town"
+},
+{
+"name": "China Rec Sports Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "China (Kennebec)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Pre-K-grade 6; travel 5th & 6th grade girls",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Co-ed season for Pre-K to grade 6 with Saturday games, plus a new travel team for 5th and 6th grade girls who are in the co-ed season.",
+"source": "https://www.facebook.com/chinarecsports/posts/pfbid02wgfkE1W1smBLzzLN5k9YWip9ky2gxC35mEdZcqVtDKbVDpdRAgGwjaMnywPkQZG8l",
+"slug": "china-rec-sports-basketball",
+"locations": [
+{
+"town": "China",
+"venue": "China Middle School gym",
+"roles": [],
+"lat": 44.479,
+"lng": -69.517,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/chinarecsports"
+}
+],
+"lat": 44.479,
+"lng": -69.517,
+"geo": "town"
+},
+{
+"name": "Gardiner Area Youth Basketball (GAYB)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Gardiner (Kennebec)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K-grade 8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Nonprofit youth basketball for the Gardiner area: an in-house program, girls' travel teams chosen at October tryouts, and Biddie ball.",
+"source": "https://gardineryouthbb.sportngin.com/",
+"slug": "gardiner-area-youth-basketball-gayb",
+"locations": [
+{
+"town": "Gardiner",
+"venue": "Gardiner Area High School; Gardiner Middle School",
+"roles": [],
+"lat": 44.207,
+"lng": -69.7858,
+"geo": "town",
+"home": true
+},
+{
+"town": "West Gardiner",
+"venue": "",
+"roles": [],
+"lat": 44.229,
+"lng": -69.842,
+"geo": "town"
+},
+{
+"town": "South Gardiner",
+"venue": "",
+"roles": [],
+"lat": 44.178,
+"lng": -69.762,
+"geo": "town"
+},
+{
+"town": "Randolph",
+"venue": "",
+"roles": [],
+"lat": 44.2347,
+"lng": -69.7506,
+"geo": "town"
+},
+{
+"town": "Pittston",
+"venue": "",
+"roles": [],
+"lat": 44.222,
+"lng": -69.756,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league",
+"Camp or clinic"
+],
+"website": "https://gardineryouthbb.sportngin.com/",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/GardinerAreaYouthBasketball"
+}
+],
+"lat": 44.207,
+"lng": -69.7858,
+"geo": "town"
+},
+{
+"name": "Hall-Dale Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Hallowell (Kennebec)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-8 (instructional K-6; travel 3-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Instructional basketball for K-6 and travel teams for grades 3-8, including girls' teams. For families in Farmingdale, Hallowell and Dresden.",
+"source": "https://sites.google.com/view/hall-dale-basketball",
+"slug": "hall-dale-youth-basketball",
+"locations": [
+{
+"town": "Hallowell",
+"venue": "Hall-Dale High School gym",
+"roles": [],
+"lat": 44.2864,
+"lng": -69.8057,
+"geo": "town",
+"home": true
+},
+{
+"town": "Farmingdale",
+"venue": "",
+"roles": [],
+"lat": 44.2523,
+"lng": -69.7913,
+"geo": "town"
+},
+{
+"town": "Dresden",
+"venue": "",
+"roles": [],
+"lat": 44.0766,
+"lng": -69.7401,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://sites.google.com/view/hall-dale-basketball",
+"email": "hdyouthbasketball@gmail.com",
+"lat": 44.2864,
+"lng": -69.8057,
+"geo": "town"
+},
+{
+"name": "JBA Basketball (Just Believe Academy)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Waterville (Kennebec)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "AAU and travel club and training for boys and girls in central Maine.",
+"source": "https://jbabasketball.com",
+"slug": "jba-basketball-just-believe-academy",
+"locations": [
+{
+"town": "Waterville",
+"venue": "AYCC, 126 North St, Waterville (2025 tryouts)",
+"roles": [],
+"lat": 44.5543,
+"lng": -69.6178,
+"geo": "town",
+"home": true
+},
+{
+"town": "Fairfield",
+"venue": "Kennebec Valley Community College (Fairfield)",
+"roles": [],
+"lat": 44.6463,
+"lng": -69.6802,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic"
+],
+"website": "https://jbabasketball.com",
+"email": "justbelievebasketball@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/jba.basketball"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/justbelieveacademy"
+}
+],
+"lat": 44.5543,
+"lng": -69.6178,
+"geo": "town"
+},
+{
+"name": "Kennebec Valley YMCA Youth Travel Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Augusta (Kennebec)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 3-6",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "YMCA youth travel basketball in Augusta with girls' teams for grades 3-4 and 5-6. Tryouts are in November.",
+"source": "https://www.facebook.com/KennebecValleyYMCA/posts/pfbid02i5HTPbonkesZSyvqRt7DA1MtAvg7AP29zgB8MSwyUZDQKwYNsK41ABobjfSRdvosl",
+"slug": "kennebec-valley-ymca-youth-travel-basketball",
+"locations": [
+{
+"town": "Augusta",
+"venue": "Kennebec Valley YMCA, 31 Union St",
+"roles": [],
+"lat": 44.3232,
+"lng": -69.7665,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/kv_ymca"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/KennebecValleyYMCA"
+}
+],
+"lat": 44.3232,
+"lng": -69.7665,
+"geo": "town"
+},
+{
+"name": "Litchfield Recreation Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Litchfield (Kennebec)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K-grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Co-ed teams through grade 2 and girls' teams for grades 3-4 and 5-6, December to early February. Open to all communities.",
+"source": "https://www.facebook.com/groups/litchfieldrec/permalink/2383327439152312/",
+"slug": "litchfield-recreation-youth-basketball",
+"locations": [
+{
+"town": "Litchfield",
+"venue": "",
+"roles": [],
+"lat": 44.1654,
+"lng": -69.9377,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/litchfieldrec"
+}
+],
+"lat": 44.1654,
+"lng": -69.9377,
+"geo": "town"
+},
+{
+"name": "Messalonskee Youth Basketball Association (MYBA)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Oakland (Kennebec)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K-grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Rec basketball for Pre-K to grade 6, girls' and boys' travel teams for grades 3-6, and girls' clinics in the fall. Sign up through Oakland Recreation.",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02MXFxgtiLduJ8QSJiC3ssRfpFJSwrd61fiMWL2RsNigqij95E16nT6mhtQbZucMGdl&id=61594431717478",
+"slug": "messalonskee-youth-basketball-association-myba",
+"locations": [
+{
+"town": "Oakland",
+"venue": "Williams Elementary (Oakland); Messalonskee Middle School",
+"roles": [],
+"lat": 44.5173,
+"lng": -69.7401,
+"geo": "town",
+"home": true
+},
+{
+"town": "Sidney",
+"venue": "James H. Bean School (Sidney)",
+"roles": [],
+"lat": 44.413,
+"lng": -69.729,
+"geo": "town"
+},
+{
+"town": "Belgrade",
+"venue": "Belgrade Central School",
+"roles": [],
+"lat": 44.4688,
+"lng": -69.8606,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league",
+"Camp or clinic"
+],
+"website": "https://oaklandme.myrec.com/info/default.aspx",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61594431717478"
+}
+],
+"lat": 44.5173,
+"lng": -69.7401,
+"geo": "town"
+},
+{
+"name": "Monmouth Recreation Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Monmouth (Kennebec)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Rec League for boys & girls grades 3-6 (season Dec 5 2026-Feb 6 2027) and Skills & Drills Pre-K-6 Saturdays at Monmouth Academy Gym.",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid0FS57ZGxkggfrit7dfWZBVe4c1ycY3DGhkFeAG6XEH8jwGLW3mJNKgb4o7qqZo5SDl&id=61578319722899",
+"slug": "monmouth-recreation-youth-basketball",
+"locations": [
+{
+"town": "Monmouth",
+"venue": "Monmouth Memorial School Gym; Monmouth Academy Gym",
+"roles": [],
+"lat": 44.2208,
+"lng": -70.0263,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61578319722899"
+}
+],
+"lat": 44.2208,
+"lng": -70.0263,
+"geo": "town"
+},
+{
+"name": "Readfield Recreation Association / Maranacook Area Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Readfield (Kennebec)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K-grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Winter basketball for the Maranacook towns: Pre-K to grade 2 skills, co-ed grades 2-4 and a girls' travel team for grades 5-6.",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid0NJ9cqmCt2PGGCwzUprDYtEdG1x9HsbRKd54d1ED66GmDAukwv8WHUuvKMPwpEKcYl&id=100067813236440",
+"slug": "readfield-recreation-association-maranacook-area-basketball",
+"locations": [
+{
+"town": "Readfield",
+"venue": "Maranacook Middle School",
+"roles": [],
+"lat": 44.4032,
+"lng": -69.9506,
+"geo": "town",
+"home": true
+},
+{
+"town": "Mount Vernon",
+"venue": "",
+"roles": [],
+"lat": 44.4993,
+"lng": -69.9903,
+"geo": "town"
+},
+{
+"town": "Wayne",
+"venue": "",
+"roles": [],
+"lat": 44.3493,
+"lng": -70.0712,
+"geo": "town"
+},
+{
+"town": "Manchester",
+"venue": "",
+"roles": [],
+"lat": 44.358,
+"lng": -69.867,
+"geo": "town"
+},
+{
+"town": "Fayette",
+"venue": "",
+"roles": [],
+"lat": 44.409,
+"lng": -70.033,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100067813236440"
+}
+],
+"lat": 44.4032,
+"lng": -69.9506,
+"geo": "town"
+},
+{
+"name": "Sheepscot Valley Basketball (Eagles & Hericanes)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Windsor (Kennebec)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Nonprofit travel teams for boys and girls in the Windsor, Chelsea, Whitefield and Palermo area.",
+"source": "https://www.facebook.com/EaglesHERicanes/posts/pfbid09XqkfFetYH8yoTwQppAGTHTMutNRapKG4im2UfasFzvi3cTUrnJGjkJMt697x3hLl",
+"slug": "sheepscot-valley-basketball-eagles-hericanes",
+"locations": [
+{
+"town": "Windsor",
+"venue": "Windsor Elementary School",
+"roles": [],
+"lat": 44.3009,
+"lng": -69.5806,
+"geo": "town",
+"home": true
+},
+{
+"town": "Chelsea",
+"venue": "",
+"roles": [],
+"lat": 44.25,
+"lng": -69.717,
+"geo": "town"
+},
+{
+"town": "Whitefield",
+"venue": "Whitefield Elementary School",
+"roles": [],
+"lat": 44.1884,
+"lng": -69.5751,
+"geo": "town"
+},
+{
+"town": "Palermo",
+"venue": "",
+"roles": [],
+"lat": 44.3843,
+"lng": -69.4334,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/EaglesHERicanes"
+}
+],
+"lat": 44.3009,
+"lng": -69.5806,
+"geo": "town"
+},
+{
+"name": "Thomas College Basketball Camps",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Waterville (Kennebec)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 5-9",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Co-ed camps for boys and girls at Thomas College on school holidays and breaks.",
+"source": "https://www.facebook.com/ThomasCollegeMBB/posts/pfbid02PorTLTRxYTBsSQ3toZ9LTNyso76pJ8Exvda7VG2VjNnnbfB4nYg157mAmxME28URl",
+"slug": "thomas-college-basketball-camps",
+"locations": [
+{
+"town": "Waterville",
+"venue": "Thomas College",
+"roles": [],
+"lat": 44.5543,
+"lng": -69.6178,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/ThomasCollegeMBB"
+}
+],
+"lat": 44.5543,
+"lng": -69.6178,
+"geo": "town"
+},
+{
+"name": "Winthrop Recreation / Winthrop Area YMCA Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Winthrop (Kennebec)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K-grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Skills & Drills for Pre-K-6 boys and girls plus travel teams grades 3-6 girls and boys playing area towns including Monmouth, Litchfield, Readfield/Maranacook and Hall-Dale.",
+"source": "https://www.facebook.com/winymca/posts/pfbid0nnRdukcbxEsXpqJd7XdRW84ySbBt6zsJM2hZfDa8f2c5av6F5xUkT8tzjaAgP5BTl",
+"slug": "winthrop-recreation-winthrop-area-ymca-youth-basketball",
+"locations": [
+{
+"town": "Winthrop",
+"venue": "Winthrop Area YMCA, 29 Town Hall Ln; Winthrop school gyms",
+"roles": [],
+"lat": 44.3229,
+"lng": -69.9576,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://winthropme.myrec.com",
+"email": "recreations@winthropmaine.gov",
+"phone": "207-377-9686",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/winymca"
+}
+],
+"lat": 44.3229,
+"lng": -69.9576,
+"geo": "town"
+},
+{
+"name": "Boothbay Region YMCA Girls Basketball Clinic",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Boothbay Harbor (Lincoln)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 1-6",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Free girls' skills clinics in late summer and fall, split into grades 1-4 and 5-6.",
+"source": "https://www.facebook.com/boothbayregionymca/posts/pfbid02wk4EGU6XrUxAz8RK5VGLZR185es5HMNUx2SZfy3iL7hEmd6PWqdvDR26nY1KMYAEl",
+"slug": "boothbay-region-ymca-girls-basketball-clinic",
+"locations": [
+{
+"town": "Boothbay Harbor",
+"venue": "Boothbay Region YMCA (261 Townsend Avenue Boothbay Harbor)",
+"roles": [],
+"lat": 43.8518,
+"lng": -69.6278,
+"geo": "town",
+"home": true
+},
+{
+"town": "Boothbay",
+"venue": "",
+"roles": [],
+"lat": 43.8945,
+"lng": -69.6273,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://boothbayregionymca.org",
+"phone": "207-633-2855",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/boothbayregionymca"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/boothbayregionymca"
+}
+],
+"lat": 43.8518,
+"lng": -69.6278,
+"geo": "town"
+},
+{
+"name": "Bristol Parks and Recreation Youth Basketball Skills Clinic",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Bristol (Lincoln)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 6-8",
+"levels": [
+"Middle school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Fall skills clinic at Bristol Consolidated School with a separate girls' session.",
+"source": "https://www.facebook.com/BristolParksME/posts/pfbid0HKHa9XjVHkUX39w3Rcgg8H1wvcc8n1LCQ53V41CBPMv3xqDdnvNt4h6jkJRMzGXCl",
+"slug": "bristol-parks-and-recreation-youth-basketball-skills-clinic",
+"locations": [
+{
+"town": "Bristol",
+"venue": "Bristol Consolidated School",
+"roles": [],
+"lat": 43.9519,
+"lng": -69.4954,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.facebook.com/BristolParksME",
+"email": "BristolParks@tidewater.net",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/BristolParksME"
+}
+],
+"lat": 43.9519,
+"lng": -69.4954,
+"geo": "town"
+},
+{
+"name": "Medomak Valley Girls Summer Basketball Camp",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Waldoboro (Lincoln)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 2-9",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Jul 2026",
+"evidence": "Girls' summer camp at Medomak Valley Middle School in Waldoboro, run through the Medomak Valley Boosters Club. No 2027 dates posted yet.",
+"source": "https://www.facebook.com/lindsay.ranquist/posts/pfbid034CePYgH6oTLHZQzatPLH84rmJzKMkg8KDhh57WKprekweiDq5NViyDRoDH8i6HPrl",
+"slug": "medomak-valley-girls-summer-basketball-camp",
+"locations": [
+{
+"town": "Waldoboro",
+"venue": "Medomak Valley Middle School",
+"roles": [],
+"lat": 44.1046,
+"lng": -69.3745,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/lindsay.ranquist/posts/pfbid034CePYgH6oTLHZQzatPLH84rmJzKMkg8KDhh57WKprekweiDq5NViyDRoDH8i6HPrl"
+}
+],
+"lat": 44.1046,
+"lng": -69.3745,
+"geo": "town"
+},
+{
+"name": "Wiscasset Parks and Recreation Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Wiscasset (Lincoln)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "PreK-6th grade",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Co-ed teams through grade 2, then separate girls' teams for grades 3-4 and 5-6 when enough girls sign up. Saturday games against nearby towns.",
+"source": "https://wiscassetme.myrec.com/info/activities/program_details.aspx?ProgramID=29976",
+"slug": "wiscasset-parks-and-recreation-youth-basketball",
+"locations": [
+{
+"town": "Wiscasset",
+"venue": "Wiscasset Elementary School Gymnasium; Wiscasset Community Center (WCC)",
+"roles": [],
+"lat": 44.0074,
+"lng": -69.6826,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://wiscassetme.myrec.com/info/activities/program_details.aspx?ProgramID=29976",
+"phone": "207-882-8230",
+"lat": 44.0074,
+"lng": -69.6826,
+"geo": "town"
+},
+{
+"name": "Ararat Youth Basketball League (AYBL)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Topsham (Sagadahoc)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-6 (girls 3/4 and 5/6, separated by gender)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Four-town rec league Nov-Mar, games Saturdays from first Saturday in December; families register through home town rec.",
+"source": "https://harpswellme.myrec.com/forms/5962_2026_27_AYBL_Handbook_Updated_5cdaf966-dee3-41ab-8a5d-a69948f51e38.pdf",
+"slug": "ararat-youth-basketball-league-aybl",
+"locations": [
+{
+"town": "Topsham",
+"venue": "Bowdoin, Bowdoinham, Harpswell and Topsham school gyms; Mt. Ararat High School; Brunswick Recreation Center (guest games)",
+"roles": [],
+"lat": 43.9814,
+"lng": -69.9378,
+"geo": "town",
+"home": true
+},
+{
+"town": "Bowdoin",
+"venue": "",
+"roles": [],
+"lat": 44.0576,
+"lng": -69.9682,
+"geo": "town"
+},
+{
+"town": "Bowdoinham",
+"venue": "",
+"roles": [],
+"lat": 44.0101,
+"lng": -69.8984,
+"geo": "town"
+},
+{
+"town": "Harpswell",
+"venue": "",
+"roles": [],
+"lat": 43.7811,
+"lng": -69.9955,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/AYBLeague/"
+}
+],
+"lat": 43.9814,
+"lng": -69.9378,
+"geo": "town"
+},
+{
+"name": "Ararat Youth Basketball League Travel Teams",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Topsham (Sagadahoc)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 5-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Travel teams chosen by tryout for Topsham, Bowdoin, Bowdoinham and Harpswell.",
+"source": "https://www.facebook.com/AYBLeague/posts/pfbid024SqKmqaecVZACkffV2FYaByk8bgQEYKqeumpGBeRX3ZHDp8Q4fYy5jfHe52M9fT1l",
+"slug": "ararat-youth-basketball-league-travel-teams",
+"locations": [
+{
+"town": "Topsham",
+"venue": "Mt. Ararat High School Gym",
+"roles": [],
+"lat": 43.9814,
+"lng": -69.9378,
+"geo": "town",
+"home": true
+},
+{
+"town": "Bowdoin",
+"venue": "",
+"roles": [],
+"lat": 44.0576,
+"lng": -69.9682,
+"geo": "town"
+},
+{
+"town": "Bowdoinham",
+"venue": "",
+"roles": [],
+"lat": 44.0101,
+"lng": -69.8984,
+"geo": "town"
+},
+{
+"town": "Harpswell",
+"venue": "",
+"roles": [],
+"lat": 43.7811,
+"lng": -69.9955,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/AYBLeague/"
+}
+],
+"lat": 43.9814,
+"lng": -69.9378,
+"geo": "town"
+},
+{
+"name": "Bath Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Bath (Sagadahoc)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 4-kindergarten Mini Hoops; grades 1-2 Future Shipbuilders; grades 3-6 league (girls 3/4 and 5/6)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Winter youth league with Shipbuilder Basketball; Mini Hoops intro Saturdays and Future Shipbuilders fundamentals; league may play Wiscasset/Damariscotta/Richmond/Boothbay Harbor.",
+"source": "https://bathme.myrec.com/info/activities/program_details.aspx?ProgramID=30059",
+"slug": "bath-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Bath",
+"venue": "Bath Recreation Center",
+"roles": [],
+"lat": 43.9062,
+"lng": -69.8266,
+"geo": "town",
+"home": true
+},
+{
+"town": "West Bath",
+"venue": "",
+"roles": [],
+"lat": 43.879,
+"lng": -69.855,
+"geo": "town"
+},
+{
+"town": "Georgetown",
+"venue": "",
+"roles": [],
+"lat": 43.8054,
+"lng": -69.7453,
+"geo": "town"
+},
+{
+"town": "Arrowsic",
+"venue": "",
+"roles": [],
+"lat": 43.866,
+"lng": -69.783,
+"geo": "town"
+},
+{
+"town": "Woolwich",
+"venue": "Woolwich Central School",
+"roles": [],
+"lat": 43.9503,
+"lng": -69.7891,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://bathme.myrec.com/info/activities/program_details.aspx?ProgramID=30059",
+"phone": "207-443-8360",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/bathmaineparks_rec"
+},
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/bathparksandrecreation"
+}
+],
+"lat": 43.9062,
+"lng": -69.8266,
+"geo": "town"
+},
+{
+"name": "Bowdoin College Women's Basketball Elite Camp",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Brunswick (Cumberland)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Entering grades 9-12",
+"levels": [
+"High school"
+],
+"status": "Active",
+"last": "Sep 2026",
+"evidence": "Elite/prospect day camp with Bowdoin women's staff and players: skill development, drills, competitions.",
+"source": "https://www.instagram.com/p/Db6clb5pt2w/",
+"slug": "bowdoin-college-womens-basketball-elite-camp",
+"locations": [
+{
+"town": "Brunswick",
+"venue": "Morrell Gymnasium, Bowdoin College",
+"roles": [],
+"lat": 43.8973,
+"lng": -69.9779,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/bowdoinwbb"
+}
+],
+"lat": 43.8973,
+"lng": -69.9779,
+"geo": "town"
+},
+{
+"name": "Bowdoin Recreation Youth Basketball (AYBL)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Bowdoin (Sagadahoc)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-6 (girls 3/4 and 5/6)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Bowdoin town teams in Ararat Youth Basketball League; register through Bowdoin Recreation.",
+"source": "https://harpswellme.myrec.com/forms/5962_2026_27_AYBL_Handbook_Updated_5cdaf966-dee3-41ab-8a5d-a69948f51e38.pdf",
+"slug": "bowdoin-recreation-youth-basketball-aybl",
+"locations": [
+{
+"town": "Bowdoin",
+"venue": "Bowdoin school gym (AYBL host site)",
+"roles": [],
+"lat": 44.0576,
+"lng": -69.9682,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://bowdoinmaine.gov/government/departments/recreation/",
+"lat": 44.0576,
+"lng": -69.9682,
+"geo": "town"
+},
+{
+"name": "Bowdoinham Recreation Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Bowdoinham (Sagadahoc)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 2 Little Dribblers; grades 3-6 league (girls 3/4 and 5/6)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Bowdoinham teams in AYBL vs Topsham/Bowdoin/Harpswell, Saturday games Dec-early Feb; K-2 skills program.",
+"source": "https://bowdoinhamme.myrec.com/info/activities/program_details.aspx?ProgramID=29826",
+"slug": "bowdoinham-recreation-youth-basketball",
+"locations": [
+{
+"town": "Bowdoinham",
+"venue": "Bowdoinham Community School",
+"roles": [],
+"lat": 44.0101,
+"lng": -69.8984,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://bowdoinhamme.myrec.com/info/activities/program_details.aspx?ProgramID=29826",
+"email": "recreation@bowdoinham.com",
+"phone": "207-666-3101",
+"lat": 44.0101,
+"lng": -69.8984,
+"geo": "town"
+},
+{
+"name": "Brunswick Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Brunswick (Cumberland)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 3-5 Start Smart; kindergarten FUNdamental; grades 1-2 Kids on the Court; grades 3-8 league (girls 3/4 and 5/6 divisions, 7/8 co-ed); Dragon Girls Camp grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Winter rec league (5/6 vs Bath/Freeport rec), early-years skills programs, Dragon Girls summer camp, March youth tournaments with girls divisions, Special Olympics basketball K-5.",
+"source": "https://www.brunswickme.gov/DocumentCenter/View/13074/FINAL-2027-Winter-Brochure",
+"slug": "brunswick-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Brunswick",
+"venue": "Brunswick Recreation Center; Brunswick High School; Harriet Beecher Stowe School Gym",
+"roles": [],
+"lat": 43.8973,
+"lng": -69.9779,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.brunswickme.gov/DocumentCenter/View/13074/FINAL-2027-Winter-Brochure",
+"email": "recprograms@brunswickme.gov",
+"phone": "207-725-6656",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/brunswickparksandrecreation"
+}
+],
+"lat": 43.8973,
+"lng": -69.9779,
+"geo": "town"
+},
+{
+"name": "Brunswick Parks & Recreation Youth Travel Basketball",
+"state": "ME",
+"region": "Southern Maine",
+"area": "Brunswick (Cumberland)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 4-6 boys and girls teams",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Tryout town travel teams in Southern Maine Hoops Basketball League; Brunswick residents/Brunswick public school students only.",
+"source": "https://www.brunswickme.gov/DocumentCenter/View/13074/FINAL-2027-Winter-Brochure",
+"slug": "brunswick-parks-recreation-youth-travel-basketball",
+"locations": [
+{
+"town": "Brunswick",
+"venue": "Brunswick Recreation Center; Harriet Beecher Stowe School Gym",
+"roles": [],
+"lat": 43.8973,
+"lng": -69.9779,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.brunswickme.gov/DocumentCenter/View/13074/FINAL-2027-Winter-Brochure",
+"phone": "207-725-6656",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/brunswickparksandrecreation"
+}
+],
+"lat": 43.8973,
+"lng": -69.9779,
+"geo": "town"
+},
+{
+"name": "Shipbuilder Basketball Club",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Bath (Sagadahoc)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 5-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Travel basketball for the Bath area, with girls' teams in The Maine Basketball League and fall gym sessions by grade.",
+"source": "https://www.instagram.com/p/DffTQyGh7sW/",
+"slug": "shipbuilder-basketball-club",
+"locations": [
+{
+"town": "Bath",
+"venue": "Bath Middle School",
+"roles": [],
+"lat": 43.9062,
+"lng": -69.8266,
+"geo": "town",
+"home": true
+},
+{
+"town": "Woolwich",
+"venue": "Morse High School Gym",
+"roles": [],
+"lat": 43.9503,
+"lng": -69.7891,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Training",
+"Camp or clinic"
+],
+"website": "https://www.instagram.com/shipbuilderbasketballclub/",
+"email": "SBC@shipbuilderbasketballclub.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/shipbuilderbasketballclub"
+}
+],
+"lat": 43.9062,
+"lng": -69.8266,
+"geo": "town"
+},
+{
+"name": "Topsham Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Topsham (Sagadahoc)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Ages 4-kindergarten Pee Wee; grades 1-2 Little Dribblers; grades 3-6 league (girls 3/4 and 5/6); girls summer camp grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Topsham rec teams in Ararat Youth Basketball League, Little Dribblers skills/scrimmage with Mt Ararat girls staff, free Pee Wee clinic, summer girls camp and Eagles Nest Hoops.",
+"source": "https://topshamme.myrec.com/info/activities/program_details.aspx?ProgramID=29875",
+"slug": "topsham-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Topsham",
+"venue": "Mt. Ararat High School; Foreside Recreation Area",
+"roles": [],
+"lat": 43.9814,
+"lng": -69.9378,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://topshamme.myrec.com/info/activities/program_details.aspx?ProgramID=29875",
+"email": "information@topshammaine.com",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/topshamparksandrecreation"
+}
+],
+"lat": 43.9814,
+"lng": -69.9378,
+"geo": "town"
+},
+{
+"name": "Farmington Parks and Recreation Youth Basketball (Jr. Pro / Lil' Shooters & Prep)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Farmington (Franklin)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Jr. Pro grades 2-6; Lil' Shooters for younger players",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Municipal Jr. Pro season Dec-Feb with skills & drills and Saturday games; Lil' Shooters & Prep introductory basketball.",
+"source": "https://farmingtonme.myrec.com/info/activities/program_details.aspx?ProgramID=29830",
+"slug": "farmington-parks-and-recreation-youth-basketball-jr-pro-lil-shooters-p",
+"locations": [
+{
+"town": "Farmington",
+"venue": "Farmington Community Center",
+"roles": [],
+"lat": 44.6653,
+"lng": -70.1329,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://farmingtonme.myrec.com/info/activities/program_details.aspx?ProgramID=29830",
+"email": "farmingtonrec@farmington-maine.org",
+"phone": "(207) 778-3464",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/farmingtonrec"
+}
+],
+"lat": 44.6653,
+"lng": -70.1329,
+"geo": "town"
+},
+{
+"name": "Rangeley Parks and Recreation Pre-Season Basketball Skills & Drills",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Rangeley (Franklin)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Girls & boys grades 5-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Pre-season skills and drills sessions before winter season.",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02EUVBA1fDGbsk1x5s8XHSpJ7U9BwxW4a7FT2TrGQiTZdTY2eqyjePxsH6nFgiVwC7l&id=61578148270360",
+"slug": "rangeley-parks-and-recreation-pre-season-basketball-skills-drills",
+"locations": [
+{
+"town": "Rangeley",
+"venue": "RLRS gym",
+"roles": [],
+"lat": 44.9631,
+"lng": -70.6658,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"phone": "(207) 864-2294",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61578148270360"
+}
+],
+"lat": 44.9631,
+"lng": -70.6658,
+"geo": "town"
+},
+{
+"name": "Wilton Recreation Department Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Wilton (Franklin)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Ages 3-4 and grades K-1; ask about older grades",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Oct 2025",
+"evidence": "Town rec basketball for younger children, and in past years a co-ed league for grades 4-8.",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02R4NRpjVcVupHijXxE5F14p4SyRmXxWwwzy3Sbov2w86c2DM4CDhL9Za7fTWM9o58l&id=100063642308545",
+"slug": "wilton-recreation-department-youth-basketball",
+"locations": [
+{
+"town": "Wilton",
+"venue": "Academy Hill School",
+"roles": [],
+"lat": 44.5928,
+"lng": -70.2281,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"alsoCats": [
+"Camp or clinic"
+],
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100063642308545"
+}
+],
+"lat": 44.5928,
+"lng": -70.2281,
+"geo": "town"
+},
+{
+"name": "Breen Hoop Camp",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Warren (Knox)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Summer camp grades 5-8; holiday clinic grades 6-9",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Dec 2026",
+"evidence": "Co-ed summer hoop camp and holiday skills clinic at Midcoast Athletics Center.",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02vunwTtNrncYuFD5jqfVvE9WhYbzQhBSiNQswfKsbwWHGaiVxGiBSS6bKfRgJRSiyl&id=61560326054957",
+"slug": "breen-hoop-camp",
+"locations": [
+{
+"town": "Warren",
+"venue": "Midcoast Athletics Center (1767 Atlantic Highway, Warren)",
+"roles": [],
+"lat": 44.1271,
+"lng": -69.2479,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61560326054957"
+}
+],
+"lat": 44.1271,
+"lng": -69.2479,
+"geo": "town"
+},
+{
+"name": "Five Town Basketball (FTBB / Five Town Hoop Dreams)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Camden (Knox)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-12",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Nonprofit for the Camden, Rockport, Hope, Appleton and Lincolnville area. Windjammer girls' travel teams in grades 5-8 play in the Eastern Maine Basketball League.",
+"source": "https://www.embbl.org/teams/default.asp?u=EASTERNMAINEBASKETBA&s=basketball&p=schedule",
+"slug": "five-town-basketball-ftbb-five-town-hoop-dreams",
+"locations": [
+{
+"town": "Camden",
+"venue": "Camden Hills area gyms (verify)",
+"roles": [],
+"lat": 44.2137,
+"lng": -69.0767,
+"geo": "town",
+"home": true
+},
+{
+"town": "Rockport",
+"venue": "",
+"roles": [],
+"lat": 44.1888,
+"lng": -69.0901,
+"geo": "town"
+},
+{
+"town": "Hope",
+"venue": "",
+"roles": [],
+"lat": 44.2589,
+"lng": -69.1467,
+"geo": "town"
+},
+{
+"town": "Appleton",
+"venue": "",
+"roles": [],
+"lat": 44.109,
+"lng": -69.154,
+"geo": "county"
+},
+{
+"town": "Lincolnville",
+"venue": "",
+"roles": [],
+"lat": 44.3048,
+"lng": -69.0824,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://ftbb.sportsoffice.com/content.php?level_id=0&org_id=49&content_id=3240",
+"email": "windjammersbasketball@gmail.com",
+"lat": 44.2137,
+"lng": -69.0767,
+"geo": "town"
+},
+{
+"name": "Maine Elite AAU (MCE x ME Premier)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Rockland (Knox)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grade 7 (fall 2026 team); ask about others",
+"levels": [
+"Middle school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Girls' AAU team run jointly by Mid-Coast Elite and Maine Premier, with fall 2026 tryouts.",
+"source": "https://www.instagram.com/p/Da-28EbuXD2/",
+"slug": "maine-elite-aau-mce-x-me-premier",
+"locations": [
+{
+"town": "Rockland",
+"venue": "",
+"roles": [],
+"lat": 44.1123,
+"lng": -69.1139,
+"geo": "town",
+"home": true
+},
+{
+"town": "Warren",
+"venue": "",
+"roles": [],
+"lat": 44.1271,
+"lng": -69.2479,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/maineeliteaau"
+}
+],
+"lat": 44.1123,
+"lng": -69.1139,
+"geo": "town"
+},
+{
+"name": "Maine Premier Basketball (ME Premier)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Warren (Knox)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Girls grades 5-10; ask about other grades",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "AAU/travel teams for boys and girls (fall and spring seasons) based at Midcoast Athletics Center; runs Midcoast Mayhem tournament in Warren.",
+"source": "https://basketball.exposureevents.com/273078/maine-hoops--the-great-north-fall-championship-southern-maine/documents/teams",
+"slug": "maine-premier-basketball-me-premier",
+"locations": [
+{
+"town": "Warren",
+"venue": "Midcoast Athletics Center (1767 Atlantic Highway, Warren)",
+"roles": [],
+"lat": 44.1271,
+"lng": -69.2479,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Other"
+],
+"website": "https://www.teerbasketballtraining.com/event/maine-premier-fall-aau-season/",
+"email": "teerbasketballtraining@gmail.com",
+"social": [
+{
+"name": "Instagram",
+"url": "https://www.instagram.com/maine_premier"
+}
+],
+"lat": 44.1271,
+"lng": -69.2479,
+"geo": "town"
+},
+{
+"name": "Penobscot Bay YMCA Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Rockport (Knox)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Kindergarten-grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Youth basketball: co-ed kindergarten clinic and grades 1-2 development league; grades 3/4 and 5/6 teams in Mid-Coast League with separate girls/boys skill assessments.",
+"source": "https://www.penbayymca.org/clientuploads/PDF/Fall_2023/Fall_II_2023/Youth_Basketball_2023-2024.pdf",
+"slug": "penobscot-bay-ymca-youth-basketball",
+"locations": [
+{
+"town": "Rockport",
+"venue": "Penobscot Bay YMCA (116 Union Street, Rockport)",
+"roles": [],
+"lat": 44.1888,
+"lng": -69.0901,
+"geo": "town",
+"home": true
+},
+{
+"town": "Camden",
+"venue": "Camden-Rockport Elementary School",
+"roles": [],
+"lat": 44.2137,
+"lng": -69.0767,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.penbayymca.org/programs/youth-basketball/",
+"email": "info@penbayymca.org",
+"phone": "207-236-3375",
+"lat": 44.1888,
+"lng": -69.0901,
+"geo": "town"
+},
+{
+"name": "Rockland Parks & Recreation Youth Basketball (Flanagan Community Center)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Rockland (Knox)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades K-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Youth basketball K-6: kindergarten clinic, grades 1-2 in-house league, grades 3/4 and 5/6 teams vs Thomaston, Warren, Waldoboro, Cushing, St. George and Camden; hosts FCC Coastal Invitational 5/6 girls tournament.",
+"source": "https://rocklandmaine.gov/443/Winter-Programs",
+"slug": "rockland-parks-recreation-youth-basketball-flanagan-community-center",
+"locations": [
+{
+"town": "Rockland",
+"venue": "Flanagan Community Center (61 Limerock Street, Rockland)",
+"roles": [],
+"lat": 44.1123,
+"lng": -69.1139,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Other"
+],
+"website": "https://rocklandmaine.gov/443/Winter-Programs",
+"phone": "207-594-0321",
+"lat": 44.1123,
+"lng": -69.1139,
+"geo": "town"
+},
+{
+"name": "St. George Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "St. George (Knox)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 1-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Youth basketball: grades 1/2 weekly skills clinics; grades 3/4 and 5/6 competitive teams in Midcoast League, with girls and boys teams.",
+"source": "https://www.stgeorgemaine.com/article/3683384",
+"slug": "st-george-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "St. George",
+"venue": "St. George School gym; Flanagan Community Center, Rockland (away games)",
+"roles": [],
+"lat": 44.018,
+"lng": -69.198,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.stgeorgemaine.com/article/3202783",
+"phone": "207-372-6363",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/stgparksandrec"
+}
+],
+"lat": 44.018,
+"lng": -69.198,
+"geo": "town"
+},
+{
+"name": "Teer Basketball Training - Warren (Midcoast Gym)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Warren (Knox)",
+"type": "Training",
+"cat": "Training",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 2-12 camps; winter in-house league grades 3/4-7/8 boys and girls",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Private and small-group training, skills camps/clinics and winter in-house league at Midcoast Athletics Center.",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid031brGGHfjwTp3jGUhMv6njG4Tf3vJG2xUteyioEKUqn4bJbHQvxHYGjpcpXYD32Eal&id=61560326054957",
+"slug": "teer-basketball-training-warren-midcoast-gym",
+"locations": [
+{
+"town": "Warren",
+"venue": "Midcoast Athletics Center (1767 Atlantic Highway, Warren)",
+"roles": [],
+"lat": 44.1271,
+"lng": -69.2479,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league",
+"Camp or clinic"
+],
+"website": "https://www.teerbasketballtraining.com/train-with-coachben/",
+"email": "teerbasketballtraining@gmail.com",
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/people/Teer-Training-Warren/61560326054957/"
+}
+],
+"lat": 44.1271,
+"lng": -69.2479,
+"geo": "town"
+},
+{
+"name": "Thomaston Recreation Youth Basketball (Oceanside Recreation)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Thomaston (Knox)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Youth rec basketball: Pre-K-2 skills clinics and grades 3-6 teams with weekday practices and Saturday games; girls and boys assessment divisions; Thomaston residents play free.",
+"source": "https://www.facebook.com/thomastonrecreation/posts/pfbid0nNQ1xE1nMVfpGoH7cGtpN4kYD6fLzBNLTyBmu3MuRgJgbgFvw91QG8L4bELuT8Q9l",
+"slug": "thomaston-recreation-youth-basketball-oceanside-recreation",
+"locations": [
+{
+"town": "Thomaston",
+"venue": "Thomaston Grammar School (peewee clinics); Flanagan Community Center, Rockland (assessments)",
+"roles": [],
+"lat": 44.0846,
+"lng": -69.1888,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"social": [
+{
+"name": "Facebook",
+"url": "https://facebook.com/thomastonrecreation"
+}
+],
+"lat": 44.0846,
+"lng": -69.1888,
+"geo": "town"
+},
+{
+"name": "Bethel Recreation Department Saturday Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Bethel (Oxford)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Kindergarten-Grade 8 (plus Little Ballers ages 2-5)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Coed Saturday morning basketball: K-1 skills and drills; grades 2-3, 4-5 and 6-8 skill assessments, regular-season games and championship tournaments; Little Ballers intro ages 2-5 at Crescent Park School Gym.",
+"source": "https://bethelmaine.sportngin.com/register/form/951309778",
+"slug": "bethel-recreation-department-saturday-basketball",
+"locations": [
+{
+"town": "Bethel",
+"venue": "Telstar Gymnasium; Crescent Park School Gym (Little Ballers)",
+"roles": [],
+"lat": 44.4162,
+"lng": -70.8037,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://bethelmaine.sportngin.com/register/form/951309778",
+"email": "recreation@bethelmaine.org",
+"lat": 44.4162,
+"lng": -70.8037,
+"geo": "town"
+},
+{
+"name": "Buckfield Recreation Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Buckfield (Oxford)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 1-6",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town recreation basketball open to boys and girls grades 1-6; volunteer coaches; age groups set by governing sports league.",
+"source": "https://buckfieldrecreation.sportngin.com/signup",
+"slug": "buckfield-recreation-basketball",
+"locations": [
+{
+"town": "Buckfield",
+"venue": "",
+"roles": [],
+"lat": 44.2877,
+"lng": -70.3683,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://buckfieldrecreation.sportngin.com/signup",
+"email": "buckfieldrecreation@gmail.com",
+"lat": 44.2877,
+"lng": -70.3683,
+"geo": "town"
+},
+{
+"name": "Fryeburg Recreation Department Intramural Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Fryeburg (Oxford)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 4-6",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jan 2026",
+"evidence": "Grades 4-6 intramural basketball with separate girls teams, run jointly with Conway (NH) Parks and Recreation; season tip-off skills and drills competition at Fryeburg; games in Fryeburg and Conway.",
+"source": "https://conwaynh.myrec.com/email_files/uploads/Winter_newsletter_Week_3_2026.pdf",
+"slug": "fryeburg-recreation-department-intramural-basketball",
+"locations": [
+{
+"town": "Fryeburg",
+"venue": "Fryeburg Recreation Department / Fryeburg Field of Dreams complex",
+"roles": [],
+"lat": 44.0313,
+"lng": -70.9668,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.fryeburgrec.com",
+"lat": 44.0313,
+"lng": -70.9668,
+"geo": "town"
+},
+{
+"name": "Bingham Recreation Department Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Bingham (Somerset)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "PreK-grade 2; girls grades 3-4",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Town rec basketball at Moscow School, with a girls' team for grades 3-4.",
+"source": "https://www.facebook.com/groups/390911594280530/permalink/29220835847528054/",
+"slug": "bingham-recreation-department-basketball",
+"locations": [
+{
+"town": "Bingham",
+"venue": "",
+"roles": [],
+"lat": 45.0682,
+"lng": -69.8857,
+"geo": "town",
+"home": true
+},
+{
+"town": "Moscow",
+"venue": "Moscow School",
+"roles": [],
+"lat": 45.083,
+"lng": -69.883,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/390911594280530"
+}
+],
+"lat": 45.0682,
+"lng": -69.8857,
+"geo": "town"
+},
+{
+"name": "Breakthrough Basketball Camp - Bingham",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Bingham (Somerset)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 4-9",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Essential skills camp for boys and girls at Upper Kennebec Valley Jr./Sr. High School. 2027 dates are not posted yet.",
+"source": "https://www.breakthroughbasketball.com/camps/basketball-camp/bingham-me",
+"slug": "breakthrough-basketball-camp-bingham",
+"locations": [
+{
+"town": "Bingham",
+"venue": "Upper Kennebec Valley Jr./Sr. High School",
+"roles": [],
+"lat": 45.0682,
+"lng": -69.8857,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://www.breakthroughbasketball.com/camps/basketball-camp/bingham-me",
+"lat": 45.0682,
+"lng": -69.8857,
+"geo": "town"
+},
+{
+"name": "Cobra Rec Basketball (Anson-Solon-Embden)",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Anson (Somerset)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "PreK-grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Youth rec basketball for Anson, Solon and Embden, with winter play at Embden Community Center and girls' teams in the older grades.",
+"source": "https://form.jotform.com/263033432991153",
+"slug": "cobra-rec-basketball-anson-solon-embden",
+"locations": [
+{
+"town": "Anson",
+"venue": "",
+"roles": [],
+"lat": 44.7831,
+"lng": -69.9309,
+"geo": "town",
+"home": true
+},
+{
+"town": "Solon",
+"venue": "",
+"roles": [],
+"lat": 44.9676,
+"lng": -69.833,
+"geo": "town"
+},
+{
+"town": "Embden",
+"venue": "Embden Community Center",
+"roles": [],
+"lat": 44.911,
+"lng": -69.95,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://solon.maine.gov/pages/recreation-youth-sports",
+"email": "townofsolon.recdirector@gmail.com",
+"phone": "(207) 612-6173",
+"lat": 44.7831,
+"lng": -69.9309,
+"geo": "town"
+},
+{
+"name": "Madison Recreation Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Madison (Somerset)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Rookie Hoopers grades K-2; Girls Basketball grades 3/4 and 5/6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Town rec basketball registrations with separate girls grades 3/4 and 5/6.",
+"source": "https://www.facebook.com/MadisonMaineRec/posts/pfbid0QXgPF8CJLpZtmU3da5yb4G4uMPzZizmxE7MNB9sEokBrBdEkYySxyjYMjwP6UUWVl",
+"slug": "madison-recreation-youth-basketball",
+"locations": [
+{
+"town": "Madison",
+"venue": "",
+"roles": [],
+"lat": 44.8096,
+"lng": -69.8449,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.madisonmaine.com/index.php/recreation/recreation-program/98-madison-recreation-program",
+"phone": "(207) 612-1889",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/MadisonMaineRec"
+}
+],
+"lat": 44.8096,
+"lng": -69.8449,
+"geo": "town"
+},
+{
+"name": "Norridgewock Recreation Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Norridgewock (Somerset)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K to grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Town rec basketball sign-ups, grades 3-6 start mid-December and Pre-K-grade 2 in January; no fee for Norridgewock, Smithfield or Mercer participants.",
+"source": "https://www.facebook.com/NorridgewockMaine/posts/pfbid02qo4gbej6AtNp13KscHSX8KozsQ6ZKYiW6NyKtUoyeh5NDGvB6YMZXDybpWovCQ9gl",
+"slug": "norridgewock-recreation-basketball",
+"locations": [
+{
+"town": "Norridgewock",
+"venue": "Mill Stream Elementary School",
+"roles": [],
+"lat": 44.6899,
+"lng": -69.8306,
+"geo": "town",
+"home": true
+},
+{
+"town": "Smithfield",
+"venue": "",
+"roles": [],
+"lat": 44.6301,
+"lng": -69.8075,
+"geo": "town"
+},
+{
+"town": "Mercer",
+"venue": "",
+"roles": [],
+"lat": 44.678,
+"lng": -69.933,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.norridgewock.gov/",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/NorridgewockMaine"
+}
+],
+"lat": 44.6899,
+"lng": -69.8306,
+"geo": "town"
+},
+{
+"name": "Palmyra Recreation Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Palmyra (Somerset)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "PreK/K coed; grade 1/2 coed; grade 3/4 girls and boys; grade 5/6 girls and boys",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Rec basketball for Hartland, Palmyra and St. Albans; summer skills & drills at Palmyra Gymnasium.",
+"source": "https://www.facebook.com/groups/466853060023139/permalink/39007967908818173/",
+"slug": "palmyra-recreation-youth-basketball",
+"locations": [
+{
+"town": "Palmyra",
+"venue": "Palmyra Gymnasium",
+"roles": [],
+"lat": 44.8576,
+"lng": -69.3811,
+"geo": "town",
+"home": true
+},
+{
+"town": "Hartland",
+"venue": "",
+"roles": [],
+"lat": 44.8782,
+"lng": -69.4718,
+"geo": "town"
+},
+{
+"town": "St. Albans",
+"venue": "",
+"roles": [],
+"lat": 44.91,
+"lng": -69.41,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"phone": "(207) 416-2588",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=61582769487751"
+}
+],
+"lat": 44.8576,
+"lng": -69.3811,
+"geo": "town"
+},
+{
+"name": "Skowhegan Parks and Recreation Girls Recreation Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Skowhegan (Somerset)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Girls grades 1-2; grades 3-4 and 5-6; 5th/6th travel",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Girls rec basketball with practices/games at Community Center and surrounding towns; grade 1/2 girls sessions; 5/6 girls travel team.",
+"source": "https://skowheganme.myrec.com/info/activities/program_details.aspx?ProgramID=29946",
+"slug": "skowhegan-parks-and-recreation-girls-recreation-basketball",
+"locations": [
+{
+"town": "Skowhegan",
+"venue": "Skowhegan Community Center",
+"roles": [],
+"lat": 44.7772,
+"lng": -69.6976,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://skowheganme.myrec.com/info/activities/program_details.aspx?ProgramID=29946",
+"phone": "(207) 474-6901",
+"lat": 44.7772,
+"lng": -69.6976,
+"geo": "town"
+},
+{
+"name": "Waldo County YMCA Youth Basketball",
+"state": "ME",
+"region": "Central & Midcoast Maine",
+"area": "Belfast (Waldo)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades K-6; travel/tournament girls grades 3/4 and 5/6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "K-2 coed basketball, grades 3-6 house (rec) basketball, competitive travel teams in Eastern Maine Basketball League (tryouts, Bangor-area games), February-March tournament teams and Lion's Den tournament; clinics through the year.",
+"source": "https://www.waldocountyymca.org/youth-basketball/",
+"slug": "waldo-county-ymca-youth-basketball",
+"locations": [
+{
+"town": "Belfast",
+"venue": "Waldo County YMCA (157 Lincolnville Avenue, Belfast) and local facilities",
+"roles": [],
+"lat": 44.4354,
+"lng": -69.0148,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel",
+"Camp or clinic"
+],
+"website": "https://www.waldocountyymca.org/youth-basketball/",
+"phone": "(207) 338-4598",
+"lat": 44.4354,
+"lng": -69.0148,
+"geo": "town"
+},
+{
+"name": "Aroostook Youth Basketball League (AYBL)",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Aroostook County communities (Aroostook)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "County youth basketball league with boys and girls divisions 3/4, 5/6 and 7/8; community teams across Aroostook County.",
+"source": "https://www.hometeamsonline.com/teams/?u=AYBL&s=basketball",
+"slug": "aroostook-youth-basketball-league-aybl",
+"locations": [
+{
+"town": "Aroostook County communities",
+"venue": "",
+"roles": [],
+"lat": 46.6729,
+"lng": -68.1897,
+"geo": "county",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.hometeamsonline.com/teams/?u=AYBL&s=basketball",
+"lat": 46.6729,
+"lng": -68.1897,
+"geo": "county"
+},
+{
+"name": "Breakthrough Basketball Camp - Caribou",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Caribou (Aroostook)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 4-9",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "Summer skills camp for boys and girls grades 4-9, players grouped by grade and gender for individual skill work.",
+"source": "https://www.breakthroughbasketball.com/camps/basketball-camp/caribou-me",
+"slug": "breakthrough-basketball-camp-caribou",
+"locations": [
+{
+"town": "Caribou",
+"venue": "Caribou High School, 308 Sweden St, Caribou, ME 04736",
+"roles": [],
+"lat": 46.8706,
+"lng": -68.0204,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://www.breakthroughbasketball.com/camps/basketball-camp/caribou-me",
+"lat": 46.8706,
+"lng": -68.0204,
+"geo": "town"
+},
+{
+"name": "Caribou Parks and Recreation Youth Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Caribou (Aroostook)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 1-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Rec basketball for boys and girls in grades 1-4 and a girls' program for grades 4-6 from January to March. Also fields a girls' travel team.",
+"source": "https://www.caribourec.org/wp-content/uploads/2026-2027-WINTER-SPRING-PROGRAMS-.pdf",
+"slug": "caribou-parks-and-recreation-youth-basketball",
+"locations": [
+{
+"town": "Caribou",
+"venue": "Caribou Wellness & Recreation Center, 55 Bennett Drive",
+"roles": [],
+"lat": 46.8706,
+"lng": -68.0204,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.caribourec.org/wp-content/uploads/2026-2027-WINTER-SPRING-PROGRAMS-.pdf",
+"phone": "207-493-4224",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/CaribouParksandRec"
+}
+],
+"lat": 46.8706,
+"lng": -68.0204,
+"geo": "town"
+},
+{
+"name": "Fort Kent Recreation & Parks Youth Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Fort Kent (Aroostook)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 1-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Co-ed basketball grades 1-3 Tue/Thu Jan 2027 and co-ed grades 4-6 league Dec to early Feb; winter youth basketball leagues and spring Little Hoopers.",
+"source": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Rmg9Vb5nPoGiGD77JqKKAHXK1ecSootUCN9XDosVvYCPqkkSDKACY4gwjfTFc8HCl&id=100067542742982",
+"slug": "fort-kent-recreation-parks-youth-basketball",
+"locations": [
+{
+"town": "Fort Kent",
+"venue": "Fort Kent Elementary School",
+"roles": [],
+"lat": 47.2587,
+"lng": -68.5895,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.fortkent.org/recreation",
+"phone": "207-834-3730",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/profile.php?id=100067542742982"
+}
+],
+"lat": 47.2587,
+"lng": -68.5895,
+"geo": "town"
+},
+{
+"name": "Hodgdon AYBL",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Hodgdon (Aroostook)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Hodgdon girls' teams in the Aroostook Youth Basketball League, for grades 3-4 and 5-6.",
+"source": "https://www.facebook.com/groups/1749494312553358/permalink/2416144132555036/",
+"slug": "hodgdon-aybl",
+"locations": [
+{
+"town": "Hodgdon",
+"venue": "Houlton Rec Center (game days)",
+"roles": [],
+"lat": 46.054,
+"lng": -67.867,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/1749494312553358"
+}
+],
+"lat": 46.054,
+"lng": -67.867,
+"geo": "town"
+},
+{
+"name": "Houlton AYBL",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Houlton (Aroostook)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 5-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Nov 2026",
+"evidence": "Houlton community girls' teams in the Aroostook Youth Basketball League. Hosted a grades 5-6 girls' tournament in November 2026.",
+"source": "https://www.facebook.com/HoultonAybl/posts/pfbid06Zw5Naa9RCfvYZkA3hA9fUEV15m3GTcDNqUjaHAUcMRqrrCBSm9dAYEnVMHTp8cgl",
+"slug": "houlton-aybl",
+"locations": [
+{
+"town": "Houlton",
+"venue": "Houlton Recreation Department, 128 Main St",
+"roles": [],
+"lat": 46.1189,
+"lng": -67.863,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/HoultonAybl"
+}
+],
+"lat": 46.1189,
+"lng": -67.863,
+"geo": "town"
+},
+{
+"name": "Houlton Parks and Recreation Youth Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Houlton (Aroostook)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 1-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Winter rec basketball: Tykes grades 1-2, Pee Wee grades 3-4, and grade 5-6 boys teams and grade 5-6 girls teams; practices begin January, games February.",
+"source": "https://newenglandyouthsports.com/events/5-6-grade-rec-basketball-2027-houlton-2027-01-04-8e2ce98e0d96",
+"slug": "houlton-parks-and-recreation-youth-basketball",
+"locations": [
+{
+"town": "Houlton",
+"venue": "Houlton Rec; Gentle Memorial Building",
+"roles": [],
+"lat": 46.1189,
+"lng": -67.863,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://houltonme.myrec.com/info/facilities/details.aspx?ActivityID=144220",
+"email": "rec.director@houlton-maine.com",
+"phone": "207-532-1310",
+"lat": 46.1189,
+"lng": -67.863,
+"geo": "town"
+},
+{
+"name": "Madawaska AYBL",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Madawaska (Aroostook)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "Girls' teams for grades 3-4 and 5-6 in the Aroostook Youth Basketball League, as enough players sign up. Van Buren and Wisdom students are welcome too.",
+"source": "https://www.facebook.com/melyssa.pelletier.31/posts/pfbid02iXcHsGNgZeuox4QLhWw9z9LqJxcRKMcYhEB6mSpp7Jt36SjFLhMMA2FdWDy4y5ntl",
+"slug": "madawaska-aybl",
+"locations": [
+{
+"town": "Madawaska",
+"venue": "Madawaska Schools",
+"roles": [],
+"lat": 47.3294,
+"lng": -68.3328,
+"geo": "town",
+"home": true
+},
+{
+"town": "St. Agatha",
+"venue": "",
+"roles": [],
+"lat": 47.243,
+"lng": -68.31,
+"geo": "town"
+},
+{
+"town": "Van Buren",
+"venue": "",
+"roles": [],
+"lat": 47.1589,
+"lng": -67.9459,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/melyssa.pelletier.31/posts/pfbid02iXcHsGNgZeuox4QLhWw9z9LqJxcRKMcYhEB6mSpp7Jt36SjFLhMMA2FdWDy4y5ntl"
+}
+],
+"lat": 47.3294,
+"lng": -68.3328,
+"geo": "town"
+},
+{
+"name": "Maine Sports Training Academy",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Houlton (Aroostook)",
+"type": "Training",
+"cat": "Training",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 5-6",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"last": "Mar 2026",
+"evidence": "Coached a grades 5-6 girls' travel team out of Houlton in winter 2026. Ask about the current season.",
+"source": "https://www.facebook.com/MaineSportsTrainingAcademy/posts/pfbid02um4RuzvFdpmAM6MvaUtcC67PUmCSJZsh3yCYKiRafZooj3DpvFZSyywwaZ6Co8Qsl",
+"slug": "maine-sports-training-academy",
+"locations": [
+{
+"town": "Houlton",
+"venue": "",
+"roles": [],
+"lat": 46.1189,
+"lng": -67.863,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"alsoCats": [
+"Town travel"
+],
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/MaineSportsTrainingAcademy"
+}
+],
+"lat": 46.1189,
+"lng": -67.863,
+"geo": "town"
+},
+{
+"name": "Presque Isle Recreation & Parks Youth Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Presque Isle (Aroostook)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Pre-K-Grade 6",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026",
+"evidence": "City youth basketball for Pre-K to grade 6, with girls' teams in grades 5-6.",
+"source": "https://presqueislemaine.gov/news_detail_T6_R342.php",
+"slug": "presque-isle-recreation-parks-youth-basketball",
+"locations": [
+{
+"town": "Presque Isle",
+"venue": "Sargent Family Community Center",
+"roles": [],
+"lat": 46.6842,
+"lng": -68.0118,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://presqueislemaine.gov/news_detail_T6_R342.php",
+"phone": "207-764-2545",
+"lat": 46.6842,
+"lng": -68.0118,
+"geo": "town"
+},
+{
+"name": "Presque Isle Wildcats AYBL",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Presque Isle (Aroostook)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 5-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jan 2026",
+"evidence": "Presque Isle girls' teams in the Aroostook Youth Basketball League. Ask about the 2026-27 season.",
+"source": "https://basketball.exposureevents.com/254605/the-noble-joust-classic/teams/presque-isle-wildcats?divisionteamid=4872844",
+"slug": "presque-isle-wildcats-aybl",
+"locations": [
+{
+"town": "Presque Isle",
+"venue": "Presque Isle Middle School (PIMS)",
+"roles": [],
+"lat": 46.6842,
+"lng": -68.0118,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/groups/2926117480961912"
+}
+],
+"lat": 46.6842,
+"lng": -68.0118,
+"geo": "town"
+},
+{
+"name": "Acadian Youth Sports Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Bar Harbor (Hancock)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Travel basketball league with girls and boys teams in 3/4, 5/6 and 7/8 groups (A and B teams); home games in Trenton, practices in Trenton and on Mount Desert Island; hosts David Gray Memorial Tournament usually in February.",
+"source": "https://www.acadianyouthsports.org/copy-of-basketball-faq",
+"slug": "acadian-youth-sports-basketball",
+"locations": [
+{
+"town": "Bar Harbor",
+"venue": "",
+"roles": [],
+"lat": 44.3738,
+"lng": -68.2448,
+"geo": "town",
+"home": true
+},
+{
+"town": "Mount Desert",
+"venue": "Mount Desert Island gyms",
+"roles": [],
+"lat": 44.3366,
+"lng": -68.3721,
+"geo": "town"
+},
+{
+"town": "Southwest Harbor",
+"venue": "",
+"roles": [],
+"lat": 44.2823,
+"lng": -68.3265,
+"geo": "town"
+},
+{
+"town": "Tremont",
+"venue": "",
+"roles": [],
+"lat": 44.254,
+"lng": -68.41,
+"geo": "town"
+},
+{
+"town": "Trenton",
+"venue": "Trenton (home games)",
+"roles": [],
+"lat": 44.439,
+"lng": -68.37,
+"geo": "town"
+},
+{
+"town": "Lamoine",
+"venue": "",
+"roles": [],
+"lat": 44.494,
+"lng": -68.317,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.acadianyouthsports.org",
+"lat": 44.3738,
+"lng": -68.2448,
+"geo": "town"
+},
+{
+"name": "Down East Family YMCA Travel Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Ellsworth (Hancock)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "YMCA travel teams from Ellsworth and Blue Hill in the Eastern Maine Basketball League, with girls' teams in 2026-27.",
+"source": "https://www.embbl.org/teams/default.asp?u=EASTERNMAINEBASKETBA&s=basketball&p=schedule",
+"slug": "down-east-family-ymca-travel-basketball",
+"locations": [
+{
+"town": "Ellsworth",
+"venue": "Ellsworth YMCA (James Russell Wiggins Center)",
+"roles": [],
+"lat": 44.5548,
+"lng": -68.4121,
+"geo": "town",
+"home": true
+},
+{
+"town": "Blue Hill",
+"venue": "Blue Hill YMCA (Lawrence Family Fitness Center)",
+"roles": [],
+"lat": 44.4343,
+"lng": -68.5885,
+"geo": "town"
+},
+{
+"town": "Bucksport",
+"venue": "Bucksport Rec at Jewett School",
+"roles": [],
+"lat": 44.6015,
+"lng": -68.7768,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.defymca.org",
+"phone": "207-667-3086",
+"lat": 44.5548,
+"lng": -68.4121,
+"geo": "town"
+},
+{
+"name": "Bangor Parks & Recreation Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Bangor (Penobscot)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8 travel; K-1 and in-house programs",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "City travel teams in the Eastern Maine Basketball League, with girls' and boys' tryouts in October for Bangor and Veazie residents. Also runs in-house basketball and a K-1 program.",
+"source": "https://bangorme.myrec.com/info/activities/program_details.aspx?ProgramID=29173",
+"slug": "bangor-parks-recreation-basketball",
+"locations": [
+{
+"town": "Bangor",
+"venue": "Bangor High School Gym (tryouts)",
+"roles": [],
+"lat": 44.8242,
+"lng": -68.7918,
+"geo": "town",
+"home": true
+},
+{
+"town": "Veazie",
+"venue": "",
+"roles": [],
+"lat": 44.839,
+"lng": -68.705,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://bangorme.myrec.com/info/activities/default.aspx",
+"email": "Parks.Rec@BangorMaine.gov",
+"phone": "207-992-4490",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/bangorparksandrec"
+}
+],
+"lat": 44.8242,
+"lng": -68.7918,
+"geo": "town"
+},
+{
+"name": "Brewer Parks & Recreation Youth Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Brewer (Penobscot)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Pre-K-Grade 8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Youth rec basketball in partnership with Jr. NBA/Jr. WNBA; league play with weekly practice and Saturday games.",
+"source": "http://newenglandyouthsports.com/events/basketball-rec-youth-brewer-2026-12-12-708d28324004",
+"slug": "brewer-parks-recreation-youth-basketball",
+"locations": [
+{
+"town": "Brewer",
+"venue": "",
+"roles": [],
+"lat": 44.7874,
+"lng": -68.7539,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://brewerme.myrec.com/info/activities/program_details.aspx?ProgramID=30120",
+"lat": 44.7874,
+"lng": -68.7539,
+"geo": "town"
+},
+{
+"name": "Brewer Travel Basketball Club",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Brewer and Brewer High School sending communities (Penobscot)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Winter town travel teams by grade band (3/4, 5/6, 7/8) in the Eastern Maine Basketball League; evaluations each October.",
+"source": "https://media.hometeamsonline.com/photos/basketball/BREWERTRAVELBASKETBA/Brewer_Travel_26-27_Flyer_Rev1.pdf",
+"slug": "brewer-travel-basketball-club",
+"locations": [
+{
+"town": "Brewer and Brewer High School sending communities",
+"venue": "Brewer High School; Brewer Community School",
+"roles": [],
+"lat": 44.7874,
+"lng": -68.7539,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.brewertravelbasketballclub.com",
+"email": "brewertravellbb@gmail.com",
+"lat": 44.7874,
+"lng": -68.7539,
+"geo": "town"
+},
+{
+"name": "Bronco Travel Basketball Club",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Hampden (Penobscot)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Hampden travel teams in the Eastern Maine Basketball League, with girls' teams for grades 3-4, 5-6 and 7-8.",
+"source": "https://www.embbl.org/teams/default.asp?u=EASTERNMAINEBASKETBA&s=basketball&p=schedule",
+"slug": "bronco-travel-basketball-club",
+"locations": [
+{
+"town": "Hampden",
+"venue": "Hampden Academy; Reeds Brook Middle School",
+"roles": [],
+"lat": 44.7411,
+"lng": -68.8731,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"social": [
+{
+"name": "Facebook",
+"url": "https://www.facebook.com/135865416272961"
+}
+],
+"lat": 44.7411,
+"lng": -68.8731,
+"geo": "town"
+},
+{
+"name": "Corinth Recreation Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Corinth (Penobscot)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-6",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"last": "2025-26 season",
+"evidence": "Town rec basketball with girls teams grades 3/4 and 5/6 alongside boys divisions.",
+"source": "https://www.townofcorinth.com/media/3406",
+"slug": "corinth-recreation-basketball",
+"locations": [
+{
+"town": "Corinth",
+"venue": "",
+"roles": [],
+"lat": 44.9803,
+"lng": -69.0106,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://www.townofcorinth.com/",
+"lat": 44.9803,
+"lng": -69.0106,
+"geo": "town"
+},
+{
+"name": "Dexter Community Education Youth Basketball Camp",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Dexter (Penobscot)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 1-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Summer 2026",
+"evidence": "Summer girls basketball camp led by Dexter High School coaches through Dexter Community Education.",
+"source": "https://dexterschools.arux.app/course/1651/summer-2026/youth-basketball-camp-girls-grades-1-8",
+"slug": "dexter-community-education-youth-basketball-camp",
+"locations": [
+{
+"town": "Dexter",
+"venue": "",
+"roles": [],
+"lat": 45.0203,
+"lng": -69.2797,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://dexterschools.arux.app/course/1651/summer-2026/youth-basketball-camp-girls-grades-1-8",
+"lat": 45.0203,
+"lng": -69.2797,
+"geo": "town"
+},
+{
+"name": "Glenburn Recreation Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Glenburn (Penobscot)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Age 3-Grade 8 (rec to grade 6; travel grades 3-8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town rec basketball plus competitive travel teams (girls 3/4, 5/6, 7/8 if numbers allow) in eastern Maine leagues/tournaments.",
+"source": "https://www.glenburn.org/basketball",
+"slug": "glenburn-recreation-basketball",
+"locations": [
+{
+"town": "Glenburn",
+"venue": "",
+"roles": [],
+"lat": 44.917,
+"lng": -68.853,
+"geo": "town",
+"home": true
+},
+{
+"town": "Orono",
+"venue": "",
+"roles": [],
+"lat": 44.8865,
+"lng": -68.7172,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://www.glenburn.org/basketball",
+"email": "recdirector@glenburn.net",
+"phone": "207-942-2905",
+"lat": 44.917,
+"lng": -68.853,
+"geo": "town"
+},
+{
+"name": "Hermon Parks & Recreation Travel Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Hermon (Penobscot)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town travel basketball in the Eastern Maine Basketball League with girls tryouts by grade band (3/4, 5/6, 7/8).",
+"source": "https://hermonme.myrec.com/info/activities/program_details.aspx?ProgramID=31010",
+"slug": "hermon-parks-recreation-travel-basketball",
+"locations": [
+{
+"town": "Hermon",
+"venue": "Hermon High School",
+"roles": [],
+"lat": 44.81,
+"lng": -68.913,
+"geo": "town",
+"home": true
+},
+{
+"town": "Carmel",
+"venue": "",
+"roles": [],
+"lat": 44.8053,
+"lng": -68.9942,
+"geo": "town"
+},
+{
+"town": "Levant",
+"venue": "",
+"roles": [],
+"lat": 44.8843,
+"lng": -68.9837,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://hermonme.myrec.com/info/activities/program_details.aspx?ProgramID=31010",
+"phone": "(207) 848-8014",
+"lat": 44.81,
+"lng": -68.913,
+"geo": "town"
+},
+{
+"name": "Holbrook Recreation Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Holden (Penobscot)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-8 travel; grades 3-6 rec",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "2026-27 season",
+"evidence": "Rec and travel basketball for Holden, Eddington, Dedham and Clifton. Travel teams play in the Eastern Maine Basketball League.",
+"source": "https://www.eddingtonmaine.gov/recreation",
+"slug": "holbrook-recreation-basketball",
+"locations": [
+{
+"town": "Holden",
+"venue": "",
+"roles": [],
+"lat": 44.7208,
+"lng": -68.6165,
+"geo": "town",
+"home": true
+},
+{
+"town": "Eddington",
+"venue": "",
+"roles": [],
+"lat": 44.7917,
+"lng": -68.5777,
+"geo": "town"
+},
+{
+"town": "Dedham",
+"venue": "",
+"roles": [],
+"lat": 44.692,
+"lng": -68.662,
+"geo": "town"
+},
+{
+"town": "Clifton",
+"venue": "",
+"roles": [],
+"lat": 44.817,
+"lng": -68.517,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://www.holbrookrec.com/",
+"lat": 44.7208,
+"lng": -68.6165,
+"geo": "town"
+},
+{
+"name": "Lincoln Recreation Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Lincoln (Penobscot)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "PK-Grade 8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town rec basketball PK-6 for girls and boys, 5-6 travel team, and 5/6 and 7/8 Eastern Maine Basketball League teams; summer co-ed basketball grades 5-6.",
+"source": "https://www.lincolnmaine.org/wp-content/uploads/2026/05/Summer-Recreation-Programs-Book.pdf",
+"slug": "lincoln-recreation-basketball",
+"locations": [
+{
+"town": "Lincoln",
+"venue": "Mattanawcook Junior High (summer)",
+"roles": [],
+"lat": 45.3508,
+"lng": -68.5077,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.lincolnmaine.org/",
+"phone": "207-794-6548",
+"lat": 45.3508,
+"lng": -68.5077,
+"geo": "town"
+},
+{
+"name": "Maine REACT Basketball Club",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Veazie (Penobscot)",
+"type": "AAU / travel club",
+"cat": "AAU / travel club",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Grades 3/4-High school",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Fall 2026",
+"evidence": "Girls-only club basketball: fall assessments/teams and spring season (mid-Mar to mid-May, 2 practices/week, 6 game weekends).",
+"source": "https://www.findglocal.com/XX/Unknown/812667205766594/Maine-REACT-Basketball-Club",
+"slug": "maine-react-basketball-club",
+"locations": [
+{
+"town": "Veazie",
+"venue": "Eastern Maine Sports Academy",
+"roles": [],
+"lat": 44.839,
+"lng": -68.705,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Training"
+],
+"website": "https://www.mainereactbasketball.com/register",
+"lat": 44.839,
+"lng": -68.705,
+"geo": "town"
+},
+{
+"name": "Old Town-Orono YMCA Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Old Town (Penobscot)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 7-8 travel; summer camp ages 5-10",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "Oct 2026",
+"evidence": "YMCA travel basketball in the Eastern Maine Basketball League, with a grades 7-8 girls' team, and a summer camp.",
+"source": "https://www.findglocal.com/US/Old-Town/449210480367/Old-Town-Orono-YMCA",
+"slug": "old-town-orono-ymca-basketball",
+"locations": [
+{
+"town": "Old Town",
+"venue": "Old Town-Orono YMCA",
+"roles": [],
+"lat": 44.943,
+"lng": -68.675,
+"geo": "town",
+"home": true
+},
+{
+"town": "Orono",
+"venue": "Peterson Family Gymnasium",
+"roles": [],
+"lat": 44.8865,
+"lng": -68.7172,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "http://www.otoymca.org/",
+"phone": "207-827-9622",
+"lat": 44.943,
+"lng": -68.675,
+"geo": "town"
+},
+{
+"name": "Orrington Travel Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Orrington (Penobscot)",
+"type": "Town travel",
+"cat": "Town travel",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Girls grades 3-4 in 2026-27; ask about other grades",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Town travel basketball in the Eastern Maine Basketball League, with grades 3-4 girls' teams in 2026-27.",
+"source": "https://www.embbl.org/teams/default.asp?u=EASTERNMAINEBASKETBA&s=basketball&p=schedule",
+"slug": "orrington-travel-basketball",
+"locations": [
+{
+"town": "Orrington",
+"venue": "Center Drive School",
+"roles": [],
+"lat": 44.7263,
+"lng": -68.7876,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Rec league"
+],
+"website": "https://orrington.org/?SEC=F085062C-E093-44F3-8D6B-8676076104EB&Type=B_LIST",
+"email": "orringtonrec@gmail.com",
+"lat": 44.7263,
+"lng": -68.7876,
+"geo": "town"
+},
+{
+"name": "Prosper Basketball Training",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Newburgh (Penobscot)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades 2-9 clinics; youth to collegiate training",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Private and small-group training founded in the Greater Bangor area and expanding to Portland, with boys and girls clinics by grade band.",
+"source": "https://basketball.exposureevents.com/284043/prosper-basketball-training-free-open-house",
+"slug": "prosper-basketball-training",
+"locations": [
+{
+"town": "Newburgh",
+"venue": "",
+"roles": [],
+"lat": 44.725,
+"lng": -69.016,
+"geo": "town",
+"home": true
+},
+{
+"town": "Portland",
+"venue": "Portland Sports Complex",
+"roles": [],
+"lat": 43.6717,
+"lng": -70.2587,
+"geo": "town"
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.prosperbasketballme.com/",
+"lat": 44.725,
+"lng": -69.016,
+"geo": "town"
+},
+{
+"name": "RESULTS Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Veazie (Penobscot)",
+"type": "Training",
+"cat": "Training",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "K-High school",
+"levels": [
+"Elementary",
+"Middle school",
+"High school"
+],
+"status": "Active",
+"last": "Dec 2026",
+"evidence": "Basketball training at Eastern Maine Sports Academy: weekly skills and scrimmages (including girls scrimmage groups), K-2 Rookies, 1:1 training, camps/clinics, leagues and tournaments.",
+"source": "https://www.findglocal.com/US/Bangor/248030661897096/RESULTS-Basketball",
+"slug": "results-basketball",
+"locations": [
+{
+"town": "Veazie",
+"venue": "Eastern Maine Sports Academy",
+"roles": [],
+"lat": 44.839,
+"lng": -68.705,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Camp or clinic"
+],
+"website": "https://www.resultsbasketball.com",
+"email": "info@resultsbasketball.com",
+"lat": 44.839,
+"lng": -68.705,
+"geo": "town"
+},
+{
+"name": "University of Maine Women's Basketball Camp",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Orono (Penobscot)",
+"type": "Camp or clinic",
+"cat": "Camp or clinic",
+"girls": "Girls-only",
+"girlsOnly": true,
+"ages": "Ages 8-14",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Jul 2026",
+"evidence": "University of Maine women's basketball girls day camp in Orono.",
+"source": "https://www.goblackbears.com/camps",
+"slug": "university-of-maine-womens-basketball-camp",
+"locations": [
+{
+"town": "Orono",
+"venue": "New Balance Field House; Memorial Gymnasium",
+"roles": [],
+"lat": 44.8865,
+"lng": -68.7172,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://www.goblackbears.com/camps",
+"lat": 44.8865,
+"lng": -68.7172,
+"geo": "town"
+},
+{
+"name": "Foxcroft Youth Sports — Rec Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Dover-Foxcroft (Piscataquis)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-6 (3/4 and 5/6 girls teams)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Girls' teams for grades 3-4 and 5-6 in the Penquis Recreational Basketball League, with home games at Foxcroft Academy.",
+"source": "https://foxcroftacademy.org/fs/resource-manager/view/f3d6c1e6-7169-459b-939a-79e7c8bacfee",
+"slug": "foxcroft-youth-sports-rec-basketball",
+"locations": [
+{
+"town": "Dover-Foxcroft",
+"venue": "Foxcroft Academy Gym (home court)",
+"roles": [],
+"lat": 45.183,
+"lng": -69.227,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://foxcroftacademy.org/foxcroft-youth-sports",
+"phone": "207-564-8351",
+"lat": 45.183,
+"lng": -69.227,
+"geo": "town"
+},
+{
+"name": "Pirate Rec Basketball (Guilford)",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Guilford (Piscataquis)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Girls teams",
+"girlsOnly": false,
+"ages": "Grades 3-6 (3/4 and 5/6 girls teams)",
+"levels": [
+"Elementary"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Guilford-area girls' teams for grades 3-4 and 5-6 in the Penquis Recreational Basketball League.",
+"source": "https://foxcroftacademy.org/fs/resource-manager/view/f3d6c1e6-7169-459b-939a-79e7c8bacfee",
+"slug": "pirate-rec-basketball-guilford",
+"locations": [
+{
+"town": "Guilford",
+"venue": "",
+"roles": [],
+"lat": 45.1735,
+"lng": -69.3975,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"website": "https://www.sad4.org/",
+"lat": 45.1735,
+"lng": -69.3975,
+"geo": "town"
+},
+{
+"name": "Calais Recreation Department Youth Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Calais (Washington)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades K-8 (K-2 intro; leagues grades 3/4, 5/6, 7/8)",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Likely active",
+"last": "Nov 2025",
+"evidence": "Combined boys' and girls' leagues for grades 3-8, an introduction for K-2, and travel teams chosen from the leagues. Open to nearby towns.",
+"source": "https://storage.googleapis.com/juniper-media-library/63/2024/10/Winter%20Sports%20Registration%202024-25%20Cheer.pdf",
+"slug": "calais-recreation-department-youth-basketball",
+"locations": [
+{
+"town": "Calais",
+"venue": "Calais Rec. Center",
+"roles": [],
+"lat": 45.1715,
+"lng": -67.2641,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"alsoCats": [
+"Town travel"
+],
+"email": "calaisrec@calaismaine.org",
+"phone": "207-454-2761",
+"lat": 45.1715,
+"lng": -67.2641,
+"geo": "town"
+},
+{
+"name": "Indian Township Boys & Girls Club / Indian Township Recreation Basketball",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Princeton (Washington)",
+"type": "Rec league",
+"cat": "Rec league",
+"girls": "Co-ed",
+"girlsOnly": false,
+"ages": "Grades PK-6 (Little Dribblers PK-2; co-ed basketball grades 3-6)",
+"levels": [
+"Elementary"
+],
+"status": "Likely active",
+"last": "",
+"evidence": "Co-ed basketball for grades 3-6 and Little Dribblers for younger children at Indian Township School, November to January. Free to tribal and community members.",
+"source": "https://docs.google.com/forms/d/e/1FAIpQLSeUPCjvCsVfFZKlROK___PZBBcHknTVBui5bh8ppLJSVpXP5Q/viewform",
+"slug": "indian-township-boys-girls-club-indian-township-recreation-basketball",
+"locations": [
+{
+"town": "Princeton",
+"venue": "Indian Township School (ITS)",
+"roles": [],
+"lat": 45.2131,
+"lng": -67.6008,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Likely active",
+"website": "https://bgcbordertowns.org/",
+"email": "Indiantownshiprecdept@gmail.com",
+"lat": 45.2131,
+"lng": -67.6008,
+"geo": "town"
+},
+{
+"name": "Eastern Maine Basketball League (EMBBL)",
+"state": "ME",
+"region": "Northern & Downeast Maine",
+"area": "Bangor (Penobscot)",
+"type": "Other",
+"cat": "Other",
+"girls": "Girls divisions",
+"girlsOnly": false,
+"ages": "Grades 3-8",
+"levels": [
+"Elementary",
+"Middle school"
+],
+"status": "Active",
+"last": "2026-27 season",
+"evidence": "Travel league for town and YMCA teams across eastern and Downeast Maine, with girls' divisions for grades 3-4, 5-6 and 7-8. Families join through their own town program.",
+"source": "https://www.embbl.org/teams/default.asp?u=EASTERNMAINEBASKETBA&s=basketball&p=schedule",
+"slug": "eastern-maine-basketball-league-embbl",
+"locations": [
+{
+"town": "Bangor",
+"venue": "",
+"roles": [],
+"lat": 44.8242,
+"lng": -68.7918,
+"geo": "town",
+"home": true
+}
+],
+"addedBy": "agent:muse (Jan 2027 research)",
+"added": "2027-01-02",
+"statusText": "Active",
+"alsoCats": [
+"Town travel"
+],
+"website": "https://www.embbl.org/",
+"lat": 44.8242,
+"lng": -68.7918,
+"geo": "town"
 }
 ]

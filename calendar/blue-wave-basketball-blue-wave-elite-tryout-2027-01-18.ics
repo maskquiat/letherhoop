@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:blue-wave-basketball-blue-wave-elite-tryout-2027-01-18@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Blue Wave 2027 Spring Assessments (Blue Wave Basketball (Blue Wave Elite))
+LOCATION:Portland Sports Complex\, 512 Warren Ave\, Portland
+DESCRIPTION:Girls grades 3-6 10:00 AM\; grades 7-8 12:00 PM\; high school 3:00 PM\nDetails: https://www.bluewavebasketball.com/site/register/register?EventID=22885\nhttps://letherhoop.com/calendar
+URL:https://www.bluewavebasketball.com/site/register/register?EventID=22885
+END:VEVENT
+END:VCALENDAR

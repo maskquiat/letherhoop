@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:wells-parks-recreation-youth-basketball-season-2027-02-12@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:3/4 Girls Basketball Tournament (Wells Parks & Recreation Youth Basketball)
+LOCATION:Wells Elementary School\, Wells
+DESCRIPTION:\nDetails: https://wellsme.myrec.com/info/activities/program_details.aspx?ProgramID=29938\nhttps://letherhoop.com/calendar
+URL:https://wellsme.myrec.com/info/activities/program_details.aspx?ProgramID=29938
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Her Hoop//Calendar//EN
+BEGIN:VEVENT
+UID:brunswick-parks-recreation-youth-basketball-clinic-2027-02-02@letherhoop.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270305
+SUMMARY:FUNdamental Basketball (co-ed kindergarten) (Brunswick Parks & Recreation Youth Basketball)
+LOCATION:Brunswick Recreation Center
+DESCRIPTION:Tue/Thu 5:00-5:45 PM\nDetails: https://www.brunswickme.gov/DocumentCenter/View/13074/FINAL-2027-Winter-Brochure\nhttps://letherhoop.com/calendar
+URL:https://www.brunswickme.gov/DocumentCenter/View/13074/FINAL-2027-Winter-Brochure
+END:VEVENT
+END:VCALENDAR
