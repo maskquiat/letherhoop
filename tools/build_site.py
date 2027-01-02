@@ -302,7 +302,7 @@ def region_slug(r):
     return re.sub(r"[^a-z0-9]+", "-", r.lower()).strip("-")
 
 
-STATE_CODES = ["NY", "NJ", "CT", "PA", "MA", "RI", "VT", "NH", "ME"]
+STATE_CODES = sorted(STATE_NAME, key=STATE_NAME.get)  # A to Z by name
 
 
 def state_slug(code):
@@ -335,7 +335,7 @@ ACTIVE_REGIONS = list(REGION_ORDER)  # set in main() to the regions that have li
 def region_links(pre):
     out = []
     for code in STATE_CODES:
-        rs = [r for r in ACTIVE_REGIONS if region_state(r) == code]
+        rs = sorted(r for r in ACTIVE_REGIONS if region_state(r) == code)
         if rs:
             name = f'<a href="{pre}girls-basketball/{state_slug(code)}">{STATE_NAME[code]}</a>' if len(rs) > 1 else STATE_NAME[code]
             out.append(f"<b>{name}:</b> " + " · ".join(
@@ -873,8 +873,9 @@ def calendar_page(events, programs_by_name):
     regions = [r for r in REGION_ORDER if any(programs_by_name.get(x["program"], {}).get("region") == r for x in up)]
     desc = f"{len(up)} upcoming girls' basketball tryouts, deadlines, camps and clinics in {len({st(p) for p in programs_by_name.values()})} states, with the date we checked each one."
     cards = "\n".join(ev_card(x, pre, programs_by_name) for x in up)
-    opts = "".join(f"<option>{e(r)}</option>" for r in regions)
     states = [c for c in STATE_CODES if any(region_state(r) == c for r in regions)]
+    regions = [r for c in states for r in sorted(regions) if region_state(r) == c]
+    opts = "".join(f'<optgroup label="{STATE_NAME[c]}">' + "".join(f"<option>{e(r)}</option>" for r in regions if region_state(r) == c) + "</optgroup>" for c in states)
     state_opts = "".join(f'<option value="{c}">{STATE_NAME[c]}</option>' for c in states)
     rs = json.dumps({r: region_state(r) for r in regions})
     return head("Girls' basketball tryouts, camps & deadlines | Let Her Hoop", desc, f"{SITE}/calendar", pre) + f"""<main>
@@ -903,9 +904,9 @@ def calendar_page(events, programs_by_name):
 {WHEN_JS}
 <script>{{
 const $=i=>document.getElementById(i),pool=[...document.querySelectorAll('#pool .ev')];
-const G=[['now','Happening now'],['soon','In the next 30 days'],['later','Later']],RS={rs},RL=Object.keys(RS);
+const G=[['now','Happening now'],['soon','In the next 30 days'],['later','Later']],RS={rs},SN={json.dumps(STATE_NAME)},RL=Object.keys(RS);
 function regs(){{const st=$('fState').value,keep=$('fRegion').value,sel=$('fRegion');sel.innerHTML='<option value="">All regions</option>';
- RL.filter(r=>!st||RS[r]===st).forEach(r=>{{const o=document.createElement('option');o.textContent=r;sel.append(o)}});
+ RL.filter(r=>!st||RS[r]===st).forEach(r=>{{const n=SN[RS[r]];let g=sel.lastElementChild;if(g.label!==n||g.tagName!=='OPTGROUP'){{g=document.createElement('optgroup');g.label=n;sel.append(g)}}const o=document.createElement('option');o.textContent=r;g.append(o)}});
  if([...sel.options].some(o=>o.value===keep))sel.value=keep}}
 function draw(){{const st=$('fState').value,r=$('fRegion').value,k=$('fKind').value,g=$('fGirls').checked;
  const show=pool.filter(x=>x.dataset.state!=='past'&&(!st||RS[x.dataset.region]===st)&&(!r||x.dataset.region===r)&&(!k||k.split(' ').includes(x.dataset.kind))&&(!g||x.dataset.girls==='1'));
@@ -1067,6 +1068,7 @@ def main():
     home = fill("first", "".join(home_card(p) for p in live[:30]))
     home = fill("states", "".join(f'<a href="girls-basketball/{state_slug(c)}"><b>{STATE_NAME[c]}</b><span>{sum(st(p) == c for p in live)} programs</span></a>'
                                   for c in STATE_CODES if state_regions(c)))
+    home = re.sub(r"const REGION_NOTE = \{.*?\};", lambda _: "const REGION_NOTE = " + json.dumps({r: REGION_NOTE[r] for r in regions}, ensure_ascii=False) + ";", home, count=1)
     home = re.sub(r"in \d+ Northeast states", f"in {len({st(p) for p in programs})} Northeast states", home)
     (ROOT / "index.html").write_text(dated(f"{SITE}/", home, dates))
     page("about", about_page(programs))
